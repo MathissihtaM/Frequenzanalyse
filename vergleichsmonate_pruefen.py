@@ -11,14 +11,15 @@ def verify():
         # Compare with the last shipped baseline before importing the comparison months.
         original=json.loads(subprocess.check_output(['git','show',f'51a0c30:editor/web/public/lokal/{key}.json']))
         for field in ['data','slope15PerMinute']:
-            assert all(docs[key].get(field,{}).get(t)==v for t,v in original.get(field,{}).items()),(key,field)
+            actual=docs[key].get('data15Minute',docs[key].get(field,{})) if key=='freq' and field=='data' else docs[key].get(field,{})
+            assert all(actual.get(t)==v for t,v in original.get(field,{}).items()),(key,field)
     for y,m in MONTHS:
         lo,hi=bounds(y,m); start,end=iso(lo),iso(hi)
         key=f'{y}-{m:02}'; meta=report['months'][key]
-        meta['coverage']={name:sum(start<=t<end for t in doc['data']) for name,doc in docs.items()}
+        meta['coverage']={name:sum(start<=t<end for t in (doc.get('data15Minute',doc['data']) if name=='freq' else doc['data'])) for name,doc in docs.items()}
         expected=(hi-lo)//900
         assert 0<meta['coverage']['freq']<=expected,(key,meta['coverage']['freq'],expected)
-        present={t for t in docs['freq']['data'] if start<=t<end}
+        present={t for t in docs['freq'].get('data15Minute',docs['freq']['data']) if start<=t<end}
         meta['missing_frequency_blocks']=[iso(t) for t in range(lo,hi,900) if iso(t) not in present]
         assert sum(start<=t<end for t in docs['freq']['slope15PerMinute'])==len(present)
         assert meta['coverage']['spannung']==0 and meta['coverage']['thd']==0

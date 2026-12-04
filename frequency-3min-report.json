@@ -1,0 +1,37 @@
+[
+  {
+    "period": "2025-07",
+    "blocks3min": 14880,
+    "expected": 14880
+  },
+  {
+    "period": "2025-10",
+    "blocks3min": 14900,
+    "expected": 14900
+  },
+  {
+    "period": "2026-07",
+    "blocks3min": 14389,
+    "expected": 14880
+  },
+  {
+    "archive": "Messwerte Langzeitmessungen\\Langzeitmessung_0110_3010.7z",
+    "blocks3min": 14400,
+    "inputStepMs": 1000
+  },
+  {
+    "archive": "Messwerte Langzeitmessungen\\Langzeitmessung_051126.7z",
+    "blocks3min": 79,
+    "inputStepMs": 250
+  },
+  {
+    "archive": "Messwerte Langzeitmessungen\\Langzeitmessung_051126_061126.7z",
+    "blocks3min": 320,
+    "inputStepMs": 250
+  },
+  {
+    "archive": "Messwerte Langzeitmessungen\\Langzeitmessung_091126_151126.7z",
+    "blocks3min": 3360,
+    "inputStepMs": 250
+  }
+]

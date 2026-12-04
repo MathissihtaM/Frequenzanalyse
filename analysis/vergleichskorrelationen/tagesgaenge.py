@@ -13,6 +13,7 @@ HERE=Path(__file__).resolve().parent
 DATA=HERE.parents[1]/'editor/web/public/lokal'
 PV=json.loads((DATA/'solar.json').read_text(encoding='utf-8'))['data']
 F=json.loads((DATA/'freq.json').read_text(encoding='utf-8'))
+F['data']=F.get('data15Minute',F['data'])
 TZ=ZoneInfo('Europe/Berlin')
 PERIODS=[('Juli 2025','2025-06-30T22:00:00Z','2025-07-31T22:00:00Z','Freiburg'),('Oktober 2025','2025-09-30T22:00:00Z','2025-10-31T23:00:00Z','Freiburg'),('Juli 2026','2026-06-30T22:00:00Z','2026-07-31T22:00:00Z','Freiburg'),('Oktober 2026 · 1.–30.','2026-09-30T22:00:00Z','2026-10-30T22:00:00Z','Mainz-Finthen')]
 COLORS=('#bd7d24','#246579')

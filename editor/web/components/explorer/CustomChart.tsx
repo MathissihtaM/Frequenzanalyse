@@ -1589,7 +1589,8 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
               {runIds.some(id => id.startsWith("vergleich-")) && (
                 <p className="mt-2 text-xs text-[var(--fg-muted)]">
                   Vergleichsmonate: Netzfrequenz von Energy-Charts / Fraunhofer ISE in Freiburg (1 s),
-                  als Viertelstundenwerte. Spannung, THD und Harmonische liegen dort nicht vor.
+                  als 3-Minuten-Mittelwerte. Der Steigungsoperator verwendet weiterhin feste Viertelstunden.
+                  Spannung, THD und Harmonische liegen dort nicht vor.
                   Regionale Modelle für Mainz und Bonn sind keine Messungen am Freiburger Frequenzmessort.
                 </p>
               )}

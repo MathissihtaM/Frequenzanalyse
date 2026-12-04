@@ -9,7 +9,7 @@ const out='../../analysis/vergleichskorrelationen';mkdirSync(out,{recursive:true
 const periods=measurementRuns.filter(r=>['mainz','bonn'].includes(r.id)||r.id.startsWith('vergleich-'));
 const cache=new Map<string,SeriesPoint[]>();
 function raw(key:string):SeriesPoint[]{
- if(!cache.has(key)){const d=JSON.parse(readFileSync(`public/lokal/${key}.json`,'utf8'));cache.set(key,Object.entries(d.data).map(([t,v])=>({t:Date.parse(t),mw:v as number,slope15PerMinute:d.slope15PerMinute?.[t]})).sort((a,b)=>a.t-b.t));}return cache.get(key)!;
+ if(!cache.has(key)){const d=JSON.parse(readFileSync(`public/lokal/${key}.json`,'utf8'));cache.set(key,Object.entries(key==='freq'?(d.data15Minute??d.data):d.data).map(([t,v])=>({t:Date.parse(t),mw:v as number,slope15PerMinute:d.slope15PerMinute?.[t]})).sort((a,b)=>a.t-b.t));}return cache.get(key)!;
 }
 const localTime=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 function slot(t:number){const p=localTime.formatToParts(t);return Number(p.find(x=>x.type==='hour')!.value)*4+Number(p.find(x=>x.type==='minute')!.value)/15;}
