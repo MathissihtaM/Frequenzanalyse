@@ -10,7 +10,7 @@ Quelle: **Energy-Charts.info / Fraunhofer ISE, Messort Freiburg**, Synchrongebie
 
 Für jeden festen Uhrzeitblock xx:00–xx:15, xx:15–xx:30 usw. entstehen:
 
-- `freq.json`: angezeigte arithmetische **3-Minuten-Mittelwerte** in `data`, ursprüngliche Viertelstundenmittel in `data15Minute` zur Reproduktion der bisherigen Auswertungen;
+- `freq.json`: angezeigte arithmetische **1-Minuten-Mittelwerte** in `data`, ursprüngliche Viertelstundenmittel in `data15Minute` zur Reproduktion der bisherigen Auswertungen;
 - `abweichung.json`: größte beobachtete absolute Abweichung von 50 Hz in mHz;
 - `freq.json`, Feld `slope15PerMinute`: OLS-Ausgleichsgeradensteigung durch die Sekundenmesspunkte in Hz/min.
 
@@ -37,4 +37,4 @@ Optional für die Datenaufbereitung: Python mit NumPy und DuckDB. Für den norma
 3. Nach der Aufbereitung den GUI-Build und dessen Datendateien aktualisieren.
 4. `python vergleichsmonate_pruefen.py` prüft Abdeckung, die unveränderten eigenen Messwerte und eine unabhängige OLS-Nachrechnung.
 
-Nach einem neuen Rohdatenabruf stellt `python frequenz_3min.py` die 3-Minuten-Anzeige aus den gecachten Sekundenwerten und den originalen Fluke-Archiven her. Das Skript erhält die bisherigen Viertelstundenmittel und Steigungen; die unabhängigen Vergleichsauswertungen lesen weiterhin die gespeicherten Viertelstundenmittel.
+Nach einem neuen Rohdatenabruf stellt `python frequenz_aufbereiten.py` die 1-Minuten-Anzeige aus den gecachten Sekundenwerten und den originalen Fluke-Archiven her. Mit `--minutes 3` lässt sich der frühere 3-Minuten-Stand reproduzieren. Das Skript erhält die bisherigen Viertelstundenmittel und Steigungen; die unabhängigen Vergleichsauswertungen lesen weiterhin die gespeicherten Viertelstundenmittel.

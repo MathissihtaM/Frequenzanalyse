@@ -35,7 +35,7 @@ def bounds(y,m):
     return int(datetime(y,m,1,tzinfo=z).timestamp()),int(datetime(y,m+1,1,tzinfo=z).timestamp())
 def merge(key, values, field='data'):
     p=LOCAL/(key+'.json'); d=json.loads(p.read_text(encoding='utf-8'))
-    if key=='freq' and field=='data' and d.get('displayResolutionSeconds')==180: field='data15Minute'
+    if key=='freq' and field=='data' and d.get('displayResolutionSeconds',900)<900: field='data15Minute'
     d.setdefault(field,{}).update(values)
     d[field]=dict(sorted(d[field].items()))
     p.write_text(json.dumps(d,ensure_ascii=False,separators=(',',':'),allow_nan=False),encoding='utf-8')

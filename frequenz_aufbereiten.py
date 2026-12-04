@@ -3,9 +3,14 @@ from pathlib import Path
 from datetime import datetime,timezone,timedelta
 from collections import defaultdict
 import json,gzip,subprocess,io,math,shutil
+import argparse
 from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parent
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--minutes',type=int,choices=[1,3],default=1)
+MINUTES=parser.parse_args().minutes
+SECONDS=MINUTES*60
 FILE=ROOT/'editor/web/public/lokal/freq.json'
 doc=json.loads(FILE.read_text(encoding='utf-8'))
 old=doc.get('data15Minute',doc['data'])
@@ -30,8 +35,8 @@ for year,month in MONTHS:
         raw=json.loads(gzip.decompress(cache.read_bytes()))
         for t,v in zip(raw['unix_seconds'],raw['data']):
             if lo<=t<hi and isinstance(v,(int,float)) and math.isfinite(v):
-                g=groups[t//180*180];g[0]+=v;g[1]+=1
-    n=publish(groups,171);report.append({'period':f'{year}-{month:02}','blocks3min':n,'expected':(hi-lo)//180})
+                g=groups[t//SECONDS*SECONDS];g[0]+=v;g[1]+=1
+    n=publish(groups,math.ceil(SECONDS*.95));report.append({'period':f'{year}-{month:02}','resolutionSeconds':SECONDS,'blocks':n,'expected':(hi-lo)//SECONDS})
     print(year,month,n,flush=True)
 
 inventory=json.loads((ROOT/'messdaten_inventar.json').read_text(encoding='utf-8'))
@@ -48,24 +53,24 @@ for meta in inventory[1:]:
         for i,line in enumerate(stream):
             value=float(line.split('\t',col+1)[col].replace(',','.'))
             if math.isfinite(value):
-                t=(origin+i*step)//180000*180;g=groups[t];g[0]+=value;g[1]+=1
+                t=(origin+i*step)//(SECONDS*1000)*SECONDS;g=groups[t];g[0]+=value;g[1]+=1
     if proc.wait()!=0:raise RuntimeError('Archive stream failed')
-    n=publish(groups,math.ceil(180000/step*.95));report.append({'archive':meta['archive'],'blocks3min':n,'inputStepMs':step})
+    n=publish(groups,math.ceil(SECONDS*1000/step*.95));report.append({'archive':meta['archive'],'resolutionSeconds':SECONDS,'blocks':n,'inputStepMs':step})
     print(meta['first'],n,flush=True)
 
 assert output and doc['slope15PerMinute']==slopes
 # Full historical quarter-hour means reconstructed from the finer means must agree.
 for t,v in old.items():
     stamp=int(datetime.fromisoformat(t).timestamp())
-    keys=[iso(stamp+i*180) for i in range(5)]
-    if all(k in output and counts[k]==180 for k in keys):
-        reconstructed=sum(output[k] for k in keys)/5
+    keys=[iso(stamp+i*SECONDS) for i in range(900//SECONDS)]
+    if all(k in output and counts[k]==SECONDS for k in keys):
+        reconstructed=sum(output[k] for k in keys)/len(keys)
         assert abs(reconstructed-v)<1e-9,(t,reconstructed,v)
 doc['data15Minute']=old
 doc['data']=dict(sorted(output.items()))
-doc['displayResolutionSeconds']=180
-doc['aggregationNote']='3-minute means from original samples; 15-minute OLS slopes preserved separately. Minimum sample coverage 95%.'
+doc['displayResolutionSeconds']=SECONDS
+doc['aggregationNote']=f'{MINUTES}-minute means from original samples; 15-minute OLS slopes preserved separately. Minimum sample coverage 95%.'
 FILE.write_text(json.dumps(doc,ensure_ascii=False,separators=(',',':'),allow_nan=False),encoding='utf-8')
 shutil.copyfile(FILE,ROOT/'editor/web/out/lokal/freq.json')
-(ROOT/'frequency-3min-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-print('3-minute values:',len(output),'15-minute baseline:',len(old),'unchanged slopes:',len(slopes),flush=True)
+(ROOT/f'frequency-{MINUTES}min-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print(f'{MINUTES}-minute values:',len(output),'15-minute baseline:',len(old),'unchanged slopes:',len(slopes),flush=True)
