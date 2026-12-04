@@ -75,10 +75,10 @@ export default function ExplorerEvaluationsSidebar({ mobileOpen, onMobileOpenCha
       };
     }) : [];
 
-  function remove(item: LocalExploration) {
+  async function remove(item: LocalExploration) {
     if (!window.confirm(`Auswertung „${withoutLocalZoneLabel(item.name)}“ löschen?`)) return;
     try {
-      deleteLocalExploration(item.id);
+      await deleteLocalExploration(item.id);
       if (search.get("exp") === item.id) window.location.replace("/analytics/");
     } catch {
       setError("Die Auswertung konnte nicht gelöscht werden.");
@@ -115,7 +115,7 @@ export default function ExplorerEvaluationsSidebar({ mobileOpen, onMobileOpenCha
                 <Link href={`/analytics/?exp=${encodeURIComponent(item.id)}`} onClick={close}
                   aria-current={search.get("exp") === item.id ? "page" : undefined}
                   className="pm-nav-fav min-w-0 flex-1">{withoutLocalZoneLabel(item.name)}</Link>
-                <button type="button" onClick={() => remove(item)} aria-label={`${withoutLocalZoneLabel(item.name)} löschen`}
+                <button type="button" onClick={() => void remove(item)} aria-label={`${withoutLocalZoneLabel(item.name)} löschen`}
                   title="Auswertung löschen" className="shrink-0 rounded px-2 py-1 text-xs text-[var(--fg-muted)] hover:bg-[var(--bg-hover)]">
                   Löschen
                 </button>

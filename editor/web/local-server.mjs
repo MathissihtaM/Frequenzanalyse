@@ -1,9 +1,10 @@
 import { createServer } from "node:http";
-import { createReadStream, statSync } from "node:fs";
+import { createReadStream, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(fileURLToPath(new URL("./out/", import.meta.url)));
+const evaluationsFile = fileURLToPath(new URL("./saved-evaluations.json", import.meta.url));
 const port = Number(process.env.ANALYTICS_PORT || 8766);
 const mime = {
   ".css": "text/css; charset=utf-8",
@@ -17,19 +18,73 @@ const mime = {
   ".woff2": "font/woff2",
 };
 
-createServer((request, response) => {
+function sendJson(response, status, value) {
+  response.writeHead(status, { "Content-Type": "application/json; charset=utf-8" }).end(JSON.stringify(value));
+}
+
+function readEvaluations() {
+  const items = JSON.parse(readFileSync(evaluationsFile, "utf8"));
+  if (!Array.isArray(items)) throw new Error("saved-evaluations.json muss eine Liste enthalten");
+  return items;
+}
+
+createServer(async (request, response) => {
+  const pathname = new URL(request.url, "http://localhost").pathname;
+  if (pathname === "/api/local-evaluations") {
+    if (request.method === "GET") {
+      try { sendJson(response, 200, readEvaluations()); }
+      catch { sendJson(response, 500, { error: "Auswertungen konnten nicht gelesen werden" }); }
+      return;
+    }
+    if (request.method !== "POST" || request.headers["content-type"] !== "application/json") {
+      sendJson(response, 405, { error: "Nur POST mit JSON erlaubt" });
+      return;
+    }
+    const origin = request.headers.origin;
+    if (origin && origin !== `http://127.0.0.1:${port}` && origin !== `http://localhost:${port}`) {
+      sendJson(response, 403, { error: "Ungültiger Ursprung" });
+      return;
+    }
+    try {
+      let raw = "";
+      for await (const chunk of request) {
+        raw += chunk;
+        if (raw.length > 2_000_000) throw new Error("Anfrage zu groß");
+      }
+      const { action, item, id } = JSON.parse(raw);
+      const items = readEvaluations();
+      if (action === "save" && item && /^local-[\w-]+$/.test(item.id)
+          && typeof item.name === "string" && item.name.length <= 200
+          && typeof item.config === "object" && item.config !== null) {
+        const index = items.findIndex((entry) => entry.id === item.id);
+        if (index >= 0) items[index] = item;
+        else items.push(item);
+      } else if (action === "delete" && typeof id === "string" && /^local-[\w-]+$/.test(id)) {
+        const index = items.findIndex((entry) => entry.id === id);
+        if (index >= 0) items.splice(index, 1);
+      } else {
+        sendJson(response, 400, { error: "Ungültige Auswertung" });
+        return;
+      }
+      writeFileSync(evaluationsFile, JSON.stringify(items, null, 2) + "\n", "utf8");
+      sendJson(response, 200, { ok: true });
+    } catch (error) {
+      sendJson(response, 500, { error: String(error) });
+    }
+    return;
+  }
   if (request.method !== "GET" && request.method !== "HEAD") {
     response.writeHead(405, { Allow: "GET, HEAD" }).end();
     return;
   }
-  let pathname;
+  let decodedPath;
   try {
-    pathname = decodeURIComponent(new URL(request.url, "http://localhost").pathname);
+    decodedPath = decodeURIComponent(pathname);
   } catch {
     response.writeHead(400).end();
     return;
   }
-  const path = resolve(root, `.${pathname}`);
+  const path = resolve(root, `.${decodedPath}`);
   if (path !== root && !path.startsWith(root + sep)) {
     response.writeHead(403).end();
     return;

@@ -48,7 +48,7 @@ export default function SaveExplorationButton({
         type="button"
         onClick={() => setOpen(true)}
         disabled={disabled}
-        title="Auswertung in diesem Browser speichern"
+        title="Auswertung im lokalen Projekt speichern"
         className={toolbarButtonClassName}
       >
         <SaveIcon className="h-4 w-4" />
@@ -67,7 +67,7 @@ export default function SaveExplorationButton({
           initialFolder={existingId ? loadLocalExploration(existingId)?.folder : undefined}
           onClose={() => setOpen(false)}
           onSubmit={async (trimmed, folder) => {
-            const saved = saveLocalExploration(trimmed, config, existingId, folder);
+            const saved = await saveLocalExploration(trimmed, config, existingId, folder);
             onSaved?.(saved.id, trimmed);
             setOpen(false);
             setSavedNote(t("explorer.saved"));

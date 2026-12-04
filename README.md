@@ -32,11 +32,12 @@ Nach Änderungen an Quellcode oder Daten `npm run build:local` erneut ausführen
 - `editor/web/public/lokal/*.json`: **alle 100 von der GUI verwendeten lokalen Datenreihen**, darunter Messwerte, Harmonische, Strommarkt, NRV, Ausgleichsenergiepreise und regionale Näherungen für Bonn und Mainz. Zusammen etwa 14,7 MiB. `npm run check:data` prüft, ob die im Quellenkatalog genannten Dateien vorhanden und lesbar sind.
 - `editor/web/lib/zusatz-*.json` und `editor/web/lib/entsoe-catalog.ts`: Quellenkatalog und Anzeigenamen.
 - `editor/web/lib/explorer-defaults.ts`: mitgelieferte Vorlagen.
+- `editor/web/saved-evaluations.json`: eigene Auswertungen aus „Meine Auswertungen“, einschließlich Namen, Ordnern, Quellen, Operatoren und Darstellung. Der lokale Server aktualisiert diese Datei beim Speichern oder Löschen.
 - `editor/web/out/`: aus dem Quellcode und `public/` erzeugter Build; wird nicht versioniert.
 
 Der Wind- und PV-Anteil an der Last wird in der GUI aus Solar, Offshore-Wind, Onshore-Wind und Last berechnet und hat deshalb keine eigene JSON-Datei. Regionale Erzeugungswerte sind **Schätzungen beziehungsweise Modelle** und keine gemessenen Einspeisungen. Die historischen Marktdaten im Repository sind ein fester Datenstand; der normale GUI-Start aktualisiert sie nicht automatisch.
 
-Eigene Auswertungen werden lokal im Speicher des jeweiligen Browsers unter der lokalen Adresse abgelegt. Sie sind nicht Teil des Git-Repositories und erscheinen in einem anderen Browser oder auf einem anderen Rechner nicht automatisch.
+Eigene Auswertungen werden im Repository in `editor/web/saved-evaluations.json` abgelegt und zusätzlich für den schnellen Zugriff im Browser zwischengespeichert. Bereits vorhandene Browser-Auswertungen werden beim ersten Öffnen der GUI einmalig in die Projektdatei übernommen. Änderungen an dieser Datei werden beim nächsten **Git-Commit und Push** mitgenommen; Speichern in der GUI allein löst keinen Git-Push aus. Auf einem anderen Rechner sind die Auswertungen nach einem Git-Pull und dem Start der GUI verfügbar.
 
 Die ursprünglichen `.7z`-Messarchive, entpackte Rohdateien und explorative `results/`-Ausgaben sind für die GUI nicht erforderlich und werden nicht versioniert. Die Python-Skripte im Projektordner dienen nur der optionalen **Neuaufbereitung** solcher Daten. Für den normalen Start werden sie weder ausgeführt noch benötigt.
 

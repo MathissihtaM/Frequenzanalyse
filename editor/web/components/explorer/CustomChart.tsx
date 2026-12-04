@@ -39,7 +39,7 @@ import {measurementRuns, selectedMeasurementRuns} from "@/lib/measurement-runs";
 import ClickableSeriesLegend from "@/components/charts/ClickableSeriesLegend";
 import ChartTypeSelector, { type ExplorerChartType } from "@/components/explorer/ChartTypeSelector";
 import ExplorerSeriesPanel from "@/components/explorer/ExplorerSeriesPanel";
-import { loadLocalExploration } from "@/lib/local-explorations";
+import { loadLocalExploration, waitForLocalExplorations } from "@/lib/local-explorations";
 import SaveExplorationButton from "@/components/explorer/SaveExplorationButton";
 import { trackEvent } from "@/lib/analytics";
 import { useAuth } from "@/lib/auth-context";
@@ -1098,6 +1098,7 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
     let cancelled = false;
     void (async () => {
       try {
+        if (expIdParam.startsWith("local-")) await waitForLocalExplorations();
         const exp = expIdParam.startsWith("local-")
           ? loadLocalExploration(expIdParam)
           : await getExploration(userId!, expIdParam);
