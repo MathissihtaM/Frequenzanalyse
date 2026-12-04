@@ -23,7 +23,7 @@ if errorlevel 1 (
   exit /b 1
 )
 
-cd /d "%~dp0editor\web" || exit /b 1
+cd /d "%~dp0editor\web" || goto failed
 
 if not exist "out\analytics\index.html" (
   where npm >nul 2>nul
@@ -42,11 +42,10 @@ if not exist "out\analytics\index.html" (
   if errorlevel 1 goto failed
 )
 
-if not defined ANALYTICS_PORT set "ANALYTICS_PORT=8766"
-echo Oeffne http://127.0.0.1:%ANALYTICS_PORT%/analytics/
-if not "%ANALYTICS_NO_BROWSER%"=="1" start "" "http://127.0.0.1:%ANALYTICS_PORT%/analytics/"
+echo Starte Analytics. Die Adresse erscheint nach erfolgreichem Serverstart.
 node local-server.mjs
-exit /b %errorlevel%
+if errorlevel 1 goto failed
+exit /b 0
 
 :failed
 echo Der Start ist fehlgeschlagen. Die Fehlermeldung steht oben.

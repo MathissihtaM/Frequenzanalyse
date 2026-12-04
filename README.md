@@ -7,11 +7,17 @@ Die lokale Analytics-GUI verbindet Messreihen zur Netzfrequenz, Spannung, THD un
 1. Dieses Repository herunterladen oder klonen.
 2. `Analytics-starten.cmd` im Projektordner doppelklicken.
 
-Der fertige GUI-Build und das offizielle **Node.js 26.14.0 LTS für Windows x64** liegen bereits **entpackt** im Repository. Das Skript startet direkt den lokalen Server; es entpackt auf x64 nichts mehr. Dafür sind keine Adminrechte nötig. Es öffnet `http://127.0.0.1:8766/analytics/`, lädt beim normalen Start keine npm-Pakete herunter und baut nichts neu. Das Konsolenfenster muss während der Nutzung geöffnet bleiben; mit **Strg+C** beenden. Auf Windows ARM64 wird stattdessen das passende [ARM64-ZIP von Node.js](https://nodejs.org/en/download/) neben der CMD benötigt.
+Der fertige GUI-Build und das offizielle **Node.js 26.14.0 LTS für Windows x64** liegen bereits **entpackt** im Repository. Das Skript startet direkt den lokalen Server; es entpackt auf x64 nichts mehr. Dafür sind keine Adminrechte nötig. Sobald der Server läuft, öffnet sich die Adresse im Standardbrowser. Normalerweise ist das `http://127.0.0.1:8766/analytics/`; wenn der Port belegt ist, erscheint die tatsächlich verwendete Adresse im CMD-Fenster. Das Skript lädt beim normalen Start keine npm-Pakete herunter und baut nichts neu. Das Konsolenfenster muss während der Nutzung geöffnet bleiben; mit **Strg+C** beenden. Auf Windows ARM64 wird stattdessen das passende [ARM64-ZIP von Node.js](https://nodejs.org/en/download/) neben der CMD benötigt.
 
 Der entpackte Ordner stammt aus `https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip` (SHA-256 des Originalarchivs: `3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c`). Die Node.js-Lizenz liegt unter `node-v26.14.0-win-x64/LICENSE`.
 
 Es wird **kein Python**, ENTSO-E-API-Key oder Powermonitor-Zugang für die GUI benötigt. Die verwendeten Zeitreihen sind im Repository enthalten. Der lokale Server bindet ausschließlich an `127.0.0.1`.
+
+### Nutzung auf einem Terminalserver
+
+Die CMD und der Browser müssen auf demselben Terminalserver laufen, am einfachsten in derselben Remotedesktop-Sitzung. `127.0.0.1` im Browser des eigenen Laptops verweist auf den Laptop und erreicht den Terminalserver nicht. Nach erfolgreichem Start die **im CMD-Fenster angezeigte Adresse** im Browser der Remotedesktop-Sitzung öffnen. Wenn mehrere Nutzer Port 8766 belegen, wählt Analytics automatisch einen freien lokalen Port. Jeder Nutzer sollte einen eigenen Repository-Klon verwenden, weil „Meine Auswertungen“ in der Datei `editor/web/saved-evaluations.json` dieses Klons gespeichert werden.
+
+Falls die CMD wegen eines Startfehlers nicht läuft, bleibt sie nun mit der Fehlermeldung offen. Alternativ ein bereits geöffnetes `cmd.exe` verwenden, in den Projektordner wechseln und `Analytics-starten.cmd` dort ausführen. Beim Abmelden von der Remotedesktop-Sitzung wird der Serverprozess beendet; danach die CMD erneut starten. Für Zugriff aus einem Browser auf einem anderen Rechner wäre eine gesondert abgesicherte Verbindung nötig; der normale Start gibt den Server bewusst nicht im Netzwerk frei.
 
 ### Manueller Start oder andere Betriebssysteme
 

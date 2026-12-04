@@ -1,4 +1,5 @@
 import { createServer } from "node:http";
+import { spawn } from "node:child_process";
 import { createReadStream, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -6,6 +7,9 @@ import { fileURLToPath } from "node:url";
 const root = resolve(fileURLToPath(new URL("./out/", import.meta.url)));
 const evaluationsFile = fileURLToPath(new URL("./saved-evaluations.json", import.meta.url));
 const port = Number(process.env.ANALYTICS_PORT || 8766);
+const portExplicit = Boolean(process.env.ANALYTICS_PORT);
+if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error("ANALYTICS_PORT muss zwischen 1 und 65535 liegen");
+let activePort = port;
 const mime = {
   ".css": "text/css; charset=utf-8",
   ".html": "text/html; charset=utf-8",
@@ -28,7 +32,7 @@ function readEvaluations() {
   return items;
 }
 
-createServer(async (request, response) => {
+const server = createServer(async (request, response) => {
   const pathname = new URL(request.url, "http://localhost").pathname;
   if (pathname === "/api/local-evaluations") {
     if (request.method === "GET") {
@@ -41,7 +45,7 @@ createServer(async (request, response) => {
       return;
     }
     const origin = request.headers.origin;
-    if (origin && origin !== `http://127.0.0.1:${port}` && origin !== `http://localhost:${port}`) {
+    if (origin && origin !== `http://127.0.0.1:${activePort}` && origin !== `http://localhost:${activePort}`) {
       sendJson(response, 403, { error: "Ungültiger Ursprung" });
       return;
     }
@@ -103,12 +107,37 @@ createServer(async (request, response) => {
   } catch {
     response.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" }).end("Nicht gefunden");
   }
-}).listen(port, "127.0.0.1", () => {
-  console.log(`Analytics läuft unter http://127.0.0.1:${port}/analytics/`);
-  console.log("Mit Strg+C beenden.");
-}).on("error", (error) => {
+});
+
+let usedFallbackPort = false;
+server.on("error", (error) => {
+  if (error.code === "EADDRINUSE" && !portExplicit && !usedFallbackPort) {
+    usedFallbackPort = true;
+    console.warn(`Port ${port} ist belegt. Suche einen freien lokalen Port ...`);
+    server.listen(0, "127.0.0.1");
+    return;
+  }
   console.error(error.code === "EADDRINUSE"
-    ? `Port ${port} ist bereits belegt. Läuft Analytics schon in einem anderen Fenster?`
+    ? `Port ${port} ist belegt. ANALYTICS_PORT anders setzen oder den anderen Server beenden.`
     : error);
   process.exitCode = 1;
 });
+server.on("listening", () => {
+  const address = server.address();
+  if (!address || typeof address === "string") return;
+  activePort = address.port;
+  const url = `http://127.0.0.1:${address.port}/analytics/`;
+  console.log(`Analytics läuft unter ${url}`);
+  console.log("Mit Strg+C beenden.");
+  if (process.platform === "win32" && process.env.ANALYTICS_NO_BROWSER !== "1") {
+    const browser = spawn("cmd.exe", ["/d", "/s", "/c", `start "" "${url}"`], {
+      detached: true, stdio: "ignore", windowsHide: true,
+    });
+    browser.on("error", () => console.warn(`Browser konnte nicht automatisch geöffnet werden. Adresse: ${url}`));
+    browser.on("exit", code => {
+      if (code) console.warn(`Browser konnte nicht automatisch geöffnet werden. Adresse: ${url}`);
+    });
+    browser.unref();
+  }
+});
+server.listen(port, "127.0.0.1");
