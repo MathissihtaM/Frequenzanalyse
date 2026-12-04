@@ -4,11 +4,11 @@ Die lokale Analytics-GUI verbindet Messreihen zur Netzfrequenz, Spannung, THD un
 
 ## Schnellstart unter Windows
 
-1. [Node.js](https://nodejs.org/) **ab Version 20.9** mit npm installieren.
-2. Dieses Repository herunterladen oder klonen.
+1. Dieses Repository herunterladen oder klonen.
+2. Falls Node.js noch nicht installiert ist: Das offizielle **Windows-ZIP** von [Node.js](https://nodejs.org/en/download/) (Version 20.9 oder neuer, passend zum Gerät) herunterladen und die ZIP-Datei **neben `Analytics-starten.cmd`** legen. Nicht selbst entpacken.
 3. `Analytics-starten.cmd` im Projektordner doppelklicken.
 
-Der fertige GUI-Build liegt bereits im Repository. Das Skript startet deshalb direkt den lokalen Server und öffnet `http://127.0.0.1:8766/analytics/`. Es lädt beim normalen Start keine npm-Pakete herunter und baut nichts neu. Das Konsolenfenster muss während der Nutzung geöffnet bleiben; mit **Strg+C** beenden.
+Der fertige GUI-Build liegt bereits im Repository. Das Skript entpackt ein danebenliegendes Node.js-ZIP bei Bedarf im Projektordner und startet dann direkt den lokalen Server. Dafür sind keine Adminrechte nötig. Es öffnet `http://127.0.0.1:8766/analytics/`, lädt beim normalen Start keine npm-Pakete herunter und baut nichts neu. Das Konsolenfenster muss während der Nutzung geöffnet bleiben; mit **Strg+C** beenden.
 
 Es wird **kein Python**, ENTSO-E-API-Key oder Powermonitor-Zugang für die GUI benötigt. Die verwendeten Zeitreihen sind im Repository enthalten. Der lokale Server bindet ausschließlich an `127.0.0.1`.
 
