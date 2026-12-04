@@ -1,30 +1,38 @@
 [
   {
     "period": "Juli 2025",
-    "n": 1736,
-    "r_levels": 0.061834921208323776,
-    "r_changes_without_hourly_smoothing": 0.6682428706311012,
-    "r_magnitudes": 0.3559371611458428
+    "n": 1735,
+    "r_levels": 0.06182774836732426,
+    "r_changes_without_hourly_smoothing": 0.6491915718648843,
+    "r_magnitudes": 0.32791952595505475,
+    "r_changes_without_daily_profile": 0.11113270845559636,
+    "r_mean_daily_profiles": 0.8126047143023143
   },
   {
     "period": "Oktober 2025",
     "n": 1736,
     "r_levels": 0.1208744228986354,
-    "r_changes_without_hourly_smoothing": 0.6405962652008639,
-    "r_magnitudes": 0.31086664376645284
+    "r_changes_without_hourly_smoothing": 0.6067563278223762,
+    "r_magnitudes": 0.2631800754491202,
+    "r_changes_without_daily_profile": 0.24156290277560713,
+    "r_mean_daily_profiles": 0.7702524058197255
   },
   {
     "period": "Juli 2026",
     "n": 1680,
     "r_levels": 0.14569483815767928,
-    "r_changes_without_hourly_smoothing": 0.7719242441327034,
-    "r_magnitudes": 0.3930562030946581
+    "r_changes_without_hourly_smoothing": 0.7549142149426292,
+    "r_magnitudes": 0.3748646765354342,
+    "r_changes_without_daily_profile": 0.022514342398687836,
+    "r_mean_daily_profiles": 0.9018278807458732
   },
   {
     "period": "Oktober 2026 · 1.–30.",
     "n": 1680,
     "r_levels": 0.11102749243102789,
-    "r_changes_without_hourly_smoothing": 0.7280697933991881,
-    "r_magnitudes": 0.3982913665681362
+    "r_changes_without_hourly_smoothing": 0.7006492347133354,
+    "r_magnitudes": 0.35698056984274423,
+    "r_changes_without_daily_profile": 0.27711922739875383,
+    "r_mean_daily_profiles": 0.8426746155425874
   }
 ]
