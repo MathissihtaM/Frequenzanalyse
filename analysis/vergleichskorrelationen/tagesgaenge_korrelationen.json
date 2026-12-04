@@ -1,0 +1,30 @@
+[
+  {
+    "period": "Juli 2025",
+    "n": 1736,
+    "r_levels": 0.061834921208323776,
+    "r_changes_without_hourly_smoothing": 0.6682428706311012,
+    "r_magnitudes": 0.3559371611458428
+  },
+  {
+    "period": "Oktober 2025",
+    "n": 1736,
+    "r_levels": 0.1208744228986354,
+    "r_changes_without_hourly_smoothing": 0.6405962652008639,
+    "r_magnitudes": 0.31086664376645284
+  },
+  {
+    "period": "Juli 2026",
+    "n": 1680,
+    "r_levels": 0.14569483815767928,
+    "r_changes_without_hourly_smoothing": 0.7719242441327034,
+    "r_magnitudes": 0.3930562030946581
+  },
+  {
+    "period": "Oktober 2026 · 1.–30.",
+    "n": 1680,
+    "r_levels": 0.11102749243102789,
+    "r_changes_without_hourly_smoothing": 0.7280697933991881,
+    "r_magnitudes": 0.3982913665681362
+  }
+]
