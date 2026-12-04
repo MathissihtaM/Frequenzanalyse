@@ -130,8 +130,8 @@ server.on("listening", () => {
   console.log(`Analytics läuft unter ${url}`);
   console.log("Mit Strg+C beenden.");
   if (process.platform === "win32" && process.env.ANALYTICS_NO_BROWSER !== "1") {
-    const browser = spawn("cmd.exe", ["/d", "/s", "/c", `start "" "${url}"`], {
-      detached: true, stdio: "ignore", windowsHide: true,
+    const browser = spawn("rundll32.exe", ["url.dll,FileProtocolHandler", url], {
+      stdio: "ignore", windowsHide: true,
     });
     browser.on("error", () => console.warn(`Browser konnte nicht automatisch geöffnet werden. Adresse: ${url}`));
     browser.on("exit", code => {
