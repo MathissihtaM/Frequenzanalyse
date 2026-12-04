@@ -6,7 +6,7 @@ import { getDefaultExplorationById } from "./explorer-defaults";
 const encode = (value: unknown) => Buffer.from(JSON.stringify(value), "utf8").toString("base64url");
 
 test("shared configurations round-trip including UTF-8 labels and all display options", () => {
-  const config = getDefaultExplorationById("market-prices")!.config;
+  const config = structuredClone(getDefaultExplorationById("korrelation-pv-mainz")!.config);
   config.series[0]!.displayName = "Électricité · Börse";
   const decoded = decodeExplorationConfig(encodeExplorationConfig(config));
   assert.ok(decoded);
@@ -16,7 +16,7 @@ test("shared configurations round-trip including UTF-8 labels and all display op
 });
 
 test("older valid links receive defaults for missing optional fields", () => {
-  const config = getDefaultExplorationById("market-prices")!.config;
+  const config = structuredClone(getDefaultExplorationById("korrelation-pv-mainz")!.config);
   const source = config.series[0]!.sources[0]!;
   const decoded = decodeExplorationConfig(encode({ series: [{ variableName: "price", sources: [{ catalogId: source.catalogId }] }] }));
   assert.ok(decoded);

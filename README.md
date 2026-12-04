@@ -2,6 +2,8 @@
 
 Die lokale Analytics-GUI verbindet Messreihen zur Netzfrequenz, Spannung, THD und einzelnen Harmonischen mit historischen Strommarkt- und Regionaldaten. Quellen lassen sich kombinieren und mit Operatoren bearbeiten; Diagramme und eigene Auswertungen werden im Browser erstellt.
 
+Im Variableneditor lassen sich unter „Operatoren auf das Ergebnis“ weitere Operatoren nach der mathjs-Verrechnung hinzufügen. Die Reihenfolge lautet: Operatoren je Quelle → mathjs-Formel beziehungsweise Summe → Ergebnisoperatoren. Diese Einstellungen werden mit der Auswertung gespeichert.
+
 ## Schnellstart unter Windows
 
 1. Dieses Repository herunterladen oder klonen.

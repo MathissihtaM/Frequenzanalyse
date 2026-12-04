@@ -22,6 +22,8 @@ export type ExplorerSeriesConfig = {
   sources: ExplorerVariableSource[];
   /** Expression using letters, [source names], or legacy s0, s1; empty → sum. */
   sourceFormula: string;
+  /** Operators applied after combining the sources and evaluating mathjs. */
+  resultPipeline?: ExplorerPipelineStep[];
   /** Identifier for x–y / x–y–z axis dropdowns; unique per exploration */
   variableName: string;
   /** Legend / UI label */

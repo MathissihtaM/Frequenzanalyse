@@ -6,6 +6,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import InfoTooltip from "@/components/InfoTooltip";
 import SourceRow from "@/components/explorer/SourceRow";
+import OperatorChip from "@/components/explorer/OperatorChip";
+import { getOperatorById, defaultParamValues } from "@/lib/operator-registry";
 import Icon from "@/components/ui/Icon";
 import ModeTabs from "@/components/ui/ModeTabs";
 import type { CatalogEntry, ExplorerPreset } from "@/lib/entsoe-catalog";
@@ -123,6 +125,8 @@ export default function AddSeriesModal({
   const [pickIntent, setPickIntent] = useState<PickIntent>(null);
   const [sources, setSources] = useState<ExplorerVariableSource[]>([]);
   const [sourceFormula, setSourceFormula] = useState("");
+  const [resultPipeline, setResultPipeline] = useState<ExplorerPipelineStep[]>([]);
+  const [editingResultStep, setEditingResultStep] = useState<number | null>(null);
   /** Ein Name für Legende und interne Kennung (`displayName` und `variableName` werden gleich gesetzt). */
   const [variableName, setVariableName] = useState("");
   const [color, setColor] = useState(defaultColor);
@@ -187,6 +191,8 @@ export default function AddSeriesModal({
   useEffect(() => {
     if (!open) return;
     setSearchQuery("");
+    setEditingResultStep(null);
+    setResultPipeline(initial?.resultPipeline?.map(step => ({...step, params:{...step.params}})) ?? []);
     if (initial) {
       const currentNames = uniqueSourceFormulaNames(initial.sources.map((source) => {
         const entry = catalogEntryById(ENTSOE_CATALOG, source.catalogId, source.zone);
@@ -366,6 +372,7 @@ export default function AddSeriesModal({
         })),
       })),
       sourceFormula: sourceFormula.trim(),
+      resultPipeline: resultPipeline.map(step => ({...step, params:{...step.params}})),
       variableName: vn,
       displayName,
       color: color.trim() || defaultColor,
@@ -653,6 +660,23 @@ export default function AddSeriesModal({
                 </ul>
               </section>
             ) : null}
+            {sources.length > 0 && (
+              <section className="variable-editor-section">
+                <span className="text-xs font-medium text-neutral-600 dark:text-neutral-300">Operatoren auf das Ergebnis</span>
+                <p className="text-xs text-[var(--fg-muted)]">Wird nach dem Verrechnen der Quellen mit mathjs angewendet.</p>
+                <button type="button" className="variable-source-add-operator" onClick={() => {
+                  const op=getOperatorById("rolling_mean")!;
+                  setResultPipeline([...resultPipeline,{operatorId:op.id,params:defaultParamValues(op)}]);
+                  setEditingResultStep(resultPipeline.length);
+                }}><Icon name="plus" size={14} />{t("explorer.addOperator")}</button>
+                <div className="variable-source-pipeline">
+                  {resultPipeline.map((step,index)=><OperatorChip key={index} step={step} allowBlockSlope={index===0}
+                    editing={editingResultStep===index} onStartEdit={()=>setEditingResultStep(index)} onCancelEdit={()=>setEditingResultStep(null)}
+                    onChange={next=>setResultPipeline(resultPipeline.map((value,i)=>i===index?next:value))}
+                    onRemove={()=>{setResultPipeline(resultPipeline.filter((_,i)=>i!==index));setEditingResultStep(null);}} />)}
+                </div>
+              </section>
+            )}
           </div>
 
           <div className="variable-editor-footer">

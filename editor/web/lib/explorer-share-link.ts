@@ -58,10 +58,13 @@ function normalizeSharedConfig(value: unknown): SavedExplorationConfig | null {
         ...(typeof source.formulaName === "string" && source.formulaName.trim() ? { formulaName: source.formulaName.trim() } : {}),
       });
     }
+    const resultPipeline = pipeline(item.resultPipeline);
+    if (!resultPipeline) return null;
     series.push({
       sources,
       variableName,
       sourceFormula: typeof item.sourceFormula === "string" ? item.sourceFormula : "",
+      ...(item.resultPipeline === undefined ? {} : {resultPipeline}),
       displayName: typeof item.displayName === "string" && item.displayName.trim() ? item.displayName : variableName,
       color: typeof item.color === "string" ? item.color : "#6366f1",
     });

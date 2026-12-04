@@ -302,7 +302,9 @@ function normalizeExplorerSeriesConfig(
       .map((item) => normalizeExplorerVariableSource(item, legacyZone))
       .filter((s): s is ExplorerVariableSource => s != null);
     if (sources.length === 0) return null;
-    return { sources, sourceFormula, variableName, displayName, color };
+    const resultPipeline = Array.isArray(o.resultPipeline)
+      ? o.resultPipeline.map(normalizePipelineStep).filter((step): step is ExplorerPipelineStep => step != null) : [];
+    return { sources, sourceFormula, resultPipeline, variableName, displayName, color };
   }
 
   if (typeof o.catalogId === "string" && o.catalogId) {

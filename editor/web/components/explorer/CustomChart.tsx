@@ -36,6 +36,7 @@ import ChartTooltip, {
   TRANSPARENT_TOOLTIP_CONTENT_STYLE,
 } from "@/components/charts/ChartTooltip";
 import {measurementRuns, selectedMeasurementRuns} from "@/lib/measurement-runs";
+import {applyResultPipeline} from "@/lib/explorer-result-pipeline";
 import ClickableSeriesLegend from "@/components/charts/ClickableSeriesLegend";
 import ChartTypeSelector, { type ExplorerChartType } from "@/components/explorer/ChartTypeSelector";
 import ExplorerSeriesPanel from "@/components/explorer/ExplorerSeriesPanel";
@@ -542,8 +543,13 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
             first.zone || zoneFromCatalogId(first.catalogId),
           );
           if (!entry) return null;
+          let resultUnit = first.pipeline[0]?.operatorId === "quarter_hour_slope" ? entry.unit+"/min" : entry.unit;
+          for (const step of s.resultPipeline ?? []) {
+            if (step.operatorId === "normalize" || step.operatorId === "zscore") resultUnit = "1";
+            if (step.operatorId === "quarter_hour_slope") resultUnit += "/min";
+          }
           return {
-            entry: first.pipeline[0]?.operatorId === "quarter_hour_slope" ? {...entry,unit:entry.unit+"/min"} : entry,
+            entry: {...entry, unit: resultUnit},
             variableName: s.variableName,
             color: HEX_COLOR.test(s.color) ? s.color : explorerColorAtIndex(0),
             displayLabel:
@@ -576,6 +582,7 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
   const processedByVariable = useMemo(() => {
     const out: Record<string, SeriesPoint[]> = {};
     for (const s of series) {
+      const finish = (points: SeriesPoint[]) => applyResultPipeline(points, s.resultPipeline, activeRuns);
       const slotPts: Record<string, SeriesPoint[]> = {};
       for (let i = 0; i < s.sources.length; i++) {
         const src = s.sources[i]!;
@@ -592,12 +599,12 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
       }
       const combine = normalizeSourceFormula(s.sourceFormula.trim(), s.sources.map((src) => src.formulaName ?? src.catalogId));
       if (n === 1 && !combine) {
-        out[s.variableName] = slotPts["s0"] ?? [];
+        out[s.variableName] = finish(slotPts["s0"] ?? []);
         continue;
       }
       if (n >= 2 && !combine) {
         const merged = mergeSeriesUnionForMulti(slotPts);
-        out[s.variableName] = merged.map((row) => {
+        out[s.variableName] = finish(merged.map((row) => {
           let sum = 0;
           let count = 0;
           for (const k of slots) {
@@ -608,10 +615,10 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
             }
           }
           return { t: row.t, mw: count > 0 ? sum : null };
-        });
+        }));
         continue;
       }
-      out[s.variableName] = buildFormulaSeries(combine, slotPts, slots);
+      out[s.variableName] = finish(buildFormulaSeries(combine, slotPts, slots));
     }
     return out;
   }, [series, rawById, activeRuns]);
