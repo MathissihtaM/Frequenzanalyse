@@ -7,9 +7,9 @@ Die lokale Analytics-GUI verbindet Messreihen zur Netzfrequenz, Spannung, THD un
 1. Dieses Repository herunterladen oder klonen.
 2. `Analytics-starten.cmd` im Projektordner doppelklicken.
 
-Der fertige GUI-Build und das offizielle **Node.js 26.14.0 LTS für Windows x64** liegen bereits im Repository. Das Skript entpackt Node.js bei Bedarf im Projektordner und startet dann direkt den lokalen Server. Dafür sind keine Adminrechte nötig. Es öffnet `http://127.0.0.1:8766/analytics/`, lädt beim normalen Start keine npm-Pakete herunter und baut nichts neu. Das Konsolenfenster muss während der Nutzung geöffnet bleiben; mit **Strg+C** beenden. Auf Windows ARM64 wird stattdessen das passende [ARM64-ZIP von Node.js](https://nodejs.org/en/download/) neben der CMD benötigt.
+Der fertige GUI-Build und das offizielle **Node.js 26.14.0 LTS für Windows x64** liegen bereits **entpackt** im Repository. Das Skript startet direkt den lokalen Server; es entpackt auf x64 nichts mehr. Dafür sind keine Adminrechte nötig. Es öffnet `http://127.0.0.1:8766/analytics/`, lädt beim normalen Start keine npm-Pakete herunter und baut nichts neu. Das Konsolenfenster muss während der Nutzung geöffnet bleiben; mit **Strg+C** beenden. Auf Windows ARM64 wird stattdessen das passende [ARM64-ZIP von Node.js](https://nodejs.org/en/download/) neben der CMD benötigt.
 
-Das mitgelieferte ZIP stammt von `https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip` (SHA-256: `3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c`). Die Node.js-Lizenz liegt im ZIP.
+Der entpackte Ordner stammt aus `https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip` (SHA-256 des Originalarchivs: `3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c`). Die Node.js-Lizenz liegt unter `node-v26.14.0-win-x64/LICENSE`.
 
 Es wird **kein Python**, ENTSO-E-API-Key oder Powermonitor-Zugang für die GUI benötigt. Die verwendeten Zeitreihen sind im Repository enthalten. Der lokale Server bindet ausschließlich an `127.0.0.1`.
 

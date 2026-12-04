@@ -1,2 +1,3 @@
 # Keep the prebuilt assets byte-identical across Windows and other systems.
 editor/web/out/** -text
+node-v26.14.0-win-x64/** -text

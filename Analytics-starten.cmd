@@ -1,22 +1,20 @@
 @echo off
 setlocal
+set "NODE_ZIP_FOR_ANALYTICS="
 set "NODE_ARCH_FOR_ANALYTICS=x64"
 if /I "%PROCESSOR_ARCHITECTURE%"=="ARM64" set "NODE_ARCH_FOR_ANALYTICS=arm64"
 if /I "%PROCESSOR_ARCHITEW6432%"=="ARM64" set "NODE_ARCH_FOR_ANALYTICS=arm64"
 
+for /d %%D in ("%~dp0node-v*-win-%NODE_ARCH_FOR_ANALYTICS%") do if exist "%%~fD\node.exe" set "PATH=%%~fD;%PATH%"
 where node >nul 2>nul
 if errorlevel 1 (
-  for /d %%D in ("%~dp0node-v*-win-%NODE_ARCH_FOR_ANALYTICS%") do if exist "%%~fD\node.exe" set "PATH=%%~fD;%PATH%"
-  where node >nul 2>nul
-  if errorlevel 1 (
-    for %%Z in ("%~dp0node-v*-win-%NODE_ARCH_FOR_ANALYTICS%.zip") do if not defined NODE_ZIP_FOR_ANALYTICS if exist "%%~fZ" (
-      set "NODE_ZIP_FOR_ANALYTICS=%%~fZ"
-      echo Entpacke die lokale Node.js-ZIP-Datei ...
-      "%SystemRoot%\System32\tar.exe" -xf "%%~fZ" -C "%~dp0."
-      if errorlevel 1 goto failed
-    )
-    for /d %%D in ("%~dp0node-v*-win-%NODE_ARCH_FOR_ANALYTICS%") do if exist "%%~fD\node.exe" set "PATH=%%~fD;%PATH%"
+  for %%Z in ("%~dp0node-v*-win-%NODE_ARCH_FOR_ANALYTICS%.zip") do if not defined NODE_ZIP_FOR_ANALYTICS if exist "%%~fZ" (
+    set "NODE_ZIP_FOR_ANALYTICS=%%~fZ"
+    echo Entpacke die lokale Node.js-ZIP-Datei ...
+    "%SystemRoot%\System32\tar.exe" -xf "%%~fZ" -C "%~dp0."
+    if errorlevel 1 goto failed
   )
+  for /d %%D in ("%~dp0node-v*-win-%NODE_ARCH_FOR_ANALYTICS%") do if exist "%%~fD\node.exe" set "PATH=%%~fD;%PATH%"
 )
 where node >nul 2>nul
 if errorlevel 1 (
