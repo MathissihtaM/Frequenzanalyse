@@ -1,0 +1,22 @@
+{
+  "navLabel": "Donner son avis",
+  "title": "Donner son avis",
+  "description": "Que pouvons-nous améliorer ? Votre message parvient directement à l’équipe PowerMonitor.",
+  "category": "Quel est le sujet ?",
+  "bug": "Erreur",
+  "idea": "Idée",
+  "other": "Autre",
+  "message": "Votre message",
+  "messagePlaceholder": "Décrivez votre remarque aussi précisément que possible …",
+  "contactEmail": "E-mail pour vous répondre (facultatif)",
+  "contactPlaceholder": "nom@exemple.fr",
+  "privacyNote": "Nous transmettons votre message, la rubrique et, si vous le souhaitez, votre e-mail. Aucun consentement aux statistiques n’est nécessaire.",
+  "send": "Envoyer l’avis",
+  "sending": "Envoi …",
+  "thanks": "Merci ! Votre avis a bien été reçu.",
+  "unavailable": "Les avis ne sont pas encore configurés dans cet environnement.",
+  "rateLimited": "Vous avez envoyé plusieurs messages récemment. Réessayez plus tard.",
+  "sendFailed": "L’avis n’a pas pu être envoyé. Veuillez réessayer.",
+  "privacyTitle": "Avis et protection contre les abus",
+  "privacyDetails": "Si vous envoyez un avis, nous enregistrons le message, la catégorie, la rubrique générale, la langue et une éventuelle adresse de réponse dans Google Firestore. Les avis du site sont supprimés automatiquement après 365 jours. Pour limiter le spam, Firebase App Check évalue le navigateur avec reCAPTCHA Enterprise sans défi visible. Le serveur calcule à partir de l’adresse IP un identifiant pseudonyme renouvelé chaque jour pour limiter les envois ; l’adresse IP elle-même n’est pas stockée. Cet identifiant est supprimé après deux jours. Ce traitement ne dépend pas de votre choix concernant les statistiques."
+}

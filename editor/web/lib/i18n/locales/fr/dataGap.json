@@ -1,0 +1,12 @@
+{
+  "title": "Possibles lacunes de données dans la source",
+  "footer": "Cela indique des mesures manquantes ou défectueuses du fournisseur de données et ne constitue pas une erreur d'affichage.",
+  "closeAria": "Rejeter l'avis",
+  "spikeOne": "1 valeur aberrante",
+  "spikeMany": "{count} valeurs aberrantes",
+  "spikeDetail": "(jusqu'à −{pct} % par rapport à la médiane locale, par exemple à {time})",
+  "gapOne": "1 intervalle de temps",
+  "gapMany": "{count} intervalles de temps",
+  "gapDetail": "(le plus grand : {hours} h de {time})",
+  "joinAnd": " et "
+}

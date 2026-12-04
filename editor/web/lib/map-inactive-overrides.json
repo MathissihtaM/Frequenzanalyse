@@ -1,0 +1,718 @@
+{
+  "schema_version": 1,
+  "release_id": "20261013T213801342850Z-15b1d95af8a144b984f8947cd55f00db",
+  "reviewed_at": "2026-10-14T15:01:23.299Z",
+  "scope": "Exact reviewed IDs in this release only; no rule excluding research reactors or foreign nuclear plants.",
+  "evidence_urls": [
+    "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+    "https://www.bundesumweltministerium.de/faq/laufen-die-forschungsreaktoren-weiter",
+    "https://ssk.de/publikationen/2008/avr-versuchskernkraftwerk"
+  ],
+  "excluded_canonical_ids": [
+    "g_1a8e37e38b14f019784bad1a",
+    "g_2a3283758f7e56da093525f3",
+    "g_307b8601b3474abbf59a039c",
+    "g_31ee20bbf5f252592f5b3a8c",
+    "g_323c495c54106b2303890cdd",
+    "g_3f328d38a5b4d12fbbf08d63",
+    "g_4ab6ec2f54c340cd1667cdcf",
+    "g_5a6fa2fd78bf20f56df4651f",
+    "g_5f6dc4c6e1fa916367469886",
+    "g_62b83a95171795cea3f75854",
+    "g_62e41569a54cdb969e27eebe",
+    "g_6eaedc5dd2bef6cbd1c9b9ee",
+    "g_6fbd9567afb9f50b61b458cd",
+    "g_765cd0d384653a4ad13a84dd",
+    "g_80145a7862ce0a47f7ca5c1a",
+    "g_b4ab07566de267c6a1488412",
+    "g_b9c827783a6876b474c225bc",
+    "g_d19eb0a27d26230a81a397f0",
+    "g_d6f7511626bbfed7c237d000",
+    "g_fb947a8d50c9b7e1c43f4cd0"
+  ],
+  "entries": [
+    {
+      "canonical_id": "g_1a8e37e38b14f019784bad1a",
+      "name": "Kernkraftwerk Brunsbüttel",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Brunsbüttel",
+      "entity_type": "plant",
+      "center": [
+        9.202411,
+        53.894078
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/29555691",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/29555691",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "start_date": "1977-02-09",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_2a3283758f7e56da093525f3",
+      "name": "Stendal nuclear power plant",
+      "country": "DE",
+      "country_from_detail": "DE",
+      "country_basis": "source_detail",
+      "site": "Stendal",
+      "entity_type": "plant",
+      "center": [
+        12.0176,
+        52.7237
+      ],
+      "reason": "cancelled_commercial_nuclear_power_project_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://github.com/GlobalEnergyMonitor/gipt-dashboard",
+        "https://globalenergymonitor.org/projects/global-integrated-power-tracker"
+      ],
+      "observations": [
+        {
+          "source_id": "world-gem-gipt-sites-2026-08",
+          "source_record_id": "L100000500417",
+          "source_name": "Global Energy Monitor GIPT August 2026 plant locations",
+          "observed_at": "2026-10-03T13:44:15.133580+00:00",
+          "activity_fields": {
+            "source_statuses": [
+              "cancelled"
+            ],
+            "source_unit_count": 4,
+            "source_unit_ids": [
+              "G100000501194",
+              "G100000501195",
+              "G100000501196",
+              "G100000501197"
+            ],
+            "status": "cancelled",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_307b8601b3474abbf59a039c",
+      "name": "Kernkraftwerk Mülheim-Kärlich",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Mülheim-Kärlich",
+      "entity_type": "plant",
+      "center": [
+        7.48903,
+        50.407704
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/27738354",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/27738354",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "start_date": "1987-08-01",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_31ee20bbf5f252592f5b3a8c",
+      "name": "Gemeinschaftskraftwerk Neckarwestheim",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Neckarwestheim",
+      "entity_type": "plant",
+      "center": [
+        9.174062,
+        49.041557
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/23547196",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/23547196",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 1400000,
+            "start_date": "1976-12-01",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_323c495c54106b2303890cdd",
+      "name": "Kernkraftwerk Brokdorf",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Brokdorf",
+      "entity_type": "plant",
+      "center": [
+        9.345429,
+        53.851935
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/275650140",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/275650140",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 1480000,
+            "start_date": "1986-12-22",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_3f328d38a5b4d12fbbf08d63",
+      "name": "Greifswald nuclear power plant",
+      "country": "DE",
+      "country_from_detail": "DE",
+      "country_basis": "source_detail",
+      "site": "Greifswald",
+      "entity_type": "plant",
+      "center": [
+        13.6634,
+        54.1416
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://github.com/GlobalEnergyMonitor/gipt-dashboard",
+        "https://globalenergymonitor.org/projects/global-integrated-power-tracker"
+      ],
+      "observations": [
+        {
+          "source_id": "world-gem-gipt-sites-2026-08",
+          "source_record_id": "L100000500202",
+          "source_name": "Global Energy Monitor GIPT August 2026 plant locations",
+          "observed_at": "2026-10-03T13:44:15.133580+00:00",
+          "activity_fields": {
+            "source_statuses": [
+              "cancelled",
+              "retired"
+            ],
+            "source_unit_count": 9,
+            "source_unit_ids": [
+              "G100000500473",
+              "G100000500474",
+              "G100000500475",
+              "G100000500476",
+              "G100000500479",
+              "G100000501187",
+              "G100000501188",
+              "G100000501189",
+              "G100000501190"
+            ],
+            "status": "mixed",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_4ab6ec2f54c340cd1667cdcf",
+      "name": "Kernkraftwerk Isar",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Isar",
+      "entity_type": "plant",
+      "center": [
+        12.295169,
+        48.605179
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/23802422",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/23802422",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 1410000,
+            "start_date": "1979-03-21",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_5a6fa2fd78bf20f56df4651f",
+      "name": "Biblis nuclear power plant",
+      "country": "DE",
+      "country_from_detail": "DE",
+      "country_basis": "source_detail",
+      "site": "Biblis",
+      "entity_type": "plant",
+      "center": [
+        8.4148,
+        49.7093
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://github.com/GlobalEnergyMonitor/gipt-dashboard",
+        "https://globalenergymonitor.org/projects/global-integrated-power-tracker"
+      ],
+      "observations": [
+        {
+          "source_id": "world-gem-gipt-sites-2026-08",
+          "source_record_id": "L100000500042",
+          "source_name": "Global Energy Monitor GIPT August 2026 plant locations",
+          "observed_at": "2026-10-03T13:44:15.133580+00:00",
+          "activity_fields": {
+            "source_statuses": [
+              "retired"
+            ],
+            "source_unit_count": 2,
+            "source_unit_ids": [
+              "G100000500074",
+              "G100000500092"
+            ],
+            "status": "retired",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_5f6dc4c6e1fa916367469886",
+      "name": "Kernkraftwerk Krümmel",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Krümmel",
+      "entity_type": "plant",
+      "center": [
+        10.409242,
+        53.410517
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/23133385",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/23133385",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "start_date": "1984-03-28",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_62b83a95171795cea3f75854",
+      "name": "Kernkraftwerk Obrigheim",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Obrigheim",
+      "entity_type": "plant",
+      "center": [
+        9.07619,
+        49.364917
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/739627671",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/739627671",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_62e41569a54cdb969e27eebe",
+      "name": "KKE",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Emsland",
+      "entity_type": "generator",
+      "center": [
+        7.32073,
+        52.471731
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/720632161",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/720632161",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 1400000,
+            "start_date": "1988-04-19",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_6eaedc5dd2bef6cbd1c9b9ee",
+      "name": "Brokdorf",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Brokdorf",
+      "entity_type": "generator",
+      "center": [
+        9.345754,
+        53.850644
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/node/257712265",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "node/257712265",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 1480000,
+            "start_date": "1986-10-14",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_6fbd9567afb9f50b61b458cd",
+      "name": "Kernkraftwerk Würgassen",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Würgassen",
+      "entity_type": "plant",
+      "center": [
+        9.392574,
+        51.639347
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/735196833",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/735196833",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "start_date": "1971-12-18",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_765cd0d384653a4ad13a84dd",
+      "name": "GKN Block 2",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Neckarwestheim",
+      "entity_type": "generator",
+      "center": [
+        9.175659,
+        49.040646
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/89854130",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/89854130",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 1400000,
+            "osm_power": "generator",
+            "start_date": "1989-01-03",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_80145a7862ce0a47f7ca5c1a",
+      "name": "GKN Block 1",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Neckarwestheim",
+      "entity_type": "generator",
+      "center": [
+        9.172107,
+        49.040139
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/371531390",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/371531390",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 840000,
+            "osm_power": "generator",
+            "start_date": "1976-06-03",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_b4ab07566de267c6a1488412",
+      "name": "Reaktorgebäude Block C",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Gundremmingen",
+      "entity_type": "generator",
+      "center": [
+        10.402457,
+        48.515608
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.rwe.com/-/media/RWE/documents/07-presse/rwe-nuclear-gmbh/2021/2021-12-31-kernkraftwerk-gundremmingen-beendet-nach-37-jahren-stromerzeugung.pdf",
+        "https://www.openstreetmap.org/way/194250133",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/194250133",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 1344000,
+            "start_date": "1984",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_b9c827783a6876b474c225bc",
+      "name": "AVR Jülich",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "AVR Jülich",
+      "entity_type": "generator",
+      "center": [
+        6.421288,
+        50.902773
+      ],
+      "reason": "individually_verified_prototype_reactor_permanently_shut_down_1988-12-31",
+      "evidence_urls": [
+        "https://ssk.de/publikationen/2008/avr-versuchskernkraftwerk",
+        "https://www.openstreetmap.org/way/159953209",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/159953209",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 15000,
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_d19eb0a27d26230a81a397f0",
+      "name": "Kernkraftwerk Lingen (stillgelegt)",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Lingen",
+      "entity_type": "plant",
+      "center": [
+        7.300577,
+        52.482546
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/129002732",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/129002732",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_d6f7511626bbfed7c237d000",
+      "name": "Kernkraftwerk Emsland",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Emsland",
+      "entity_type": "plant",
+      "center": [
+        7.320177,
+        52.470975
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.openstreetmap.org/way/43912398",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/43912398",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 1400000,
+            "start_date": "1988-06-20",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_id": "g_fb947a8d50c9b7e1c43f4cd0",
+      "name": "Rückbauanlage Gundremmingen",
+      "country": "DE",
+      "country_from_detail": null,
+      "country_basis": "individually_reviewed_named_German_power_station_and_coordinates",
+      "site": "Gundremmingen",
+      "entity_type": "plant",
+      "center": [
+        10.401601,
+        48.514594
+      ],
+      "reason": "German_commercial_nuclear_power_station_or_unit_not_operating",
+      "evidence_urls": [
+        "https://www.bundesumweltministerium.de/themen/nukleare-sicherheit/aufsicht-ueber-atomkraftwerke/atomkraftwerke-in-deutschland",
+        "https://www.rwe.com/-/media/RWE/documents/07-presse/rwe-nuclear-gmbh/2021/2021-12-31-kernkraftwerk-gundremmingen-beendet-nach-37-jahren-stromerzeugung.pdf",
+        "https://www.openstreetmap.org/way/31023006",
+        "https://download.geofabrik.de/europe-latest.osm.pbf",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "observations": [
+        {
+          "source_id": "osm-region-europe",
+          "source_record_id": "way/31023006",
+          "source_name": "OpenStreetMap energy objects: Europe",
+          "observed_at": "2026-10-03T12:50:13.124037+00:00",
+          "activity_fields": {
+            "capacity_kw": 1344000,
+            "start_date": "1967-04-12",
+            "technology": "nuclear"
+          }
+        }
+      ]
+    }
+  ]
+}

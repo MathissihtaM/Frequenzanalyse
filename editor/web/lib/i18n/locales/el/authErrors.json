@@ -1,0 +1,15 @@
+{
+  "auth/invalid-email": "Εισαγάγετε μια έγκυρη διεύθυνση email.",
+  "auth/user-disabled": "Αυτός ο λογαριασμός έχει απενεργοποιηθεί.",
+  "auth/user-not-found": "Δεν υπάρχει λογαριασμός με αυτό το email.",
+  "auth/wrong-password": "Λάθος κωδικός πρόσβασης.",
+  "auth/invalid-credential": "Το email ή ο κωδικός πρόσβασης είναι λάθος.",
+  "auth/email-already-in-use": "Αυτό το email είναι ήδη εγγεγραμμένο.",
+  "auth/weak-password": "Ο κωδικός πρόσβασης είναι πολύ αδύναμος (τουλάχιστον 6 χαρακτήρες).",
+  "auth/popup-closed-by-user": "Το παράθυρο σύνδεσης έκλεισε.",
+  "auth/popup-blocked": "Αποκλείστηκε το αναδυόμενο παράθυρο. Επιτρέψτε και δοκιμάστε ξανά.",
+  "auth/network-request-failed": "Σφάλμα δικτύου — ελέγξτε τη σύνδεσή σας.",
+  "auth/unauthorized-domain": "Η σύνδεση με Google δεν επιτρέπεται σε αυτή τη διεύθυνση. Τοπικά, χρησιμοποιήστε localhost αντί για 127.0.0.1.",
+  "auth/operation-not-allowed": "Αυτή η μέθοδος σύνδεσης δεν είναι ενεργοποιημένη στο Firebase.",
+  "auth/too-many-requests": "Πάρα πολλές προσπάθειες σύνδεσης. Δοκιμάστε ξανά αργότερα."
+}

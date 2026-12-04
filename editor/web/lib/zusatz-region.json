@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bonn-pv",
+    "label": "Bonn · PV (Wettermodell, stündlich)",
+    "shortLabel": "Bonn · PV (Wettermodell, stündlich)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Region Bonn · 50 km",
+    "blobPath": "lokal/bonn-pv.json"
+  },
+  {
+    "id": "bonn-wind",
+    "label": "Bonn · Wind (Wettermodell, stündlich)",
+    "shortLabel": "Bonn · Wind (Wettermodell, stündlich)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Region Bonn · 50 km",
+    "blobPath": "lokal/bonn-wind.json"
+  },
+  {
+    "id": "bonn-ee",
+    "label": "Bonn · Wind + PV (Wettermodell, stündlich)",
+    "shortLabel": "Bonn · Wind + PV (Wettermodell, stündlich)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Region Bonn · 50 km",
+    "blobPath": "lokal/bonn-ee.json"
+  },
+  {
+    "id": "batterie-stichprobe",
+    "label": "Batterie-Ausspeisung · Energy-Charts-Stichprobe",
+    "shortLabel": "Batterie-Ausspeisung · Energy-Charts-Stichprobe",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Erzeugung und Last",
+    "blobPath": "lokal/batterie-stichprobe.json"
+  },
+  {
+    "id": "umrichter-anteil",
+    "label": "Wind, PV und gemeldete Batterie-Ausspeisung / Last",
+    "shortLabel": "Wind, PV und gemeldete Batterie-Ausspeisung / Last",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Erzeugung und Last",
+    "blobPath": "lokal/umrichter-anteil.json"
+  },
+  {
+    "id": "bonn-batterie",
+    "label": "Bonn · Großbatterie-Ausspeisung (Modell)",
+    "shortLabel": "Bonn · Großbatterie-Ausspeisung (Modell)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Region Bonn · 50 km",
+    "blobPath": "lokal/bonn-batterie.json"
+  }
+]

@@ -1,0 +1,320 @@
+{
+  "/statistics/generation/wind": {
+    "path": "generation/actual/B19.json",
+    "dataKey": "onshore",
+    "labelKey": "figures.windOnshoreFallback",
+    "color": "#15803d"
+  },
+  "/statistics/generation/mix": {
+    "path": "generation/actual/B16.json",
+    "dataKey": "solar",
+    "labelKey": "statisticsPages.generationMix.series.solar",
+    "color": "#ca8a04"
+  },
+  "/statistics/generation/wind-forecast-vs-actual": {
+    "path": "generation/forecast/wind_onshore_day_ahead.json",
+    "dataKey": "forecast",
+    "labelKey": "charts.forecastLegendFallback",
+    "color": "#15803d"
+  },
+  "/statistics/generation/installed-capacity": {
+    "path": "generation/installed_capacity/B01.json",
+    "dataKey": "cap_B01",
+    "labelKey": "psr:B01",
+    "color": "#65a30d"
+  },
+  "/statistics/international/border-flows": {
+    "path": "international/physical_flows/export_to_FR.json",
+    "dataKey": "exFr",
+    "labelKey": "flow:export:FR",
+    "color": "#dc2626"
+  },
+  "/statistics/international/scheduled-imports": {
+    "path": "international/scheduled_exchanges/import_from_AT.json",
+    "dataKey": "im_AT",
+    "labelKey": "flow:import:AT",
+    "color": "#dc2626"
+  },
+  "/statistics/international/scheduled-exports": {
+    "path": "international/scheduled_exchanges/export_to_AT.json",
+    "dataKey": "ex_AT",
+    "labelKey": "flow:export:AT",
+    "color": "#dc2626"
+  },
+  "/statistics/international/ntc-day-ahead": {
+    "path": "international/transfer_capacities/ntc_day_ahead_AT.json",
+    "dataKey": "ntc_AT",
+    "labelKey": "neighbor:AT",
+    "color": "#dc2626"
+  },
+  "/statistics/international/ntc-week-ahead": {
+    "path": "international/transfer_capacities/ntc_week_ahead_AT.json",
+    "dataKey": "ntc_AT",
+    "labelKey": "neighbor:AT",
+    "color": "#dc2626"
+  },
+  "/statistics/international/ntc-month-ahead": {
+    "path": "international/transfer_capacities/ntc_month_ahead_AT.json",
+    "dataKey": "ntc_AT",
+    "labelKey": "neighbor:AT",
+    "color": "#dc2626"
+  },
+  "/statistics/international/ntc-year-ahead": {
+    "path": "international/transfer_capacities/ntc_year_ahead_AT.json",
+    "dataKey": "ntc_AT",
+    "labelKey": "neighbor:AT",
+    "color": "#dc2626"
+  },
+  "/statistics/international/offered-capacity-day-ahead": {
+    "path": "international/offered_capacity/day_ahead_AT.json",
+    "dataKey": "oc_AT",
+    "labelKey": "neighbor:AT",
+    "color": "#dc2626"
+  },
+  "/statistics/international/offered-capacity-intraday": {
+    "path": "international/offered_capacity/intraday_AT.json",
+    "dataKey": "oc_AT",
+    "labelKey": "neighbor:AT",
+    "color": "#dc2626"
+  },
+  "/statistics/international/flows/total": {
+    "path": "international/physical_flows/export_to_AT.json",
+    "dataKey": "ex_AT",
+    "labelKey": "flow:export:AT",
+    "color": "#dc2626"
+  },
+  "/statistics/consumption/load-forecasts-all": {
+    "path": "load/load_forecast_day_ahead.json",
+    "dataKey": "da",
+    "labelKey": "statisticsPages.consumptionLoadForecastsAll.series.da",
+    "color": "#6366f1"
+  },
+  "/statistics/consumption/load-forecasts-and-actual": {
+    "path": "load/load_forecast_day_ahead.json",
+    "dataKey": "forecastDA",
+    "labelKey": "statisticsPages.consumptionLoadForecastsAndActual.series.prognoseDa",
+    "color": "#6366f1"
+  },
+  "/statistics/consumption/load-vs-forecast": {
+    "path": "load/load_forecast_day_ahead.json",
+    "dataKey": "forecast",
+    "labelKey": "statisticsPages.consumptionLoadVsForecast.series.lastprognoseDa",
+    "color": "#6366f1"
+  },
+  "/statistics/consumption/renewables-share-of-load": {
+    "path": "generation/public_power/renewable_share_of_load.json",
+    "dataKey": "pub",
+    "labelKey": "statisticsPages.consumptionRenewablesShareOfLoad.series.ffentlich",
+    "color": "#059669"
+  },
+  "/statistics/consumption/residual-load": {
+    "path": "generation/public_power/residual_load.json",
+    "dataKey": "resPub",
+    "labelKey": "statisticsPages.consumptionResidualLoad.series.ffentlich",
+    "color": "#0284c7"
+  },
+  "/statistics/generation/forecast-solar-entsoe": {
+    "path": "generation/forecast/solar_day_ahead.json",
+    "dataKey": "da",
+    "labelKey": "statisticsPages.generationForecastSolarEntsoe.series.dayAhead",
+    "color": "#ca8a04"
+  },
+  "/statistics/generation/forecast-wind-entsoe": {
+    "path": "generation/forecast/wind_onshore_day_ahead.json",
+    "dataKey": "onDa",
+    "labelKey": "statisticsPages.generationForecastWindEntsoe.series.onshoreDa",
+    "color": "#059669"
+  },
+  "/statistics/generation/generation-forecasts-compared": {
+    "path": "generation/forecast/wind_onshore_day_ahead.json",
+    "dataKey": "fOn",
+    "labelKey": "statisticsPages.generationGenerationForecastsCompared.series.prognoseOnshoreDa",
+    "color": "#6366f1"
+  },
+  "/statistics/generation/installed-power-frh": {
+    "path": "generation/installed_power/wind_onshore.json",
+    "dataKey": "ip_4",
+    "labelKey": "statisticsPages.generationInstalledPowerFrh.series.windOnshore",
+    "color": "#059669"
+  },
+  "/statistics/generation/public-vs-total-solar": {
+    "path": "generation/forecast/solar_day_ahead.json",
+    "dataKey": "forecastSolar",
+    "labelKey": "statisticsPages.generationPublicVsTotalSolar.series.solarPrognoseDa",
+    "color": "#6366f1"
+  },
+  "/statistics/generation/pumped-storage": {
+    "path": "generation/actual/B10.json",
+    "dataKey": "gen",
+    "labelKey": "statisticsPages.generationPumpedStorage.series.erzeugungPumpspeicher",
+    "color": "#059669"
+  },
+  "/statistics/generation/renewables-share-daily-average": {
+    "path": "generation/shares/wind_onshore_share_daily_avg.json",
+    "dataKey": "won",
+    "labelKey": "statisticsPages.generationRenewablesShareDailyAverage.series.windOnshore",
+    "color": "#10b981"
+  },
+  "/statistics/generation/renewables-share-forecast": {
+    "path": "generation/shares/wind_onshore_share_forecast.json",
+    "dataKey": "won",
+    "labelKey": "statisticsPages.generationRenewablesShareForecast.series.windOnshore",
+    "color": "#10b981"
+  },
+  "/statistics/generation/renewables-traffic-light": {
+    "path": "generation/shares/traffic_light_signal.json",
+    "dataKey": "signal",
+    "labelKey": "statisticsPages.generationRenewablesTrafficLight.series.ampelSignal",
+    "color": "#16a34a"
+  },
+  "/statistics/generation/solar-forecast-vs-actual": {
+    "path": "generation/forecast/solar_day_ahead.json",
+    "dataKey": "forecast",
+    "labelKey": "statisticsPages.generationSolarForecastVsActual.series.prognoseDa",
+    "color": "#6366f1"
+  },
+  "/statistics/generation/tso-online-solar": {
+    "path": "grid/forecast_online/solar.json",
+    "dataKey": "solar",
+    "labelKey": "statisticsPages.generationTsoOnlineSolar.series.solarGesamt",
+    "color": "#ca8a04"
+  },
+  "/statistics/grid/activated-balancing-energy": {
+    "path": "grid/activated_afrr.json",
+    "dataKey": "afrrPos",
+    "labelKey": "statisticsPages.gridActivatedBalancingEnergy.series.afrr",
+    "color": "#7c3aed"
+  },
+  "/statistics/grid/afrr-mfrr-optimization": {
+    "path": "grid/srl_optimization_germany_positive.json",
+    "dataKey": "srlPos",
+    "labelKey": "statisticsPages.gridAfrrMfrrOptimization.series.srlPositiv",
+    "color": "#4f46e5"
+  },
+  "/statistics/grid/balancing-energy": {
+    "path": "grid/activated_afrr.json",
+    "dataKey": "afrr",
+    "labelKey": "statisticsPages.gridBalancingEnergy.series.aktivierteAfrr",
+    "color": "#7c3aed"
+  },
+  "/statistics/grid/control-area-balances": {
+    "path": "grid/rz_saldo_50hertz.json",
+    "dataKey": "50h",
+    "labelKey": "statisticsPages.gridControlAreaBalances.series.50hertz",
+    "color": "#dc2626"
+  },
+  "/statistics/grid/mfrr-satisfied": {
+    "path": "grid/mfrr_satisfied_demand_positive.json",
+    "dataKey": "pos",
+    "labelKey": "statisticsPages.gridMfrrSatisfied.series.positiv",
+    "color": "#059669"
+  },
+  "/statistics/grid/mol-deviations": {
+    "path": "grid/mol_deviations_afrr.json",
+    "dataKey": "molAfrr",
+    "labelKey": "statisticsPages.gridMolDeviations.series.afrr",
+    "color": "#7c3aed"
+  },
+  "/statistics/grid/nrv-difference": {
+    "path": "grid/nrv_difference_germany_positive.json",
+    "dataKey": "pos",
+    "labelKey": "statisticsPages.gridNrvDifference.series.positiv",
+    "color": "#059669"
+  },
+  "/statistics/grid/nrv-saldo-comparison": {
+    "path": "grid/nrv_saldo_minutely.json",
+    "dataKey": "min",
+    "labelKey": "statisticsPages.gridNrvSaldoComparison.series.mintlich",
+    "color": "#0369a1"
+  },
+  "/statistics/grid/prl": {
+    "path": "grid/prl_germany_positive.json",
+    "dataKey": "prlPos",
+    "labelKey": "statisticsPages.gridPrl.series.prlPositiv",
+    "color": "#059669"
+  },
+  "/statistics/international/cbet": {
+    "path": "international/cbet/at.json",
+    "dataKey": "cbet_at",
+    "labelKey": "statisticsPages.internationalCbet.series.at",
+    "color": "#dc2626"
+  },
+  "/statistics/market/day-ahead-renewables": {
+    "path": "market/prices/day_ahead.json",
+    "dataKey": "price",
+    "labelKey": "statisticsPages.marketDayAheadRenewables.series.dayAheadPreis",
+    "color": "#dc2626"
+  },
+  "/statistics/market/imbalance-prices": {
+    "path": "market/prices/day_ahead.json",
+    "dataKey": "da",
+    "labelKey": "statisticsPages.marketImbalancePrices.series.dayAhead",
+    "color": "#9333ea"
+  },
+  "/statistics/market/imbalance-prices-clear": {
+    "path": "market/prices/imbalance_positive.json",
+    "dataKey": "pos",
+    "labelKey": "statisticsPages.marketImbalancePricesClear.series.imbalancePositivLong",
+    "color": "#059669"
+  },
+  "/statistics/market/market-premium": {
+    "path": "market/market_premium_monthly.json",
+    "dataKey": "monthly",
+    "labelKey": "statisticsPages.marketMarketPremium.series.monatlich",
+    "color": "#0369a1"
+  },
+  "/statistics/market/marketing-eeg": {
+    "path": "market/marketing/epex.json",
+    "dataKey": "epex",
+    "labelKey": "statisticsPages.marketMarketingEeg.series.epex",
+    "color": "#4f46e5"
+  },
+  "/statistics/market/negative-price-hours": {
+    "path": "market/prices/negative_hours_1h.json",
+    "dataKey": "h1",
+    "labelKey": "statisticsPages.marketNegativePriceHours.series.1H",
+    "color": "#64748b"
+  },
+  "/statistics/market/negative-redispatch": {
+    "path": "market/prices/day_ahead.json",
+    "dataKey": "price",
+    "labelKey": "statisticsPages.marketNegativeRedispatch.series.dayAheadPreis",
+    "color": "#ea580c"
+  },
+  "/statistics/market/neighbor-prices": {
+    "path": "market/prices/neighbors/dk1.json",
+    "dataKey": "p_dk1",
+    "labelKey": "statisticsPages.marketNeighborPrices.series.dk1",
+    "color": "#dc2626"
+  },
+  "/statistics/market/procured-reserves": {
+    "path": "market/balancing/procured_fcr.json",
+    "dataKey": "fcr",
+    "labelKey": "statisticsPages.marketProcuredReserves.series.fcr",
+    "color": "#0284c7"
+  },
+  "/statistics/market/rebap": {
+    "path": "market/prices/rebap.json",
+    "dataKey": "rebapUnder",
+    "labelKey": "statisticsPages.marketRebap.series.rebapUnterdeckt",
+    "color": "#0284c7"
+  },
+  "/statistics/market/rebap-imbalance": {
+    "path": "market/prices/rebap.json",
+    "dataKey": "rebap",
+    "labelKey": "statisticsPages.marketRebapImbalance.series.rebap",
+    "color": "#0284c7"
+  },
+  "/statistics/market/reserves": {
+    "path": "market/balancing/procured_fcr.json",
+    "dataKey": "fcr",
+    "labelKey": "statisticsPages.marketReserves.series.beschaffteFcr",
+    "color": "#0284c7"
+  },
+  "/statistics/market/voaa": {
+    "path": "market/prices/voaa_positive.json",
+    "dataKey": "voaaPos",
+    "labelKey": "statisticsPages.marketVoaa.series.voaaPositiv",
+    "color": "#059669"
+  }
+}

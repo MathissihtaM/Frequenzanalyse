@@ -1,0 +1,1883 @@
+{
+  "source": "https://powermonitor.net/api/entsoe/blob",
+  "from": "2026-08-01T00:00:00Z",
+  "to": "2026-11-24T23:59:59Z",
+  "description": "Observed peaks, not physical or contractual capacity limits. Independent extrema, no balanced scenario.",
+  "missing": [
+    "AL|RS",
+    "AM|AZ",
+    "AM|TR",
+    "AZ|TR",
+    "IT_CNOR|IT_SARD"
+  ],
+  "edges": {
+    "AL|GR": {
+      "forward": {
+        "mw": 0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 929.0,
+        "at": "2026-11-07T07:00:00Z",
+        "samples": 2784
+      }
+    },
+    "AL|ME": {
+      "forward": {
+        "mw": 0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 585.576,
+        "at": "2026-11-10T04:00:00Z",
+        "samples": 2784
+      }
+    },
+    "AM|GE": {
+      "forward": {
+        "mw": 0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2659
+      },
+      "reverse": {
+        "mw": 0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2659
+      }
+    },
+    "AT|CH": {
+      "forward": {
+        "mw": 1855.0847,
+        "at": "2026-10-07T09:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 2388.3989,
+        "at": "2026-11-10T17:00:00Z",
+        "samples": 2784
+      }
+    },
+    "AT|CZ": {
+      "forward": {
+        "mw": 340.8,
+        "at": "2026-11-24T08:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 2844.8,
+        "at": "2026-09-25T21:15:00Z",
+        "samples": 11136
+      }
+    },
+    "AT|DE_LU": {
+      "forward": {
+        "mw": 2538.8608,
+        "at": "2026-10-02T06:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 3309.4032,
+        "at": "2026-08-03T10:45:00Z",
+        "samples": 11136
+      }
+    },
+    "AT|HU": {
+      "forward": {
+        "mw": 1906.405,
+        "at": "2026-10-26T11:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1571.993,
+        "at": "2026-09-09T07:45:00Z",
+        "samples": 11136
+      }
+    },
+    "AT|IT_NORD": {
+      "forward": {
+        "mw": 514.0,
+        "at": "2026-09-27T17:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 124.0,
+        "at": "2026-11-12T15:15:00Z",
+        "samples": 11136
+      }
+    },
+    "AT|SI": {
+      "forward": {
+        "mw": 1852.4,
+        "at": "2026-10-30T12:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1456.8,
+        "at": "2026-09-13T08:00:00Z",
+        "samples": 11136
+      }
+    },
+    "AZ|GE": {
+      "forward": {
+        "mw": 35.2608,
+        "at": "2026-08-05T17:00:00Z",
+        "samples": 2659
+      },
+      "reverse": {
+        "mw": 36.6326,
+        "at": "2026-11-14T09:00:00Z",
+        "samples": 2659
+      }
+    },
+    "BA|HR": {
+      "forward": {
+        "mw": 1924.0,
+        "at": "2026-10-02T06:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 1468.0,
+        "at": "2026-08-23T13:00:00Z",
+        "samples": 2784
+      }
+    },
+    "BA|ME": {
+      "forward": {
+        "mw": 1150.0807,
+        "at": "2026-08-23T14:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 826.5717,
+        "at": "2026-09-14T08:00:00Z",
+        "samples": 2784
+      }
+    },
+    "BA|RS": {
+      "forward": {
+        "mw": 722.6722,
+        "at": "2026-10-13T10:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 907.216,
+        "at": "2026-10-02T06:00:00Z",
+        "samples": 2784
+      }
+    },
+    "BE|DE_LU": {
+      "forward": {
+        "mw": 1282.62,
+        "at": "2026-10-17T09:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1156.484,
+        "at": "2026-08-22T21:30:00Z",
+        "samples": 11136
+      }
+    },
+    "BE|FR": {
+      "forward": {
+        "mw": 3849.04,
+        "at": "2026-11-06T23:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 4565.77,
+        "at": "2026-08-19T12:45:00Z",
+        "samples": 11136
+      }
+    },
+    "BE|GB": {
+      "forward": {
+        "mw": 1047.339,
+        "at": "2026-11-14T09:15:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1019.0257,
+        "at": "2026-09-04T12:15:00Z",
+        "samples": 11136
+      }
+    },
+    "BE|NL": {
+      "forward": {
+        "mw": 2506.6,
+        "at": "2026-11-11T15:30:00Z",
+        "samples": 11064
+      },
+      "reverse": {
+        "mw": 4606.86,
+        "at": "2026-10-18T23:15:00Z",
+        "samples": 11064
+      }
+    },
+    "BG|GR": {
+      "forward": {
+        "mw": 1005.0,
+        "at": "2026-09-21T16:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 1149.0,
+        "at": "2026-11-12T02:00:00Z",
+        "samples": 2784
+      }
+    },
+    "BG|MK": {
+      "forward": {
+        "mw": 731.8,
+        "at": "2026-09-06T18:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 614.536,
+        "at": "2026-10-12T10:00:00Z",
+        "samples": 2784
+      }
+    },
+    "BG|RO": {
+      "forward": {
+        "mw": 2863.2,
+        "at": "2026-09-14T17:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 2247.04,
+        "at": "2026-09-29T11:00:00Z",
+        "samples": 2784
+      }
+    },
+    "BG|RS": {
+      "forward": {
+        "mw": 975.9038,
+        "at": "2026-09-30T07:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 684.8898,
+        "at": "2026-11-10T01:00:00Z",
+        "samples": 2784
+      }
+    },
+    "BG|TR": {
+      "forward": {
+        "mw": 312.0,
+        "at": "2026-08-08T13:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 555.2,
+        "at": "2026-11-12T01:00:00Z",
+        "samples": 2784
+      }
+    },
+    "CH|DE_LU": {
+      "forward": {
+        "mw": 4497.6956,
+        "at": "2026-11-10T17:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 3107.1363,
+        "at": "2026-11-14T13:00:00Z",
+        "samples": 11136
+      }
+    },
+    "CH|FR": {
+      "forward": {
+        "mw": 2474.3375,
+        "at": "2026-10-14T18:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 4837.425,
+        "at": "2026-11-17T22:00:00Z",
+        "samples": 2784
+      }
+    },
+    "CH|IT_NORD": {
+      "forward": {
+        "mw": 3993.25,
+        "at": "2026-08-01T13:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 3042.0,
+        "at": "2026-11-07T14:00:00Z",
+        "samples": 2784
+      }
+    },
+    "CZ|DE_LU": {
+      "forward": {
+        "mw": 2863.23,
+        "at": "2026-10-01T14:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 2768.221,
+        "at": "2026-08-25T13:45:00Z",
+        "samples": 11136
+      }
+    },
+    "CZ|PL": {
+      "forward": {
+        "mw": 1506.03,
+        "at": "2026-09-14T18:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 2402.61,
+        "at": "2026-11-24T01:45:00Z",
+        "samples": 11136
+      }
+    },
+    "CZ|SK": {
+      "forward": {
+        "mw": 2486.4,
+        "at": "2026-08-29T22:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1397.2,
+        "at": "2026-08-15T07:45:00Z",
+        "samples": 11136
+      }
+    },
+    "DE_LU|DK_1": {
+      "forward": {
+        "mw": 3655.244,
+        "at": "2026-11-18T23:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 3492.48,
+        "at": "2026-08-04T16:15:00Z",
+        "samples": 11136
+      }
+    },
+    "DE_LU|DK_2": {
+      "forward": {
+        "mw": 1003.29,
+        "at": "2026-11-17T10:15:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 892.967,
+        "at": "2026-11-01T05:00:00Z",
+        "samples": 11136
+      }
+    },
+    "DE_LU|FR": {
+      "forward": {
+        "mw": 3215.445,
+        "at": "2026-08-14T10:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 4062.3961,
+        "at": "2026-08-31T04:15:00Z",
+        "samples": 11136
+      }
+    },
+    "DE_LU|NL": {
+      "forward": {
+        "mw": 5572.8769,
+        "at": "2026-11-18T15:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 5968.4067,
+        "at": "2026-08-18T04:15:00Z",
+        "samples": 11136
+      }
+    },
+    "DE_LU|NO_2": {
+      "forward": {
+        "mw": 1446.6,
+        "at": "2026-09-03T14:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1446.7399,
+        "at": "2026-10-06T21:45:00Z",
+        "samples": 11136
+      }
+    },
+    "DE_LU|PL": {
+      "forward": {
+        "mw": 2781.72,
+        "at": "2026-09-09T14:45:00Z",
+        "samples": 11135
+      },
+      "reverse": {
+        "mw": 2757.83,
+        "at": "2026-08-28T07:45:00Z",
+        "samples": 11135
+      }
+    },
+    "DE_LU|SE_4": {
+      "forward": {
+        "mw": 419.4254,
+        "at": "2026-09-23T09:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 432.8645,
+        "at": "2026-11-15T04:30:00Z",
+        "samples": 11136
+      }
+    },
+    "DK_1|DK_2": {
+      "forward": {
+        "mw": 590.9,
+        "at": "2026-11-08T10:15:00Z",
+        "samples": 11131
+      },
+      "reverse": {
+        "mw": 589.76,
+        "at": "2026-08-30T05:45:00Z",
+        "samples": 11131
+      }
+    },
+    "DK_1|GB": {
+      "forward": {
+        "mw": 1456.0,
+        "at": "2026-08-27T15:30:00Z",
+        "samples": 11131
+      },
+      "reverse": {
+        "mw": 1456.0,
+        "at": "2026-10-07T15:15:00Z",
+        "samples": 11131
+      }
+    },
+    "DK_1|NL": {
+      "forward": {
+        "mw": 700.74,
+        "at": "2026-10-16T07:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 702.99,
+        "at": "2026-08-02T10:15:00Z",
+        "samples": 11136
+      }
+    },
+    "DK_1|NO_2": {
+      "forward": {
+        "mw": 1368.4798,
+        "at": "2026-08-29T07:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1388.42,
+        "at": "2026-08-18T17:45:00Z",
+        "samples": 11136
+      }
+    },
+    "DK_1|SE_3": {
+      "forward": {
+        "mw": 714.056,
+        "at": "2026-11-17T21:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 735.7609,
+        "at": "2026-09-30T22:30:00Z",
+        "samples": 11136
+      }
+    },
+    "DK_2|SE_4": {
+      "forward": {
+        "mw": 1457.9884,
+        "at": "2026-11-17T20:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1298.39,
+        "at": "2026-11-24T03:45:00Z",
+        "samples": 11136
+      }
+    },
+    "EE|FI": {
+      "forward": {
+        "mw": 984.44,
+        "at": "2026-09-11T09:15:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1031.3,
+        "at": "2026-09-13T05:15:00Z",
+        "samples": 11136
+      }
+    },
+    "EE|LV": {
+      "forward": {
+        "mw": 932.0,
+        "at": "2026-11-08T17:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 874.0,
+        "at": "2026-10-02T09:45:00Z",
+        "samples": 11136
+      }
+    },
+    "ES|FR": {
+      "forward": {
+        "mw": 3072.04,
+        "at": "2026-08-02T17:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 3483.28,
+        "at": "2026-08-15T01:15:00Z",
+        "samples": 11136
+      }
+    },
+    "ES|PT": {
+      "forward": {
+        "mw": 5608.52,
+        "at": "2026-11-02T15:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 2382.08,
+        "at": "2026-11-21T17:30:00Z",
+        "samples": 11136
+      }
+    },
+    "FI|NO_4": {
+      "forward": {
+        "mw": 76.9411,
+        "at": "2026-11-12T22:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 115.37,
+        "at": "2026-10-08T09:15:00Z",
+        "samples": 11136
+      }
+    },
+    "FI|SE_1": {
+      "forward": {
+        "mw": 2003.0586,
+        "at": "2026-10-27T00:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 2379.8,
+        "at": "2026-10-01T07:45:00Z",
+        "samples": 11136
+      }
+    },
+    "FI|SE_3": {
+      "forward": {
+        "mw": 1173.9691,
+        "at": "2026-11-19T01:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1194.7,
+        "at": "2026-09-12T01:15:00Z",
+        "samples": 11136
+      }
+    },
+    "FR|GB": {
+      "forward": {
+        "mw": 4079.885,
+        "at": "2026-08-22T17:00:00Z",
+        "samples": 2775
+      },
+      "reverse": {
+        "mw": 2981.2975,
+        "at": "2026-09-30T05:00:00Z",
+        "samples": 2775
+      }
+    },
+    "FR|IT_NORD": {
+      "forward": {
+        "mw": 4598.6,
+        "at": "2026-10-05T04:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1404.93,
+        "at": "2026-09-27T11:15:00Z",
+        "samples": 11136
+      }
+    },
+    "GB|IE_SEM": {
+      "forward": {
+        "mw": 1492.5855,
+        "at": "2026-10-17T08:00:00Z",
+        "samples": 2533
+      },
+      "reverse": {
+        "mw": 509.0845,
+        "at": "2026-11-23T22:00:00Z",
+        "samples": 2533
+      }
+    },
+    "GB|NL": {
+      "forward": {
+        "mw": 1047.98,
+        "at": "2026-10-07T03:15:00Z",
+        "samples": 11133
+      },
+      "reverse": {
+        "mw": 1081.99,
+        "at": "2026-08-07T08:00:00Z",
+        "samples": 11133
+      }
+    },
+    "GB|NO_2": {
+      "forward": {
+        "mw": 1397.3417,
+        "at": "2026-10-24T13:15:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1453.6276,
+        "at": "2026-09-22T21:45:00Z",
+        "samples": 11136
+      }
+    },
+    "GE|TR": {
+      "forward": {
+        "mw": 0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2659
+      },
+      "reverse": {
+        "mw": 426.4786,
+        "at": "2026-11-07T07:00:00Z",
+        "samples": 2659
+      }
+    },
+    "GR|MK": {
+      "forward": {
+        "mw": 1127.0,
+        "at": "2026-10-18T08:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 666.0,
+        "at": "2026-08-26T17:00:00Z",
+        "samples": 2784
+      }
+    },
+    "GR|TR": {
+      "forward": {
+        "mw": 414.0,
+        "at": "2026-09-19T10:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 505.0,
+        "at": "2026-10-18T17:00:00Z",
+        "samples": 2784
+      }
+    },
+    "HR|HU": {
+      "forward": {
+        "mw": 621.88,
+        "at": "2026-11-20T15:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1852.0,
+        "at": "2026-08-30T13:45:00Z",
+        "samples": 11136
+      }
+    },
+    "HR|RS": {
+      "forward": {
+        "mw": 1062.0,
+        "at": "2026-09-12T11:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 799.0,
+        "at": "2026-09-14T06:00:00Z",
+        "samples": 2784
+      }
+    },
+    "HR|SI": {
+      "forward": {
+        "mw": 1626.0,
+        "at": "2026-08-12T06:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1920.68,
+        "at": "2026-11-09T20:00:00Z",
+        "samples": 11136
+      }
+    },
+    "HU|RO": {
+      "forward": {
+        "mw": 1344.855,
+        "at": "2026-10-26T09:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1051.15,
+        "at": "2026-08-20T08:15:00Z",
+        "samples": 11136
+      }
+    },
+    "HU|RS": {
+      "forward": {
+        "mw": 858.19,
+        "at": "2026-08-22T11:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 563.8755,
+        "at": "2026-11-22T22:00:00Z",
+        "samples": 2784
+      }
+    },
+    "HU|SI": {
+      "forward": {
+        "mw": 933.688,
+        "at": "2026-09-09T10:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 507.878,
+        "at": "2026-11-10T17:30:00Z",
+        "samples": 11136
+      }
+    },
+    "HU|SK": {
+      "forward": {
+        "mw": 1254.807,
+        "at": "2026-10-02T11:15:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 3204.303,
+        "at": "2026-09-07T22:15:00Z",
+        "samples": 11136
+      }
+    },
+    "HU|UA": {
+      "forward": {
+        "mw": 964.782,
+        "at": "2026-10-26T10:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2784
+      }
+    },
+    "IT_CALA|IT_SICI": {
+      "forward": {
+        "mw": 1824.94,
+        "at": "2026-08-26T14:15:00Z",
+        "samples": 11027
+      },
+      "reverse": {
+        "mw": 1493.57,
+        "at": "2026-11-23T10:45:00Z",
+        "samples": 11027
+      }
+    },
+    "IT_CALA|IT_SUD": {
+      "forward": {
+        "mw": 2609.51,
+        "at": "2026-11-05T08:45:00Z",
+        "samples": 11027
+      },
+      "reverse": {
+        "mw": 1692.65,
+        "at": "2026-08-13T13:15:00Z",
+        "samples": 11027
+      }
+    },
+    "IT_CNOR|IT_CSUD": {
+      "forward": {
+        "mw": 3838.82,
+        "at": "2026-10-17T22:45:00Z",
+        "samples": 11029
+      },
+      "reverse": {
+        "mw": 4075.89,
+        "at": "2026-08-21T09:00:00Z",
+        "samples": 11029
+      }
+    },
+    "IT_CNOR|IT_NORD": {
+      "forward": {
+        "mw": 3614.64,
+        "at": "2026-09-26T08:45:00Z",
+        "samples": 11029
+      },
+      "reverse": {
+        "mw": 4261.71,
+        "at": "2026-08-25T22:30:00Z",
+        "samples": 11029
+      }
+    },
+    "IT_CSUD|IT_SARD": {
+      "forward": {
+        "mw": 810.16,
+        "at": "2026-08-25T23:00:00Z",
+        "samples": 11029
+      },
+      "reverse": {
+        "mw": 1000.0,
+        "at": "2026-11-23T08:15:00Z",
+        "samples": 11029
+      }
+    },
+    "IT_CSUD|IT_SUD": {
+      "forward": {
+        "mw": 1617.38,
+        "at": "2026-08-23T16:30:00Z",
+        "samples": 11027
+      },
+      "reverse": {
+        "mw": 5049.91,
+        "at": "2026-11-04T08:15:00Z",
+        "samples": 11027
+      }
+    },
+    "IT_NORD|SI": {
+      "forward": {
+        "mw": 978.16,
+        "at": "2026-11-10T18:00:00Z",
+        "samples": 11135
+      },
+      "reverse": {
+        "mw": 1258.24,
+        "at": "2026-08-29T06:30:00Z",
+        "samples": 11135
+      }
+    },
+    "LT|LV": {
+      "forward": {
+        "mw": 1048.0,
+        "at": "2026-09-21T12:00:00Z",
+        "samples": 11129
+      },
+      "reverse": {
+        "mw": 1229.5,
+        "at": "2026-11-24T18:00:00Z",
+        "samples": 11129
+      }
+    },
+    "LT|PL": {
+      "forward": {
+        "mw": 510.5,
+        "at": "2026-08-06T08:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 364.4,
+        "at": "2026-08-27T08:15:00Z",
+        "samples": 11136
+      }
+    },
+    "LT|SE_4": {
+      "forward": {
+        "mw": 699.9824,
+        "at": "2026-11-16T08:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 733.946,
+        "at": "2026-09-01T15:30:00Z",
+        "samples": 11136
+      }
+    },
+    "ME|RS": {
+      "forward": {
+        "mw": 472.0714,
+        "at": "2026-11-13T11:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 266.6994,
+        "at": "2026-08-27T15:00:00Z",
+        "samples": 2784
+      }
+    },
+    "MK|RS": {
+      "forward": {
+        "mw": 689.63,
+        "at": "2026-10-07T13:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 274.795,
+        "at": "2026-08-26T02:00:00Z",
+        "samples": 2784
+      }
+    },
+    "NL|NO_2": {
+      "forward": {
+        "mw": 729.74,
+        "at": "2026-09-08T12:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 703.48,
+        "at": "2026-09-08T09:00:00Z",
+        "samples": 11136
+      }
+    },
+    "NO_1|NO_2": {
+      "forward": {
+        "mw": 2710.6943,
+        "at": "2026-10-05T02:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 2562.3079,
+        "at": "2026-11-19T10:30:00Z",
+        "samples": 11136
+      }
+    },
+    "NO_1|NO_3": {
+      "forward": {
+        "mw": 201.5193,
+        "at": "2026-08-08T12:15:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 636.7537,
+        "at": "2026-11-10T00:00:00Z",
+        "samples": 11136
+      }
+    },
+    "NO_1|NO_5": {
+      "forward": {
+        "mw": 909.9306,
+        "at": "2026-10-24T03:15:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 3352.6244,
+        "at": "2026-11-01T14:00:00Z",
+        "samples": 11136
+      }
+    },
+    "NO_1|SE_3": {
+      "forward": {
+        "mw": 1743.8346,
+        "at": "2026-11-01T15:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 2342.5723,
+        "at": "2026-11-15T21:00:00Z",
+        "samples": 11136
+      }
+    },
+    "NO_2|NO_5": {
+      "forward": {
+        "mw": 502.7882,
+        "at": "2026-10-24T21:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 928.7062,
+        "at": "2026-11-16T23:30:00Z",
+        "samples": 11136
+      }
+    },
+    "NO_3|NO_4": {
+      "forward": {
+        "mw": 277.9889,
+        "at": "2026-09-21T00:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1437.8676,
+        "at": "2026-10-30T09:30:00Z",
+        "samples": 11136
+      }
+    },
+    "NO_3|NO_5": {
+      "forward": {
+        "mw": 790.5045,
+        "at": "2026-10-04T01:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 354.6774,
+        "at": "2026-11-24T03:15:00Z",
+        "samples": 11136
+      }
+    },
+    "NO_3|SE_2": {
+      "forward": {
+        "mw": 590.9765,
+        "at": "2026-10-12T15:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1221.389,
+        "at": "2026-11-21T06:45:00Z",
+        "samples": 11136
+      }
+    },
+    "NO_4|SE_1": {
+      "forward": {
+        "mw": 943.5179,
+        "at": "2026-10-24T11:15:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 756.3499,
+        "at": "2026-10-09T23:30:00Z",
+        "samples": 11136
+      }
+    },
+    "NO_4|SE_2": {
+      "forward": {
+        "mw": 267.5452,
+        "at": "2026-09-30T05:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 252.5312,
+        "at": "2026-08-18T05:30:00Z",
+        "samples": 11136
+      }
+    },
+    "PL|SE_4": {
+      "forward": {
+        "mw": 509.1,
+        "at": "2026-11-19T23:15:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 491.15,
+        "at": "2026-10-28T08:00:00Z",
+        "samples": 11136
+      }
+    },
+    "PL|SK": {
+      "forward": {
+        "mw": 1622.6,
+        "at": "2026-11-15T14:30:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 524.3,
+        "at": "2026-09-14T18:15:00Z",
+        "samples": 11136
+      }
+    },
+    "PL|UA": {
+      "forward": {
+        "mw": 740.1,
+        "at": "2026-10-17T11:00:00Z",
+        "samples": 11134
+      },
+      "reverse": {
+        "mw": 0,
+        "at": "2026-11-11T19:45:00Z",
+        "samples": 11134
+      }
+    },
+    "RO|RS": {
+      "forward": {
+        "mw": 1071.6915,
+        "at": "2026-08-28T12:00:00Z",
+        "samples": 2784
+      },
+      "reverse": {
+        "mw": 774.2525,
+        "at": "2026-11-12T02:00:00Z",
+        "samples": 2784
+      }
+    },
+    "RO|UA": {
+      "forward": {
+        "mw": 774.5,
+        "at": "2026-11-24T08:00:00Z",
+        "samples": 2768
+      },
+      "reverse": {
+        "mw": 0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2768
+      }
+    },
+    "SE_1|SE_2": {
+      "forward": {
+        "mw": 3423.105,
+        "at": "2026-11-16T01:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1791.4337,
+        "at": "2026-08-15T23:00:00Z",
+        "samples": 11136
+      }
+    },
+    "SE_2|SE_3": {
+      "forward": {
+        "mw": 8262.498,
+        "at": "2026-11-18T15:00:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 620.272,
+        "at": "2026-08-02T08:15:00Z",
+        "samples": 11136
+      }
+    },
+    "SE_3|SE_4": {
+      "forward": {
+        "mw": 4426.6797,
+        "at": "2026-11-01T14:45:00Z",
+        "samples": 11136
+      },
+      "reverse": {
+        "mw": 1161.4362,
+        "at": "2026-09-05T15:00:00Z",
+        "samples": 11136
+      }
+    },
+    "SK|UA": {
+      "forward": {
+        "mw": 1142.675,
+        "at": "2026-11-15T14:00:00Z",
+        "samples": 2783
+      },
+      "reverse": {
+        "mw": 0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2783
+      }
+    }
+  },
+  "zones": {
+    "AL": {
+      "export": {
+        "mw": 0.0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 929.0,
+        "at": "2026-11-07T07:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 2,
+      "expectedBorders": 3
+    },
+    "AM": {
+      "export": {
+        "mw": 0.0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2659
+      },
+      "import": {
+        "mw": 0.0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2659
+      },
+      "coveredBorders": 1,
+      "expectedBorders": 3
+    },
+    "AT": {
+      "export": {
+        "mw": 4704.9393,
+        "at": "2026-10-26T10:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 5577.4019,
+        "at": "2026-10-05T09:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 6,
+      "expectedBorders": 6
+    },
+    "AZ": {
+      "export": {
+        "mw": 35.2608,
+        "at": "2026-08-05T17:00:00Z",
+        "samples": 2659
+      },
+      "import": {
+        "mw": 36.6326,
+        "at": "2026-11-14T09:00:00Z",
+        "samples": 2659
+      },
+      "coveredBorders": 1,
+      "expectedBorders": 3
+    },
+    "BA": {
+      "export": {
+        "mw": 1924.0,
+        "at": "2026-10-02T06:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 1644.3532,
+        "at": "2026-10-02T06:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 3,
+      "expectedBorders": 3
+    },
+    "BE": {
+      "export": {
+        "mw": 4352.008,
+        "at": "2026-11-05T11:15:00Z",
+        "samples": 11064
+      },
+      "import": {
+        "mw": 7661.713,
+        "at": "2026-08-19T13:00:00Z",
+        "samples": 11064
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "BG": {
+      "export": {
+        "mw": 4597.3899,
+        "at": "2026-09-10T17:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 3818.5265,
+        "at": "2026-11-09T00:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 5,
+      "expectedBorders": 5
+    },
+    "CH": {
+      "export": {
+        "mw": 6700.3643,
+        "at": "2026-11-10T17:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 6006.7425,
+        "at": "2026-11-10T21:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "CZ": {
+      "export": {
+        "mw": 6407.027,
+        "at": "2026-10-03T23:15:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 4069.92,
+        "at": "2026-10-09T02:45:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "DE_LU": {
+      "export": {
+        "mw": 17793.7063,
+        "at": "2026-08-27T10:45:00Z",
+        "samples": 11135
+      },
+      "import": {
+        "mw": 17397.1143,
+        "at": "2026-08-18T06:45:00Z",
+        "samples": 11135
+      },
+      "coveredBorders": 11,
+      "expectedBorders": 11
+    },
+    "DK_1": {
+      "export": {
+        "mw": 4636.49,
+        "at": "2026-08-21T16:00:00Z",
+        "samples": 11131
+      },
+      "import": {
+        "mw": 4733.601,
+        "at": "2026-10-24T11:30:00Z",
+        "samples": 11131
+      },
+      "coveredBorders": 6,
+      "expectedBorders": 6
+    },
+    "DK_2": {
+      "export": {
+        "mw": 1457.9884,
+        "at": "2026-11-17T20:30:00Z",
+        "samples": 11131
+      },
+      "import": {
+        "mw": 1647.59,
+        "at": "2026-11-19T16:15:00Z",
+        "samples": 11131
+      },
+      "coveredBorders": 3,
+      "expectedBorders": 3
+    },
+    "EE": {
+      "export": {
+        "mw": 984.44,
+        "at": "2026-09-11T09:15:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 1031.3,
+        "at": "2026-09-13T05:15:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 2,
+      "expectedBorders": 2
+    },
+    "ES": {
+      "export": {
+        "mw": 6697.44,
+        "at": "2026-11-02T15:30:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 4151.68,
+        "at": "2026-08-29T19:00:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 2,
+      "expectedBorders": 2
+    },
+    "FI": {
+      "export": {
+        "mw": 3192.503,
+        "at": "2026-09-08T04:15:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 3327.584,
+        "at": "2026-09-21T09:15:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "FR": {
+      "export": {
+        "mw": 18368.3342,
+        "at": "2026-11-16T02:00:00Z",
+        "samples": 2775
+      },
+      "import": {
+        "mw": 6907.9223,
+        "at": "2026-09-30T13:00:00Z",
+        "samples": 2775
+      },
+      "coveredBorders": 6,
+      "expectedBorders": 6
+    },
+    "GB": {
+      "export": {
+        "mw": 7215.3653,
+        "at": "2026-10-10T04:00:00Z",
+        "samples": 2522
+      },
+      "import": {
+        "mw": 9100.7483,
+        "at": "2026-10-08T15:00:00Z",
+        "samples": 2522
+      },
+      "coveredBorders": 6,
+      "expectedBorders": 6
+    },
+    "GE": {
+      "export": {
+        "mw": 36.6326,
+        "at": "2026-11-14T09:00:00Z",
+        "samples": 2659
+      },
+      "import": {
+        "mw": 445.9698,
+        "at": "2026-11-07T07:00:00Z",
+        "samples": 2659
+      },
+      "coveredBorders": 3,
+      "expectedBorders": 3
+    },
+    "GR": {
+      "export": {
+        "mw": 2361.938,
+        "at": "2026-10-19T10:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 1733.0,
+        "at": "2026-09-21T19:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "HR": {
+      "export": {
+        "mw": 2179.0,
+        "at": "2026-09-26T12:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 3293.0,
+        "at": "2026-08-22T11:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "HU": {
+      "export": {
+        "mw": 4026.9573,
+        "at": "2026-09-26T12:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 4176.939,
+        "at": "2026-08-21T22:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 7,
+      "expectedBorders": 7
+    },
+    "IE_SEM": {
+      "export": {
+        "mw": 509.0845,
+        "at": "2026-11-23T22:00:00Z",
+        "samples": 2533
+      },
+      "import": {
+        "mw": 1492.5855,
+        "at": "2026-10-17T08:00:00Z",
+        "samples": 2533
+      },
+      "coveredBorders": 1,
+      "expectedBorders": 1
+    },
+    "IT_CALA": {
+      "export": {
+        "mw": 2840.58,
+        "at": "2026-09-02T18:15:00Z",
+        "samples": 11026
+      },
+      "import": {
+        "mw": 1692.65,
+        "at": "2026-08-13T13:15:00Z",
+        "samples": 11026
+      },
+      "coveredBorders": 2,
+      "expectedBorders": 2
+    },
+    "IT_CNOR": {
+      "export": {
+        "mw": 3838.82,
+        "at": "2026-10-17T22:45:00Z",
+        "samples": 11029
+      },
+      "import": {
+        "mw": 4261.71,
+        "at": "2026-08-25T22:30:00Z",
+        "samples": 11029
+      },
+      "coveredBorders": 2,
+      "expectedBorders": 3
+    },
+    "IT_CSUD": {
+      "export": {
+        "mw": 4075.89,
+        "at": "2026-08-21T09:00:00Z",
+        "samples": 11027
+      },
+      "import": {
+        "mw": 5621.39,
+        "at": "2026-11-04T08:15:00Z",
+        "samples": 11027
+      },
+      "coveredBorders": 3,
+      "expectedBorders": 3
+    },
+    "IT_NORD": {
+      "export": {
+        "mw": 4129.5,
+        "at": "2026-08-26T18:00:00Z",
+        "samples": 2757
+      },
+      "import": {
+        "mw": 9126.8,
+        "at": "2026-08-02T05:00:00Z",
+        "samples": 2757
+      },
+      "coveredBorders": 5,
+      "expectedBorders": 5
+    },
+    "IT_SARD": {
+      "export": {
+        "mw": 1000.0,
+        "at": "2026-11-23T08:15:00Z",
+        "samples": 11029
+      },
+      "import": {
+        "mw": 810.16,
+        "at": "2026-08-25T23:00:00Z",
+        "samples": 11029
+      },
+      "coveredBorders": 1,
+      "expectedBorders": 2
+    },
+    "IT_SICI": {
+      "export": {
+        "mw": 1493.57,
+        "at": "2026-11-23T10:45:00Z",
+        "samples": 11027
+      },
+      "import": {
+        "mw": 1824.94,
+        "at": "2026-08-26T14:15:00Z",
+        "samples": 11027
+      },
+      "coveredBorders": 1,
+      "expectedBorders": 1
+    },
+    "IT_SUD": {
+      "export": {
+        "mw": 5049.91,
+        "at": "2026-11-04T08:15:00Z",
+        "samples": 11026
+      },
+      "import": {
+        "mw": 2609.51,
+        "at": "2026-11-05T08:45:00Z",
+        "samples": 11026
+      },
+      "coveredBorders": 2,
+      "expectedBorders": 2
+    },
+    "LT": {
+      "export": {
+        "mw": 1156.8113,
+        "at": "2026-09-10T14:30:00Z",
+        "samples": 11129
+      },
+      "import": {
+        "mw": 1833.865,
+        "at": "2026-11-23T13:00:00Z",
+        "samples": 11129
+      },
+      "coveredBorders": 3,
+      "expectedBorders": 3
+    },
+    "LV": {
+      "export": {
+        "mw": 1229.5,
+        "at": "2026-11-24T18:00:00Z",
+        "samples": 11129
+      },
+      "import": {
+        "mw": 1048.0,
+        "at": "2026-09-21T12:00:00Z",
+        "samples": 11129
+      },
+      "coveredBorders": 2,
+      "expectedBorders": 2
+    },
+    "ME": {
+      "export": {
+        "mw": 987.4179,
+        "at": "2026-09-27T07:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 1191.2353,
+        "at": "2026-08-23T14:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 3,
+      "expectedBorders": 3
+    },
+    "MK": {
+      "export": {
+        "mw": 784.0555,
+        "at": "2026-10-12T10:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 1289.9088,
+        "at": "2026-09-30T13:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 3,
+      "expectedBorders": 3
+    },
+    "NL": {
+      "export": {
+        "mw": 8513.8634,
+        "at": "2026-08-17T09:45:00Z",
+        "samples": 11061
+      },
+      "import": {
+        "mw": 6261.4614,
+        "at": "2026-11-21T20:15:00Z",
+        "samples": 11061
+      },
+      "coveredBorders": 5,
+      "expectedBorders": 5
+    },
+    "NO_1": {
+      "export": {
+        "mw": 2710.6943,
+        "at": "2026-10-05T02:30:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 4922.8189,
+        "at": "2026-11-16T21:30:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "NO_2": {
+      "export": {
+        "mw": 4670.2267,
+        "at": "2026-10-06T21:45:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 4388.9085,
+        "at": "2026-10-10T12:30:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 6,
+      "expectedBorders": 6
+    },
+    "NO_3": {
+      "export": {
+        "mw": 1604.3135,
+        "at": "2026-10-29T05:45:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 2436.9533,
+        "at": "2026-11-22T09:45:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "NO_4": {
+      "export": {
+        "mw": 2128.8934,
+        "at": "2026-08-01T04:15:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 869.7186,
+        "at": "2026-11-16T04:00:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "NO_5": {
+      "export": {
+        "mw": 3692.3274,
+        "at": "2026-09-23T15:30:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 1432.0555,
+        "at": "2026-10-25T02:00:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 3,
+      "expectedBorders": 3
+    },
+    "PL": {
+      "export": {
+        "mw": 5678.89,
+        "at": "2026-10-21T10:30:00Z",
+        "samples": 11133
+      },
+      "import": {
+        "mw": 4509.66,
+        "at": "2026-09-15T17:30:00Z",
+        "samples": 11133
+      },
+      "coveredBorders": 6,
+      "expectedBorders": 6
+    },
+    "PT": {
+      "export": {
+        "mw": 2382.08,
+        "at": "2026-11-21T17:30:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 5608.52,
+        "at": "2026-11-02T15:30:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 1,
+      "expectedBorders": 1
+    },
+    "RO": {
+      "export": {
+        "mw": 2978.9533,
+        "at": "2026-08-28T11:00:00Z",
+        "samples": 2768
+      },
+      "import": {
+        "mw": 3371.2933,
+        "at": "2026-11-10T15:00:00Z",
+        "samples": 2768
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "RS": {
+      "export": {
+        "mw": 1575.5818,
+        "at": "2026-08-12T06:00:00Z",
+        "samples": 2784
+      },
+      "import": {
+        "mw": 2503.6361,
+        "at": "2026-09-10T10:00:00Z",
+        "samples": 2784
+      },
+      "coveredBorders": 7,
+      "expectedBorders": 8
+    },
+    "SE_1": {
+      "export": {
+        "mw": 4662.5554,
+        "at": "2026-11-16T15:30:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 2274.9444,
+        "at": "2026-08-15T22:15:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 3,
+      "expectedBorders": 3
+    },
+    "SE_2": {
+      "export": {
+        "mw": 8719.7764,
+        "at": "2026-11-18T15:00:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 3423.105,
+        "at": "2026-11-16T01:00:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "SE_3": {
+      "export": {
+        "mw": 5962.5558,
+        "at": "2026-11-15T04:15:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 9330.5914,
+        "at": "2026-11-18T15:00:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 5,
+      "expectedBorders": 5
+    },
+    "SE_4": {
+      "export": {
+        "mw": 2596.1751,
+        "at": "2026-11-01T12:00:00Z",
+        "samples": 11136
+      },
+      "import": {
+        "mw": 4426.6797,
+        "at": "2026-11-01T14:45:00Z",
+        "samples": 11136
+      },
+      "coveredBorders": 5,
+      "expectedBorders": 5
+    },
+    "SI": {
+      "export": {
+        "mw": 2297.204,
+        "at": "2026-11-09T19:30:00Z",
+        "samples": 11135
+      },
+      "import": {
+        "mw": 2284.763,
+        "at": "2026-08-12T07:45:00Z",
+        "samples": 11135
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "SK": {
+      "export": {
+        "mw": 3911.537,
+        "at": "2026-08-22T22:00:00Z",
+        "samples": 2783
+      },
+      "import": {
+        "mw": 3633.5,
+        "at": "2026-08-28T20:00:00Z",
+        "samples": 2783
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    },
+    "TR": {
+      "export": {
+        "mw": 894.3658,
+        "at": "2026-10-11T07:00:00Z",
+        "samples": 2659
+      },
+      "import": {
+        "mw": 557.8,
+        "at": "2026-08-23T09:00:00Z",
+        "samples": 2659
+      },
+      "coveredBorders": 3,
+      "expectedBorders": 5
+    },
+    "UA": {
+      "export": {
+        "mw": 0.0,
+        "at": "2026-08-24T07:00:00Z",
+        "samples": 2766
+      },
+      "import": {
+        "mw": 1707.3473,
+        "at": "2026-11-10T04:00:00Z",
+        "samples": 2766
+      },
+      "coveredBorders": 4,
+      "expectedBorders": 4
+    }
+  }
+}

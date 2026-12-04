@@ -1,0 +1,15 @@
+{
+  "auth/invalid-email": "Vă rugăm să introduceți o adresă de e-mail validă.",
+  "auth/user-disabled": "Acest cont a fost dezactivat.",
+  "auth/user-not-found": "Nu există niciun cont cu acest e-mail.",
+  "auth/wrong-password": "Parolă greșită.",
+  "auth/invalid-credential": "E-mailul sau parola sunt incorecte.",
+  "auth/email-already-in-use": "Acest e-mail este deja înregistrat.",
+  "auth/weak-password": "Parola prea slabă (min. 6 caractere).",
+  "auth/popup-closed-by-user": "Fereastra de conectare a fost închisă.",
+  "auth/popup-blocked": "Pop-up-ul a fost blocat. Vă rugăm să permiteți și să încercați din nou.",
+  "auth/network-request-failed": "Eroare de rețea — verificați-vă conexiunea.",
+  "auth/unauthorized-domain": "Autentificarea cu Google nu este permisă la această adresă. Local, folosește localhost în loc de 127.0.0.1.",
+  "auth/operation-not-allowed": "Această metodă de autentificare nu este activată în Firebase.",
+  "auth/too-many-requests": "Prea multe încercări de autentificare. Încearcă din nou mai târziu."
+}

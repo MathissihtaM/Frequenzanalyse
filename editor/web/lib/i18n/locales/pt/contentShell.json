@@ -1,0 +1,102 @@
+{
+  "dashboard": {
+    "h1": "Painel de energia para {zone} ({zoneCode})",
+    "lead": "PowerMonitor reúne KPIs, gráficos e links de mapas de grade para {zone} ({zoneCode}). ENTSO-E os dados de mercado e de produção aparecem juntamente com informações de registo e de rede provenientes de fontes públicas disponíveis.",
+    "sections": {
+      "market": {
+        "title": "Mercado e geração",
+        "body": "Num relance: preços do mercado do dia seguinte, produção solar e eólica efetiva, carga/consumo, posição líquida, bem como preços e fluxos transfronteiriços nas zonas vizinhas de {zoneCode}, consoante a disponibilidade dos dados. Os intervalos de atualização dependem de cada fonte; as séries de valores efetivos da ENTSO-E têm geralmente resolução horária."
+      },
+      "grid": {
+        "title": "Rede e infraestrutura",
+        "body": "Explore usinas de energia, linhas de transmissão e subestações no mapa de rede separado."
+      },
+      "explorer": {
+        "title": "Explorador e espaço de trabalho pessoal",
+        "body": "Combine séries temporais das fontes disponíveis para a zona de ofertas selecionada no explorador de múltiplas fontes. Depois de iniciar sessão, guarde favoritos, configurações do mapa e análises personalizadas para tornar o painel a sua página inicial pessoal."
+      },
+      "related": {
+        "title": "Áreas relacionadas"
+      },
+      "sources": {
+        "title": "Fontes de dados",
+        "body": "ENTSO-E · SMARD · Netztransparenz · MaStR (registro alemão) · OpenStreetMap · Fraunhofer ISE (em páginas de estatísticas, dependendo da série temporal - não em widgets convidados padrão)",
+        "bodyInternational": "ENTSO-E (mercado de eletricidade e produção para {zoneCode}) · OpenStreetMap (infraestrutura da rede). A disponibilidade de cada série temporal depende da zona de ofertas e da fonte selecionadas."
+      }
+    },
+    "links": {
+      "statistics": "Estatísticas — catálogo de séries temporais para {zoneCode}",
+      "map": "Mapa da rede — rede de transmissão, usinas, geração real",
+      "analytics": "Analytics — explorador de múltiplas fontes",
+      "thematicMaps": "Mapas temáticos — sobreposições baseadas em MaStR"
+    },
+    "noscript": "PowerMonitor — painel de energia para {zone} ({zoneCode}). Os gráficos e mapas interativos requerem JavaScript. Acessos estáticos: Estatísticas · Mapa da rede · Análises",
+    "skeleton": {
+      "chart": "Carregando gráfico…",
+      "map": "Carregando mapa de grade…",
+      "kpis": "Carregando KPIs…"
+    }
+  },
+  "map": {
+    "h1": "Mapa mundial da rede elétrica",
+    "lead": "Explore linhas elétricas, subestações e usinas do mundo inteiro com OpenStreetMap e as fontes públicas disponíveis. Na Alemanha, unidades MaStR a partir de 100 kW complementam o mapa; os dados de geração ENTSO-E aparecem quando existe correspondência.",
+    "sections": {
+      "layers": {
+        "title": "Camadas e sobreposições do mapa",
+        "items": [
+          "Linhas elétricas e conexões de corrente contínua do mundo inteiro do OpenStreetMap e das fontes públicas disponíveis; ao ampliar o mapa aparecem mais níveis de tensão e detalhes.",
+          "Os níveis de tensão, subestações e outras infraestruturas visíveis dependem do zoom, das configurações do mapa e dos dados disponíveis.",
+          "Na Alemanha: usinas, parques eólicos, instalações fotovoltaicas e outras unidades de geração registradas no MaStR a partir de 100 kW; unidades permanentemente desativadas são excluídas. Esse limite se aplica aos dados MaStR.",
+          "Para plantas correspondentes: geração real de ENTSO-E relatada no painel de detalhes e um link para a série temporal de geração.",
+          "Projetos de expansão da rede na Alemanha do Netzausbau.de e camadas opcionais de planejamento TYNDP 2024 para a Europa."
+        ]
+      },
+      "scope": {
+        "title": "Escopo",
+        "body": "O mapa apresenta infraestrutura elétrica do mundo inteiro com base no OpenStreetMap e em fontes públicas. A cobertura e os detalhes variam conforme a região e as fontes disponíveis; os dados MaStR se referem à Alemanha. O mapa não mostra fluxos medidos em cada linha nem garante capacidade disponível de conexão à rede. Os dados de geração se referem à instalação associada e ao período exibido."
+      },
+      "related": {
+        "title": "Páginas relacionadas"
+      }
+    },
+    "links": {
+      "statisticsGrid": "Estatísticas — grade e balanceamento",
+      "thematicMaps": "Mapas temáticos (sobreposições de vento, PV, MaStR)",
+      "redispatch": "Mapa de redespacho",
+      "dashboard": "Dashboard — KPIs de mercado e séries temporais",
+      "perPlant": "Geração de usina (ENTSO-E)",
+      "windMap": "Mapa de energia eólica da Alemanha",
+      "pvMap": "Mapa fotovoltaico da Alemanha"
+    },
+    "placeholder": "Carregando mapa — o mapa de grade interativo começa após o JavaScript.",
+    "placeholderAria": "Mapa mundial da rede elétrica — espaço reservado até o carregamento do mapa interativo",
+    "noscript": "Mapa mundial da rede elétrica PowerMonitor, conforme as fontes disponíveis. O mapa interativo requer JavaScript. Dados de registro e mercado: Estatísticas · Dashboard",
+    "helpLabel": "Guia de mapa e fontes de dados",
+    "faqTitle": "Perguntas sobre o mapa da rede elétrica",
+    "faq": [
+      {
+        "question": "Onde estão localizadas as linhas de energia e subestações?",
+        "answer": "Pesquise um local ou mova o mapa para sua região. Aproxime para ver mais linhas, subestações e detalhes. Escolha as camadas de linhas e planejamento nas configurações; os níveis de tensão disponíveis variam por país e fonte."
+      },
+      {
+        "question": "Quais usinas estão perto de mim?",
+        "answer": "A pesquisa encontra locais e, na Alemanha, instalações MaStR. Abra um resultado ou selecione um símbolo para consultar os detalhes e as fontes disponíveis. As usinas grandes aparecem com menos zoom; as unidades menores ficam visíveis ao ampliar o mapa."
+      },
+      {
+        "question": "Posso ver a geração real de uma usina?",
+        "answer": "Quando uma série ENTSO-E pode ser associada a uma instalação pelo identificador ou nome, ela aparece no painel de detalhes. São exibidos valores horários. Nem toda instalação tem uma correspondência ENTSO-E; portanto, um valor ausente não significa automaticamente geração zero."
+      },
+      {
+        "question": "Quão atuais são os dados da rede, do cadastro e da geração?",
+        "answer": "As fontes têm ciclos de atualização diferentes. OSM descreve a infraestrutura mapeada, os registros como o MaStR alemão as instalações registradas e ENTSO-E a geração publicada. Consulte as datas dos dados exibidos; o mapa não fornece medições da rede segundo a segundo."
+      }
+    ],
+    "comparison": {
+      "title": "OpenInfraMap e PowerMonitor comparados",
+      "openInfraMap": "OpenInfraMap é um mapa de infraestrutura mundial baseado em OpenStreetMap. Inclui redes eléctricas e centrais eléctricas, com estatísticas nacionais que descrevem o inventário mapeado. De acordo com o OpenInfraMap, os dados exibidos vêm diretamente do OSM.",
+      "powerMonitor": "PowerMonitor combina um mapa mundial da rede OSM com os dados públicos disponíveis de instalações e registros. Na Alemanha inclui unidades MaStR a partir de 100 kW; as séries de geração ENTSO-E são exibidas quando existe correspondência. A cobertura varia conforme a região e as fontes. Os mapas eólicos e fotovoltaicos e as estatísticas do mercado de eletricidade fornecem contexto adicional.",
+      "scope": "Os dois mapas permitem explorar a infraestrutura OSM do mundo inteiro. PowerMonitor a conecta aos dados públicos disponíveis de instalações, registros e geração publicada. A cobertura e o nível de detalhe variam conforme a região e as fontes; a base OSM compartilhada não implica uma vantagem geral na cobertura da rede.",
+      "sourceLabel": "OpenInfraMap: fontes de dados e histórico"
+    }
+  }
+}

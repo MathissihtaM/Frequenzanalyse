@@ -1,0 +1,11 @@
+{
+  "dialogLabel": "Wyszukaj i nawiguj",
+  "placeholder": "Nawigacja, zapisana treść, statystyki…",
+  "noResults": "Brak wyników",
+  "searchingPlants": "Wyszukiwanie instalacji…",
+  "sectionNavigation": "Nawigacja",
+  "sectionMyMaps": "Moje mapy",
+  "sectionMyExplorations": "Moje analizy",
+  "sectionPlants": "Instalacje (MaStR)",
+  "ownMapFallback": "Niestandardowa mapa"
+}

@@ -1,0 +1,6 @@
+{
+  "dataUnreachable": "Datele sunt momentan indisponibile.",
+  "dataLoadFailed": "Datele nu au putut fi încărcate.",
+  "dataAccessDenied": "Accesul la aceste date este în prezent restricționat.",
+  "dataNotPublished": "Nu au fost publicate date pentru această selecție încă."
+}

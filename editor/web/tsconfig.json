@@ -1,0 +1,60 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts",
+    ".next-grid-preview-20261014/types/**/*.ts",
+    ".next-grid-preview-20261014/dev/types/**/*.ts",
+    ".next-grid-preview-20261019/types/**/*.ts",
+    ".next-grid-preview-20261019/dev/types/**/*.ts",
+    ".next-grid-firestore-preview-20261019/types/**/*.ts",
+    ".next-grid-firestore-preview-20261019/dev/types/**/*.ts",
+    ".next-ga4-local-preview/types/**/*.ts",
+    ".next-ga4-local-preview/dev/types/**/*.ts",
+    ".next-grid-preview-local-rules/types/**/*.ts",
+    ".next-grid-preview-local-rules/dev/types/**/*.ts",
+    ".next-local-dev/types/**/*.ts",
+    ".next-local-dev/dev/types/**/*.ts",
+    ".next-dashboard-dedupe-webpack/types/**/*.ts",
+    ".next-dashboard-dedupe-webpack/dev/types/**/*.ts",
+    ".next-local-restart-20261126/types/**/*.ts",
+    ".next-local-restart-20261126/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "scripts"
+  ]
+}

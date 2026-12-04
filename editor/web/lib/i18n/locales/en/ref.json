@@ -1,0 +1,15 @@
+{
+  "tagline": "Electricity markets across Europe · Power grids worldwide",
+  "openDashboard": "Open dashboard →",
+  "footerCredits": "powermonitor.net · ENTSO-E · OpenStreetMap · Public national data sources",
+  "solar": "Solar",
+  "solarDesc": "Feed-in & capacity",
+  "price": "Electricity price",
+  "priceDesc": "Day-ahead & intraday",
+  "mix": "Generation mix",
+  "mixDesc": "Generation by type",
+  "gridMapDesc": "Power plants & transmission lines",
+  "analyticsDesc": "Combine data freely",
+  "allStats": "All statistics",
+  "allStatsDesc": "130+ time series"
+}

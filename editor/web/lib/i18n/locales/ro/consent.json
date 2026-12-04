@@ -1,0 +1,13 @@
+{
+  "title": "Analitice de utilizare",
+  "description": "Înainte de alegere și în caz de refuz, browserul trimite către Google Analytics afișări de pagină fără cookie-uri Analytics. PowerMonitor estimează numărul lunar de vizitatori și vizite cu Umami, pe care îl găzduim noi. Consimțământul activează și analiza detaliată și contorul separat de sesiuni PowerMonitor. Linkul de mai jos le poate bloca pe toate trei.",
+  "privacyLink": "Politica de confidențialitate",
+  "accept": "Permite analiza detaliată",
+  "deny": "Refuză analiza detaliată",
+  "settings": "Setări de confidențialitate",
+  "settingsTitle": "Setări de confidențialitate",
+  "settingsDescription": "Înainte de alegere și în caz de refuz, browserul trimite către Google Analytics afișări de pagină fără cookie-uri Analytics. PowerMonitor estimează numărul lunar de vizitatori și vizite cu Umami, pe care îl găzduim noi. Consimțământul activează și analiza detaliată și contorul separat de sesiuni PowerMonitor. Linkul de mai jos le poate bloca pe toate trei.",
+  "enabled": "Analiză detaliată și numărarea sesiunilor PowerMonitor",
+  "disabled": "Măsurare de bază cu Google Analytics și Umami",
+  "save": "Salvați selecția"
+}

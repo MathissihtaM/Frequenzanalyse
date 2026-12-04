@@ -1,0 +1,38 @@
+{
+  "split": [
+    "catalog",
+    "contentShell",
+    "dashboard",
+    "explorer",
+    "figures",
+    "map",
+    "mastr",
+    "operations",
+    "seo",
+    "sourceDescriptions",
+    "statistics",
+    "statisticsPages"
+  ],
+  "coreKeys": {
+    "statisticsPages": {
+      "suffix": ".title"
+    },
+    "map": {
+      "keys": [
+        "railFlows"
+      ]
+    },
+    "statistics": {
+      "prefix": "sections.",
+      "keys": [
+        "dataEntrySaved"
+      ]
+    },
+    "seo": {
+      "keys": [
+        "tagline",
+        "description"
+      ]
+    }
+  }
+}

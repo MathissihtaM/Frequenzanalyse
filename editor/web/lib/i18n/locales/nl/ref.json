@@ -1,0 +1,15 @@
+{
+  "tagline": "Elektriciteitsmarkten in Europa · Netten wereldwijd",
+  "openDashboard": "Dashboard openen →",
+  "footerCredits": "powermonitor.net · ENTSO-E · OpenStreetMap · Openbare nationale gegevensbronnen",
+  "solar": "Zonne-energie",
+  "solarDesc": "Voeding & capaciteit",
+  "price": "Elektriciteitsprijs",
+  "priceDesc": "Day-ahead en intraday",
+  "mix": "Opwekkingsmix",
+  "mixDesc": "Opwekking per technologie",
+  "gridMapDesc": "Elektriciteitscentrales en transmissielijnen",
+  "analyticsDesc": "Combineer gegevens vrijelijk",
+  "allStats": "Alle statistieken",
+  "allStatsDesc": "130+ tijdreeksen"
+}

@@ -1,0 +1,11 @@
+{
+  "dialogLabel": "Zoeken en navigeren",
+  "placeholder": "Navigatie, opgeslagen inhoud, statistieken …",
+  "noResults": "Geen resultaten",
+  "searchingPlants": "Installaties zoeken…",
+  "sectionNavigation": "Navigatie",
+  "sectionMyMaps": "Mijn kaarten",
+  "sectionMyExplorations": "Mijn analyses",
+  "sectionPlants": "Installaties (MaStR)",
+  "ownMapFallback": "Aangepaste kaart"
+}

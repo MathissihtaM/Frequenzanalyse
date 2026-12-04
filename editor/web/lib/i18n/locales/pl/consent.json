@@ -1,0 +1,13 @@
+{
+  "title": "Analiza użytkowania",
+  "description": "Przed dokonaniem wyboru i po odmowie przeglądarka przesyła do Google Analytics odsłony stron bez plików cookie Analytics. PowerMonitor korzysta z własnej instalacji Umami do oszacowania liczby odwiedzających i wizyt w miesiącu. Zgoda włącza dodatkowo szczegółową analizę i odrębny licznik sesji PowerMonitor. Poniższy link pozwala zablokować wszystkie trzy mechanizmy.",
+  "privacyLink": "Polityka prywatności",
+  "accept": "Zezwól na szczegółową analizę",
+  "deny": "Odrzuć szczegółową analizę",
+  "settings": "Ustawienia prywatności",
+  "settingsTitle": "Ustawienia prywatności",
+  "settingsDescription": "Przed dokonaniem wyboru i po odmowie przeglądarka przesyła do Google Analytics odsłony stron bez plików cookie Analytics. PowerMonitor korzysta z własnej instalacji Umami do oszacowania liczby odwiedzających i wizyt w miesiącu. Zgoda włącza dodatkowo szczegółową analizę i odrębny licznik sesji PowerMonitor. Poniższy link pozwala zablokować wszystkie trzy mechanizmy.",
+  "enabled": "Szczegółowa analiza i zliczanie sesji PowerMonitor",
+  "disabled": "Podstawowy pomiar z użyciem Google Analytics i Umami",
+  "save": "Zapisz wybór"
+}

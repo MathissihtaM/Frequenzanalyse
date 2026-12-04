@@ -1,0 +1,12 @@
+{
+  "title": "Posibile lacune de date în sursă",
+  "footer": "Aceasta indică măsurători lipsă sau greșite de la furnizorul de date și nu este o eroare de afișare.",
+  "closeAria": "Renunțați la notificare",
+  "spikeOne": "1 valori aberante",
+  "spikeMany": "{count} valori aberante",
+  "spikeDetail": "(până la −{pct} % din mediana locală, de exemplu, la {time})",
+  "gapOne": "1 interval de timp",
+  "gapMany": "{count} intervale de timp",
+  "gapDetail": "(cel mai mare: {hours} h de la {time})",
+  "joinAnd": " și "
+}

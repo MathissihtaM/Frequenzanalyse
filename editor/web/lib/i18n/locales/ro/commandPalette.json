@@ -1,0 +1,11 @@
+{
+  "dialogLabel": "Căutați și navigați",
+  "placeholder": "Navigație, conținut salvat, statistici...",
+  "noResults": "Fără rezultate",
+  "searchingPlants": "Se caută instalații…",
+  "sectionNavigation": "Navigație",
+  "sectionMyMaps": "Hărțile mele",
+  "sectionMyExplorations": "Analizele mele",
+  "sectionPlants": "Instalații (MaStR)",
+  "ownMapFallback": "Hartă personalizată"
+}

@@ -1,0 +1,15 @@
+{
+  "auth/invalid-email": "Please enter a valid email address.",
+  "auth/user-disabled": "This account has been disabled.",
+  "auth/user-not-found": "No account exists with this email.",
+  "auth/wrong-password": "Wrong password.",
+  "auth/invalid-credential": "Email or password is incorrect.",
+  "auth/email-already-in-use": "This email is already registered.",
+  "auth/weak-password": "Password too weak (min. 6 characters).",
+  "auth/popup-closed-by-user": "Sign-in window was closed.",
+  "auth/popup-blocked": "Pop-up was blocked. Please allow and try again.",
+  "auth/network-request-failed": "Network error — check your connection.",
+  "auth/unauthorized-domain": "Google sign-in is not enabled for this address. Locally, use localhost instead of 127.0.0.1.",
+  "auth/operation-not-allowed": "This sign-in method is not enabled in Firebase.",
+  "auth/too-many-requests": "Too many sign-in attempts. Please try again later."
+}

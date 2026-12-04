@@ -1,0 +1,22 @@
+{
+  "navLabel": "Invia feedback",
+  "title": "Invia feedback",
+  "description": "Cosa possiamo migliorare? Il tuo messaggio arriva direttamente al team PowerMonitor.",
+  "category": "Di cosa si tratta?",
+  "bug": "Errore",
+  "idea": "Idea",
+  "other": "Altro",
+  "message": "Il tuo messaggio",
+  "messagePlaceholder": "Descrivi il tuo feedback nel modo più preciso possibile …",
+  "contactEmail": "Email per rispondere (facoltativa)",
+  "contactPlaceholder": "nome@esempio.it",
+  "privacyNote": "Inviamo il messaggio, la sezione della pagina e, se vuoi, la tua email. Non serve il consenso alle statistiche.",
+  "send": "Invia feedback",
+  "sending": "Invio in corso …",
+  "thanks": "Grazie! Abbiamo ricevuto il tuo feedback.",
+  "unavailable": "Il feedback non è ancora configurato in questo ambiente.",
+  "rateLimited": "Hai inviato diversi messaggi di recente. Riprova più tardi.",
+  "sendFailed": "Impossibile inviare il feedback. Riprova.",
+  "privacyTitle": "Feedback e protezione dagli abusi",
+  "privacyDetails": "Quando invii un feedback, salviamo il messaggio, la categoria, la sezione generale, la lingua e l’eventuale indirizzo per rispondere in Google Firestore. I feedback del sito vengono eliminati automaticamente dopo 365 giorni. Per prevenire lo spam, Firebase App Check valuta il browser con reCAPTCHA Enterprise senza una verifica visibile. Il server ricava dall’indirizzo IP un identificatore pseudonimo che cambia ogni giorno per limitare gli invii; non memorizziamo l’indirizzo IP. L’identificatore viene eliminato dopo due giorni. Questo trattamento non dipende dalla tua scelta sulle statistiche."
+}

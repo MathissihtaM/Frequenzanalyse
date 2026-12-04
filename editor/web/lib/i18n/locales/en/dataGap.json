@@ -1,0 +1,12 @@
+{
+  "title": "Possible data gaps in the source",
+  "footer": "This indicates missing or faulty measurements from the data provider and is not a display error.",
+  "closeAria": "Dismiss notice",
+  "spikeOne": "1 outlier",
+  "spikeMany": "{count} outliers",
+  "spikeDetail": "(up to −{pct} % from local median, e.g. at {time})",
+  "gapOne": "1 time gap",
+  "gapMany": "{count} time gaps",
+  "gapDetail": "(largest: {hours} h from {time})",
+  "joinAnd": " and "
+}

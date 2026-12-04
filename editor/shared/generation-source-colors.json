@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "description": "Canonical colors for ENTSO-E production types (PSR B01–B20). Used by web charts, Instagram briefings, and documentation.",
+  "sources": {
+    "B01": { "labelDe": "Biomasse", "labelEn": "Biomass", "color": "#65A30D", "group": "renewable" },
+    "B02": { "labelDe": "Braunkohle", "labelEn": "Lignite", "color": "#92400E", "group": "fossil" },
+    "B03": { "labelDe": "Steinkohlengas", "labelEn": "Hard coal gas", "color": "#A8A29E", "group": "fossil" },
+    "B04": { "labelDe": "Erdgas", "labelEn": "Natural gas", "color": "#B87333", "group": "fossil" },
+    "B05": { "labelDe": "Steinkohle", "labelEn": "Hard coal", "color": "#1E293B", "group": "fossil" },
+    "B06": { "labelDe": "Mineralöl", "labelEn": "Mineral oil", "color": "#78350F", "group": "fossil" },
+    "B07": { "labelDe": "Ölschiefer", "labelEn": "Oil shale", "color": "#44403C", "group": "fossil" },
+    "B08": { "labelDe": "Torf", "labelEn": "Peat", "color": "#3F3F46", "group": "fossil" },
+    "B09": { "labelDe": "Geothermie", "labelEn": "Geothermal", "color": "#0D9488", "group": "renewable" },
+    "B10": { "labelDe": "Pumpspeicher-Erzeugung", "labelEn": "Pumped storage", "color": "#7C3AED", "group": "storage" },
+    "B11": { "labelDe": "Laufwasser", "labelEn": "Run-of-river", "color": "#38BDF8", "group": "renewable" },
+    "B12": { "labelDe": "Speicherwasser", "labelEn": "Reservoir hydro", "color": "#0284C7", "group": "renewable" },
+    "B13": { "labelDe": "Meeresenergie", "labelEn": "Marine", "color": "#06B6D4", "group": "renewable" },
+    "B14": { "labelDe": "Kernenergie", "labelEn": "Nuclear", "color": "#B83D87", "group": "nuclear" },
+    "B15": { "labelDe": "Sonstige Erneuerbare", "labelEn": "Other renewables", "color": "#84CC16", "group": "renewable" },
+    "B16": { "labelDe": "Solar", "labelEn": "Solar", "color": "#EAB308", "group": "renewable" },
+    "B17": { "labelDe": "Abfall", "labelEn": "Waste", "color": "#EA580C", "group": "renewable" },
+    "B18": { "labelDe": "Wind Offshore", "labelEn": "Wind Offshore", "color": "#0D47A1", "group": "renewable" },
+    "B19": { "labelDe": "Wind Onshore", "labelEn": "Wind Onshore", "color": "#38BDF8", "group": "renewable" },
+    "B20": { "labelDe": "Sonstige", "labelEn": "Other", "color": "#64748B", "group": "other" }
+  },
+  "groups": {
+    "renewable": "#16A34A",
+    "fossil": "#78716C",
+    "nuclear": "#B83D87",
+    "storage": "#7C3AED",
+    "other": "#64748B"
+  }
+}

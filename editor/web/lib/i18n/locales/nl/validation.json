@@ -1,0 +1,9 @@
+{
+  "variableNameEmpty": "Naam mag niet leeg zijn.",
+  "variableNameInvalid": "Alleen letters, cijfers en _; mag niet met een cijfer beginnen.",
+  "variableNameReserved": "\"{name}\" is gereserveerd (constante/trefwoord).",
+  "variableNameTaken": "Deze variabelenaam is al in gebruik.",
+  "invalidExpression": "Ongeldige expressie",
+  "unknownVariable": "Onbekende variabele \"{name}\" (niet gedefinieerd onder Gegevens).",
+  "evaluationFailed": "Evaluatie mislukt (test)"
+}

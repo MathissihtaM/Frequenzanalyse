@@ -1,0 +1,9 @@
+{
+  "variableNameEmpty": "Le nom ne doit pas être vide.",
+  "variableNameInvalid": "Lettres, chiffres et _ uniquement ; ne doit pas commencer par un chiffre.",
+  "variableNameReserved": "\"{name}\" est réservé (constante / mot-clé).",
+  "variableNameTaken": "Ce nom de variable est déjà pris.",
+  "invalidExpression": "Expression invalide",
+  "unknownVariable": "Variable inconnue \"{name}\" (non définie sous Données).",
+  "evaluationFailed": "Échec de l'évaluation (test)"
+}

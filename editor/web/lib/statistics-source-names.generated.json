@@ -1,0 +1,542 @@
+{
+  "generation/actual/B01.json": {
+    "titleKey": "statisticsPages.generationBiomass.title"
+  },
+  "generation/actual/B02.json": {
+    "titleKey": "statisticsPages.generationLignite.title"
+  },
+  "generation/actual/B03.json": {
+    "titleKey": "statisticsPages.generationPsrB03.title"
+  },
+  "generation/actual/B04.json": {
+    "titleKey": "statisticsPages.generationNaturalGas.title"
+  },
+  "generation/actual/B05.json": {
+    "titleKey": "statisticsPages.generationHardCoal.title"
+  },
+  "generation/actual/B06.json": {
+    "titleKey": "statisticsPages.generationPsrB06.title"
+  },
+  "generation/actual/B07.json": {
+    "titleKey": "statisticsPages.generationPsrB07.title"
+  },
+  "generation/actual/B08.json": {
+    "titleKey": "statisticsPages.generationPsrB08.title"
+  },
+  "generation/actual/B09.json": {
+    "titleKey": "statisticsPages.generationPsrB09.title"
+  },
+  "generation/actual/B10.json": {
+    "titleKey": "statisticsPages.generationPsrB10.title"
+  },
+  "generation/actual/B11.json": {
+    "titleKey": "statisticsPages.generationRunOfRiver.title"
+  },
+  "generation/actual/B12.json": {
+    "titleKey": "statisticsPages.generationPsrB12.title"
+  },
+  "generation/actual/B13.json": {
+    "titleKey": "statisticsPages.generationPsrB13.title"
+  },
+  "generation/actual/B14.json": {
+    "titleKey": "statisticsPages.generationNuclear.title"
+  },
+  "generation/actual/B15.json": {
+    "titleKey": "statisticsPages.generationOtherRenewables.title"
+  },
+  "generation/actual/B16.json": {
+    "titleKey": "statisticsPages.generationSolar.title"
+  },
+  "generation/actual/B17.json": {
+    "titleKey": "statisticsPages.generationWaste.title"
+  },
+  "generation/actual/B18.json": {
+    "titleKey": "catalog.psr_B18"
+  },
+  "generation/actual/B19.json": {
+    "titleKey": "catalog.psr_B19"
+  },
+  "generation/actual/B20.json": {
+    "titleKey": "statisticsPages.generationPsrB20.title"
+  },
+  "generation/consumption/hydro_pumped_storage.json": {
+    "titleKey": "statisticsPages.generationPumpedStorageConsumption.title"
+  },
+  "generation/forecast/solar_day_ahead.json": {
+    "titleKey": "statisticsPages.generationForecastSolarEntsoe.title",
+    "seriesKey": "statisticsPages.generationForecastSolarEntsoe.series.dayAhead"
+  },
+  "generation/forecast/solar_intraday.json": {
+    "titleKey": "statisticsPages.generationForecastSolarEntsoe.title",
+    "seriesKey": "statisticsPages.generationForecastSolarEntsoe.series.intraday"
+  },
+  "generation/forecast/total_day_ahead.json": {
+    "titleKey": "statisticsPages.generationForecastTotalEntsoe.title"
+  },
+  "generation/forecast/tso/solar.json": {
+    "titleKey": "statisticsPages.generationForecastTsoSolar.title"
+  },
+  "generation/forecast/tso/wind.json": {
+    "titleKey": "statisticsPages.generationForecastTsoWind.title"
+  },
+  "generation/forecast/wind_offshore_day_ahead.json": {
+    "titleKey": "statisticsPages.generationForecastWindEntsoe.title",
+    "seriesKey": "statisticsPages.generationForecastWindEntsoe.series.offshoreDa"
+  },
+  "generation/forecast/wind_offshore_intraday.json": {
+    "titleKey": "statisticsPages.generationForecastWindEntsoe.title",
+    "seriesKey": "statisticsPages.generationForecastWindEntsoe.series.offshoreId"
+  },
+  "generation/forecast/wind_onshore_day_ahead.json": {
+    "titleKey": "statisticsPages.generationForecastWindEntsoe.title",
+    "seriesKey": "statisticsPages.generationForecastWindEntsoe.series.onshoreDa"
+  },
+  "generation/forecast/wind_onshore_intraday.json": {
+    "titleKey": "statisticsPages.generationForecastWindEntsoe.title",
+    "seriesKey": "statisticsPages.generationForecastWindEntsoe.series.onshoreId"
+  },
+  "generation/installed_power/battery_storage_power.json": {
+    "titleKey": "statisticsPages.generationBatteryStorage.title"
+  },
+  "generation/installed_power/biomass.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.biomasse"
+  },
+  "generation/installed_power/fossil_brown_coal___lignite.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.braunkohle"
+  },
+  "generation/installed_power/fossil_gas.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.erdgas"
+  },
+  "generation/installed_power/fossil_hard_coal.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.steinkohle"
+  },
+  "generation/installed_power/fossil_oil.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.l"
+  },
+  "generation/installed_power/hydro_pumped_storage.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.pumpspeicher"
+  },
+  "generation/installed_power/hydro.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.wasser"
+  },
+  "generation/installed_power/nuclear.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.kernenergie"
+  },
+  "generation/installed_power/other_non-renewable.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.sonstNichtErneuerbar"
+  },
+  "generation/installed_power/solar_ac.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.solarAc"
+  },
+  "generation/installed_power/solar_dc.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.solarDc"
+  },
+  "generation/installed_power/wind_offshore.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.windOffshore"
+  },
+  "generation/installed_power/wind_onshore.json": {
+    "titleKey": "statisticsPages.generationInstalledPowerFrh.title",
+    "seriesKey": "statisticsPages.generationInstalledPowerFrh.series.windOnshore"
+  },
+  "generation/public_power/renewable_share_of_load.json": {
+    "titleKey": "statisticsPages.consumptionRenewablesShareOfLoad.title",
+    "seriesKey": "statisticsPages.consumptionRenewablesShareOfLoad.series.ffentlich"
+  },
+  "generation/public_power/residual_load.json": {
+    "titleKey": "statisticsPages.consumptionResidualLoad.title",
+    "seriesKey": "statisticsPages.consumptionResidualLoad.series.ffentlich"
+  },
+  "generation/shares/ren_share_daily_avg.json": {
+    "titleKey": "statisticsPages.generationRenewablesShareDailyAverage.title",
+    "seriesKey": "statisticsPages.generationRenewablesShareDailyAverage.series.ee"
+  },
+  "generation/shares/renewable_share_forecast.json": {
+    "titleKey": "statisticsPages.generationRenewablesShareForecast.title",
+    "seriesKey": "statisticsPages.generationRenewablesShareForecast.series.eeGesamt"
+  },
+  "generation/shares/solar_share_daily_avg.json": {
+    "titleKey": "statisticsPages.generationRenewablesShareDailyAverage.title",
+    "seriesKey": "statisticsPages.generationRenewablesShareDailyAverage.series.solar"
+  },
+  "generation/shares/solar_share_forecast.json": {
+    "titleKey": "statisticsPages.generationRenewablesShareForecast.title",
+    "seriesKey": "statisticsPages.generationRenewablesShareForecast.series.solar"
+  },
+  "generation/shares/traffic_light_share.json": {
+    "titleKey": "statisticsPages.generationRenewablesTrafficLight.title",
+    "seriesKey": "statisticsPages.generationRenewablesTrafficLight.series.ampelAnteil"
+  },
+  "generation/shares/traffic_light_signal.json": {
+    "titleKey": "statisticsPages.generationRenewablesTrafficLight.title",
+    "seriesKey": "statisticsPages.generationRenewablesTrafficLight.series.ampelSignal"
+  },
+  "generation/shares/wind_offshore_share_daily_avg.json": {
+    "titleKey": "statisticsPages.generationRenewablesShareDailyAverage.title",
+    "seriesKey": "statisticsPages.generationRenewablesShareDailyAverage.series.windOffshore"
+  },
+  "generation/shares/wind_offshore_share_forecast.json": {
+    "titleKey": "statisticsPages.generationRenewablesShareForecast.title",
+    "seriesKey": "statisticsPages.generationRenewablesShareForecast.series.windOffshore"
+  },
+  "generation/shares/wind_onshore_share_daily_avg.json": {
+    "titleKey": "statisticsPages.generationRenewablesShareDailyAverage.title",
+    "seriesKey": "statisticsPages.generationRenewablesShareDailyAverage.series.windOnshore"
+  },
+  "generation/shares/wind_onshore_share_forecast.json": {
+    "titleKey": "statisticsPages.generationRenewablesShareForecast.title",
+    "seriesKey": "statisticsPages.generationRenewablesShareForecast.series.windOnshore"
+  },
+  "generation/total_power/load_incl_self-consumption.json": {
+    "titleKey": "statisticsPages.consumptionLoadInclSelfConsumption.title"
+  },
+  "generation/total_power/renewable_share_of_load.json": {
+    "titleKey": "statisticsPages.consumptionRenewablesShareOfLoad.title",
+    "seriesKey": "statisticsPages.consumptionRenewablesShareOfLoad.series.gesamt"
+  },
+  "generation/total_power/residual_load.json": {
+    "titleKey": "statisticsPages.consumptionResidualLoad.title",
+    "seriesKey": "statisticsPages.consumptionResidualLoad.series.gesamt"
+  },
+  "grid/activated_afrr_negative.json": {
+    "titleKey": "statisticsPages.gridActivatedBalancingEnergy.title",
+    "seriesKey": "statisticsPages.gridActivatedBalancingEnergy.series.afrrNeg"
+  },
+  "grid/activated_afrr.json": {
+    "titleKey": "statisticsPages.gridActivatedBalancingEnergy.title",
+    "seriesKey": "statisticsPages.gridActivatedBalancingEnergy.series.afrr"
+  },
+  "grid/activated_mfrr_negative.json": {
+    "titleKey": "statisticsPages.gridActivatedBalancingEnergy.title",
+    "seriesKey": "statisticsPages.gridActivatedBalancingEnergy.series.mfrrNeg"
+  },
+  "grid/activated_mfrr.json": {
+    "titleKey": "statisticsPages.gridActivatedBalancingEnergy.title",
+    "seriesKey": "statisticsPages.gridActivatedBalancingEnergy.series.mfrr"
+  },
+  "grid/capacity_reserve.json": {
+    "titleKey": "statisticsPages.gridCapacityReserve.title"
+  },
+  "grid/forecast_online/solar_detailed.json": {
+    "titleKey": "statisticsPages.generationTsoOnlineSolar.title",
+    "seriesKey": "statisticsPages.generationTsoOnlineSolar.series.solarDetailliert"
+  },
+  "grid/forecast_online/solar.json": {
+    "titleKey": "statisticsPages.generationTsoOnlineSolar.title",
+    "seriesKey": "statisticsPages.generationTsoOnlineSolar.series.solarGesamt"
+  },
+  "grid/mfrr_satisfied_demand_negative.json": {
+    "titleKey": "statisticsPages.gridMfrrSatisfied.title",
+    "seriesKey": "statisticsPages.gridMfrrSatisfied.series.negativ"
+  },
+  "grid/mfrr_satisfied_demand_positive.json": {
+    "titleKey": "statisticsPages.gridMfrrSatisfied.title",
+    "seriesKey": "statisticsPages.gridMfrrSatisfied.series.positiv"
+  },
+  "grid/mol_deviations_afrr.json": {
+    "titleKey": "statisticsPages.gridMolDeviations.title",
+    "seriesKey": "statisticsPages.gridMolDeviations.series.afrr"
+  },
+  "grid/mol_deviations_mfrr.json": {
+    "titleKey": "statisticsPages.gridMolDeviations.title",
+    "seriesKey": "statisticsPages.gridMolDeviations.series.mfrr"
+  },
+  "grid/mrl_optimization_germany_negative.json": {
+    "titleKey": "statisticsPages.gridAfrrMfrrOptimization.title",
+    "seriesKey": "statisticsPages.gridAfrrMfrrOptimization.series.mrlNegativ"
+  },
+  "grid/mrl_optimization_germany_positive.json": {
+    "titleKey": "statisticsPages.gridAfrrMfrrOptimization.title",
+    "seriesKey": "statisticsPages.gridAfrrMfrrOptimization.series.mrlPositiv"
+  },
+  "grid/nrv_difference_germany_negative.json": {
+    "titleKey": "statisticsPages.gridNrvDifference.title",
+    "seriesKey": "statisticsPages.gridNrvDifference.series.negativ"
+  },
+  "grid/nrv_difference_germany_positive.json": {
+    "titleKey": "statisticsPages.gridNrvDifference.title",
+    "seriesKey": "statisticsPages.gridNrvDifference.series.positiv"
+  },
+  "grid/nrv_saldo_minutely.json": {
+    "titleKey": "statisticsPages.gridNrvSaldo.title"
+  },
+  "grid/nrv_saldo_operational.json": {
+    "titleKey": "statisticsPages.gridNrvSaldoComparison.title",
+    "seriesKey": "statisticsPages.gridNrvSaldoComparison.series.betrieblich"
+  },
+  "grid/nrv_saldo_quality_assured.json": {
+    "titleKey": "statisticsPages.gridNrvSaldoComparison.title",
+    "seriesKey": "statisticsPages.gridNrvSaldoComparison.series.qualittsgesichert"
+  },
+  "grid/offshore_grid_outages.json": {
+    "titleKey": "statisticsPages.gridOffshoreOutages.title"
+  },
+  "grid/prl_germany_negative.json": {
+    "titleKey": "statisticsPages.gridPrl.title",
+    "seriesKey": "statisticsPages.gridPrl.series.prlNegativ"
+  },
+  "grid/prl_germany_positive.json": {
+    "titleKey": "statisticsPages.gridPrl.title",
+    "seriesKey": "statisticsPages.gridPrl.series.prlPositiv"
+  },
+  "grid/redispatch/events_energy_mwh.json": {
+    "titleKey": "statisticsPages.gridRedispatchVolume.title"
+  },
+  "grid/rz_saldo_50hertz.json": {
+    "titleKey": "statisticsPages.gridControlAreaBalances.title",
+    "seriesKey": "statisticsPages.gridControlAreaBalances.series.50hertz"
+  },
+  "grid/rz_saldo_amprion.json": {
+    "titleKey": "statisticsPages.gridControlAreaBalances.title",
+    "seriesKey": "statisticsPages.gridControlAreaBalances.series.amprion"
+  },
+  "grid/rz_saldo_tennet.json": {
+    "titleKey": "statisticsPages.gridControlAreaBalances.title",
+    "seriesKey": "statisticsPages.gridControlAreaBalances.series.tennet"
+  },
+  "grid/rz_saldo_transnetbw.json": {
+    "titleKey": "statisticsPages.gridControlAreaBalances.title",
+    "seriesKey": "statisticsPages.gridControlAreaBalances.series.transnetbw"
+  },
+  "grid/srl_optimization_germany_negative.json": {
+    "titleKey": "statisticsPages.gridAfrrMfrrOptimization.title",
+    "seriesKey": "statisticsPages.gridAfrrMfrrOptimization.series.srlNegativ"
+  },
+  "grid/srl_optimization_germany_positive.json": {
+    "titleKey": "statisticsPages.gridAfrrMfrrOptimization.title",
+    "seriesKey": "statisticsPages.gridAfrrMfrrOptimization.series.srlPositiv"
+  },
+  "international/cbet/at.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.at"
+  },
+  "international/cbet/be.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.be"
+  },
+  "international/cbet/ch.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.ch"
+  },
+  "international/cbet/cz.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.cz"
+  },
+  "international/cbet/dk.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.dk"
+  },
+  "international/cbet/fr.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.fr"
+  },
+  "international/cbet/lu.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.lu"
+  },
+  "international/cbet/nl.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.nl"
+  },
+  "international/cbet/no.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.no"
+  },
+  "international/cbet/pl.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.pl"
+  },
+  "international/cbet/se.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.se"
+  },
+  "international/cbet/total.json": {
+    "titleKey": "statisticsPages.internationalCbet.title",
+    "seriesKey": "statisticsPages.internationalCbet.series.gesamt"
+  },
+  "load/actual_total_load.json": {
+    "titleKey": "statisticsPages.consumptionActualLoad.title"
+  },
+  "load/grid_load.json": {
+    "titleKey": "statisticsPages.consumptionGridLoad.title"
+  },
+  "load/load_forecast_day_ahead.json": {
+    "titleKey": "statisticsPages.consumptionLoadForecastsAll.title",
+    "seriesKey": "statisticsPages.consumptionLoadForecastsAll.series.da"
+  },
+  "load/load_forecast_month_ahead.json": {
+    "titleKey": "statisticsPages.consumptionLoadForecastsAll.title",
+    "seriesKey": "statisticsPages.consumptionLoadForecastsAll.series.monat"
+  },
+  "load/load_forecast_week_ahead.json": {
+    "titleKey": "statisticsPages.consumptionLoadForecastsAll.title",
+    "seriesKey": "statisticsPages.consumptionLoadForecastsAll.series.woche"
+  },
+  "load/load_forecast_year_ahead.json": {
+    "titleKey": "statisticsPages.consumptionLoadForecastsAll.title",
+    "seriesKey": "statisticsPages.consumptionLoadForecastsAll.series.jahr"
+  },
+  "market/aggregated_bids_afrr.json": {
+    "titleKey": "statisticsPages.marketAggregatedBidsAfrr.title"
+  },
+  "market/balancing/activated_balancing_energy_prices.json": {
+    "titleKey": "statisticsPages.marketActivatedBalancingPrices.title"
+  },
+  "market/balancing/imbalance_volumes.json": {
+    "titleKey": "statisticsPages.marketImbalanceVolume.title"
+  },
+  "market/balancing/procured_afrr.json": {
+    "titleKey": "statisticsPages.marketProcuredReserves.title",
+    "seriesKey": "statisticsPages.marketProcuredReserves.series.afrr"
+  },
+  "market/balancing/procured_fcr.json": {
+    "titleKey": "statisticsPages.marketProcuredReserves.title",
+    "seriesKey": "statisticsPages.marketProcuredReserves.series.fcr"
+  },
+  "market/balancing/procured_mfrr.json": {
+    "titleKey": "statisticsPages.marketProcuredReserves.title",
+    "seriesKey": "statisticsPages.marketProcuredReserves.series.mfrr"
+  },
+  "market/balancing/reserve_amount_fcr.json": {
+    "titleKey": "statisticsPages.marketReserveFcr.title"
+  },
+  "market/balancing/reserve_prices_fcr.json": {
+    "titleKey": "statisticsPages.marketReserveFcrPrice.title"
+  },
+  "market/gcc_traffic_light.json": {
+    "titleKey": "statisticsPages.marketGccAmpel.title"
+  },
+  "market/market_premium_annual.json": {
+    "titleKey": "statisticsPages.marketMarketPremium.title",
+    "seriesKey": "statisticsPages.marketMarketPremium.series.jhrlich"
+  },
+  "market/market_premium_monthly.json": {
+    "titleKey": "statisticsPages.marketMarketPremium.title",
+    "seriesKey": "statisticsPages.marketMarketPremium.series.monatlich"
+  },
+  "market/marketing/epex.json": {
+    "titleKey": "statisticsPages.marketMarketingEeg.title",
+    "seriesKey": "statisticsPages.marketMarketingEeg.series.epex"
+  },
+  "market/marketing/exaa.json": {
+    "titleKey": "statisticsPages.marketMarketingEeg.title",
+    "seriesKey": "statisticsPages.marketMarketingEeg.series.exaa"
+  },
+  "market/marketing/solar.json": {
+    "titleKey": "statisticsPages.marketMarketingEeg.title",
+    "seriesKey": "statisticsPages.marketMarketingEeg.series.solar"
+  },
+  "market/marketing/wind.json": {
+    "titleKey": "statisticsPages.marketMarketingEeg.title",
+    "seriesKey": "statisticsPages.marketMarketingEeg.series.wind"
+  },
+  "market/net_position_day_ahead.json": {
+    "titleKey": "statisticsPages.marketNetPosition.title"
+  },
+  "market/prices/day_ahead.json": {
+    "titleKey": "statisticsPages.marketDayAheadPrice.title"
+  },
+  "market/prices/imbalance_negative.json": {
+    "titleKey": "statisticsPages.marketImbalancePricesClear.title",
+    "seriesKey": "statisticsPages.marketImbalancePricesClear.series.imbalanceNegativShort"
+  },
+  "market/prices/imbalance_positive.json": {
+    "titleKey": "statisticsPages.marketImbalancePricesClear.title",
+    "seriesKey": "statisticsPages.marketImbalancePricesClear.series.imbalancePositivLong"
+  },
+  "market/prices/negative_hours_1h.json": {
+    "titleKey": "statisticsPages.marketNegativePriceHours.title",
+    "seriesKey": "statisticsPages.marketNegativePriceHours.series.1H"
+  },
+  "market/prices/negative_hours_3h.json": {
+    "titleKey": "statisticsPages.marketNegativePriceHours.title",
+    "seriesKey": "statisticsPages.marketNegativePriceHours.series.3H"
+  },
+  "market/prices/negative_hours_4h.json": {
+    "titleKey": "statisticsPages.marketNegativePriceHours.title",
+    "seriesKey": "statisticsPages.marketNegativePriceHours.series.4H"
+  },
+  "market/prices/negative_hours_6h.json": {
+    "titleKey": "statisticsPages.marketNegativePriceHours.title",
+    "seriesKey": "statisticsPages.marketNegativePriceHours.series.6H"
+  },
+  "market/prices/neighbors/average.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.anrainer"
+  },
+  "market/prices/neighbors/be.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.be"
+  },
+  "market/prices/neighbors/ch.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.ch"
+  },
+  "market/prices/neighbors/cz.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.cz"
+  },
+  "market/prices/neighbors/dk1.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.dk1"
+  },
+  "market/prices/neighbors/dk2.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.dk2"
+  },
+  "market/prices/neighbors/fr.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.fr"
+  },
+  "market/prices/neighbors/hu.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.hu"
+  },
+  "market/prices/neighbors/it_nord.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.itNord"
+  },
+  "market/prices/neighbors/nl.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.nl"
+  },
+  "market/prices/neighbors/no2.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.no2"
+  },
+  "market/prices/neighbors/pl.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.pl"
+  },
+  "market/prices/neighbors/si.json": {
+    "titleKey": "statisticsPages.marketNeighborPrices.title",
+    "seriesKey": "statisticsPages.marketNeighborPrices.series.si"
+  },
+  "market/prices/rebap_over.json": {
+    "titleKey": "statisticsPages.marketRebap.title",
+    "seriesKey": "statisticsPages.marketRebap.series.rebapÜberdeckt"
+  },
+  "market/prices/rebap.json": {
+    "titleKey": "statisticsPages.marketRebap.title",
+    "seriesKey": "statisticsPages.marketRebap.series.rebapUnterdeckt"
+  },
+  "market/prices/voaa_negative.json": {
+    "titleKey": "statisticsPages.marketVoaa.title",
+    "seriesKey": "statisticsPages.marketVoaa.series.voaaNegativ"
+  },
+  "market/prices/voaa_positive.json": {
+    "titleKey": "statisticsPages.marketVoaa.title",
+    "seriesKey": "statisticsPages.marketVoaa.series.voaaPositiv"
+  }
+}

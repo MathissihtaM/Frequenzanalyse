@@ -1,0 +1,724 @@
+{
+  "/statistics": {
+    "probe": "skip"
+  },
+  "/statistics/generation": {
+    "probe": "skip"
+  },
+  "/statistics/feed-in": {
+    "probe": "skip"
+  },
+  "/statistics/international": {
+    "probe": "skip"
+  },
+  "/statistics/international/transmission-outages": {
+    "probe": "skip"
+  },
+  "/statistics/consumption/actual-load": {
+    "kind": "scalar",
+    "blobs": [
+      "load/actual_total_load.json"
+    ]
+  },
+  "/statistics/consumption/electricity-balance": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/total.json",
+      "load/actual_total_load.json",
+      "generation/consumption/hydro_pumped_storage.json"
+    ]
+  },
+  "/statistics/consumption/grid-load": {
+    "kind": "scalar",
+    "blobs": [
+      "load/grid_load.json"
+    ]
+  },
+  "/statistics/consumption/load-forecasts-all": {
+    "kind": "scalar",
+    "blobs": [
+      "load/load_forecast_day_ahead.json",
+      "load/load_forecast_week_ahead.json",
+      "load/load_forecast_month_ahead.json",
+      "load/load_forecast_year_ahead.json"
+    ]
+  },
+  "/statistics/consumption/load-forecasts-and-actual": {
+    "kind": "scalar",
+    "blobs": [
+      "load/load_forecast_day_ahead.json",
+      "load/load_forecast_week_ahead.json",
+      "load/actual_total_load.json"
+    ]
+  },
+  "/statistics/consumption/load-incl-self-consumption": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/total_power/load_incl_self-consumption.json"
+    ]
+  },
+  "/statistics/consumption/load-vs-forecast": {
+    "kind": "scalar",
+    "blobs": [
+      "load/load_forecast_day_ahead.json",
+      "load/actual_total_load.json"
+    ]
+  },
+  "/statistics/consumption": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/consumption/renewables-share-of-load": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/public_power/renewable_share_of_load.json",
+      "generation/total_power/renewable_share_of_load.json"
+    ]
+  },
+  "/statistics/consumption/residual-load": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/public_power/residual_load.json",
+      "generation/total_power/residual_load.json"
+    ]
+  },
+  "/statistics/generation/battery-storage": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/installed_power/battery_storage_power.json"
+    ]
+  },
+  "/statistics/generation/biomass": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B01.json"
+    ]
+  },
+  "/statistics/generation/forecast-deviation": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/generation/forecast-solar-entsoe": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/forecast/solar_day_ahead.json",
+      "generation/forecast/solar_intraday.json"
+    ]
+  },
+  "/statistics/generation/forecast-total-entsoe": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/forecast/total_day_ahead.json"
+    ]
+  },
+  "/statistics/generation/forecast-wind-entsoe": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/forecast/wind_onshore_day_ahead.json",
+      "generation/forecast/wind_onshore_intraday.json",
+      "generation/forecast/wind_offshore_day_ahead.json",
+      "generation/forecast/wind_offshore_intraday.json"
+    ]
+  },
+  "/statistics/generation/generation-forecasts-compared": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/forecast/wind_onshore_day_ahead.json",
+      "generation/forecast/wind_offshore_day_ahead.json",
+      "generation/forecast/solar_day_ahead.json",
+      "generation/forecast/total_day_ahead.json"
+    ]
+  },
+  "/statistics/generation/hard-coal": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B05.json"
+    ]
+  },
+  "/statistics/generation/installed-capacity": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/generation/installed-power-frh": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/installed_power/biomass.json",
+      "generation/installed_power/nuclear.json",
+      "generation/installed_power/solar_ac.json",
+      "generation/installed_power/solar_dc.json",
+      "generation/installed_power/wind_onshore.json",
+      "generation/installed_power/wind_offshore.json",
+      "generation/installed_power/hydro.json",
+      "generation/installed_power/hydro_pumped_storage.json",
+      "generation/installed_power/fossil_gas.json",
+      "generation/installed_power/fossil_hard_coal.json",
+      "generation/installed_power/fossil_brown_coal___lignite.json",
+      "generation/installed_power/fossil_oil.json",
+      "generation/installed_power/other_non-renewable.json"
+    ]
+  },
+  "/statistics/generation/lignite": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B02.json"
+    ]
+  },
+  "/statistics/generation/longterm": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/generation/mix": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/generation/natural-gas": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B04.json"
+    ]
+  },
+  "/statistics/generation/nuclear": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B14.json"
+    ]
+  },
+  "/statistics/generation/other-renewables": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B15.json"
+    ]
+  },
+  "/statistics/generation/outages-generation-units": {
+    "kind": "outage",
+    "blobs": [
+      "generation/outages/generation_units.json"
+    ]
+  },
+  "/statistics/generation/outages-withdrawn": {
+    "kind": "outage",
+    "blobs": [
+      "generation/outages/withdrawn_generation_units.json"
+    ]
+  },
+  "/statistics/generation/per-plant": {
+    "kind": "index",
+    "blobs": [
+      "generation/per_plant/_index.json"
+    ]
+  },
+  "/statistics/generation/production-outages": {
+    "kind": "outage",
+    "blobs": [
+      "generation/outages/production_units.json"
+    ]
+  },
+  "/statistics/generation/psr-b03": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B03.json"
+    ]
+  },
+  "/statistics/generation/psr-b06": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B06.json"
+    ]
+  },
+  "/statistics/generation/psr-b07": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B07.json"
+    ]
+  },
+  "/statistics/generation/psr-b08": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B08.json"
+    ]
+  },
+  "/statistics/generation/psr-b09": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B09.json"
+    ]
+  },
+  "/statistics/generation/psr-b10": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B10.json"
+    ]
+  },
+  "/statistics/generation/psr-b12": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B12.json"
+    ]
+  },
+  "/statistics/generation/psr-b13": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B13.json"
+    ]
+  },
+  "/statistics/generation/psr-b20": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B20.json"
+    ]
+  },
+  "/statistics/generation/public-vs-total-solar": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B16.json",
+      "generation/forecast/solar_day_ahead.json"
+    ]
+  },
+  "/statistics/generation/pumped-storage": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B10.json",
+      "generation/consumption/hydro_pumped_storage.json"
+    ]
+  },
+  "/statistics/generation/pumped-storage-consumption": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/consumption/hydro_pumped_storage.json"
+    ]
+  },
+  "/statistics/generation/renewables-share-daily-average": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/shares/ren_share_daily_avg.json",
+      "generation/shares/solar_share_daily_avg.json",
+      "generation/shares/wind_onshore_share_daily_avg.json",
+      "generation/shares/wind_offshore_share_daily_avg.json"
+    ]
+  },
+  "/statistics/generation/renewables-share-forecast": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/shares/renewable_share_forecast.json",
+      "generation/shares/solar_share_forecast.json",
+      "generation/shares/wind_onshore_share_forecast.json",
+      "generation/shares/wind_offshore_share_forecast.json"
+    ]
+  },
+  "/statistics/generation/renewables-traffic-light": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/shares/traffic_light_signal.json",
+      "generation/shares/traffic_light_share.json"
+    ]
+  },
+  "/statistics/generation/run-of-river": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B11.json"
+    ]
+  },
+  "/statistics/generation/solar": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B16.json"
+    ]
+  },
+  "/statistics/generation/solar-forecast-vs-actual": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/forecast/solar_day_ahead.json",
+      "generation/actual/B16.json"
+    ]
+  },
+  "/statistics/generation/tso-online-solar": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/forecast_online/solar.json",
+      "grid/forecast_online/solar_detailed.json"
+    ]
+  },
+  "/statistics/generation/waste": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B17.json"
+    ]
+  },
+  "/statistics/generation/wind": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B18.json",
+      "generation/actual/B19.json"
+    ]
+  },
+  "/statistics/generation/wind-forecast-vs-actual": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/forecast/wind_onshore_day_ahead.json",
+      "generation/forecast/wind_offshore_day_ahead.json",
+      "generation/actual/B18.json",
+      "generation/actual/B19.json"
+    ]
+  },
+  "/statistics/grid/activated-balancing-energy": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/activated_afrr.json",
+      "grid/activated_afrr_negative.json",
+      "grid/activated_mfrr.json",
+      "grid/activated_mfrr_negative.json"
+    ]
+  },
+  "/statistics/grid/afrr-mfrr-optimization": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/srl_optimization_germany_positive.json",
+      "grid/srl_optimization_germany_negative.json",
+      "grid/mrl_optimization_germany_positive.json",
+      "grid/mrl_optimization_germany_negative.json"
+    ]
+  },
+  "/statistics/grid/balancing-energy": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/activated_afrr.json",
+      "grid/activated_mfrr.json",
+      "generation/actual/B16.json"
+    ]
+  },
+  "/statistics/grid/control-area-balances": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/rz_saldo_50hertz.json",
+      "grid/rz_saldo_amprion.json",
+      "grid/rz_saldo_tennet.json",
+      "grid/rz_saldo_transnetbw.json"
+    ]
+  },
+  "/statistics/grid/mfrr-satisfied": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/mfrr_satisfied_demand_positive.json",
+      "grid/mfrr_satisfied_demand_negative.json"
+    ]
+  },
+  "/statistics/grid/mol-deviations": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/mol_deviations_afrr.json",
+      "grid/mol_deviations_mfrr.json"
+    ]
+  },
+  "/statistics/grid/nrv-difference": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/nrv_difference_germany_positive.json",
+      "grid/nrv_difference_germany_negative.json"
+    ]
+  },
+  "/statistics/grid/nrv-saldo": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/nrv_saldo_minutely.json"
+    ]
+  },
+  "/statistics/grid/nrv-saldo-comparison": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/nrv_saldo_minutely.json",
+      "grid/nrv_saldo_operational.json",
+      "grid/nrv_saldo_quality_assured.json"
+    ]
+  },
+  "/statistics/grid/offshore-outages": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/offshore_grid_outages.json"
+    ]
+  },
+  "/statistics/grid": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/grid/prl": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/prl_germany_positive.json",
+      "grid/prl_germany_negative.json"
+    ]
+  },
+  "/statistics/grid/redispatch-events": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/redispatch/events_energy_mwh.json"
+    ]
+  },
+  "/statistics/grid/redispatch-volume": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/redispatch/events_energy_mwh.json"
+    ]
+  },
+  "/statistics/international/border-flows": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/international/cbet": {
+    "kind": "scalar",
+    "blobs": [
+      "international/cbet/at.json",
+      "international/cbet/be.json",
+      "international/cbet/cz.json",
+      "international/cbet/dk.json",
+      "international/cbet/fr.json",
+      "international/cbet/lu.json",
+      "international/cbet/nl.json",
+      "international/cbet/no.json",
+      "international/cbet/pl.json",
+      "international/cbet/se.json",
+      "international/cbet/ch.json",
+      "international/cbet/total.json"
+    ]
+  },
+  "/statistics/international/flows/border": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/international/flows/total": {
+    "kind": "scalar",
+    "blobs": [
+      "international/physical_flows/export_to_AT.json",
+      "international/physical_flows/import_from_AT.json",
+      "international/physical_flows/export_to_BE.json",
+      "international/physical_flows/import_from_BE.json",
+      "international/physical_flows/export_to_CH.json",
+      "international/physical_flows/import_from_CH.json",
+      "international/physical_flows/export_to_CZ.json",
+      "international/physical_flows/import_from_CZ.json",
+      "international/physical_flows/export_to_DK_1.json",
+      "international/physical_flows/import_from_DK_1.json",
+      "international/physical_flows/export_to_DK_2.json",
+      "international/physical_flows/import_from_DK_2.json",
+      "international/physical_flows/export_to_FR.json",
+      "international/physical_flows/import_from_FR.json",
+      "international/physical_flows/export_to_NL.json",
+      "international/physical_flows/import_from_NL.json",
+      "international/physical_flows/export_to_NO_2.json",
+      "international/physical_flows/import_from_NO_2.json",
+      "international/physical_flows/export_to_PL.json",
+      "international/physical_flows/import_from_PL.json",
+      "international/physical_flows/export_to_SE_4.json",
+      "international/physical_flows/import_from_SE_4.json"
+    ]
+  },
+  "/statistics/international/flows/[neighbor]": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/international/ntc-month-ahead": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/international/ntc-week-ahead": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/international/ntc-year-ahead": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/international/offered-capacity-intraday": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/international/scheduled-exports": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/international/scheduled-imports": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/international/scheduled-vs-physical": {
+    "kind": "scalar",
+    "blobs": [
+      "international/scheduled_exchanges/import_from_AT.json",
+      "international/physical_flows/import_from_AT.json"
+    ]
+  },
+  "/statistics/international/transmission-outages/[zone]": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/market/aggregated-bids-afrr": {
+    "kind": "scalar",
+    "blobs": [
+      "market/aggregated_bids_afrr.json"
+    ]
+  },
+  "/statistics/market/day-ahead-price": {
+    "kind": "scalar",
+    "blobs": [
+      "market/prices/day_ahead.json"
+    ]
+  },
+  "/statistics/market/day-ahead-renewables": {
+    "kind": "scalar",
+    "blobs": [
+      "generation/actual/B16.json",
+      "generation/actual/B18.json",
+      "generation/actual/B19.json",
+      "market/prices/day_ahead.json"
+    ]
+  },
+  "/statistics/market/electricity-price": {
+    "kind": "scalar",
+    "blobs": [
+      "market/prices/day_ahead.json"
+    ]
+  },
+  "/statistics/market/gcc-ampel": {
+    "kind": "scalar",
+    "blobs": [
+      "market/gcc_traffic_light.json"
+    ]
+  },
+  "/statistics/market/imbalance-prices": {
+    "kind": "scalar",
+    "blobs": [
+      "market/prices/imbalance_positive.json",
+      "market/prices/imbalance_negative.json",
+      "market/prices/day_ahead.json"
+    ]
+  },
+  "/statistics/market/imbalance-prices-clear": {
+    "kind": "scalar",
+    "blobs": [
+      "market/prices/imbalance_positive.json",
+      "market/prices/imbalance_negative.json"
+    ]
+  },
+  "/statistics/market/market-premium": {
+    "kind": "scalar",
+    "blobs": [
+      "market/market_premium_monthly.json",
+      "market/market_premium_annual.json"
+    ]
+  },
+  "/statistics/market/marketing-eeg": {
+    "kind": "scalar",
+    "blobs": [
+      "market/marketing/epex.json",
+      "market/marketing/exaa.json",
+      "market/marketing/wind.json",
+      "market/marketing/solar.json"
+    ]
+  },
+  "/statistics/market/negative-price-hours": {
+    "kind": "scalar",
+    "blobs": [
+      "market/prices/negative_hours_1h.json",
+      "market/prices/negative_hours_3h.json",
+      "market/prices/negative_hours_4h.json",
+      "market/prices/negative_hours_6h.json"
+    ]
+  },
+  "/statistics/market/negative-redispatch": {
+    "kind": "scalar",
+    "blobs": [
+      "grid/redispatch/events_energy_mwh.json",
+      "market/prices/day_ahead.json"
+    ]
+  },
+  "/statistics/market/neighbor-prices": {
+    "kind": "scalar",
+    "blobs": [
+      "market/prices/neighbors/dk1.json",
+      "market/prices/neighbors/dk2.json",
+      "market/prices/neighbors/fr.json",
+      "market/prices/neighbors/it_nord.json",
+      "market/prices/neighbors/nl.json",
+      "market/prices/neighbors/pl.json",
+      "market/prices/neighbors/ch.json",
+      "market/prices/neighbors/si.json",
+      "market/prices/neighbors/cz.json",
+      "market/prices/neighbors/hu.json",
+      "market/prices/neighbors/be.json",
+      "market/prices/neighbors/no2.json",
+      "market/prices/neighbors/average.json"
+    ]
+  },
+  "/statistics/market/net-position": {
+    "kind": "scalar",
+    "blobs": [
+      "market/net_position_day_ahead.json"
+    ]
+  },
+  "/statistics/market": {
+    "probe": "skip",
+    "note": "no_paths_in_page_tsx"
+  },
+  "/statistics/market/price-import-fr": {
+    "kind": "scalar",
+    "blobs": [
+      "international/physical_flows/import_from_FR.json",
+      "market/prices/day_ahead.json"
+    ]
+  },
+  "/statistics/market/procured-reserves": {
+    "kind": "scalar",
+    "blobs": [
+      "market/balancing/procured_fcr.json",
+      "market/balancing/procured_afrr.json",
+      "market/balancing/procured_mfrr.json"
+    ]
+  },
+  "/statistics/market/rebap": {
+    "kind": "scalar",
+    "blobs": [
+      "market/prices/rebap.json",
+      "market/prices/rebap_over.json"
+    ]
+  },
+  "/statistics/market/rebap-imbalance": {
+    "kind": "scalar",
+    "blobs": [
+      "market/prices/rebap.json",
+      "market/balancing/imbalance_volumes.json"
+    ]
+  },
+  "/statistics/market/reserve-fcr": {
+    "kind": "scalar",
+    "blobs": [
+      "market/balancing/reserve_amount_fcr.json"
+    ]
+  },
+  "/statistics/market/reserve-fcr-price": {
+    "kind": "scalar",
+    "blobs": [
+      "market/balancing/reserve_prices_fcr.json"
+    ]
+  },
+  "/statistics/market/reserves": {
+    "kind": "scalar",
+    "blobs": [
+      "market/balancing/procured_fcr.json",
+      "market/balancing/procured_afrr.json",
+      "market/balancing/procured_mfrr.json",
+      "market/balancing/reserve_prices_fcr.json"
+    ]
+  },
+  "/statistics/market/spot-price-ct-kwh": {
+    "kind": "scalar",
+    "blobs": [
+      "market/prices/day_ahead.json"
+    ]
+  },
+  "/statistics/market/voaa": {
+    "kind": "scalar",
+    "blobs": [
+      "market/prices/voaa_positive.json",
+      "market/prices/voaa_negative.json"
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.row {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 1100px) {
+  .row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.card {
+  padding: 12px 14px 10px;
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  background: var(--bg-surface);
+}
+.cardHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.cardHead h2 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--fg-strong);
+}
+.unit {
+  font-size: 11px;
+  color: var(--fg-muted);
+}
+.chartWrap { position: relative; }
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.grid { stroke: var(--border-default); stroke-width: 1; opacity: 0.6; }
+.axis {
+  font-size: 10px;
+  fill: var(--fg-muted);
+  font-variant-numeric: tabular-nums;
+}
+.barLabel {
+  font-size: 10px;
+  font-weight: 600;
+  fill: var(--fg-default);
+  font-variant-numeric: tabular-nums;
+}
+.bar rect { transition: opacity 140ms ease; }
+.barDim rect { opacity: 0.45; }
+.barActive rect { filter: brightness(1.08); }
+.cross line, .crossLine { stroke: var(--fg-muted); stroke-width: 1; stroke-dasharray: 3 3; }
+.nowLine { stroke: var(--fg-faint); stroke-width: 1; }
+.tooltip {
+  position: absolute;
+  top: 8px;
+  z-index: 3;
+  min-width: 150px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  font-size: 11px;
+  pointer-events: none;
+  animation: lt-in 120ms ease-out;
+}
+.tooltip strong { display: block; margin-bottom: 4px; font-size: 12px; }
+.tooltip table { border-collapse: collapse; width: 100%; }
+.tooltip td { padding: 1px 0; white-space: nowrap; }
+.tooltip td:last-child { padding-left: 12px; text-align: right; font-variant-numeric: tabular-nums; }
+.tooltip i, .legend i {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+.dashed {
+  background: none !important;
+  height: 0 !important;
+  border-top: 2px dashed;
+  width: 12px !important;
+}
+.sum td { border-top: 1px solid var(--border-default); font-weight: 600; padding-top: 3px; }
+.tipValue { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 11px;
+  color: var(--fg-muted);
+}
+.sources {
+  margin: 0;
+  font-size: 11px;
+  color: var(--fg-muted);
+}
+.sources a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.skeleton {
+  border-radius: 12px;
+  background: linear-gradient(90deg, var(--bg-surface-muted), var(--bg-surface), var(--bg-surface-muted));
+  background-size: 200% 100%;
+  animation: lt-shimmer 1.2s linear infinite;
+}
+.error { color: var(--fg-muted); }
+@keyframes lt-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lt-shimmer { from { background-position: 200% 0; } to { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .skeleton, .tooltip { animation: none; }
+  .bar rect { transition: none; }
+}
+.future { fill: var(--bg-surface-muted); opacity: 0.5; }
+.series path, .series polyline { transition: stroke-width 120ms ease; }
+.series { transition: opacity 140ms ease; }
+.legendItem { cursor: default; }
+.legendItem:hover { color: var(--fg-default); }

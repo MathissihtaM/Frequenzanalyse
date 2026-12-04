@@ -1,0 +1,15 @@
+{
+  "auth/invalid-email": "Voer een geldig e-mailadres in.",
+  "auth/user-disabled": "Dit account is uitgeschakeld.",
+  "auth/user-not-found": "Er bestaat geen account met dit e-mailadres.",
+  "auth/wrong-password": "Verkeerd wachtwoord.",
+  "auth/invalid-credential": "E-mailadres of wachtwoord is onjuist.",
+  "auth/email-already-in-use": "Deze e-mail is al geregistreerd.",
+  "auth/weak-password": "Wachtwoord te zwak (min. 6 tekens).",
+  "auth/popup-closed-by-user": "Het aanmeldingsvenster is gesloten.",
+  "auth/popup-blocked": "Pop-up is geblokkeerd. Sta dit toe en probeer het opnieuw.",
+  "auth/network-request-failed": "Netwerkfout — controleer uw verbinding.",
+  "auth/unauthorized-domain": "Inloggen met Google is niet toegestaan op dit adres. Gebruik lokaal localhost in plaats van 127.0.0.1.",
+  "auth/operation-not-allowed": "Deze aanmeldmethode is niet ingeschakeld in Firebase.",
+  "auth/too-many-requests": "Te veel aanmeldpogingen. Probeer het later opnieuw."
+}

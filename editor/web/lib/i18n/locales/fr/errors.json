@@ -1,0 +1,6 @@
+{
+  "dataUnreachable": "Les données sont actuellement indisponibles.",
+  "dataLoadFailed": "Les données n'ont pas pu être chargées.",
+  "dataAccessDenied": "L'accès à ces données est actuellement restreint.",
+  "dataNotPublished": "Aucune donnée n'a encore été publiée pour cette sélection."
+}

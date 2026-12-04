@@ -1,0 +1,1 @@
+export const toolbarButtonClassName = "inline-flex h-8 items-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--border-default)] bg-[var(--bg-surface)] px-3 text-[13px] font-medium text-[var(--fg-default)] transition-colors hover:bg-[var(--bg-hover)] disabled:opacity-60";

@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "description": "ENTSO-E Transparency: deutsche UI-Texte und MoP-Bezüge (Quelle: MoP DDD, REST-API Guide).",
+  "area": "DE-LU",
+  "templates": [
+    {
+      "match": "generation/actual/B??.json",
+      "regArticle": "16.1.B",
+      "nameEn": "Aggregated generation per type",
+      "titleDe": "{psrLabel} (Ist)",
+      "descriptionDe": "Gemessene Erzeugung nach Produktionstyp {psrLabel} in DE-LU (MoP 16.1.B)."
+    },
+    {
+      "match": "generation/installed_capacity/B??.json",
+      "regArticle": "14.1.A",
+      "nameEn": "Installed generation capacity aggregated",
+      "titleDe": "{psrLabel} (installiert)",
+      "descriptionDe": "Installierte Erzeugungsleistung {psrLabel} in DE-LU (MoP 14.1.A)."
+    },
+    {
+      "match": "international/physical_flows/export_to_*.json",
+      "regArticle": "12.1.G",
+      "nameEn": "Physical flows",
+      "titleDe": "Physikalischer Export nach {neighbor}",
+      "descriptionDe": "Gemessener Stromexport von DE-LU nach {neighbor} (MoP 12.1.G)."
+    },
+    {
+      "match": "international/physical_flows/import_from_*.json",
+      "regArticle": "12.1.G",
+      "nameEn": "Physical flows",
+      "titleDe": "Physikalischer Import aus {neighbor}",
+      "descriptionDe": "Gemessener Stromimport aus {neighbor} nach DE-LU (MoP 12.1.G)."
+    },
+    {
+      "match": "international/scheduled_exchanges/export_to_*.json",
+      "regArticle": "12.1.F",
+      "nameEn": "Total scheduled commercial exchanges",
+      "titleDe": "Handelsprogramm Export nach {neighbor}",
+      "descriptionDe": "Geplanter Day-Ahead-Handel von DE-LU nach {neighbor} (MoP 12.1.F)."
+    },
+    {
+      "match": "international/scheduled_exchanges/import_from_*.json",
+      "regArticle": "12.1.F",
+      "nameEn": "Total scheduled commercial exchanges",
+      "titleDe": "Handelsprogramm Import aus {neighbor}",
+      "descriptionDe": "Geplanter Day-Ahead-Handel aus {neighbor} nach DE-LU (MoP 12.1.F)."
+    },
+    {
+      "match": "international/transfer_capacities/ntc_day_ahead_*.json",
+      "regArticle": "11.1",
+      "nameEn": "Net transfer capacity day-ahead",
+      "titleDe": "NTC Day-Ahead · {neighbor}",
+      "descriptionDe": "Netto-Übertragungskapazität Day-Ahead an der Grenze zu {neighbor} (MoP 11.1)."
+    },
+    {
+      "match": "international/transfer_capacities/ntc_week_ahead_*.json",
+      "regArticle": "11.1",
+      "nameEn": "Net transfer capacity week-ahead",
+      "titleDe": "NTC Woche · {neighbor}",
+      "descriptionDe": "Netto-Übertragungskapazität Wochen-voraus zu {neighbor} (MoP 11.1)."
+    },
+    {
+      "match": "international/transfer_capacities/ntc_month_ahead_*.json",
+      "regArticle": "11.1",
+      "nameEn": "Net transfer capacity month-ahead",
+      "titleDe": "NTC Monat · {neighbor}",
+      "descriptionDe": "Netto-Übertragungskapazität Monats-voraus zu {neighbor} (MoP 11.1)."
+    },
+    {
+      "match": "international/transfer_capacities/ntc_year_ahead_*.json",
+      "regArticle": "11.1",
+      "nameEn": "Net transfer capacity year-ahead",
+      "titleDe": "NTC Jahr · {neighbor}",
+      "descriptionDe": "Netto-Übertragungskapazität Jahres-voraus zu {neighbor} (MoP 11.1)."
+    },
+    {
+      "match": "international/offered_capacity/day_ahead_*.json",
+      "regArticle": "11.1",
+      "nameEn": "Offered capacity day-ahead",
+      "titleDe": "Angebotene Kapazität DA · {neighbor}",
+      "descriptionDe": "Am Day-Ahead-Markt angebotene Grenzkapazität zu {neighbor} (MoP 11.1)."
+    },
+    {
+      "match": "international/offered_capacity/intraday_*.json",
+      "regArticle": "11.1",
+      "nameEn": "Offered capacity intraday",
+      "titleDe": "Angebotene Kapazität ID · {neighbor}",
+      "descriptionDe": "Am Intraday-Markt angebotene Grenzkapazität zu {neighbor} (MoP 11.1)."
+    },
+    {
+      "match": "international/transmission_outages/*.json",
+      "regArticle": "13.1.A",
+      "nameEn": "Transmission unavailability",
+      "titleDe": "Leitungsausfall · {neighbor}",
+      "descriptionDe": "Nichtverfügbarkeit der Übertragung zu {neighbor} (MoP 13.1.A)."
+    }
+  ],
+  "series": {
+    "environment/water_reservoir_hydro_storage.json": {
+      "regArticle": "16.1.D",
+      "nameEn": "Aggregated filling rate of water reservoirs and hydro storage plants",
+      "titleDe": "Wasserspeicherfüllstand",
+      "descriptionDe": "Gespeicherte Energie in Laufwasser- und Pumpspeicher-Reservoirs (MoP 16.1.D)."
+    },
+    "load/actual_total_load.json": {
+      "regArticle": "6.1.A",
+      "nameEn": "Actual total load",
+      "titleDe": "Ist-Last",
+      "descriptionDe": "Gemessene Gesamtlast der Handelszone DE-LU (MoP 6.1.A)."
+    },
+    "load/load_forecast_day_ahead.json": {
+      "regArticle": "6.1.B",
+      "nameEn": "Day-ahead total load forecast",
+      "titleDe": "Lastprognose Day-Ahead",
+      "descriptionDe": "Day-Ahead-Prognose der Gesamtlast für DE-LU (MoP 6.1.B)."
+    },
+    "load/load_forecast_week_ahead.json": {
+      "regArticle": "6.1.C",
+      "nameEn": "Week-ahead total load forecast",
+      "titleDe": "Lastprognose Woche",
+      "descriptionDe": "Wochen-Prognose der Gesamtlast für DE-LU (MoP 6.1.C)."
+    },
+    "load/load_forecast_month_ahead.json": {
+      "regArticle": "6.1.D",
+      "nameEn": "Month-ahead total load forecast",
+      "titleDe": "Lastprognose Monat",
+      "descriptionDe": "Monats-Prognose der Gesamtlast für DE-LU (MoP 6.1.D)."
+    },
+    "load/load_forecast_year_ahead.json": {
+      "regArticle": "6.1.E",
+      "nameEn": "Year-ahead total load forecast",
+      "titleDe": "Lastprognose Jahr",
+      "descriptionDe": "Jahres-Prognose der Gesamtlast für DE-LU (MoP 6.1.E)."
+    },
+    "generation/actual/total.json": {
+      "regArticle": "16.1.B",
+      "nameEn": "Aggregated generation per type (sum)",
+      "titleDe": "Erzeugung gesamt (Ist)",
+      "descriptionDe": "Summe aller Produktionstypen in DE-LU, aus MoP 16.1.B abgeleitet."
+    },
+    "generation/consumption/hydro_pumped_storage.json": {
+      "regArticle": "16.1.B",
+      "nameEn": "Aggregated generation per type (consumption)",
+      "titleDe": "Pumpspeicher-Verbrauch",
+      "descriptionDe": "Stromaufnahme im Pumpbetrieb (PSR B10, Verbrauchsrichtung, MoP 16.1.B)."
+    },
+    "generation/forecast/total_day_ahead.json": {
+      "regArticle": "14.1.C",
+      "nameEn": "Day-ahead aggregated generation",
+      "titleDe": "Erzeugungsprognose Day-Ahead",
+      "descriptionDe": "Day-Ahead-Prognose der Gesamterzeugung für DE-LU (MoP 14.1.C)."
+    },
+    "generation/forecast/solar_day_ahead.json": {
+      "regArticle": "14.1.D",
+      "nameEn": "Day-ahead generation forecasts for wind and solar",
+      "titleDe": "Solar Day-Ahead",
+      "descriptionDe": "Day-Ahead-Prognose der Solarerzeugung (MoP 14.1.D)."
+    },
+    "generation/forecast/solar_intraday.json": {
+      "regArticle": "14.1.D",
+      "nameEn": "Intraday generation forecasts for wind and solar",
+      "titleDe": "Solar Intraday",
+      "descriptionDe": "Intraday-aktualisierte Solarprognose (MoP 14.1.D)."
+    },
+    "generation/forecast/wind_onshore_day_ahead.json": {
+      "regArticle": "14.1.D",
+      "nameEn": "Day-ahead generation forecasts for wind and solar",
+      "titleDe": "Wind Onshore Day-Ahead",
+      "descriptionDe": "Day-Ahead-Prognose Wind Onshore (MoP 14.1.D)."
+    },
+    "generation/forecast/wind_onshore_intraday.json": {
+      "regArticle": "14.1.D",
+      "nameEn": "Intraday generation forecasts for wind and solar",
+      "titleDe": "Wind Onshore Intraday",
+      "descriptionDe": "Intraday-aktualisierte Prognose Wind Onshore (MoP 14.1.D)."
+    },
+    "generation/forecast/wind_offshore_day_ahead.json": {
+      "regArticle": "14.1.D",
+      "nameEn": "Day-ahead generation forecasts for wind and solar",
+      "titleDe": "Wind Offshore Day-Ahead",
+      "descriptionDe": "Day-Ahead-Prognose Wind Offshore (MoP 14.1.D)."
+    },
+    "generation/forecast/wind_offshore_intraday.json": {
+      "regArticle": "14.1.D",
+      "nameEn": "Intraday generation forecasts for wind and solar",
+      "titleDe": "Wind Offshore Intraday",
+      "descriptionDe": "Intraday-aktualisierte Prognose Wind Offshore (MoP 14.1.D)."
+    },
+    "generation/outages/generation_units.json": {
+      "regArticle": "15.1.B",
+      "nameEn": "Generation unavailability",
+      "titleDe": "Ausfälle Erzeugungseinheiten",
+      "descriptionDe": "Nichtverfügbarkeit einzelner Erzeugungseinheiten (MoP 15.1.B)."
+    },
+    "generation/outages/production_units.json": {
+      "regArticle": "15.1.A",
+      "nameEn": "Production unavailability",
+      "titleDe": "Ausfälle Produktionseinheiten",
+      "descriptionDe": "Nichtverfügbarkeit von Produktionseinheiten (MoP 15.1.A)."
+    },
+    "generation/outages/withdrawn_generation_units.json": {
+      "regArticle": "15.1.B",
+      "nameEn": "Generation unavailability (withdrawn)",
+      "titleDe": "Zurückgezogene Ausfälle",
+      "descriptionDe": "Stornierte Meldungen zur Erzeugungs-Nichtverfügbarkeit (MoP 15.1.B)."
+    },
+    "market/prices/day_ahead.json": {
+      "regArticle": "12.1.D",
+      "nameEn": "Energy prices",
+      "titleDe": "Day-Ahead-Preis",
+      "descriptionDe": "Day-Ahead-Strompreis der Handelszone DE-LU in EUR/MWh (MoP 12.1.D)."
+    },
+    "market/prices/imbalance_positive.json": {
+      "regArticle": "17.1.G",
+      "nameEn": "Imbalance prices (long)",
+      "titleDe": "Imbalance Long",
+      "descriptionDe": "Ausgleichsenergiepreis bei positivem Bilanzsaldo (MoP 17.1.G)."
+    },
+    "market/prices/imbalance_negative.json": {
+      "regArticle": "17.1.G",
+      "nameEn": "Imbalance prices (short)",
+      "titleDe": "Imbalance Short",
+      "descriptionDe": "Ausgleichsenergiepreis bei negativem Bilanzsaldo (MoP 17.1.G)."
+    },
+    "market/net_position_day_ahead.json": {
+      "regArticle": "12.1.E",
+      "nameEn": "Net positions (implicit day-ahead)",
+      "titleDe": "Netto-Position Day-Ahead",
+      "descriptionDe": "Netto-Handelsposition aus impliziter Day-Ahead-Allokation (MoP 12.1.E)."
+    },
+    "market/aggregated_bids_afrr.json": {
+      "regArticle": "17.1.B",
+      "nameEn": "Aggregated balancing energy bids",
+      "titleDe": "aFRR-Gebote (aggregiert)",
+      "descriptionDe": "Aggregierte Gebotsmengen für automatische Frequenzwiederherstellung (MoP 17.1.B)."
+    },
+    "market/balancing/imbalance_volumes.json": {
+      "regArticle": "17.1.H",
+      "nameEn": "Total imbalance volumes",
+      "titleDe": "Imbalance-Volumen",
+      "descriptionDe": "Bilanzielle Systemabweichung als Energiemenge (MoP 17.1.H)."
+    },
+    "market/balancing/activated_fcr.json": {
+      "regArticle": "17.1.F",
+      "nameEn": "Activated balancing energy (FCR)",
+      "titleDe": "Aktivierte FCR",
+      "descriptionDe": "Tatsächlich abgerufene Primärregelenergie (MoP 17.1.F)."
+    },
+    "market/balancing/activated_afrr.json": {
+      "regArticle": "17.1.F",
+      "nameEn": "Activated balancing energy (aFRR)",
+      "titleDe": "Aktivierte aFRR",
+      "descriptionDe": "Tatsächlich abgerufene automatische Sekundärregelenergie (MoP 17.1.F)."
+    },
+    "market/balancing/activated_mfrr.json": {
+      "regArticle": "17.1.F",
+      "nameEn": "Activated balancing energy (mFRR)",
+      "titleDe": "Aktivierte mFRR",
+      "descriptionDe": "Tatsächlich abgerufene manuelle Regelreserve (MoP 17.1.F)."
+    },
+    "market/balancing/activated_balancing_energy_prices.json": {
+      "regArticle": "17.1.F",
+      "nameEn": "Activated balancing energy prices",
+      "titleDe": "Preis aktivierte Regelenergie",
+      "descriptionDe": "Abrechnungspreise für aktivierte Regelenergie (MoP 17.1.F)."
+    },
+    "market/balancing/procured_fcr.json": {
+      "regArticle": "17.1.C",
+      "nameEn": "Procured balancing capacity (FCR)",
+      "titleDe": "Beschaffte FCR",
+      "descriptionDe": "Vertraglich beschaffte Primärregelleistung (MoP 17.1.C)."
+    },
+    "market/balancing/procured_afrr.json": {
+      "regArticle": "17.1.C",
+      "nameEn": "Procured balancing capacity (aFRR)",
+      "titleDe": "Beschaffte aFRR",
+      "descriptionDe": "Vertraglich beschaffte automatische Sekundärregelleistung (MoP 17.1.C)."
+    },
+    "market/balancing/procured_mfrr.json": {
+      "regArticle": "17.1.C",
+      "nameEn": "Procured balancing capacity (mFRR)",
+      "titleDe": "Beschaffte mFRR",
+      "descriptionDe": "Vertraglich beschaffte manuelle Regelreserve (MoP 17.1.C)."
+    },
+    "market/balancing/reserve_prices_fcr.json": {
+      "regArticle": "17.1.C",
+      "nameEn": "Contracted reserve prices (FCR)",
+      "titleDe": "FCR-Beschaffungspreis",
+      "descriptionDe": "Preis der beschafften Primärregelreserve (MoP 17.1.C)."
+    },
+    "market/balancing/reserve_prices_afrr.json": {
+      "regArticle": "17.1.C",
+      "nameEn": "Contracted reserve prices (aFRR)",
+      "titleDe": "aFRR-Beschaffungspreis",
+      "descriptionDe": "Preis der beschafften aFRR-Reserve (MoP 17.1.C)."
+    },
+    "market/balancing/reserve_prices_mfrr.json": {
+      "regArticle": "17.1.C",
+      "nameEn": "Contracted reserve prices (mFRR)",
+      "titleDe": "mFRR-Beschaffungspreis",
+      "descriptionDe": "Preis der beschafften mFRR-Reserve (MoP 17.1.C)."
+    },
+    "market/balancing/reserve_amount_fcr.json": {
+      "regArticle": "17.1.C",
+      "nameEn": "Contracted reserve amount (FCR)",
+      "titleDe": "FCR-Beschaffungsmenge",
+      "descriptionDe": "Vertraglich beschaffte FCR-Menge (MoP 17.1.C)."
+    },
+    "market/balancing/reserve_amount_afrr.json": {
+      "regArticle": "17.1.C",
+      "nameEn": "Contracted reserve amount (aFRR)",
+      "titleDe": "aFRR-Beschaffungsmenge",
+      "descriptionDe": "Vertraglich beschaffte aFRR-Menge (MoP 17.1.C)."
+    },
+    "market/balancing/reserve_amount_mfrr.json": {
+      "regArticle": "17.1.C",
+      "nameEn": "Contracted reserve amount (mFRR)",
+      "titleDe": "mFRR-Beschaffungsmenge",
+      "descriptionDe": "Vertraglich beschaffte mFRR-Menge (MoP 17.1.C)."
+    },
+    "grid/offshore_grid_outages.json": {
+      "regArticle": "13.1.C",
+      "nameEn": "Offshore grid infrastructure unavailability",
+      "titleDe": "Offshore-Netzausfälle",
+      "descriptionDe": "Nichtverfügbarkeit der Offshore-Netzanbindung (MoP 13.1.C)."
+    },
+    "international/total_physical_flows.json": {
+      "regArticle": "12.1.G",
+      "nameEn": "Physical flows (all borders)",
+      "titleDe": "Alle Grenzflüsse",
+      "descriptionDe": "Physikalische Stromflüsse an allen Nachbargrenzen von DE-LU (MoP 12.1.G)."
+    },
+    "international/total_imports.json": {
+      "regArticle": "12.1.G",
+      "nameEn": "Total imports",
+      "titleDe": "Stromimport gesamt",
+      "descriptionDe": "Importierte Energie nach DE-LU, nach Erzeugungsart gruppiert (MoP 12.1.G)."
+    },
+    "international/imports_by_psr.json": {
+      "regArticle": "12.1.G",
+      "nameEn": "Imports by production type",
+      "titleDe": "Stromimport nach Erzeugungsart",
+      "descriptionDe": "Importierte Erzeugung nach Produktionstyp (PSR) in DE-LU (MoP 12.1.G)."
+    }
+  }
+}

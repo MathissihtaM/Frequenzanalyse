@@ -1,0 +1,12 @@
+.host { position: relative; min-width: 0; min-height: 180px; flex: 1; }
+.host :global(.uplot) { font-family: var(--font-sans), system-ui, sans-serif; }
+.host :global(.u-select) { background: color-mix(in srgb, var(--stat-advanced-accent, #6366f1) 16%, transparent); }
+.host :global(.u-cursor-x), .host :global(.u-cursor-y) { border-color: var(--fg-faint); }
+.host :global(.u-over) { touch-action: pan-y; }
+.tooltip { position: absolute; z-index: 5; pointer-events: none; max-width: min(420px, 85%); border: 1px solid var(--border-default); border-radius: var(--radius-lg); padding: 8px 12px; color: var(--fg-strong); background: var(--bg-surface); font-size: 12px; box-shadow: var(--shadow-sm); }
+.tooltip[hidden] { display: none; }
+.tooltip strong { display: block; padding-bottom: 5px; margin-bottom: 5px; border-bottom: 1px solid var(--border-default); font-weight: 500; }
+.tooltipRow { display: flex; align-items: center; gap: 8px; margin-top: 3px; }
+.tooltipDot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.tooltipName { color: var(--fg-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tooltipValue { margin-left: auto; font-variant-numeric: tabular-nums; white-space: nowrap; }

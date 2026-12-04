@@ -1,0 +1,11 @@
+{
+  "dialogLabel": "Suchen und navigieren",
+  "placeholder": "Navigation, eigene Inhalte, Statistik …",
+  "noResults": "Keine Treffer",
+  "searchingPlants": "Anlagen werden gesucht…",
+  "sectionNavigation": "Navigation",
+  "sectionMyMaps": "Meine Karten",
+  "sectionMyExplorations": "Meine Auswertungen",
+  "sectionPlants": "Anlagen (MaStR)",
+  "ownMapFallback": "Eigene Karte"
+}

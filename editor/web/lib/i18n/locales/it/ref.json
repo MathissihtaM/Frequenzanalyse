@@ -1,0 +1,15 @@
+{
+  "tagline": "Mercati elettrici in Europa · Reti in tutto il mondo",
+  "openDashboard": "Apri dashboard →",
+  "footerCredits": "powermonitor.net · ENTSO-E · OpenStreetMap · Fonti pubbliche di dati nazionali",
+  "solar": "Solare",
+  "solarDesc": "Immissione e capacità",
+  "price": "Prezzo dell'elettricità",
+  "priceDesc": "Giorno prima e intraday",
+  "mix": "Mix di generazione",
+  "mixDesc": "Generazione per tipo",
+  "gridMapDesc": "Centrali elettriche e linee di trasmissione",
+  "analyticsDesc": "Combina i dati liberamente",
+  "allStats": "Tutte le statistiche",
+  "allStatsDesc": "130+ serie temporali"
+}

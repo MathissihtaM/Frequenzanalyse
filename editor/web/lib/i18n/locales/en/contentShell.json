@@ -1,0 +1,102 @@
+{
+  "dashboard": {
+    "h1": "Energy dashboard for {zone} ({zoneCode})",
+    "lead": "PowerMonitor brings together KPIs, charts and grid-map links for {zone} ({zoneCode}). ENTSO-E market and generation data appears alongside register and grid information from available public sources.",
+    "sections": {
+      "market": {
+        "title": "Market and generation",
+        "body": "At a glance: day-ahead prices, actual solar and wind generation, load/consumption, net position, and prices and cross-border flows in neighbouring zones of {zoneCode}, depending on data availability. Update intervals depend on each source; ENTSO-E actual series are typically hourly."
+      },
+      "grid": {
+        "title": "Grid and infrastructure",
+        "body": "Explore power plants, transmission lines and substations on the separate grid map."
+      },
+      "explorer": {
+        "title": "Explorer and personal workspace",
+        "body": "Combine time series from available sources for the selected bidding zone in the multi-source explorer. After signing in, save favourites, map layouts and custom analyses to make the dashboard your personal home page."
+      },
+      "related": {
+        "title": "Related areas"
+      },
+      "sources": {
+        "title": "Data sources",
+        "body": "ENTSO-E · SMARD · Netztransparenz · MaStR (German register) · OpenStreetMap · Fraunhofer ISE (on statistics pages, depending on the time series — not in default guest widgets)",
+        "bodyInternational": "ENTSO-E (electricity market and generation for {zoneCode}) · OpenStreetMap (grid infrastructure). Availability of individual time series depends on the selected bidding zone and source."
+      }
+    },
+    "links": {
+      "statistics": "Statistics — time series catalogue for {zoneCode}",
+      "map": "Grid map — transmission grid, plants, actual generation",
+      "analytics": "Analytics — multi-source explorer",
+      "thematicMaps": "Thematic maps — MaStR-based overlays"
+    },
+    "noscript": "PowerMonitor — energy dashboard for {zone} ({zoneCode}). Interactive charts and maps require JavaScript. Static entry points: Statistics · Grid map · Analytics",
+    "skeleton": {
+      "chart": "Loading chart …",
+      "map": "Loading grid map …",
+      "kpis": "Loading KPIs …"
+    }
+  },
+  "map": {
+    "h1": "World Electricity Map",
+    "lead": "Explore power lines, substations and power plants worldwide. The map combines OpenStreetMap with available public sources, with source details and matched generation data where available.",
+    "sections": {
+      "layers": {
+        "title": "Map layers and overlays",
+        "items": [
+          "Power lines and direct-current connections worldwide from OpenStreetMap and available public sources; additional voltage levels and details appear as you zoom in.",
+          "Visible voltage levels, substations and other grid infrastructure depend on zoom level, map settings and available source data.",
+          "Power plants, wind farms, photovoltaics and other generation units from available sources. In Germany, registered MaStR units from 100 kW supplement the inventory; permanently decommissioned MaStR units are filtered out.",
+          "For matched plants: reported ENTSO-E actual generation in the detail panel and a link to the generation time series.",
+          "Grid expansion projects from Netzausbau.de for Germany and optional TYNDP 2024 planning layers for Europe."
+        ]
+      },
+      "scope": {
+        "title": "Scope",
+        "body": "The world grid map connects line routes with plant and generation data. Coverage and detail vary by country and source; complete coverage is not guaranteed. It does not show measured flows on each individual power line or binding available grid connection capacity. Generation figures describe the matched plant and the displayed data period."
+      },
+      "related": {
+        "title": "Related pages"
+      }
+    },
+    "links": {
+      "statisticsGrid": "Statistics — grid and balancing",
+      "thematicMaps": "Thematic maps (wind, PV, MaStR overlays)",
+      "redispatch": "Redispatch map",
+      "dashboard": "Dashboard — market KPIs and time series",
+      "perPlant": "Power plant generation (ENTSO-E)",
+      "windMap": "Germany wind power map",
+      "pvMap": "Germany photovoltaic map"
+    },
+    "placeholder": "Loading map — interactive grid map starts after JavaScript.",
+    "placeholderAria": "World electricity map — placeholder until interactive map loads",
+    "noscript": "PowerMonitor — world electricity map. The interactive map requires JavaScript. Register and market data: Statistics · Dashboard",
+    "helpLabel": "Map guide & data sources",
+    "faqTitle": "Power grid map questions",
+    "faq": [
+      {
+        "question": "Where are power lines and substations located?",
+        "answer": "Search for a place or move the map to your region. Zoom in for more lines, substations and details. Use map settings to select line and planning layers; available voltage levels vary by country and source."
+      },
+      {
+        "question": "Which power plants are near me?",
+        "answer": "Map search finds places and, in Germany, MaStR plants. Open a plant result or click a plant symbol to see available details and sources. Larger plants are visible at lower zoom levels; smaller units appear as you zoom in."
+      },
+      {
+        "question": "Can I see the actual generation of a power plant?",
+        "answer": "When an ENTSO-E time series can be matched by identifier or plant name, it appears in the detail panel. The display uses hourly values. Not every plant has a matching ENTSO-E report, so missing values do not automatically mean zero generation."
+      },
+      {
+        "question": "How current are the grid, register and generation data?",
+        "answer": "Sources have different update cycles. OSM describes mapped infrastructure, registers such as the German MaStR describe registered plants, and ENTSO-E provides published generation values. Check the displayed data timestamps; the map does not provide second-by-second measurements of the grid."
+      }
+    ],
+    "comparison": {
+      "title": "OpenInfraMap and PowerMonitor compared",
+      "openInfraMap": "OpenInfraMap is a worldwide infrastructure map based on OpenStreetMap. It includes electricity networks and power plants, with country statistics describing the mapped inventory. According to OpenInfraMap, its displayed data comes directly from OSM.",
+      "powerMonitor": "PowerMonitor combines mapped OSM grid infrastructure worldwide with available public plant and grid data. In Germany, MaStR units from 100 kW supplement the inventory. ENTSO-E generation time series are linked where a match is available. Explore each object for its sources and available details.",
+      "scope": "Both maps provide access to mapped infrastructure worldwide. PowerMonitor adds available register and generation data; coverage and detail vary by country and source. The shared OSM foundation does not imply an overall advantage in network coverage.",
+      "sourceLabel": "OpenInfraMap: data sources and background"
+    }
+  }
+}

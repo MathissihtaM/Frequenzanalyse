@@ -1,0 +1,6 @@
+@media (max-width: 639px) {
+  .toolbar :global(.mode-tabs[role="tablist"]) {
+    height: auto;
+    min-height: 26px;
+  }
+}

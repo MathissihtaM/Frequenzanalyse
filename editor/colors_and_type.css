@@ -1,0 +1,161 @@
+/**
+ * Globale Design-Tokens (Farben, Typografie, Zahlen).
+ *
+ * **Zentrale Anpassung:**
+ * - Schrift-Fallbacks + Typografie-Skala: hier (CSS)
+ * - Preset „iOS-Tastatur“: `web/lib/design-tokens.ts` (SF Pro / SF Mono, Zahlen in Sans)
+ * - Zahlen/Datum (Intl): `web/lib/design-tokens.ts` + `web/lib/i18n/format.ts`
+ */
+
+:root {
+  /* Typography — iOS/macOS-Systemschrift (keine Webfonts) */
+  --font-sans-fallback: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
+    system-ui, ui-sans-serif, sans-serif;
+  --font-mono-fallback: "SF Mono", SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas,
+    monospace;
+  --font-sans: var(--font-sans-fallback);
+  --font-mono: var(--font-mono-fallback);
+
+  /* Typografie-Skala (App-Default ≈ 13px) */
+  --text-2xs: 0.625rem;
+  --text-xs: 0.6875rem;
+  --text-sm: 0.75rem;
+  --text-base: 0.8125rem;
+  --text-md: 0.875rem;
+  --text-lg: 1rem;
+  --text-xl: 1.125rem;
+  --text-2xl: 1.25rem;
+
+  /* Zahlen wie iOS-Tastatur: Systemschrift, tabular lining figures */
+  --numeric-font: var(--font-sans);
+
+  /* Surfaces */
+  --bg-canvas: #fafaf9;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f5f5f4;
+  --bg-hover: rgba(0, 0, 0, 0.04);
+  --bg-active: rgba(0, 0, 0, 0.07);
+  --bg-pill: #f0efed;
+
+  /* Foreground */
+  --fg-default: #171717;
+  --fg-strong: #0a0a0a;
+  --fg-muted: #525252;
+  --fg-subtle: #737373;
+  --fg-faint: #a3a3a3;
+
+  /* Borders */
+  --border-default: #e5e5e5;
+  --border-input: #d4d4d4;
+  --border-focus: #171717;
+  --border-strong: #a3a3a3;
+
+  /* Neutrals (an Tailwind neutral angelehnt) */
+  --neutral-50: #fafafa;
+  --neutral-100: #f5f5f5;
+  --neutral-200: #e5e5e5;
+  --neutral-300: #d4d4d4;
+  --neutral-400: #a3a3a3;
+  --neutral-500: #737373;
+  --neutral-600: #525252;
+  --neutral-700: #404040;
+  --neutral-800: #262626;
+  --neutral-900: #171717;
+
+  /* Primary actions */
+  --primary-bg: #171717;
+  --primary-fg: #ffffff;
+  --primary-bg-hover: #262626;
+
+  /* Radius */
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 6px 16px rgb(0 0 0 / 0.08);
+  --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+
+  /* Semantic */
+  --red-50: #fef2f2;
+  --red-300: #fca5a5;
+  --brand-red: #dc2626;
+  --delta-up: #059669;
+  --delta-down: #dc2626;
+  --delta-flat: #a3a3a3;
+  --favorite-accent: #b45309;
+
+  /* ENTSO-E Erzeugungsarten (PSR) — siehe docs/GENERATION_SOURCE_COLORS.md */
+  --gen-b16-solar: #eab308;
+  --gen-b18-wind-offshore: #0d47a1;
+  --gen-b19-wind-onshore: #38bdf8;
+  --gen-b14-nuclear: #dc2626;
+  --gen-b04-gas: #6366f1;
+  --gen-b02-lignite: #92400e;
+  --gen-b05-hard-coal: #57534e;
+  --gen-renewable-group: #16a34a;
+  --gen-fossil-group: #78716c;
+
+  /* Statistiken — Basics / Advanced (Sidebar + Übersicht) */
+  --stat-basics-accent: #059669;
+  --stat-basics-surface: #ecfdf5;
+  --stat-basics-border: #a7f3d0;
+  --stat-advanced-accent: #7c3aed;
+  --stat-advanced-surface: #f5f3ff;
+  --stat-advanced-border: #ddd6fe;
+
+  /* Legacy aliases used by app/globals */
+  --background: var(--bg-canvas);
+  --foreground: var(--fg-default);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-canvas: #0c0c0b;
+    --bg-surface: #171717;
+    --bg-surface-muted: #1f1f1e;
+    --bg-hover: rgba(255, 255, 255, 0.06);
+    --bg-active: rgba(255, 255, 255, 0.09);
+    --bg-pill: #262626;
+
+    --fg-default: #e5e5e5;
+    --fg-strong: #fafafa;
+    --fg-muted: #a3a3a3;
+    --fg-subtle: #737373;
+    --fg-faint: #525252;
+
+    --border-default: #404040;
+    --border-input: #525252;
+    --border-focus: #e5e5e5;
+    --border-strong: #737373;
+
+    --neutral-50: #171717;
+    --neutral-100: #262626;
+    --neutral-200: #404040;
+    --neutral-300: #525252;
+    --neutral-400: #737373;
+    --neutral-500: #a3a3a3;
+    --neutral-600: #d4d4d4;
+    --neutral-700: #e5e5e5;
+    --neutral-800: #f5f5f5;
+    --neutral-900: #fafafa;
+
+    --primary-bg: #fafafa;
+    --primary-fg: #171717;
+    --primary-bg-hover: #e5e5e5;
+
+    --red-50: rgba(69, 10, 10, 0.45);
+    --red-300: #f87171;
+
+    --stat-basics-accent: #34d399;
+    --stat-basics-surface: rgba(6, 78, 59, 0.35);
+    --stat-basics-border: rgba(52, 211, 153, 0.35);
+    --stat-advanced-accent: #a78bfa;
+    --stat-advanced-surface: rgba(76, 29, 149, 0.35);
+    --stat-advanced-border: rgba(167, 139, 250, 0.35);
+
+    --background: var(--bg-canvas);
+    --foreground: var(--fg-default);
+  }
+}

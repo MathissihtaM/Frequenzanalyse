@@ -1,0 +1,9 @@
+{
+  "variableNameEmpty": "Numele nu trebuie să fie necompletat.",
+  "variableNameInvalid": "Doar litere, cifre și _; nu trebuie să înceapă cu o cifră.",
+  "variableNameReserved": "\"{name}\" este rezervat (constant / cuvânt cheie).",
+  "variableNameTaken": "Acest nume de variabilă este deja luat.",
+  "invalidExpression": "Expresie nevalidă",
+  "unknownVariable": "Variabila necunoscută „{name}” (nu este definită la Date).",
+  "evaluationFailed": "Evaluarea a eșuat (test)"
+}

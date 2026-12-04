@@ -1,0 +1,10 @@
+{
+  "mw": "MW",
+  "mwh": "MWh",
+  "eurPerMwh": "€/MWh",
+  "eurPerMw": "€/MW",
+  "eurPerMwH": "€/MW/h",
+  "ctPerKwh": "ct/kWh",
+  "hz": "Hz",
+  "percent": "%"
+}

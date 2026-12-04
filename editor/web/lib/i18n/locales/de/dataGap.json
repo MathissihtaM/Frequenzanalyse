@@ -1,0 +1,12 @@
+{
+  "title": "Mögliche Datenlücken in der Quelle",
+  "footer": "Dies deutet auf fehlende oder fehlerhafte Messpunkte beim Datenanbieter hin und ist kein Fehler der Darstellung.",
+  "closeAria": "Hinweis schließen",
+  "spikeOne": "1 Ausreißer",
+  "spikeMany": "{count} Ausreißer",
+  "spikeDetail": "(bis −{pct} % vom lokalen Median, z. B. um {time})",
+  "gapOne": "1 Zeitlücke",
+  "gapMany": "{count} Zeitlücken",
+  "gapDetail": "(größte: {hours} h ab {time})",
+  "joinAnd": " sowie "
+}

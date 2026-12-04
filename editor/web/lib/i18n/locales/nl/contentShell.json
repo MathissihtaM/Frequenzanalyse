@@ -1,0 +1,102 @@
+{
+  "dashboard": {
+    "h1": "Energiedashboard voor {zone} ({zoneCode})",
+    "lead": "PowerMonitor brengt KPI's, grafieken en netkaartlinks samen voor {zone} ({zoneCode}). ENTSO-E markt- en opwekkingsgegevens verschijnen naast register- en netwerkinformatie uit beschikbare openbare bronnen.",
+    "sections": {
+      "market": {
+        "title": "Markt en opwekking",
+        "body": "In één oogopslag: day-aheadprijzen, werkelijke zonne- en windproductie, belasting/verbruik, nettopositie, en prijzen en grensoverschrijdende stromen in de buurzones van {zoneCode}, afhankelijk van de beschikbaarheid van gegevens. De bijwerkfrequentie verschilt per bron; reeksen met werkelijke ENTSO-E-waarden hebben doorgaans een uurresolutie."
+      },
+      "grid": {
+        "title": "Net en infrastructuur",
+        "body": "Verken elektriciteitscentrales, transmissielijnen en onderstations op de afzonderlijke netwerkkaart."
+      },
+      "explorer": {
+        "title": "Verkenner en persoonlijke werkruimte",
+        "body": "Combineer tijdreeksen uit beschikbare bronnen voor de geselecteerde biedzone in de multi-bronnenverkenner. Nadat u bent ingelogd, slaat u favorieten, kaartindelingen en aangepaste analyses op om van het dashboard uw persoonlijke startpagina te maken."
+      },
+      "related": {
+        "title": "Verwante gebieden"
+      },
+      "sources": {
+        "title": "Gegevensbronnen",
+        "body": "ENTSO-E · SMARD · Netztransparenz · MaStR (Duits register) · OpenStreetMap · Fraunhofer ISE (op statistiekenpagina's, afhankelijk van de tijdreeks - niet in standaard gastwidgets)",
+        "bodyInternational": "ENTSO-E (elektriciteitsmarkt en -opwekking voor {zoneCode}) · OpenStreetMap (netwerkinfrastructuur). De beschikbaarheid van individuele tijdreeksen is afhankelijk van de geselecteerde biedzone en bron."
+      }
+    },
+    "links": {
+      "statistics": "Statistieken — tijdreekscatalogus voor {zoneCode}",
+      "map": "Gridkaart — transmissienet, centrales, daadwerkelijke opwekking",
+      "analytics": "Analytics — verkenner met meerdere bronnen",
+      "thematicMaps": "Thematische kaarten — op MaStR gebaseerde overlays"
+    },
+    "noscript": "PowerMonitor — energiedashboard voor {zone} ({zoneCode}). Voor interactieve grafieken en kaarten is JavaScript vereist. Statische toegangspunten: Statistieken · Netkaart · Analyses",
+    "skeleton": {
+      "chart": "Laaddiagram …",
+      "map": "Netkaart laden …",
+      "kpis": "KPI's laden …"
+    }
+  },
+  "map": {
+    "h1": "Wereldkaart van het elektriciteitsnet",
+    "lead": "Ontdek elektriciteitslijnen, onderstations en centrales wereldwijd met OpenStreetMap en beschikbare openbare bronnen. In Duitsland vullen MaStR-eenheden vanaf 100 kW de kaart aan; ENTSO-E-opwekkingsgegevens verschijnen waar een koppeling beschikbaar is.",
+    "sections": {
+      "layers": {
+        "title": "Kaartlagen en overlays",
+        "items": [
+          "Elektriciteitslijnen en gelijkstroomverbindingen wereldwijd uit OpenStreetMap en beschikbare openbare bronnen; bij inzoomen verschijnen meer spanningsniveaus en details.",
+          "Zichtbare spanningsniveaus, onderstations en andere netinfrastructuur hangen af van het zoomniveau, de kaartinstellingen en de beschikbare brongegevens.",
+          "In Duitsland: elektriciteitscentrales, windparken, fotovoltaïsche installaties en andere opwekkingseenheden die vanaf 100 kW in MaStR zijn geregistreerd; definitief buiten gebruik gestelde eenheden worden uitgefilterd. Deze drempel geldt voor MaStR-gegevens.",
+          "Voor gematchte planten: gerapporteerde ENTSO-E daadwerkelijke generatie in het detailpaneel en een link naar de generatietijdreeksen.",
+          "Netuitbreidingsprojecten in Duitsland van Netzausbau.de en optionele TYNDP 2024-planningslagen voor Europa."
+        ]
+      },
+      "scope": {
+        "title": "Reikwijdte",
+        "body": "De kaart toont elektriciteitsinfrastructuur wereldwijd op basis van OpenStreetMap en openbare bronnen. Dekking en details verschillen per regio en beschikbare bron; MaStR-gegevens hebben betrekking op Duitsland. De kaart toont geen gemeten stromen op elke lijn of bindende beschikbare aansluitcapaciteit. Opwekkingsgegevens hebben betrekking op de gekoppelde installatie en de weergegeven periode."
+      },
+      "related": {
+        "title": "Gerelateerde pagina's"
+      }
+    },
+    "links": {
+      "statisticsGrid": "Statistieken — net en balancering",
+      "thematicMaps": "Thematische kaarten (wind-, PV-, MaStR-overlays)",
+      "redispatch": "Redispatch-kaart",
+      "dashboard": "Dashboard — markt-KPI's en tijdreeksen",
+      "perPlant": "Opwekking van energiecentrales (ENTSO-E)",
+      "windMap": "Windenergiekaart Duitsland",
+      "pvMap": "Fotovoltaïsche kaart van Duitsland"
+    },
+    "placeholder": "Kaart laden — interactieve netkaart start na JavaScript.",
+    "placeholderAria": "Wereldkaart elektriciteitsnet — tijdelijke aanduiding totdat de interactieve kaart is geladen",
+    "noscript": "Wereldwijde PowerMonitor-netkaart, afhankelijk van beschikbare bronnen. Voor de interactieve kaart is JavaScript vereist. Register- en marktgegevens: Statistieken · Dashboard",
+    "helpLabel": "Kaartgids en gegevensbronnen",
+    "faqTitle": "Vragen over de kaart van het elektriciteitsnet",
+    "faq": [
+      {
+        "question": "Waar bevinden zich elektriciteitsleidingen en onderstations?",
+        "answer": "Zoek een plaats of verplaats de kaart naar uw regio. Zoom in voor meer lijnen, onderstations en details. Kies lijn- en planningslagen in de kaartinstellingen; de beschikbare spanningsniveaus verschillen per land en bron."
+      },
+      {
+        "question": "Welke energiecentrales zijn bij mij in de buurt?",
+        "answer": "De zoekfunctie vindt plaatsen en, in Duitsland, MaStR-installaties. Open een resultaat of klik op een symbool voor de beschikbare details en bronnen. Grote centrales verschijnen bij minder ver inzoomen; kleinere eenheden worden zichtbaar wanneer u verder inzoomt."
+      },
+      {
+        "question": "Kan ik de werkelijke opwekking van een energiecentrale zien?",
+        "answer": "Als een ENTSO-E-tijdreeks via de identificatie of naam aan een installatie kan worden gekoppeld, verschijnt deze in het detailpaneel. De weergave gebruikt uurwaarden. Niet elke installatie heeft een ENTSO-E-koppeling; een ontbrekende waarde betekent dus niet automatisch dat er geen opwekking is."
+      },
+      {
+        "question": "Hoe actueel zijn de net-, register- en opwekkingsgegevens?",
+        "answer": "Bronnen hebben verschillende updatecycli. OSM beschrijft de in kaart gebrachte infrastructuur, registers zoals het Duitse MaStR de geregistreerde installaties en ENTSO-E de gepubliceerde opwekking. Bekijk de weergegeven datums van de gegevens; de kaart biedt geen metingen van het net per seconde."
+      }
+    ],
+    "comparison": {
+      "title": "OpenInfraMap en PowerMonitor vergeleken",
+      "openInfraMap": "OpenInfraMap is een wereldwijde infrastructuurkaart gebaseerd op OpenStreetMap. Het omvat elektriciteitsnetwerken en energiecentrales, met landenstatistieken die de in kaart gebrachte inventaris beschrijven. Volgens OpenInfraMap zijn de weergegeven gegevens rechtstreeks afkomstig van OSM.",
+      "powerMonitor": "PowerMonitor combineert een wereldwijde OSM-netkaart met beschikbare openbare gegevens over installaties en registers. In Duitsland omvat dit MaStR-eenheden vanaf 100 kW; ENTSO-E-opwekkingstijdreeksen worden getoond waar een koppeling beschikbaar is. De dekking verschilt per regio en bron. Wind- en PV-kaarten en elektriciteitsmarktstatistieken bieden aanvullende context.",
+      "scope": "Beide kaarten bieden toegang tot OSM-infrastructuur wereldwijd. PowerMonitor koppelt deze aan beschikbare openbare gegevens over installaties, registers en gerapporteerde opwekking. Dekking en detailniveau verschillen per regio en bron; de gedeelde OSM-basis impliceert geen algemeen voordeel in netdekking.",
+      "sourceLabel": "OpenInfraMap: databronnen en achtergronden"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "archive": "FLUKE_051126.7z",
+    "extensions": {
+      ".IDX": 10,
+      ".BIN": 2,
+      ".ADM": 1,
+      ".INT": 1,
+      ".DAT": 193,
+      ".OVR": 1
+    }
+  },
+  {
+    "archive": "FLUKE_061126.7z",
+    "extensions": {
+      ".IDX": 12,
+      ".BIN": 4,
+      ".ADM": 2,
+      ".INT": 2,
+      ".DAT": 962,
+      ".OVR": 2
+    }
+  },
+  {
+    "archive": "FLUKE_1.7z",
+    "extensions": {
+      ".DAT": 11842,
+      ".IDX": 151,
+      ".BIN": 342,
+      ".ADM": 71,
+      ".INT": 113,
+      ".OVR": 71,
+      ".CYC": 191,
+      ".WAV": 193,
+      ".BMP": 42
+    }
+  },
+  {
+    "archive": "FLUKE_161126.7z",
+    "extensions": {
+      ".IDX": 10,
+      ".BIN": 2,
+      ".ADM": 1,
+      ".INT": 1,
+      ".DAT": 8065,
+      ".OVR": 1
+    }
+  },
+  {
+    "archive": "FLUKE_2.7z",
+    "extensions": {
+      ".DAT": 2369,
+      ".IDX": 10,
+      ".BIN": 5,
+      ".ADM": 2,
+      ".INT": 2,
+      ".OVR": 2,
+      ".CYC": 1,
+      ".WAV": 1
+    }
+  },
+  {
+    "archive": "FLUKE_290926.7z",
+    "extensions": {
+      ".IDX": 10,
+      ".BIN": 3,
+      ".CYC": 1,
+      ".WAV": 1,
+      ".ADM": 1,
+      ".INT": 1,
+      ".DAT": 8065,
+      ".OVR": 1
+    }
+  },
+  {
+    "archive": "FLUKE_3.7z",
+    "extensions": {
+      ".IDX": 22,
+      ".BIN": 17,
+      ".ADM": 7,
+      ".INT": 7,
+      ".DAT": 1290,
+      ".OVR": 7,
+      ".CYC": 3,
+      ".WAV": 3
+    }
+  },
+  {
+    "archive": "FLUKE_301026.7z",
+    "extensions": {
+      ".IDX": 10,
+      ".BIN": 3,
+      ".CYC": 1,
+      ".WAV": 1,
+      ".ADM": 1,
+      ".INT": 1,
+      ".DAT": 8641,
+      ".OVR": 1
+    }
+  }
+]

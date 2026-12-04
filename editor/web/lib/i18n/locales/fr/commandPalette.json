@@ -1,0 +1,11 @@
+{
+  "dialogLabel": "Rechercher et naviguer",
+  "placeholder": "Navigation, contenus enregistrés, statistiques…",
+  "noResults": "Aucun résultat",
+  "searchingPlants": "Recherche d’installations…",
+  "sectionNavigation": "Navigation",
+  "sectionMyMaps": "Mes cartes",
+  "sectionMyExplorations": "Mes analyses",
+  "sectionPlants": "Installations (MaStR)",
+  "ownMapFallback": "Carte personnalisée"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Análisis de uso",
+  "description": "Antes de que elijas y si rechazas el análisis detallado, tu navegador envía a Google Analytics visitas a páginas sin cookies de Analytics. PowerMonitor estima los visitantes y las visitas del mes con Umami, que alojamos nosotros. Si das tu consentimiento, se activan además el análisis detallado y el recuento separado de sesiones de PowerMonitor. El enlace inferior permite bloquear los tres.",
+  "privacyLink": "Política de privacidad",
+  "accept": "Permitir el análisis detallado",
+  "deny": "Rechazar el análisis detallado",
+  "settings": "Configuración de privacidad",
+  "settingsTitle": "Configuración de privacidad",
+  "settingsDescription": "Antes de que elijas y si rechazas el análisis detallado, tu navegador envía a Google Analytics visitas a páginas sin cookies de Analytics. PowerMonitor estima los visitantes y las visitas del mes con Umami, que alojamos nosotros. Si das tu consentimiento, se activan además el análisis detallado y el recuento separado de sesiones de PowerMonitor. El enlace inferior permite bloquear los tres.",
+  "enabled": "Análisis detallado y recuento de sesiones de PowerMonitor",
+  "disabled": "Medición básica con Google Analytics y Umami",
+  "save": "Guardar selección"
+}

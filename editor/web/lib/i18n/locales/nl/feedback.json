@@ -1,0 +1,22 @@
+{
+  "navLabel": "Feedback geven",
+  "title": "Feedback geven",
+  "description": "Wat kunnen we verbeteren? Je bericht gaat rechtstreeks naar het PowerMonitor-team.",
+  "category": "Waar gaat het over?",
+  "bug": "Fout",
+  "idea": "Idee",
+  "other": "Overig",
+  "message": "Je bericht",
+  "messagePlaceholder": "Beschrijf je opmerking zo concreet mogelijk …",
+  "contactEmail": "E-mail voor vragen (optioneel)",
+  "contactPlaceholder": "naam@voorbeeld.nl",
+  "privacyNote": "We sturen je bericht, de paginarubriek en eventueel je e-mailadres. Toestemming voor gebruiksstatistiek is niet nodig.",
+  "send": "Feedback verzenden",
+  "sending": "Verzenden …",
+  "thanks": "Bedankt! Je feedback is ontvangen.",
+  "unavailable": "Feedback is in deze omgeving nog niet ingesteld.",
+  "rateLimited": "Je hebt onlangs meerdere berichten verstuurd. Probeer het later opnieuw.",
+  "sendFailed": "Feedback kon niet worden verzonden. Probeer het opnieuw.",
+  "privacyTitle": "Feedback en bescherming tegen misbruik",
+  "privacyDetails": "Als je feedback verzendt, slaan we het bericht, de categorie, de globale paginarubriek, de taal en een eventueel antwoordadres op in Google Firestore. Websitefeedback wordt na 365 dagen automatisch verwijderd. Om spam te voorkomen beoordeelt Firebase App Check de browser met reCAPTCHA Enterprise zonder zichtbare opdracht. De server maakt uit het IP-adres een dagelijks wisselende pseudonieme code voor een verzendlimiet; het IP-adres zelf slaan we niet op. Deze code wordt na twee dagen verwijderd. Dit staat los van je keuze over gebruiksstatistiek."
+}

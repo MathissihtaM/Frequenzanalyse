@@ -1,0 +1,15 @@
+{
+  "tagline": "Rynki energii w Europie · Sieci na całym świecie",
+  "openDashboard": "Otwórz panel →",
+  "footerCredits": "powermonitor.net · ENTSO-E · OpenStreetMap · Publiczne krajowe źródła danych",
+  "solar": "Energia słoneczna",
+  "solarDesc": "Zasilanie i wydajność",
+  "price": "Cena prądu",
+  "priceDesc": "Dzień następny i dzień bieżący",
+  "mix": "Miks wytwarzania",
+  "mixDesc": "Wytwarzanie według technologii",
+  "gridMapDesc": "Elektrownie i linie przesyłowe",
+  "analyticsDesc": "Swobodnie łącz dane",
+  "allStats": "Wszystkie statystyki",
+  "allStatsDesc": "130+ szeregów czasowych"
+}

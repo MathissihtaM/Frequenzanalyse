@@ -1,0 +1,27 @@
+# Generated GUI files and local dependencies
+editor/web/node_modules/
+editor/web/.next/
+editor/web/out/
+editor/web/out-time-window/
+editor/web/build.log
+editor/web/*.tsbuildinfo
+
+# Raw measurements and derived exploratory results are not read by the GUI.
+# All GUI data lives in editor/web/public/lokal/ and is tracked.
+Messwerte Langzeitmessungen/
+results/
+analytics/
+marktdaten.json
+messdaten_inventar.json
+
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key

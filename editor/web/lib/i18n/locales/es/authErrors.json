@@ -1,0 +1,15 @@
+{
+  "auth/invalid-email": "Ingrese una dirección de correo electrónico válida.",
+  "auth/user-disabled": "Esta cuenta ha sido deshabilitada.",
+  "auth/user-not-found": "No existe ninguna cuenta con este correo electrónico.",
+  "auth/wrong-password": "Contraseña incorrecta.",
+  "auth/invalid-credential": "El correo electrónico o la contraseña son incorrectos.",
+  "auth/email-already-in-use": "Este correo electrónico ya está registrado.",
+  "auth/weak-password": "Contraseña demasiado débil (mínimo 6 caracteres).",
+  "auth/popup-closed-by-user": "Se cerró la ventana de inicio de sesión.",
+  "auth/popup-blocked": "La ventana emergente fue bloqueada. Por favor, permita e inténtelo de nuevo.",
+  "auth/network-request-failed": "Error de red: verifique su conexión.",
+  "auth/unauthorized-domain": "El inicio de sesión con Google no está autorizado en esta dirección. En local, usa localhost en lugar de 127.0.0.1.",
+  "auth/operation-not-allowed": "Este método de inicio de sesión no está activado en Firebase.",
+  "auth/too-many-requests": "Demasiados intentos de inicio de sesión. Inténtalo más tarde."
+}

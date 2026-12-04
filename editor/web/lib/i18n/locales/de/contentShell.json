@@ -1,0 +1,102 @@
+{
+  "dashboard": {
+    "h1": "Energie-Dashboard für {zone} ({zoneCode})",
+    "lead": "PowerMonitor bündelt Kennzahlen, Diagramme und Verknüpfungen zur Netzkarte für {zone} ({zoneCode}). Markt- und Erzeugungsdaten von ENTSO-E stehen neben Register- und Netzinformationen aus den verfügbaren öffentlichen Quellen.",
+    "sections": {
+      "market": {
+        "title": "Markt und Erzeugung",
+        "body": "Im Überblick: Day-Ahead-Preis, Solar- und Winderzeugung (Ist), Verbrauch/Last, Netto-Position sowie Preise und Grenzflüsse der Nachbarzonen von {zoneCode} — abhängig von der Datenverfügbarkeit. Aktualisierungsintervalle richten sich nach der jeweiligen Quelle — ENTSO-E-Istserien typischerweise in stündlicher Auflösung."
+      },
+      "grid": {
+        "title": "Netz und Infrastruktur",
+        "body": "Kraftwerke, Leitungen und Umspannwerke erkunden Sie auf der separaten Netzkarte."
+      },
+      "explorer": {
+        "title": "Explorer und persönliche Ansicht",
+        "body": "Im Multi-Source-Explorer lassen sich Zeitreihen aus den verfügbaren Quellen für die gewählte Marktzone kombinieren. Nach Anmeldung speichern Sie Favoriten, Kartenlayouts und eigene Auswertungen — das Dashboard wird zur persönlichen Startseite."
+      },
+      "related": {
+        "title": "Weiterführende Bereiche"
+      },
+      "sources": {
+        "title": "Datenquellen",
+        "body": "ENTSO-E · SMARD · Netztransparenz · Marktstammdatenregister (MaStR) · OpenStreetMap · Fraunhofer ISE (auf Statistikseiten, je nach Zeitreihe — nicht in den Standard-Gast-Widgets)",
+        "bodyInternational": "ENTSO-E (Strommarkt und Erzeugung für {zoneCode}) · OpenStreetMap (Netzinfrastruktur). Die Verfügbarkeit einzelner Zeitreihen hängt von der gewählten Marktzone und Quelle ab."
+      }
+    },
+    "links": {
+      "statistics": "Statistiken — Zeitreihen-Katalog {zoneCode}",
+      "map": "Netzkarte — Stromnetz, Kraftwerke, Ist-Erzeugung",
+      "analytics": "Analytics — Multi-Source-Explorer",
+      "thematicMaps": "Thematische Karten — MaStR-basierte Overlays"
+    },
+    "noscript": "PowerMonitor — Energie-Dashboard für {zone} ({zoneCode}). Interaktive Diagramme und Karten benötigen JavaScript. Statische Einstiege: Statistiken · Netzkarte · Analytics",
+    "skeleton": {
+      "chart": "Diagramm wird geladen …",
+      "map": "Netzkarte wird geladen …",
+      "kpis": "Kennzahlen werden geladen …"
+    }
+  },
+  "map": {
+    "h1": "Weltweite Stromnetzkarte",
+    "lead": "Stromleitungen, Umspannwerke und Kraftwerke weltweit erkunden. Die Karte verbindet OpenStreetMap mit verfügbaren öffentlichen Quellen und zeigt Quellenangaben sowie zugeordnete Erzeugungsdaten, soweit vorhanden.",
+    "sections": {
+      "layers": {
+        "title": "Kartenebenen und Overlays",
+        "items": [
+          "Stromleitungen und Gleichstromverbindungen weltweit aus OpenStreetMap und verfügbaren öffentlichen Quellen; beim Hineinzoomen kommen weitere Spannungsebenen und Details hinzu.",
+          "Sichtbare Spannungsebenen, Umspannwerke und weitere Netzinfrastruktur hängen von Zoomstufe, Karteneinstellungen und verfügbaren Quelldaten ab.",
+          "Kraftwerke, Windparks, Photovoltaik und weitere Erzeugungsanlagen aus verfügbaren Quellen. In Deutschland ergänzen registrierte MaStR-Anlagen ab 100 kW den Bestand; endgültig stillgelegte MaStR-Anlagen sind ausgefiltert.",
+          "Bei zugeordneten Kraftwerken: gemeldete ENTSO-E-Ist-Erzeugung im Detailpanel und Verknüpfung zur Erzeugungs-Zeitreihe.",
+          "Netzausbau-Vorhaben aus Netzausbau.de für Deutschland und optional TYNDP 2024 für Europa als einblendbare Planungsebenen."
+        ]
+      },
+      "scope": {
+        "title": "Einordnung",
+        "body": "Die weltweite Netzkarte verbindet Leitungsverläufe mit Anlagen- und Erzeugungsdaten. Abdeckung und Detailtiefe unterscheiden sich je Land und Quelle; eine vollständige Erfassung ist nicht zugesichert. Sie zeigt weder den gemessenen Stromfluss auf jeder einzelnen Leitung noch verbindlich freie Netzanschlusskapazitäten. Angaben zur Erzeugung gelten für die zugeordnete Anlage und den angezeigten Datenzeitraum."
+      },
+      "related": {
+        "title": "Verwandte Seiten"
+      }
+    },
+    "links": {
+      "statisticsGrid": "Statistiken Netz & Regelenergie",
+      "thematicMaps": "Thematische Karten (Wind, PV, MaStR-Overlays)",
+      "redispatch": "Redispatch-Karte",
+      "dashboard": "Dashboard — Markt-KPIs und Zeitreihen",
+      "perPlant": "Kraftwerks-Erzeugung (ENTSO-E)",
+      "windMap": "Windkraft-Karte Deutschland",
+      "pvMap": "Photovoltaik-Karte Deutschland"
+    },
+    "placeholder": "Karte wird geladen — interaktive Netzkarte startet nach JavaScript.",
+    "placeholderAria": "Weltweite Stromnetzkarte — Platzhalter bis zur interaktiven Karte",
+    "noscript": "PowerMonitor — weltweite Stromnetzkarte. Die interaktive Karte benötigt JavaScript. Register- und Marktdaten: Statistiken · Dashboard",
+    "helpLabel": "Kartenhilfe & Datenquellen",
+    "faqTitle": "Häufige Fragen zur Stromnetz-Karte",
+    "faq": [
+      {
+        "question": "Wo verlaufen Hochspannungsleitungen und wo stehen Umspannwerke?",
+        "answer": "Suchen Sie einen Ort oder verschieben Sie die Karte in Ihre Region. Zoomen Sie für weitere Leitungen, Umspannwerke und Details hinein. Über die Karteneinstellungen lassen sich Leitungs- und Planungsebenen wählen; die verfügbaren Spannungsebenen unterscheiden sich je Land und Quelle."
+      },
+      {
+        "question": "Welche Kraftwerke finde ich in meiner Nähe?",
+        "answer": "Die Kartensuche findet Orte und, in Deutschland, MaStR-Anlagen. Öffnen Sie einen Anlagentreffer oder klicken Sie ein Kraftwerkssymbol an, um die verfügbaren Angaben und Quellen zu sehen. Größere Anlagen sind früh sichtbar; kleinere Einheiten erscheinen beim Hineinzoomen."
+      },
+      {
+        "question": "Kann ich die tatsächliche Stromerzeugung eines Kraftwerks sehen?",
+        "answer": "Wenn eine ENTSO-E-Zeitreihe über Kennung oder Anlagenname zugeordnet werden kann, erscheint sie im Detailpanel. Die Darstellung nutzt Stundenwerte. Nicht jede Anlage besitzt eine zuordenbare ENTSO-E-Meldung; fehlende Werte bedeuten deshalb nicht automatisch eine Erzeugung von null."
+      },
+      {
+        "question": "Wie aktuell sind Leitungen, Registerdaten und Erzeugung?",
+        "answer": "Die Quellen haben unterschiedliche Aktualisierungszyklen. OSM beschreibt die kartierte Infrastruktur, Register wie das deutsche MaStR den registrierten Anlagenbestand und ENTSO-E die veröffentlichten Erzeugungswerte. Maßgeblich sind die jeweils angezeigten Datenstände; die Karte ist keine sekundengenaue Messung des Stromnetzes."
+      }
+    ],
+    "comparison": {
+      "title": "OpenInfraMap und PowerMonitor im Vergleich",
+      "openInfraMap": "OpenInfraMap ist eine weltweite Infrastrukturkarte auf Basis von OpenStreetMap. Dazu gehören Stromnetze und Kraftwerke; eigene Länderstatistiken erschließen den kartierten Bestand. Laut OpenInfraMap stammen die dargestellten Daten direkt aus OSM.",
+      "powerMonitor": "PowerMonitor verbindet weltweit kartierte Netzinfrastruktur aus OSM mit verfügbaren öffentlichen Anlagen- und Netzdaten. In Deutschland ergänzen MaStR-Anlagen ab 100 kW den Bestand. Soweit zuordenbar, sind ENTSO-E-Erzeugungszeitreihen verknüpft. Quellen und verfügbare Angaben lassen sich an den jeweiligen Objekten erkunden.",
+      "scope": "Beide Karten erschließen weltweit kartierte Infrastruktur. PowerMonitor ergänzt verfügbare Register- und Erzeugungsdaten; Umfang und Detailtiefe unterscheiden sich je Land und Quelle. Die gemeinsame OSM-Basis begründet keinen pauschalen Vorteil bei der Netzabdeckung.",
+      "sourceLabel": "OpenInfraMap: Datenquellen und Hintergrund"
+    }
+  }
+}

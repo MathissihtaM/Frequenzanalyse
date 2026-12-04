@@ -1,0 +1,219 @@
+{
+  "overviewHref": "/statistics",
+  "sections": {
+    "markt": {
+      "hub": "/statistics/market",
+      "groups": [
+        {
+          "key": "marketPrices",
+          "hrefs": [
+            "/statistics/market/day-ahead-price",
+            "/statistics/market/rebap",
+            "/statistics/market/neighbor-prices",
+            "/statistics/market/negative-price-hours",
+            "/statistics/market/net-position"
+          ]
+        },
+        {
+          "key": "marketEegIndices",
+          "hrefs": [
+            "/statistics/market/marketing-eeg",
+            "/statistics/market/market-premium"
+          ]
+        },
+        {
+          "key": "reservesBalancing",
+          "hrefs": [
+            "/statistics/market/procured-reserves",
+            "/statistics/market/reserve-fcr",
+            "/statistics/market/reserve-fcr-price",
+            "/statistics/market/imbalance-prices-clear"
+          ]
+        },
+        {
+          "key": "advanced",
+          "hrefs": [
+            "/statistics/market/gcc-ampel",
+            "/statistics/market/voaa",
+            "/statistics/market/aggregated-bids-afrr"
+          ]
+        }
+      ]
+    },
+    "erzeugung": {
+      "hub": "/statistics/generation",
+      "groups": [
+        {
+          "key": "genRenewables",
+          "hrefs": [
+            "/statistics/generation/solar",
+            "/statistics/generation/wind",
+            "/statistics/generation/biomass",
+            "/statistics/generation/other-renewables",
+            "/statistics/generation/waste",
+            "/statistics/generation/run-of-river",
+            "/statistics/generation/psr-b09",
+            "/statistics/generation/psr-b13",
+            "/statistics/generation/renewables-traffic-light",
+            "/statistics/generation/renewables-share-forecast",
+            "/statistics/generation/renewables-share-daily-average",
+            "/statistics/generation/tso-online-solar",
+            "/statistics/generation/public-vs-total-solar"
+          ]
+        },
+        {
+          "key": "genConventional",
+          "hrefs": [
+            "/statistics/generation/lignite",
+            "/statistics/generation/natural-gas",
+            "/statistics/generation/hard-coal",
+            "/statistics/generation/nuclear",
+            "/statistics/generation/psr-b03",
+            "/statistics/generation/psr-b06",
+            "/statistics/generation/psr-b07",
+            "/statistics/generation/psr-b08",
+            "/statistics/generation/psr-b20"
+          ]
+        },
+        {
+          "key": "genStorage",
+          "hrefs": [
+            "/statistics/generation/pumped-storage",
+            "/statistics/generation/psr-b10",
+            "/statistics/generation/psr-b12"
+          ]
+        },
+        {
+          "key": "genForecasts",
+          "hrefs": [
+            "/statistics/generation/forecast-solar-entsoe",
+            "/statistics/generation/forecast-wind-entsoe",
+            "/statistics/generation/forecast-total-entsoe",
+            "/statistics/generation/solar-forecast-vs-actual",
+            "/statistics/generation/wind-forecast-vs-actual",
+            "/statistics/generation/forecast-deviation",
+            "/statistics/generation/generation-forecasts-compared"
+          ]
+        },
+        {
+          "key": "genCapacityOutages",
+          "hrefs": [
+            "/statistics/generation/installed-capacity",
+            "/statistics/generation/installed-power-frh",
+            "/statistics/generation/battery-storage",
+            "/statistics/generation/per-plant",
+            "/statistics/generation/production-outages",
+            "/statistics/generation/outages-generation-units"
+          ]
+        },
+        {
+          "key": "genOverview",
+          "hrefs": [
+            "/statistics/generation/mix",
+            "/statistics/generation/longterm"
+          ]
+        },
+        {
+          "key": "advanced",
+          "hrefs": [
+            "/statistics/generation/outages-withdrawn"
+          ]
+        }
+      ]
+    },
+    "last": {
+      "hub": "/statistics/consumption",
+      "hubLayout": "flat",
+      "groups": [
+        {
+          "key": "basics",
+          "hrefs": [
+            "/statistics/consumption/actual-load",
+            "/statistics/consumption/electricity-balance",
+            "/statistics/consumption/load-forecasts-all",
+            "/statistics/consumption/load-forecasts-and-actual",
+            "/statistics/consumption/grid-load",
+            "/statistics/consumption/residual-load",
+            "/statistics/consumption/load-incl-self-consumption",
+            "/statistics/consumption/renewables-share-of-load",
+            "/statistics/generation/pumped-storage-consumption"
+          ]
+        }
+      ]
+    },
+    "international": {
+      "hub": "/statistics/international",
+      "groups": [
+        {
+          "key": "basics",
+          "hrefs": [
+            "/statistics/international/cbet",
+            "/statistics/international/scheduled-imports",
+            "/statistics/international/scheduled-exports",
+            "/statistics/international/transmission-outages",
+            "/statistics/international/border-flows",
+            "/statistics/international/scheduled-vs-physical",
+            "/statistics/international/flows/total"
+          ]
+        },
+        {
+          "key": "capacitiesNtc",
+          "hrefs": [
+            "/statistics/international/flows/border"
+          ]
+        },
+        {
+          "key": "advanced",
+          "hrefs": [
+            "/statistics/international/ntc-week-ahead",
+            "/statistics/international/ntc-month-ahead",
+            "/statistics/international/ntc-year-ahead",
+            "/statistics/international/offered-capacity-intraday"
+          ]
+        }
+      ]
+    },
+    "netz": {
+      "hub": "/statistics/grid",
+      "hubLayout": "flat",
+      "groups": [
+        {
+          "key": "basics",
+          "hrefs": [
+            "/statistics/grid/nrv-saldo",
+            "/statistics/grid/control-area-balances",
+            "/statistics/grid/prl",
+            "/statistics/grid/activated-balancing-energy",
+            "/statistics/grid/redispatch-volume",
+            "/statistics/grid/offshore-outages"
+          ]
+        },
+        {
+          "key": "advanced",
+          "hrefs": [
+            "/statistics/grid/nrv-saldo-comparison",
+            "/statistics/grid/nrv-difference",
+            "/statistics/grid/mfrr-satisfied",
+            "/statistics/grid/afrr-mfrr-optimization",
+            "/statistics/grid/mol-deviations"
+          ]
+        }
+      ]
+    }
+  },
+  "excludedFromNav": [
+    "/statistics/feed-in",
+    "/europe-flows/editor",
+    "/statistics/market/day-ahead-renewables",
+    "/statistics/market/negative-redispatch",
+    "/statistics/market/price-import-fr",
+    "/statistics/market/rebap-imbalance",
+    "/statistics/market/reserves",
+    "/statistics/market/imbalance-prices",
+    "/statistics/grid/balancing-energy",
+    "/statistics/consumption/load-vs-forecast",
+    "/statistics/grid/redispatch-events",
+    "/statistics/market/electricity-price",
+    "/statistics/market/spot-price-ct-kwh"
+  ]
+}

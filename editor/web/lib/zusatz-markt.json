@@ -1,0 +1,242 @@
+[
+  {
+    "id": "erdgas",
+    "label": "Erdgas",
+    "shortLabel": "Erdgas",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Erzeugung und Last",
+    "blobPath": "lokal/erdgas.json"
+  },
+  {
+    "id": "kohle",
+    "label": "Kohle (Braun- und Steinkohle)",
+    "shortLabel": "Kohle (Braun- und Steinkohle)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Erzeugung und Last",
+    "blobPath": "lokal/kohle.json"
+  },
+  {
+    "id": "biomasse",
+    "label": "Biomasse (einschl. Biogas)",
+    "shortLabel": "Biomasse (einschl. Biogas)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Erzeugung und Last",
+    "blobPath": "lokal/biomasse.json"
+  },
+  {
+    "id": "pumpspeicher",
+    "label": "Pumpspeicher · Erzeugung",
+    "shortLabel": "Pumpspeicher · Erzeugung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Erzeugung und Last",
+    "blobPath": "lokal/pumpspeicher.json"
+  },
+  {
+    "id": "biogas-modell",
+    "label": "Biogas (Biomasse × Jahresanteil 2025)",
+    "shortLabel": "Biogas (Biomasse × Jahresanteil 2025)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Erzeugung und Last",
+    "blobPath": "lokal/biogas-modell.json"
+  },
+  {
+    "id": "gas-kohle-biogas",
+    "label": "Gas, Kohle und geschätztes Biogas / Last",
+    "shortLabel": "Gas, Kohle und geschätztes Biogas / Last",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Erzeugung und Last",
+    "blobPath": "lokal/gas-kohle-biogas.json"
+  },
+  {
+    "id": "thermisch-anteil",
+    "label": "Gas, Kohle und Biomasse / Last",
+    "shortLabel": "Gas, Kohle und Biomasse / Last",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Erzeugung und Last",
+    "blobPath": "lokal/thermisch-anteil.json"
+  },
+  {
+    "id": "synchron-anteil",
+    "label": "Synchronmaschinen / Last (Näherung)",
+    "shortLabel": "Synchronmaschinen / Last (Näherung)",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Erzeugung und Last",
+    "blobPath": "lokal/synchron-anteil.json"
+  },
+  {
+    "id": "rebap",
+    "label": "reBAP · Unterdeckung",
+    "shortLabel": "reBAP · Unterdeckung",
+    "unit": "€/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie",
+    "blobPath": "lokal/rebap.json"
+  },
+  {
+    "id": "rebap-over",
+    "label": "reBAP · Überdeckung",
+    "shortLabel": "reBAP · Überdeckung",
+    "unit": "€/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie",
+    "blobPath": "lokal/rebap-over.json"
+  },
+  {
+    "id": "nrv-qs",
+    "label": "NRV-Saldo · qualitätsgesichert",
+    "shortLabel": "NRV-Saldo · qualitätsgesichert",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie",
+    "blobPath": "lokal/nrv-qs.json"
+  },
+  {
+    "id": "nrv-op",
+    "label": "NRV-Saldo · betrieblich",
+    "shortLabel": "NRV-Saldo · betrieblich",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie",
+    "blobPath": "lokal/nrv-op.json"
+  },
+  {
+    "id": "kw-11wd7bola5gdtn2t",
+    "label": "DT HKW-Niehl-2",
+    "shortLabel": "DT HKW-Niehl-2",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7bola5gdtn2t.json"
+  },
+  {
+    "id": "kw-11wd7bola5ggtn2e",
+    "label": "GT HKW-Niehl-2",
+    "shortLabel": "GT HKW-Niehl-2",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7bola5ggtn2e.json"
+  },
+  {
+    "id": "kw-11wd7brau5g-gudh",
+    "label": "GuD Dormagen",
+    "shortLabel": "GuD Dormagen",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7brau5g-gudh.json"
+  },
+  {
+    "id": "kw-11wd7kwkn-20-eew",
+    "label": "Knapsack 2",
+    "shortLabel": "Knapsack 2",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7kwkn-20-eew.json"
+  },
+  {
+    "id": "kw-11wd7kwkn-kw-een",
+    "label": "Knapsack 1",
+    "shortLabel": "Knapsack 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7kwkn-kw-een.json"
+  },
+  {
+    "id": "kw-11wd7neur1b--f-l",
+    "label": "Neurath F",
+    "shortLabel": "Neurath F",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7neur1b--f-l.json"
+  },
+  {
+    "id": "kw-11wd7neur1b--g-i",
+    "label": "Neurath G",
+    "shortLabel": "Neurath G",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7neur1b--g-i.json"
+  },
+  {
+    "id": "kw-11wd7nied1b--g-c",
+    "label": "Niederaußem G",
+    "shortLabel": "Niederaußem G",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7nied1b--g-c.json"
+  },
+  {
+    "id": "kw-11wd7nied1b--h-9",
+    "label": "Niederaußem H",
+    "shortLabel": "Niederaußem H",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7nied1b--h-9.json"
+  },
+  {
+    "id": "kw-11wd7nied1b--k-0",
+    "label": "Niederaußem K (BoA 1)",
+    "shortLabel": "Niederaußem K (BoA 1)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7nied1b--k-0.json"
+  },
+  {
+    "id": "kw-11wd7opla1g--318",
+    "label": "HKW-Niehl-3",
+    "shortLabel": "HKW-Niehl-3",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Großkraftwerke bei Bonn",
+    "blobPath": "lokal/kw-11wd7opla1g--318.json"
+  },
+  {
+    "id": "bonn-kraftwerke",
+    "label": "Bonn · meldende Großkraftwerksblöcke",
+    "shortLabel": "Bonn · meldende Großkraftwerksblöcke",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Region Bonn · 50 km",
+    "blobPath": "lokal/bonn-kraftwerke.json"
+  }
+]

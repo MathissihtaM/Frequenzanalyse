@@ -1,0 +1,102 @@
+[
+  {
+    "id": "mainz-pv",
+    "label": "Mainz-Finthen · PV (Wettermodell, stündlich)",
+    "shortLabel": "Mainz-Finthen · PV (Wettermodell, stündlich)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Region Mainz-Finthen · 50 km",
+    "blobPath": "lokal/mainz-pv.json"
+  },
+  {
+    "id": "mainz-wind",
+    "label": "Mainz-Finthen · Wind (Wettermodell, stündlich)",
+    "shortLabel": "Mainz-Finthen · Wind (Wettermodell, stündlich)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Region Mainz-Finthen · 50 km",
+    "blobPath": "lokal/mainz-wind.json"
+  },
+  {
+    "id": "mainz-ee",
+    "label": "Mainz-Finthen · Wind + PV (Wettermodell, stündlich)",
+    "shortLabel": "Mainz-Finthen · Wind + PV (Wettermodell, stündlich)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Region Mainz-Finthen · 50 km",
+    "blobPath": "lokal/mainz-ee.json"
+  },
+  {
+    "id": "mainz-batterie",
+    "label": "Mainz-Finthen · Großbatterie-Ausspeisung (Modell)",
+    "shortLabel": "Mainz-Finthen · Großbatterie-Ausspeisung (Modell)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Region Mainz-Finthen · 50 km",
+    "blobPath": "lokal/mainz-batterie.json"
+  },
+  {
+    "id": "mainz-kraftwerke",
+    "label": "Mainz · Kraftwerke Mainz-Wiesbaden (3 Blockreihen)",
+    "shortLabel": "Mainz · Kraftwerke Mainz-Wiesbaden (3 Blockreihen)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Region Mainz-Finthen · 50 km",
+    "blobPath": "lokal/mainz-kraftwerke.json"
+  },
+  {
+    "id": "messort-pv",
+    "label": "PV-Potenzial am Messort",
+    "shortLabel": "PV-Potenzial am Messort",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Am jeweiligen Messort · 50 km",
+    "blobPath": "lokal/messort-pv.json"
+  },
+  {
+    "id": "messort-wind",
+    "label": "Windpotenzial am Messort",
+    "shortLabel": "Windpotenzial am Messort",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Am jeweiligen Messort · 50 km",
+    "blobPath": "lokal/messort-wind.json"
+  },
+  {
+    "id": "messort-ee",
+    "label": "Wind- und PV-Potenzial am Messort",
+    "shortLabel": "Wind- und PV-Potenzial am Messort",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Am jeweiligen Messort · 50 km",
+    "blobPath": "lokal/messort-ee.json"
+  },
+  {
+    "id": "messort-batterie",
+    "label": "Großbatterie-Ausspeisung (Modell) am Messort",
+    "shortLabel": "Großbatterie-Ausspeisung (Modell) am Messort",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Am jeweiligen Messort · 50 km",
+    "blobPath": "lokal/messort-batterie.json"
+  },
+  {
+    "id": "messort-kraftwerke",
+    "label": "Gemeldete Großkraftwerksleistung am Messort",
+    "shortLabel": "Gemeldete Großkraftwerksleistung am Messort",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Am jeweiligen Messort · 50 km",
+    "blobPath": "lokal/messort-kraftwerke.json"
+  }
+]

@@ -1,0 +1,104 @@
+﻿MESSDATEN: ERSTER UEBERBLICK (03.12.2026)
+
+Archive: 13; Dateien: 42,783; entpackte Nutzdaten: 14.850 GB (dezimal).
+Ablage: Messwerte Langzeitmessungen/Entpackt; je Archiv eigener Unterordner.
+Originalarchive bleiben erhalten. Dateianzahl und Gesamtnutzdatenumfang je Archiv gegen Archivverzeichnis geprueft.
+
+DATENFORMAT
+Fuenf tabulatorgetrennte TXT-Exporte, UTF-16 Little Endian, Dezimalkomma.
+Datum und Uhrzeit stehen getrennt; keine Zeitzone im Export. Leere letzte Spalte vorhanden.
+Die 10s-Frequenzkanaele stehen neben der Frequenz; das Zeilenraster ist nicht automatisch deren unabhaengiges Messintervall.
+Leistungsharmonische 0 bis 50 im Header (abweichend von der Formulierung bis Ordnung 51 in Bitte_Lesen.txt).
+Neben Frequenz u.a. Vrms, Spannungs-/Strom-Crest-Faktoren, THD W und K-Faktor. Einheiten/Normierung der Harmonischen vor physikalischer Interpretation mit Geraeteexport abgleichen.
+
+MESSREIHEN UND PRUEFUNGEN
+
+langzeitmessung_011026_301026_Frequenz.txt
+  Zeilen: 2,592,000; benannte Spalten: 10
+  Erste/letzte Geraetezeit: 01.10.2026 00:00:01.000 -- 31.10.2026 00:00:00.000
+  Zeitdifferenzen (ms: Anzahl): {'1000': 2591999}
+  Zeilen mit abweichender Spaltenzahl: 0
+  Nichtleere Statusfelder: 0; Details: {}
+  Frequenz Min: Min 49.875000; Mittel 49.998933; Max 50.106000; leer 0; ungueltig 0
+  Frequenz Avg: Min 49.875000; Mittel 49.999225; Max 50.106000; leer 0; ungueltig 0
+  Frequenz Max: Min 49.875000; Mittel 49.999523; Max 50.106000; leer 0; ungueltig 0
+  Frequenz 10s Avg: Min 49.879000; Mittel 49.999229; Max 50.104000; leer 0; ungueltig 0
+  Vorhandene Kanaele: Frequenz Avg, Frequenz 10s Avg
+
+Langzeitmessung_0110_3010.txt
+  Zeilen: 2,592,000; benannte Spalten: 246
+  Erste/letzte Geraetezeit: 01.10.2026 00:00:01.000 -- 31.10.2026 00:00:00.000
+  Zeitdifferenzen (ms: Anzahl): {'1000': 2591999}
+  Zeilen mit abweichender Spaltenzahl: 0
+  Nichtleere Statusfelder: 0; Details: {}
+  Vrms ph-n L1N Avg: Min 227.580000; Mittel 233.147328; Max 236.210000; leer 0; ungueltig 0
+  Frequenz Min: Min 49.875000; Mittel 49.998933; Max 50.106000; leer 0; ungueltig 0
+  Frequenz Avg: Min 49.875000; Mittel 49.999225; Max 50.106000; leer 0; ungueltig 0
+  Frequenz Max: Min 49.875000; Mittel 49.999523; Max 50.106000; leer 0; ungueltig 0
+  Frequenz 10s Avg: Min 49.879000; Mittel 49.999229; Max 50.104000; leer 0; ungueltig 0
+  THD W L1N Avg: Min 0.030000; Mittel 0.053165; Max 0.080000; leer 0; ungueltig 0
+  K-Faktor W L1N Avg: Min 1.010000; Mittel 1.019702; Max 1.030000; leer 0; ungueltig 0
+  Vorhandene Kanaele: Vrms ph-n L1N Avg, Vrms ph-n NG Avg, Spannung Crest Faktor L1N Avg, Spannung Crest Faktor NG Avg, Strom Crest Faktor L1 Avg, Strom Crest Faktor N Avg, Frequenz Avg, Frequenz 10s Avg, THD W L1N Avg, K-Faktor W L1N Avg, Leistungsharmonische0 L1N Avg, Leistungsharmonische1 L1N Avg, Leistungsharmonische2 L1N Avg, Leistungsharmonische3 L1N Avg, Leistungsharmonische4 L1N Avg, Leistungsharmonische5 L1N Avg, Leistungsharmonische6 L1N Avg, Leistungsharmonische7 L1N Avg, Leistungsharmonische8 L1N Avg, Leistungsharmonische9 L1N Avg, Leistungsharmonische10 L1N Avg, Leistungsharmonische11 L1N Avg, Leistungsharmonische12 L1N Avg, Leistungsharmonische13 L1N Avg, Leistungsharmonische14 L1N Avg, Leistungsharmonische15 L1N Avg, Leistungsharmonische16 L1N Avg, Leistungsharmonische17 L1N Avg, Leistungsharmonische18 L1N Avg, Leistungsharmonische19 L1N Avg, Leistungsharmonische20 L1N Avg, Leistungsharmonische21 L1N Avg, Leistungsharmonische22 L1N Avg, Leistungsharmonische23 L1N Avg, Leistungsharmonische24 L1N Avg, Leistungsharmonische25 L1N Avg, Leistungsharmonische26 L1N Avg, Leistungsharmonische27 L1N Avg, Leistungsharmonische28 L1N Avg, Leistungsharmonische29 L1N Avg, Leistungsharmonische30 L1N Avg, Leistungsharmonische31 L1N Avg, Leistungsharmonische32 L1N Avg, Leistungsharmonische33 L1N Avg, Leistungsharmonische34 L1N Avg, Leistungsharmonische35 L1N Avg, Leistungsharmonische36 L1N Avg, Leistungsharmonische37 L1N Avg, Leistungsharmonische38 L1N Avg, Leistungsharmonische39 L1N Avg, Leistungsharmonische40 L1N Avg, Leistungsharmonische41 L1N Avg, Leistungsharmonische42 L1N Avg, Leistungsharmonische43 L1N Avg, Leistungsharmonische44 L1N Avg, Leistungsharmonische45 L1N Avg, Leistungsharmonische46 L1N Avg, Leistungsharmonische47 L1N Avg, Leistungsharmonische48 L1N Avg, Leistungsharmonische49 L1N Avg, Leistungsharmonische50 L1N Avg
+
+Langzeitmessung_051126.txt
+  Zeilen: 57,600; benannte Spalten: 246
+  Erste/letzte Geraetezeit: 05.11.2026 09:43:00.250 -- 05.11.2026 13:43:00.000
+  Zeitdifferenzen (ms: Anzahl): {'250': 57599}
+  Zeilen mit abweichender Spaltenzahl: 0
+  Nichtleere Statusfelder: 0; Details: {}
+  Vrms ph-n L1N Avg: Min 232.790000; Mittel 234.424819; Max 235.530000; leer 0; ungueltig 0
+  Frequenz Min: Min 49.955000; Mittel 50.012575; Max 50.079000; leer 0; ungueltig 0
+  Frequenz Avg: Min 49.955000; Mittel 50.012591; Max 50.079000; leer 0; ungueltig 0
+  Frequenz Max: Min 49.955000; Mittel 50.012609; Max 50.079000; leer 0; ungueltig 0
+  Frequenz 10s Avg: Min 49.956000; Mittel 50.012611; Max 50.079000; leer 0; ungueltig 0
+  THD W L1N Avg: Min 0.020000; Mittel 0.032807; Max 0.140000; leer 0; ungueltig 0
+  K-Faktor W L1N Avg: Min 1.020000; Mittel 1.030154; Max 1.100000; leer 0; ungueltig 0
+  Vorhandene Kanaele: Vrms ph-n L1N Avg, Vrms ph-n NG Avg, Spannung Crest Faktor L1N Avg, Spannung Crest Faktor NG Avg, Strom Crest Faktor L1 Avg, Strom Crest Faktor N Avg, Frequenz Avg, Frequenz 10s Avg, THD W L1N Avg, K-Faktor W L1N Avg, Leistungsharmonische0 L1N Avg, Leistungsharmonische1 L1N Avg, Leistungsharmonische2 L1N Avg, Leistungsharmonische3 L1N Avg, Leistungsharmonische4 L1N Avg, Leistungsharmonische5 L1N Avg, Leistungsharmonische6 L1N Avg, Leistungsharmonische7 L1N Avg, Leistungsharmonische8 L1N Avg, Leistungsharmonische9 L1N Avg, Leistungsharmonische10 L1N Avg, Leistungsharmonische11 L1N Avg, Leistungsharmonische12 L1N Avg, Leistungsharmonische13 L1N Avg, Leistungsharmonische14 L1N Avg, Leistungsharmonische15 L1N Avg, Leistungsharmonische16 L1N Avg, Leistungsharmonische17 L1N Avg, Leistungsharmonische18 L1N Avg, Leistungsharmonische19 L1N Avg, Leistungsharmonische20 L1N Avg, Leistungsharmonische21 L1N Avg, Leistungsharmonische22 L1N Avg, Leistungsharmonische23 L1N Avg, Leistungsharmonische24 L1N Avg, Leistungsharmonische25 L1N Avg, Leistungsharmonische26 L1N Avg, Leistungsharmonische27 L1N Avg, Leistungsharmonische28 L1N Avg, Leistungsharmonische29 L1N Avg, Leistungsharmonische30 L1N Avg, Leistungsharmonische31 L1N Avg, Leistungsharmonische32 L1N Avg, Leistungsharmonische33 L1N Avg, Leistungsharmonische34 L1N Avg, Leistungsharmonische35 L1N Avg, Leistungsharmonische36 L1N Avg, Leistungsharmonische37 L1N Avg, Leistungsharmonische38 L1N Avg, Leistungsharmonische39 L1N Avg, Leistungsharmonische40 L1N Avg, Leistungsharmonische41 L1N Avg, Leistungsharmonische42 L1N Avg, Leistungsharmonische43 L1N Avg, Leistungsharmonische44 L1N Avg, Leistungsharmonische45 L1N Avg, Leistungsharmonische46 L1N Avg, Leistungsharmonische47 L1N Avg, Leistungsharmonische48 L1N Avg, Leistungsharmonische49 L1N Avg, Leistungsharmonische50 L1N Avg
+
+Langzeitmessung_051126_061126.txt
+  Zeilen: 230,400; benannte Spalten: 246
+  Erste/letzte Geraetezeit: 05.11.2026 16:00:00.250 -- 06.11.2026 08:00:00.000
+  Zeitdifferenzen (ms: Anzahl): {'250': 230399}
+  Zeilen mit abweichender Spaltenzahl: 0
+  Nichtleere Statusfelder: 0; Details: {}
+  Vrms ph-n L1N Avg: Min 230.280000; Mittel 233.933654; Max 236.970000; leer 0; ungueltig 0
+  Frequenz Min: Min 49.908000; Mittel 49.994812; Max 50.072000; leer 0; ungueltig 0
+  Frequenz Avg: Min 49.908000; Mittel 49.994828; Max 50.072000; leer 0; ungueltig 0
+  Frequenz Max: Min 49.908000; Mittel 49.994845; Max 50.072000; leer 0; ungueltig 0
+  Frequenz 10s Avg: Min 49.910000; Mittel 49.994823; Max 50.070000; leer 0; ungueltig 0
+  THD W L1N Avg: Min 0.010000; Mittel 0.028001; Max 0.150000; leer 0; ungueltig 0
+  K-Faktor W L1N Avg: Min 1.020000; Mittel 1.036191; Max 1.160000; leer 0; ungueltig 0
+  Vorhandene Kanaele: Vrms ph-n L1N Avg, Vrms ph-n NG Avg, Spannung Crest Faktor L1N Avg, Spannung Crest Faktor NG Avg, Strom Crest Faktor L1 Avg, Strom Crest Faktor N Avg, Frequenz Avg, Frequenz 10s Avg, THD W L1N Avg, K-Faktor W L1N Avg, Leistungsharmonische0 L1N Avg, Leistungsharmonische1 L1N Avg, Leistungsharmonische2 L1N Avg, Leistungsharmonische3 L1N Avg, Leistungsharmonische4 L1N Avg, Leistungsharmonische5 L1N Avg, Leistungsharmonische6 L1N Avg, Leistungsharmonische7 L1N Avg, Leistungsharmonische8 L1N Avg, Leistungsharmonische9 L1N Avg, Leistungsharmonische10 L1N Avg, Leistungsharmonische11 L1N Avg, Leistungsharmonische12 L1N Avg, Leistungsharmonische13 L1N Avg, Leistungsharmonische14 L1N Avg, Leistungsharmonische15 L1N Avg, Leistungsharmonische16 L1N Avg, Leistungsharmonische17 L1N Avg, Leistungsharmonische18 L1N Avg, Leistungsharmonische19 L1N Avg, Leistungsharmonische20 L1N Avg, Leistungsharmonische21 L1N Avg, Leistungsharmonische22 L1N Avg, Leistungsharmonische23 L1N Avg, Leistungsharmonische24 L1N Avg, Leistungsharmonische25 L1N Avg, Leistungsharmonische26 L1N Avg, Leistungsharmonische27 L1N Avg, Leistungsharmonische28 L1N Avg, Leistungsharmonische29 L1N Avg, Leistungsharmonische30 L1N Avg, Leistungsharmonische31 L1N Avg, Leistungsharmonische32 L1N Avg, Leistungsharmonische33 L1N Avg, Leistungsharmonische34 L1N Avg, Leistungsharmonische35 L1N Avg, Leistungsharmonische36 L1N Avg, Leistungsharmonische37 L1N Avg, Leistungsharmonische38 L1N Avg, Leistungsharmonische39 L1N Avg, Leistungsharmonische40 L1N Avg, Leistungsharmonische41 L1N Avg, Leistungsharmonische42 L1N Avg, Leistungsharmonische43 L1N Avg, Leistungsharmonische44 L1N Avg, Leistungsharmonische45 L1N Avg, Leistungsharmonische46 L1N Avg, Leistungsharmonische47 L1N Avg, Leistungsharmonische48 L1N Avg, Leistungsharmonische49 L1N Avg, Leistungsharmonische50 L1N Avg
+
+Langzeitmessung_091126_151126.txt
+  Zeilen: 2,419,200; benannte Spalten: 124
+  Erste/letzte Geraetezeit: 09.11.2026 00:00:00.250 -- 16.11.2026 00:00:00.000
+  Zeitdifferenzen (ms: Anzahl): {'250': 2419199}
+  Zeilen mit abweichender Spaltenzahl: 0
+  Nichtleere Statusfelder: 0; Details: {}
+  Vrms ph-n L1N Avg: Min 228.810000; Mittel 233.412017; Max 236.840000; leer 0; ungueltig 0
+  Frequenz Avg: Min 49.874000; Mittel 50.001196; Max 50.130000; leer 0; ungueltig 0
+  Frequenz 10s Avg: Min 49.879000; Mittel 50.001198; Max 50.127000; leer 0; ungueltig 0
+  THD W L1N Avg: Min 0.010000; Mittel 0.028998; Max 0.220000; leer 0; ungueltig 0
+  K-Faktor W L1N Avg: Min 1.010000; Mittel 1.035960; Max 1.210000; leer 0; ungueltig 0
+  Vorhandene Kanaele: Vrms ph-n L1N Avg, Vrms ph-n NG Avg, Spannung Crest Faktor L1N Avg, Spannung Crest Faktor NG Avg, Strom Crest Faktor L1 Avg, Strom Crest Faktor N Avg, Frequenz Avg, Frequenz 10s Avg, THD W L1N Avg, K-Faktor W L1N Avg, Leistungsharmonische0 L1N Avg, Leistungsharmonische1 L1N Avg, Leistungsharmonische2 L1N Avg, Leistungsharmonische3 L1N Avg, Leistungsharmonische4 L1N Avg, Leistungsharmonische5 L1N Avg, Leistungsharmonische6 L1N Avg, Leistungsharmonische7 L1N Avg, Leistungsharmonische8 L1N Avg, Leistungsharmonische9 L1N Avg, Leistungsharmonische10 L1N Avg, Leistungsharmonische11 L1N Avg, Leistungsharmonische12 L1N Avg, Leistungsharmonische13 L1N Avg, Leistungsharmonische14 L1N Avg, Leistungsharmonische15 L1N Avg, Leistungsharmonische16 L1N Avg, Leistungsharmonische17 L1N Avg, Leistungsharmonische18 L1N Avg, Leistungsharmonische19 L1N Avg, Leistungsharmonische20 L1N Avg, Leistungsharmonische21 L1N Avg, Leistungsharmonische22 L1N Avg, Leistungsharmonische23 L1N Avg, Leistungsharmonische24 L1N Avg, Leistungsharmonische25 L1N Avg, Leistungsharmonische26 L1N Avg, Leistungsharmonische27 L1N Avg, Leistungsharmonische28 L1N Avg, Leistungsharmonische29 L1N Avg, Leistungsharmonische30 L1N Avg, Leistungsharmonische31 L1N Avg, Leistungsharmonische32 L1N Avg, Leistungsharmonische33 L1N Avg, Leistungsharmonische34 L1N Avg, Leistungsharmonische35 L1N Avg, Leistungsharmonische36 L1N Avg, Leistungsharmonische37 L1N Avg, Leistungsharmonische38 L1N Avg, Leistungsharmonische39 L1N Avg, Leistungsharmonische40 L1N Avg, Leistungsharmonische41 L1N Avg, Leistungsharmonische42 L1N Avg, Leistungsharmonische43 L1N Avg, Leistungsharmonische44 L1N Avg, Leistungsharmonische45 L1N Avg, Leistungsharmonische46 L1N Avg, Leistungsharmonische47 L1N Avg, Leistungsharmonische48 L1N Avg, Leistungsharmonische49 L1N Avg, Leistungsharmonische50 L1N Avg
+
+EINORDNUNG
+Oktober: Mainz-Finthen, Wohngebiet (laut Begleitdatei).
+November 9.-16.: Bonn, Buero (laut Begleitdatei).
+Weitere Novembermessungen: Testreihen; genaue Standorte nicht aus den Dateinamen ableiten.
+Zeitumstellung am 25.10.2026: Geraet hat laut Begleitdatei nicht automatisch umgestellt. Fuer Zeitreihenvergleiche nach Umstellung ist die lokale Geraetezeit daher um eine Stunde zurueckzusetzen. Originale wurden nicht veraendert. Die genaue Zeitbasis vor UTC-Konvertierung bestaetigen.
+Oktober enthaelt Min/Avg/Max, Bonn nur Avg. Min/Max innerhalb eines Intervalls lassen sich aus Bonn nicht rekonstruieren.
+Die Kurzreihen nicht ungeprueft mit den Hauptreihen zusammenfuegen.
+Der reine Oktober-Frequenzexport und der grosse Oktoberexport stimmen bei allen Zeitstempeln und Frequenz-Avg-Werten exakt ueberein (SHA-256 der projizierten Spalten). Daher nicht doppelt zaehlen; andere Spalten sind durch diesen Vergleich nicht abgedeckt.
+
+FLUKE-ROHDATEN
+Acht Archive enthalten proprietaere DAT/BIN/ADM/IDX/OVR/INT sowie teilweise CYC/WAV und BMP.
+Diese Dateien sind entpackt und inventarisiert, aber nicht als physikalische Messwerte dekodiert.
+Laut Begleitdatei lassen sie sich mit passender Fluke-Software exportieren. Keine Software installiert.
+
+PRUEFUMFANG
+Alle TXT-Zeilen: Zeitraster, Spaltenzahl und nichtleere Statusfelder.
+Numerische Vollpruefung: Frequenz Min/Avg/Max, Frequenz 10s Avg, Vrms L1N Avg, THD W L1N Avg, K-Faktor W L1N Avg, soweit vorhanden.
+Die uebrigen numerischen Kanaele sind anhand der Header erfasst; keine vollstaendige fachliche Plausibilitaetspruefung aller Harmonischen.
+Maschinenlesbare Details: messdaten_inventar.json, fluke_formate.json und Entpackt/archive_inventory.json.

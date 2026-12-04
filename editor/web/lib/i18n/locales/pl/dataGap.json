@@ -1,0 +1,12 @@
+{
+  "title": "Możliwe luki w danych w źródle",
+  "footer": "Wskazuje to na brakujące lub błędne pomiary od dostawcy danych i nie jest błędem wyświetlania.",
+  "closeAria": "Odrzuć powiadomienie",
+  "spikeOne": "1 wartość odstająca",
+  "spikeMany": "{count} wartości odstające",
+  "spikeDetail": "(do −{pct} % od lokalnej mediany, np. przy {time})",
+  "gapOne": "1 przerwa czasowa",
+  "gapMany": "{count} przerw czasowych",
+  "gapDetail": "(największy: {hours} h z {time})",
+  "joinAnd": " i "
+}

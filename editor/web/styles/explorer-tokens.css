@@ -1,0 +1,66 @@
+/* Design tokens for Analytics explorer (Eigene Auswertungen V4). */
+:root {
+  --bg-canvas: #f5f5f4;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f5f5f5;
+  --bg-hover: #f4f4f5;
+  --bg-active: #e7e5e4;
+  --bg-pill: #f4f4f5;
+  --fg-default: #404040;
+  --fg-strong: #171717;
+  --fg-muted: #737373;
+  --fg-subtle: #a3a3a3;
+  --fg-faint: #d4d4d4;
+  --border-default: #e5e5e5;
+  --border-subtle: #e5e5e5;
+  --border-strong: #d4d4d4;
+  --border-input: #d4d4d4;
+  --border-focus: #525252;
+  --neutral-100: #f5f5f5;
+  --neutral-200: #e5e5e5;
+  --neutral-300: #d4d4d4;
+  --neutral-400: #a3a3a3;
+  --neutral-700: #404040;
+  --neutral-800: #262626;
+  --neutral-900: #171717;
+  --primary-bg: #171717;
+  --primary-fg: #ffffff;
+  --primary-bg-hover: #262626;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 6px 16px rgb(0 0 0 / 0.08);
+  --red-50: #fef2f2;
+  --red-300: #fca5a5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-canvas: #0c0a09;
+    --bg-surface: #171717;
+    --bg-surface-muted: #1c1917;
+    --bg-hover: #292524;
+    --bg-active: #44403c;
+    --bg-pill: #292524;
+    --fg-default: #e7e5e4;
+    --fg-strong: #fafaf9;
+    --fg-muted: #a8a29e;
+    --fg-subtle: #78716c;
+    --fg-faint: #57534e;
+    --border-default: #44403c;
+    --border-subtle: #44403c;
+    --border-strong: #57534e;
+    --border-input: #57534e;
+    --border-focus: #a8a29e;
+    --neutral-100: #f5f5f4;
+    --neutral-800: #292524;
+    --neutral-900: #fafaf9;
+    --primary-bg: #fafaf9;
+    --primary-fg: #171717;
+    --primary-bg-hover: #e7e5e4;
+    --red-50: rgba(69, 10, 10, 0.4);
+    --red-300: #f87171;
+  }
+}

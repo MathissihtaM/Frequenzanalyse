@@ -1,0 +1,15 @@
+{
+  "tagline": "Strommärkte in Europa · Stromnetze weltweit",
+  "openDashboard": "Dashboard öffnen →",
+  "footerCredits": "powermonitor.net · ENTSO-E · OpenStreetMap · Öffentliche nationale Datenquellen",
+  "solar": "Solar",
+  "solarDesc": "Einspeisung & Kapazitäten",
+  "price": "Strompreis",
+  "priceDesc": "Day-Ahead & Intraday",
+  "mix": "Strommix",
+  "mixDesc": "Erzeugung nach Typ",
+  "gridMapDesc": "Kraftwerke & Leitungen",
+  "analyticsDesc": "Daten frei kombinieren",
+  "allStats": "Alle Statistiken",
+  "allStatsDesc": "130+ Zeitreihen"
+}

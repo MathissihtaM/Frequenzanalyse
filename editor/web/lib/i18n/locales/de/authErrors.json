@@ -1,0 +1,15 @@
+{
+  "auth/invalid-email": "Bitte eine gültige E-Mail-Adresse eingeben.",
+  "auth/user-disabled": "Dieser Account ist deaktiviert.",
+  "auth/user-not-found": "Es existiert kein Account mit dieser E-Mail.",
+  "auth/wrong-password": "Falsches Passwort.",
+  "auth/invalid-credential": "E-Mail oder Passwort ist falsch.",
+  "auth/email-already-in-use": "Diese E-Mail ist bereits registriert.",
+  "auth/weak-password": "Passwort zu schwach (min. 6 Zeichen).",
+  "auth/popup-closed-by-user": "Anmelde-Fenster wurde geschlossen.",
+  "auth/popup-blocked": "Pop-up wurde blockiert. Bitte zulassen und neu versuchen.",
+  "auth/network-request-failed": "Netzwerkfehler – Verbindung prüfen.",
+  "auth/unauthorized-domain": "Google-Anmeldung ist auf dieser Adresse nicht freigegeben. Lokal bitte localhost statt 127.0.0.1 verwenden.",
+  "auth/operation-not-allowed": "Dieser Anmeldeweg ist in Firebase nicht aktiviert.",
+  "auth/too-many-requests": "Zu viele Anmeldeversuche. Bitte später erneut versuchen."
+}

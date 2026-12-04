@@ -1,0 +1,199 @@
+.card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+}
+
+.metricField { display: flex; min-width: 0; flex-direction: column; gap: 4px; }
+.metricField label { font-size: 11px; font-weight: 500; color: var(--fg-muted); }
+.metricField select { width: 100%; min-width: 0; min-height: 32px; padding: 5px 24px 5px 8px; border: 1px solid var(--border-default); border-radius: 6px; background-color: var(--bg-surface); color: var(--fg-default); font: inherit; font-size: 12px; }
+
+.card .zoneField {
+  width: 100%;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.zoneField > label {
+  color: var(--fg-muted);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.zoneField > button {
+  width: 88px;
+  min-height: 28px;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.modeGroup {
+  min-width: 0;
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  background: var(--bg-pill);
+  overflow: hidden;
+}
+
+.card .timeTabs {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  gap: 2px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 2px 2px 0;
+}
+
+.timeTabs > button {
+  min-height: 24px;
+  flex: 1;
+  border-radius: 4px 4px 0 0;
+  padding: 4px 6px;
+  font-size: 11px;
+}
+
+.timeTabs > button[aria-selected="true"] {
+  background: var(--bg-surface);
+  box-shadow: none;
+}
+
+.modeBody {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--bg-surface);
+  padding: 6px 8px;
+}
+
+.timestamps {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+}
+
+.timestamps > div {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.timestamps dt {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--fg-muted);
+  font-size: 10px;
+  line-height: 1.3;
+}
+
+.timestamps dd {
+  flex-shrink: 0;
+  margin: 0;
+  color: var(--fg-muted);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+
+.timestamps time {
+  white-space: nowrap;
+}
+
+.period {
+  margin: 0;
+  color: var(--fg-muted);
+  font-size: 10px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+.rangeControls {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rangeControls :global(.mode-tabs[role="tablist"]) {
+  max-width: 100%;
+  flex-wrap: wrap;
+  gap: 2px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+
+.rangeControls :global(.mode-tabs[role="tablist"]) > button {
+  font-size: 10px;
+  padding: 3px 5px;
+}
+
+.rangeControls :global(.mode-tabs[role="tablist"]) > button[aria-selected="true"] {
+  background: var(--bg-pill);
+  box-shadow: none;
+}
+
+.statField {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+  color: var(--fg-muted);
+  font-size: 10px;
+}
+
+.statField > select {
+  width: 100%;
+  min-width: 0;
+  min-height: 28px;
+  border: 1px solid var(--border-default);
+  border-radius: 4px;
+  background: var(--bg-surface);
+  padding: 4px 6px;
+  color: var(--fg-default);
+  font: inherit;
+  font-size: 11px;
+}
+
+.rangeControls :global(.stats-time-range-custom) {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rangeControls :global(.explorer-datetime-wrap),
+.rangeControls :global(.explorer-datetime-pill) {
+  width: 100%;
+  min-width: 0;
+}
+
+.rangeControls input[type="datetime-local"] {
+  width: 100%;
+  min-width: 0;
+}
+
+.scale {
+  min-width: 0;
+  border-top: 1px solid var(--border-default);
+  padding-top: 12px;
+}
+
+.notice {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+}

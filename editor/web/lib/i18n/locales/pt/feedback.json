@@ -1,0 +1,22 @@
+{
+  "navLabel": "Enviar opinião",
+  "title": "Enviar opinião",
+  "description": "O que podemos melhorar? A tua mensagem chega diretamente à equipa PowerMonitor.",
+  "category": "Qual é o assunto?",
+  "bug": "Erro",
+  "idea": "Ideia",
+  "other": "Outro",
+  "message": "A tua mensagem",
+  "messagePlaceholder": "Descreve a tua opinião com o máximo de detalhe …",
+  "contactEmail": "E-mail para resposta (opcional)",
+  "contactPlaceholder": "nome@exemplo.pt",
+  "privacyNote": "Enviamos a mensagem, a secção da página e, opcionalmente, o teu e-mail. Não é necessário consentir as estatísticas.",
+  "send": "Enviar opinião",
+  "sending": "A enviar …",
+  "thanks": "Obrigado! Recebemos a tua opinião.",
+  "unavailable": "As opiniões ainda não estão configuradas neste ambiente.",
+  "rateLimited": "Enviaste várias mensagens recentemente. Tenta novamente mais tarde.",
+  "sendFailed": "Não foi possível enviar a opinião. Tenta novamente.",
+  "privacyTitle": "Opiniões e proteção contra abusos",
+  "privacyDetails": "Ao enviar uma opinião, guardamos a mensagem, a categoria, a secção geral, o idioma e um eventual endereço para resposta no Google Firestore. As opiniões do site são eliminadas automaticamente após 365 dias. Para evitar spam, o Firebase App Check avalia o navegador com reCAPTCHA Enterprise sem desafio visível. O servidor deriva do endereço IP um identificador pseudónimo que muda diariamente para limitar os envios; não guardamos o próprio endereço IP. O identificador é eliminado após dois dias. Este tratamento não depende da tua escolha sobre estatísticas."
+}

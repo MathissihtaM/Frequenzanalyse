@@ -1,0 +1,22 @@
+{
+  "navLabel": "Wyślij opinię",
+  "title": "Wyślij opinię",
+  "description": "Co możemy poprawić? Twoja wiadomość trafi bezpośrednio do zespołu PowerMonitor.",
+  "category": "Czego dotyczy opinia?",
+  "bug": "Błąd",
+  "idea": "Pomysł",
+  "other": "Inne",
+  "message": "Twoja wiadomość",
+  "messagePlaceholder": "Opisz swoją uwagę możliwie konkretnie …",
+  "contactEmail": "E-mail do odpowiedzi (opcjonalnie)",
+  "contactPlaceholder": "nazwa@przyklad.pl",
+  "privacyNote": "Przesyłamy wiadomość, sekcję strony i opcjonalnie adres e-mail. Zgoda na statystyki nie jest wymagana.",
+  "send": "Wyślij opinię",
+  "sending": "Wysyłanie …",
+  "thanks": "Dziękujemy! Twoja opinia dotarła.",
+  "unavailable": "Opinie nie są jeszcze skonfigurowane w tym środowisku.",
+  "rateLimited": "Ostatnio wysłano kilka wiadomości. Spróbuj ponownie później.",
+  "sendFailed": "Nie udało się wysłać opinii. Spróbuj ponownie.",
+  "privacyTitle": "Opinie i ochrona przed nadużyciami",
+  "privacyDetails": "Po przesłaniu opinii zapisujemy wiadomość, kategorię, ogólną sekcję strony, język i ewentualny adres do odpowiedzi w Google Firestore. Opinie z witryny są automatycznie usuwane po 365 dniach. Aby ograniczyć spam, Firebase App Check ocenia przeglądarkę za pomocą reCAPTCHA Enterprise bez widocznego zadania. Serwer wyznacza z adresu IP codziennie zmieniający się pseudonimowy identyfikator służący ograniczeniu liczby wysyłek; samego adresu IP nie zapisujemy. Identyfikator jest usuwany po dwóch dniach. Nie zależy to od zgody na statystyki."
+}

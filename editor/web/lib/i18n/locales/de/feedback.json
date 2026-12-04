@@ -1,0 +1,22 @@
+{
+  "navLabel": "Feedback geben",
+  "title": "Feedback geben",
+  "description": "Was können wir verbessern? Deine Nachricht erreicht direkt das PowerMonitor-Team.",
+  "category": "Worum geht es?",
+  "bug": "Fehler",
+  "idea": "Idee",
+  "other": "Sonstiges",
+  "message": "Deine Nachricht",
+  "messagePlaceholder": "Beschreibe dein Anliegen möglichst konkret …",
+  "contactEmail": "E-Mail für Rückfragen (optional)",
+  "contactPlaceholder": "name@beispiel.de",
+  "privacyNote": "Wir senden deine Nachricht, die Seitenrubrik und optional deine E-Mail. Keine Nutzungsanalyse ist dafür erforderlich.",
+  "send": "Feedback senden",
+  "sending": "Wird gesendet …",
+  "thanks": "Danke! Dein Feedback ist angekommen.",
+  "unavailable": "Feedback ist in dieser Umgebung noch nicht eingerichtet.",
+  "rateLimited": "Du hast zuletzt mehrfach Feedback gesendet. Bitte versuche es später erneut.",
+  "sendFailed": "Feedback konnte nicht gesendet werden. Bitte versuche es erneut.",
+  "privacyTitle": "Feedback und Missbrauchsschutz",
+  "privacyDetails": "Wenn Sie Feedback senden, speichern wir Nachricht, Kategorie, groben Seitenbereich, Sprache und eine freiwillig angegebene Antwortadresse in Google Firestore. Web-Feedback wird nach 365 Tagen automatisch gelöscht. Zum Schutz vor Spam prüft Firebase App Check Ihren Browser mit reCAPTCHA Enterprise ohne sichtbare Aufgabe. Der Server bildet aus der IP-Adresse eine täglich wechselnde pseudonyme Kennung für ein Sendelimit; die IP-Adresse selbst speichern wir nicht. Diese Kennung wird nach zwei Tagen gelöscht. Die Verarbeitung erfolgt unabhängig von Ihrer Entscheidung zur Nutzungsanalyse."
+}

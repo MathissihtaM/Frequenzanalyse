@@ -1,0 +1,12 @@
+{
+  "title": "Posibles lagunas de datos en la fuente",
+  "footer": "Esto indica mediciones faltantes o defectuosas del proveedor de datos y no es un error de visualización.",
+  "closeAria": "Desestimar aviso",
+  "spikeOne": "1 valor atípico",
+  "spikeMany": "{count} valores atípicos",
+  "spikeDetail": "(hasta −{pct} % de la mediana local, por ejemplo, en {time})",
+  "gapOne": "1 intervalo de tiempo",
+  "gapMany": "{count} intervalos de tiempo",
+  "gapDetail": "(más grande: {hours} h de {time})",
+  "joinAnd": " y "
+}

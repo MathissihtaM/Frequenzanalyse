@@ -1,0 +1,15 @@
+{
+  "tagline": "Piețe de energie din Europa · Rețele din întreaga lume",
+  "openDashboard": "Deschide tabloul de bord →",
+  "footerCredits": "powermonitor.net · ENTSO-E · OpenStreetMap · Surse publice naționale de date",
+  "solar": "Energie solară",
+  "solarDesc": "Alimentare și capacitate",
+  "price": "Prețul energiei electrice",
+  "priceDesc": "Day-ahead & intraday",
+  "mix": "Mix de producție",
+  "mixDesc": "Producție după tehnologie",
+  "gridMapDesc": "Centrale electrice și linii de transport",
+  "analyticsDesc": "Combină datele liber",
+  "allStats": "Toate statisticile",
+  "allStatsDesc": "130+ serii cronologice"
+}

@@ -1,0 +1,987 @@
+[
+  {
+    "source": "/statistiken/international/transmission-outages/[zone]",
+    "destination": "/statistics/international/transmission-outages/[zone]",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/renewables-share-daily-average",
+    "destination": "/statistics/generation/renewables-share-daily-average",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/offered-capacity-day-ahead",
+    "destination": "/statistics/international/offered-capacity-day-ahead",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/generation-forecasts-compared",
+    "destination": "/statistics/generation/generation-forecasts-compared",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/offered-capacity-intraday",
+    "destination": "/statistics/international/offered-capacity-intraday",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/verbrauch/load-incl-self-consumption",
+    "destination": "/statistics/consumption/load-incl-self-consumption",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/pumped-storage-consumption",
+    "destination": "/statistics/generation/pumped-storage-consumption",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/verbrauch/load-forecasts-and-actual",
+    "destination": "/statistics/consumption/load-forecasts-and-actual",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/renewables-share-forecast",
+    "destination": "/statistics/generation/renewables-share-forecast",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/scheduled-vs-physical",
+    "destination": "/statistics/international/scheduled-vs-physical",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/consumption/last-inkl-eigenverbrauch",
+    "destination": "/statistics/consumption/load-incl-self-consumption",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/verbrauch/renewables-share-of-load",
+    "destination": "/statistics/consumption/renewables-share-of-load",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/outages-generation-units",
+    "destination": "/statistics/generation/outages-generation-units",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/renewables-traffic-light",
+    "destination": "/statistics/generation/renewables-traffic-light",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/solar-forecast-vs-actual",
+    "destination": "/statistics/generation/solar-forecast-vs-actual",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/transmission-outages",
+    "destination": "/statistics/international/transmission-outages",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/wind-forecast-vs-actual",
+    "destination": "/statistics/generation/wind-forecast-vs-actual",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/installierte-kapazitaet",
+    "destination": "/statistics/generation/installed-capacity",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/activated-balancing-prices",
+    "destination": "/statistics/market/activated-balancing-prices",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/forecast-gesamt-entsoe",
+    "destination": "/statistics/generation/forecast-total-entsoe",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/forecast-solar-entsoe",
+    "destination": "/statistics/generation/forecast-solar-entsoe",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/forecast-total-entsoe",
+    "destination": "/statistics/generation/forecast-total-entsoe",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/hydro-reservoir-level",
+    "destination": "/statistics/generation/hydro-reservoir-level",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/public-vs-total-solar",
+    "destination": "/statistics/generation/public-vs-total-solar",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/renewables-share-live",
+    "destination": "/statistics/generation/renewables-share-live",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/activated-balancing-energy",
+    "destination": "/statistics/grid/activated-balancing-energy",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/scheduled-exports",
+    "destination": "/statistics/international/scheduled-exports",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/scheduled-imports",
+    "destination": "/statistics/international/scheduled-imports",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/installierte-leistung",
+    "destination": "/statistics/generation/installed-power-frh",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/ee-anteil-tagesmittel",
+    "destination": "/statistics/generation/renewables-share-daily-average",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/forecast-wind-entsoe",
+    "destination": "/statistics/generation/forecast-wind-entsoe",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/flows/[neighbor]",
+    "destination": "/statistics/international/flows/[neighbor]",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/installed-power-frh",
+    "destination": "/statistics/generation/installed-power-frh",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/ntc-month-ahead",
+    "destination": "/statistics/international/ntc-month-ahead",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/pumpspeicher-konsum",
+    "destination": "/statistics/generation/pumped-storage-consumption",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/prognose-abweichung",
+    "destination": "/statistics/generation/forecast-deviation",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/prognosen-vergleich",
+    "destination": "/statistics/generation/generation-forecasts-compared",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/consumption/lastprognosen-alle",
+    "destination": "/statistics/consumption/load-forecasts-all",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/verbrauch/load-forecasts-all",
+    "destination": "/statistics/consumption/load-forecasts-all",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/forecast-deviation",
+    "destination": "/statistics/generation/forecast-deviation",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/forecast-tso-solar",
+    "destination": "/statistics/generation/forecast-tso-solar",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/installed-capacity",
+    "destination": "/statistics/generation/installed-capacity",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/production-outages",
+    "destination": "/statistics/generation/production-outages",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/ntc-week-ahead",
+    "destination": "/statistics/international/ntc-week-ahead",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/ntc-year-ahead",
+    "destination": "/statistics/international/ntc-year-ahead",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/imbalance-prices-clear",
+    "destination": "/statistics/market/imbalance-prices-clear",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/ee-anteil-prognose",
+    "destination": "/statistics/generation/renewables-share-forecast",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/consumption/ee-anteil-an-last",
+    "destination": "/statistics/consumption/renewables-share-of-load",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/forecast-tso-wind",
+    "destination": "/statistics/generation/forecast-tso-wind",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/outages-withdrawn",
+    "destination": "/statistics/generation/outages-withdrawn",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/afrr-mfrr-optimization",
+    "destination": "/statistics/grid/afrr-mfrr-optimization",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/ntc-day-ahead",
+    "destination": "/statistics/international/ntc-day-ahead",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/imbalance-preise-rein",
+    "destination": "/statistics/market/imbalance-prices-clear",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/uenb-online-solar",
+    "destination": "/statistics/generation/tso-online-solar",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/aktivierte-regelenergie",
+    "destination": "/statistics/grid/activated-balancing-energy",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/consumption/load-vs-forecast",
+    "destination": "/statistics/consumption/load-forecasts-and-actual",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/verbrauch/load-vs-forecast",
+    "destination": "/statistics/consumption/load-vs-forecast",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/other-renewables",
+    "destination": "/statistics/generation/other-renewables",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/tso-online-solar",
+    "destination": "/statistics/generation/tso-online-solar",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/control-area-balances",
+    "destination": "/statistics/grid/control-area-balances",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/border-flows",
+    "destination": "/statistics/international/border-flows",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/flows/border",
+    "destination": "/statistics/international/flows/border",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/aggregated-bids-afrr",
+    "destination": "/statistics/market/aggregated-bids-afrr",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/day-ahead-renewables",
+    "destination": "/statistics/market/day-ahead-renewables",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/negative-price-hours",
+    "destination": "/statistics/market/negative-price-hours",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/wasserkraft-lauf",
+    "destination": "/statistics/generation/run-of-river",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/uenb-online-wind",
+    "destination": "/statistics/generation/tso-online-wind",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/day-ahead-renewables",
+    "destination": "/statistics/market/day-ahead-price",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/battery-storage",
+    "destination": "/statistics/generation/battery-storage",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/tso-online-wind",
+    "destination": "/statistics/generation/tso-online-wind",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/nrv-saldo-comparison",
+    "destination": "/statistics/grid/nrv-saldo-comparison",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/flows/total",
+    "destination": "/statistics/international/flows/total",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/intraday-continuous",
+    "destination": "/statistics/market",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/negative-redispatch",
+    "destination": "/statistics/market/negative-redispatch",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/international/grenzfluesse",
+    "destination": "/statistics/international/border-flows",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/international/flows/gesamt",
+    "destination": "/statistics/international/flows/total",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/negative-redispatch",
+    "destination": "/statistics/grid/redispatch-volume",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/pumped-storage",
+    "destination": "/statistics/generation/pumped-storage",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/prognose-solar",
+    "destination": "/statistics/generation/solar-forecast-vs-actual",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/wasserspeicher",
+    "destination": "/statistics/generation/hydro-reservoir-level",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/verbrauch/residual-load",
+    "destination": "/statistics/consumption/residual-load",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/electricity-price",
+    "destination": "/statistics/market/electricity-price",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/procured-reserves",
+    "destination": "/statistics/market/procured-reserves",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/reserve-fcr-price",
+    "destination": "/statistics/market/reserve-fcr-price",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/spot-price-ct-kwh",
+    "destination": "/statistics/market/spot-price-ct-kwh",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/imbalance-volumen",
+    "destination": "/statistics/market/imbalance-volume",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/prognose-wind",
+    "destination": "/statistics/generation/wind-forecast-vs-actual",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/per-kraftwerk",
+    "destination": "/statistics/generation/per-plant",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/consumption/residuallast",
+    "destination": "/statistics/consumption/residual-load",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/nrv-saldi-vergleich",
+    "destination": "/statistics/grid/nrv-saldo-comparison",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/srl-mrl-optimierung",
+    "destination": "/statistics/grid/afrr-mfrr-optimization",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/international/map/editor",
+    "destination": "/europe-flows/editor",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/run-of-river",
+    "destination": "/statistics/generation/run-of-river",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/redispatch-events",
+    "destination": "/statistics/grid/redispatch-events",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/redispatch-volume",
+    "destination": "/statistics/grid/redispatch-volume",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/imbalance-prices",
+    "destination": "/statistics/market/imbalance-prices",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/imbalance-volume",
+    "destination": "/statistics/market/imbalance-volume",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/spotpreis-ct-kwh",
+    "destination": "/statistics/market/spot-price-ct-kwh",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/imbalance-preise",
+    "destination": "/statistics/market/imbalance-prices",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/consumption/vs-prognose",
+    "destination": "/statistics/consumption/load-vs-forecast",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/redispatch-volumen",
+    "destination": "/statistics/grid/redispatch-volume",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/kapazitaetsreserve",
+    "destination": "/statistics/grid/capacity-reserve",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/imbalance-prices",
+    "destination": "/statistics/market/imbalance-prices-clear",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/verbrauch/actual-load",
+    "destination": "/statistics/consumption/actual-load",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/natural-gas",
+    "destination": "/statistics/generation/natural-gas",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/balancing-energy",
+    "destination": "/statistics/grid/balancing-energy",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/capacity-reserve",
+    "destination": "/statistics/grid/capacity-reserve",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/offshore-outages",
+    "destination": "/statistics/grid/offshore-outages",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/day-ahead-price",
+    "destination": "/statistics/market/day-ahead-price",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/neighbor-prices",
+    "destination": "/statistics/market/neighbor-prices",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/price-import-fr",
+    "destination": "/statistics/market/price-import-fr",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/rebap-imbalance",
+    "destination": "/statistics/market/rebap-imbalance",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/day-ahead-preis",
+    "destination": "/statistics/market/day-ahead-price",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/preis-import-fr",
+    "destination": "/statistics/market/price-import-fr",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/sonstige-ee",
+    "destination": "/statistics/generation/other-renewables",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/kernenergie",
+    "destination": "/statistics/generation/nuclear",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/price-import-fr",
+    "destination": "/statistics/international/border-flows",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/rebap-imbalance",
+    "destination": "/statistics/market/rebap",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/market-premium",
+    "destination": "/statistics/market/market-premium",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/nachbar-preise",
+    "destination": "/statistics/market/neighbor-prices",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/negativstunden",
+    "destination": "/statistics/market/negative-price-hours",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/braunkohle",
+    "destination": "/statistics/generation/lignite",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/steinkohle",
+    "destination": "/statistics/generation/hard-coal",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/ee-anteile",
+    "destination": "/statistics/generation/renewables-share-live",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/consumption/prognosen",
+    "destination": "/statistics/consumption/load-forecasts-and-actual",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/mol-abweichungen",
+    "destination": "/statistics/grid/mol-deviations",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/balancing-energy",
+    "destination": "/statistics/grid/activated-balancing-energy",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/verbrauch/grid-load",
+    "destination": "/statistics/consumption/grid-load",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/hard-coal",
+    "destination": "/statistics/generation/hard-coal",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/per-plant",
+    "destination": "/statistics/generation/per-plant",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/mfrr-satisfied",
+    "destination": "/statistics/grid/mfrr-satisfied",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/mol-deviations",
+    "destination": "/statistics/grid/mol-deviations",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/nrv-difference",
+    "destination": "/statistics/grid/nrv-difference",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/aep-estimator",
+    "destination": "/statistics/market",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/marketing-eeg",
+    "destination": "/statistics/market/marketing-eeg",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/aep-schaetzer",
+    "destination": "/statistics/market",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/ausfaelle",
+    "destination": "/statistics/generation/production-outages",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/consumption/ist-last",
+    "destination": "/statistics/consumption/actual-load",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international/cbet",
+    "destination": "/statistics/international/cbet",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/net-position",
+    "destination": "/statistics/market/net-position",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/marktpraemie",
+    "destination": "/statistics/market/market-premium",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/biomasse",
+    "destination": "/statistics/generation/biomass",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/ee-ampel",
+    "destination": "/statistics/generation/renewables-traffic-light",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/nrv-frequency",
+    "destination": "/statistics/grid/nrv-saldo",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/biomass",
+    "destination": "/statistics/generation/biomass",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/lignite",
+    "destination": "/statistics/generation/lignite",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/nuclear",
+    "destination": "/statistics/generation/nuclear",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/psr-b03",
+    "destination": "/statistics/generation/psr-b03",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/psr-b06",
+    "destination": "/statistics/generation/psr-b06",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/psr-b07",
+    "destination": "/statistics/generation/psr-b07",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/psr-b08",
+    "destination": "/statistics/generation/psr-b08",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/psr-b09",
+    "destination": "/statistics/generation/psr-b09",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/psr-b10",
+    "destination": "/statistics/generation/psr-b10",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/psr-b12",
+    "destination": "/statistics/generation/psr-b12",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/psr-b13",
+    "destination": "/statistics/generation/psr-b13",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/psr-b20",
+    "destination": "/statistics/generation/psr-b20",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/reserve-fcr",
+    "destination": "/statistics/market/reserve-fcr",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/nrv-differenz",
+    "destination": "/statistics/grid/nrv-difference",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/nrv-frequency",
+    "destination": "/statistics/grid/nrv-saldo",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/erdgas",
+    "destination": "/statistics/generation/natural-gas",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/generation/abfall",
+    "destination": "/statistics/generation/waste",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/regelenergie",
+    "destination": "/statistics/grid/balancing-energy",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/international/map",
+    "destination": "/europe-flows",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/solar",
+    "destination": "/statistics/generation/solar",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/waste",
+    "destination": "/statistics/generation/waste",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/gcc-ampel",
+    "destination": "/statistics/market/gcc-ampel",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/wind",
+    "destination": "/statistics/generation/wind",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/nrv-saldo",
+    "destination": "/statistics/grid/nrv-saldo",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/reserves",
+    "destination": "/statistics/market/reserves",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/frequency",
+    "destination": "/statistics/grid/nrv-saldo",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/reserves",
+    "destination": "/statistics/market/procured-reserves",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung/mix",
+    "destination": "/statistics/generation/mix",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/international",
+    "destination": "/statistics/international",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/frequency",
+    "destination": "/statistics/grid/nrv-saldo",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/frequenz",
+    "destination": "/statistics/grid/nrv-saldo",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/frequenz",
+    "destination": "/statistics/grid/nrv-saldo",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/grid/rz-saldi",
+    "destination": "/statistics/grid/control-area-balances",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/einspeisung",
+    "destination": "/statistics/feed-in",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/rebap",
+    "destination": "/statistics/market/rebap",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/voaa",
+    "destination": "/statistics/market/voaa",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/verbrauch",
+    "destination": "/statistics/consumption",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/erzeugung",
+    "destination": "/statistics/generation",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid/prl",
+    "destination": "/statistics/grid/prl",
+    "permanent": true
+  },
+  {
+    "source": "/karte/einstellungen",
+    "destination": "/map?settings=layers",
+    "permanent": true
+  },
+  {
+    "source": "/karte/darstellung",
+    "destination": "/map?settings=appearance",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt",
+    "destination": "/statistics/market",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/grid",
+    "destination": "/statistics/grid",
+    "permanent": true
+  },
+  {
+    "source": "/karte/operators",
+    "destination": "/map/operators",
+    "permanent": true
+  },
+  {
+    "source": "/map/appearance",
+    "destination": "/map?settings=appearance",
+    "permanent": true
+  },
+  {
+    "source": "/map/settings",
+    "destination": "/map?settings=layers",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken",
+    "destination": "/statistics",
+    "permanent": true
+  },
+  {
+    "source": "/forecasts",
+    "destination": "/pmforecast",
+    "permanent": true
+  },
+  {
+    "source": "/explorer",
+    "destination": "/analytics",
+    "permanent": true
+  },
+  {
+    "source": "/karte",
+    "destination": "/map",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/aep-estimator",
+    "destination": "/statistics/market",
+    "permanent": true
+  },
+  {
+    "source": "/statistics/market/intraday-continuous",
+    "destination": "/statistics/market",
+    "permanent": true
+  },
+  {
+    "source": "/statistiken/markt/aep-schaetzer",
+    "destination": "/statistics/market",
+    "permanent": true
+  }
+]

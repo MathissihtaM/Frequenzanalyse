@@ -1,0 +1,22 @@
+{
+  "navLabel": "Trimite feedback",
+  "title": "Trimite feedback",
+  "description": "Ce putem îmbunătăți? Mesajul tău ajunge direct la echipa PowerMonitor.",
+  "category": "Despre ce este vorba?",
+  "bug": "Eroare",
+  "idea": "Idee",
+  "other": "Altceva",
+  "message": "Mesajul tău",
+  "messagePlaceholder": "Descrie sugestia cât mai concret …",
+  "contactEmail": "E-mail pentru răspuns (opțional)",
+  "contactPlaceholder": "nume@exemplu.ro",
+  "privacyNote": "Trimitem mesajul, secțiunea paginii și, opțional, adresa de e-mail. Nu este necesar acordul pentru statistici.",
+  "send": "Trimite feedback",
+  "sending": "Se trimite …",
+  "thanks": "Mulțumim! Am primit feedbackul tău.",
+  "unavailable": "Feedbackul nu este încă configurat în acest mediu.",
+  "rateLimited": "Ai trimis mai multe mesaje recent. Încearcă din nou mai târziu.",
+  "sendFailed": "Feedbackul nu a putut fi trimis. Încearcă din nou.",
+  "privacyTitle": "Feedback și protecție împotriva abuzurilor",
+  "privacyDetails": "Când trimiți feedback, stocăm mesajul, categoria, secțiunea generală a paginii, limba și orice adresă opțională pentru răspuns în Google Firestore. Feedbackul de pe site este șters automat după 365 de zile. Pentru prevenirea spamului, Firebase App Check evaluează browserul prin reCAPTCHA Enterprise fără o provocare vizibilă. Serverul derivă din adresa IP un identificator pseudonim care se schimbă zilnic pentru limitarea trimiterilor; nu stocăm adresa IP. Identificatorul este șters după două zile. Prelucrarea nu depinde de alegerea ta privind statisticile."
+}

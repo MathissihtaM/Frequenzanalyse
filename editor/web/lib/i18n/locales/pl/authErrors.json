@@ -1,0 +1,15 @@
+{
+  "auth/invalid-email": "Wprowadź prawidłowy adres e-mail.",
+  "auth/user-disabled": "To konto zostało wyłączone.",
+  "auth/user-not-found": "Nie istnieje żadne konto z tym adresem e-mail.",
+  "auth/wrong-password": "Nieprawidłowe hasło.",
+  "auth/invalid-credential": "E-mail lub hasło jest nieprawidłowe.",
+  "auth/email-already-in-use": "Ten adres e-mail jest już zarejestrowany.",
+  "auth/weak-password": "Hasło za słabe (min. 6 znaków).",
+  "auth/popup-closed-by-user": "Okno logowania zostało zamknięte.",
+  "auth/popup-blocked": "Wyskakujące okienko zostało zablokowane. Proszę pozwolić i spróbować ponownie.",
+  "auth/network-request-failed": "Błąd sieci — sprawdź swoje połączenie.",
+  "auth/unauthorized-domain": "Logowanie przez Google nie jest dozwolone pod tym adresem. Lokalnie użyj localhost zamiast 127.0.0.1.",
+  "auth/operation-not-allowed": "Ta metoda logowania nie jest włączona w Firebase.",
+  "auth/too-many-requests": "Zbyt wiele prób logowania. Spróbuj ponownie później."
+}

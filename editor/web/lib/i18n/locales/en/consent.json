@@ -1,0 +1,13 @@
+{
+  "title": "Usage analytics",
+  "description": "Before you choose and if you decline, your browser sends Google Analytics page views without Analytics cookies. PowerMonitor uses self-hosted Umami to estimate monthly visitors and visits. With your permission, detailed analytics and PowerMonitor’s separate session count also run. The opt-out below stops all three.",
+  "privacyLink": "Privacy policy",
+  "accept": "Allow detailed analytics",
+  "deny": "Decline detailed analytics",
+  "settings": "Privacy settings",
+  "settingsTitle": "Privacy settings",
+  "settingsDescription": "Before you choose and if you decline, your browser sends Google Analytics page views without Analytics cookies. PowerMonitor uses self-hosted Umami to estimate monthly visitors and visits. With your permission, detailed analytics and PowerMonitor’s separate session count also run. The opt-out below stops all three.",
+  "enabled": "Detailed analytics and PowerMonitor session counting",
+  "disabled": "Basic measurement with Google Analytics and Umami",
+  "save": "Save selection"
+}

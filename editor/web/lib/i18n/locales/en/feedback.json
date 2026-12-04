@@ -1,0 +1,22 @@
+{
+  "navLabel": "Send feedback",
+  "title": "Send feedback",
+  "description": "What could we improve? Your message goes directly to the PowerMonitor team.",
+  "category": "What is this about?",
+  "bug": "Bug",
+  "idea": "Idea",
+  "other": "Other",
+  "message": "Your message",
+  "messagePlaceholder": "Describe your feedback as specifically as you can …",
+  "contactEmail": "Email for questions (optional)",
+  "contactPlaceholder": "name@example.com",
+  "privacyNote": "We send your message, the page section and, optionally, your email. Analytics consent is not required.",
+  "send": "Send feedback",
+  "sending": "Sending …",
+  "thanks": "Thank you! Your feedback has arrived.",
+  "unavailable": "Feedback has not been set up in this environment yet.",
+  "rateLimited": "You have sent several messages recently. Please try again later.",
+  "sendFailed": "Feedback could not be sent. Please try again.",
+  "privacyTitle": "Feedback and abuse protection",
+  "privacyDetails": "When you send feedback, we store the message, category, broad page section, language and any optional reply address in Google Firestore. Web feedback is automatically deleted after 365 days. To prevent spam, Firebase App Check assesses your browser with reCAPTCHA Enterprise without a visible challenge. The server derives a daily changing pseudonymous identifier from your IP address for a sending limit; we do not store the IP address itself. This identifier is deleted after two days. This processing does not depend on your analytics choice."
+}

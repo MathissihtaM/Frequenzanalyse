@@ -1,0 +1,12 @@
+{
+  "title": "Possibili lacune nei dati nella fonte",
+  "footer": "Ciò indica misurazioni mancanti o errate dal fornitore di dati e non è un errore di visualizzazione.",
+  "closeAria": "Rigetto avviso",
+  "spikeOne": "1 valore anomalo",
+  "spikeMany": "{count} valori anomali",
+  "spikeDetail": "(fino a −{pct} % dalla mediana locale, ad esempio a {time})",
+  "gapOne": "1 intervallo temporale",
+  "gapMany": "{count} intervalli di tempo",
+  "gapDetail": "(più grande: {hours} h da {time})",
+  "joinAnd": " e "
+}

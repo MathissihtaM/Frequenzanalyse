@@ -1,0 +1,11 @@
+{
+  "dialogLabel": "Search and navigate",
+  "placeholder": "Navigation, saved content, statistics …",
+  "noResults": "No results",
+  "searchingPlants": "Searching plants…",
+  "sectionNavigation": "Navigation",
+  "sectionMyMaps": "My maps",
+  "sectionMyExplorations": "My analyses",
+  "sectionPlants": "Plants (MaStR)",
+  "ownMapFallback": "Custom map"
+}

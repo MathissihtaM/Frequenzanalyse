@@ -1,0 +1,30 @@
+.dots {
+  fill: none;
+  stroke: #fff;
+  stroke-opacity: 0.95;
+  stroke-linecap: round;
+  stroke-dasharray: 2 10;
+  pointer-events: none;
+  /* Negative offset carries the round dashes toward the arrow tip. */
+  animation: flow 0.85s linear infinite;
+  animation-play-state: var(--pm-flow-motion-state, running);
+  filter: drop-shadow(0 0 0.6px rgba(0, 0, 0, 0.7));
+  transition: stroke-opacity 160ms ease;
+}
+
+.focused {
+  stroke-opacity: 1;
+}
+
+@keyframes flow {
+  to {
+    stroke-dashoffset: -12;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dots {
+    display: none;
+    animation: none;
+  }
+}

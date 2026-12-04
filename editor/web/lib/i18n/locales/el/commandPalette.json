@@ -1,0 +1,11 @@
+{
+  "dialogLabel": "Αναζήτηση και πλοήγηση",
+  "placeholder": "Πλοήγηση, αποθηκευμένο περιεχόμενο, στατιστικά…",
+  "noResults": "Κανένα αποτέλεσμα",
+  "searchingPlants": "Αναζήτηση εγκαταστάσεων…",
+  "sectionNavigation": "Πλοήγηση",
+  "sectionMyMaps": "Οι χάρτες μου",
+  "sectionMyExplorations": "Οι αναλύσεις μου",
+  "sectionPlants": "Εγκαταστάσεις (MaStR)",
+  "ownMapFallback": "Προσαρμοσμένος χάρτης"
+}

@@ -1,0 +1,15 @@
+{
+  "auth/invalid-email": "Por favor, insira um endereço de e-mail válido.",
+  "auth/user-disabled": "Esta conta foi desativada.",
+  "auth/user-not-found": "Não existe nenhuma conta com este e-mail.",
+  "auth/wrong-password": "Senha errada.",
+  "auth/invalid-credential": "E-mail ou senha estão incorretos.",
+  "auth/email-already-in-use": "Este e-mail já está cadastrado.",
+  "auth/weak-password": "Senha muito fraca (mín. 6 caracteres).",
+  "auth/popup-closed-by-user": "A janela de login foi fechada.",
+  "auth/popup-blocked": "O pop-up foi bloqueado. Por favor, permita e tente novamente.",
+  "auth/network-request-failed": "Erro de rede — verifique sua conexão.",
+  "auth/unauthorized-domain": "O início de sessão com Google não está autorizado neste endereço. Localmente, use localhost em vez de 127.0.0.1.",
+  "auth/operation-not-allowed": "Este método de início de sessão não está ativado no Firebase.",
+  "auth/too-many-requests": "Demasiadas tentativas de início de sessão. Tente novamente mais tarde."
+}

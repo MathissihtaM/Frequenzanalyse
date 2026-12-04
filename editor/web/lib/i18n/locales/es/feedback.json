@@ -1,0 +1,22 @@
+{
+  "navLabel": "Enviar comentarios",
+  "title": "Enviar comentarios",
+  "description": "¿Qué podemos mejorar? Tu mensaje llega directamente al equipo de PowerMonitor.",
+  "category": "¿De qué se trata?",
+  "bug": "Error",
+  "idea": "Idea",
+  "other": "Otro",
+  "message": "Tu mensaje",
+  "messagePlaceholder": "Describe tu comentario con el mayor detalle posible …",
+  "contactEmail": "Correo para responderte (opcional)",
+  "contactPlaceholder": "nombre@ejemplo.es",
+  "privacyNote": "Enviamos tu mensaje, la sección y, si quieres, tu correo. No hace falta aceptar las estadísticas de uso.",
+  "send": "Enviar comentarios",
+  "sending": "Enviando …",
+  "thanks": "¡Gracias! Hemos recibido tu comentario.",
+  "unavailable": "Los comentarios aún no están configurados en este entorno.",
+  "rateLimited": "Has enviado varios mensajes recientemente. Inténtalo más tarde.",
+  "sendFailed": "No se pudo enviar el comentario. Inténtalo de nuevo.",
+  "privacyTitle": "Comentarios y protección contra abusos",
+  "privacyDetails": "Al enviar comentarios, guardamos el mensaje, la categoría, la sección general, el idioma y, si la indicas, una dirección para responder en Google Firestore. Los comentarios de la web se eliminan automáticamente tras 365 días. Para evitar el spam, Firebase App Check evalúa el navegador con reCAPTCHA Enterprise sin un reto visible. El servidor obtiene de la dirección IP un identificador seudónimo que cambia cada día para limitar los envíos; no guardamos la dirección IP. Ese identificador se elimina tras dos días. Este tratamiento no depende de tu elección sobre las estadísticas."
+}

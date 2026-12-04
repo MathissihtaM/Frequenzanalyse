@@ -1,0 +1,12 @@
+{
+  "title": "Mogelijke gegevenslacunes in de bron",
+  "footer": "Dit duidt op ontbrekende of foutieve metingen van de gegevensprovider en is geen weergavefout.",
+  "closeAria": "Melding afwijzen",
+  "spikeOne": "1 uitschieter",
+  "spikeMany": "{count} uitschieters",
+  "spikeDetail": "(tot −{pct} % van lokale mediaan, bijvoorbeeld bij {time})",
+  "gapOne": "1 tijdsverschil",
+  "gapMany": "{count} tijdsverschillen",
+  "gapDetail": "(grootste: {hours} h van {time})",
+  "joinAnd": " en "
+}

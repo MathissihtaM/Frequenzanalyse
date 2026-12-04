@@ -1,0 +1,12 @@
+{
+  "title": "Possíveis lacunas de dados na fonte",
+  "footer": "Isso indica medições ausentes ou incorretas do provedor de dados e não é um erro de exibição.",
+  "closeAria": "Dispensar notificação",
+  "spikeOne": "1 discrepância",
+  "spikeMany": "{count} discrepantes",
+  "spikeDetail": "(até −{pct}% da mediana local, por exemplo, em {time})",
+  "gapOne": "1 intervalo de tempo",
+  "gapMany": "{count} intervalos de tempo",
+  "gapDetail": "(maior: {hours} h de {time})",
+  "joinAnd": " e "
+}

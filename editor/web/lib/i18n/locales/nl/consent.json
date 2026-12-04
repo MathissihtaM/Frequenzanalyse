@@ -1,0 +1,13 @@
+{
+  "title": "Gebruiksanalyse",
+  "description": "Vóór je keuze en ook als je weigert, stuurt je browser paginaweergaven zonder Analytics-cookies naar Google Analytics. PowerMonitor schat met het zelfgehoste Umami hoeveel bezoekers en bezoeken er per maand zijn. Met je toestemming starten ook de gedetailleerde analyse en de aparte sessietelling van PowerMonitor. Via de link hieronder kun je alle drie blokkeren.",
+  "privacyLink": "Privacybeleid",
+  "accept": "Sta gedetailleerde analyse toe",
+  "deny": "Weiger gedetailleerde analyse",
+  "settings": "Privacy-instellingen",
+  "settingsTitle": "Privacy-instellingen",
+  "settingsDescription": "Vóór je keuze en ook als je weigert, stuurt je browser paginaweergaven zonder Analytics-cookies naar Google Analytics. PowerMonitor schat met het zelfgehoste Umami hoeveel bezoekers en bezoeken er per maand zijn. Met je toestemming starten ook de gedetailleerde analyse en de aparte sessietelling van PowerMonitor. Via de link hieronder kun je alle drie blokkeren.",
+  "enabled": "Gedetailleerde analyse en de sessietelling van PowerMonitor",
+  "disabled": "Basismeting met Google Analytics en Umami",
+  "save": "Selectie opslaan"
+}
