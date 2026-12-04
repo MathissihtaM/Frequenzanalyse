@@ -9,19 +9,18 @@ if errorlevel 1 (
   exit /b 1
 )
 
-if not exist "node_modules\next\dist\bin\next" (
+if not exist "out\analytics\index.html" (
   where npm >nul 2>nul
   if errorlevel 1 (
     echo npm fehlt. Bitte Node.js mit npm installieren.
     pause
     exit /b 1
   )
-  echo Installiere die GUI-Abhaengigkeiten ...
-  call npm ci
-  if errorlevel 1 goto failed
-)
-
-if not exist "out\analytics\index.html" (
+  if not exist "node_modules\next\dist\bin\next" (
+    echo Installiere die GUI-Abhaengigkeiten ...
+    call npm ci
+    if errorlevel 1 goto failed
+  )
   echo Erstelle die lokale GUI ...
   call npm run build:local
   if errorlevel 1 goto failed

@@ -1,0 +1,2 @@
+# Keep the prebuilt assets byte-identical across Windows and other systems.
+editor/web/out/** -text

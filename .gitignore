@@ -1,16 +1,15 @@
-# Generated GUI files and local dependencies
+# Bundled static GUI for fast first start; local dependencies stay untracked
 editor/web/node_modules/
 editor/web/.next/
-editor/web/out/
 editor/web/out-time-window/
 editor/web/build.log
 editor/web/*.tsbuildinfo
 
 # Raw measurements and derived exploratory results are not read by the GUI.
 # All GUI data lives in editor/web/public/lokal/ and is tracked.
-Messwerte Langzeitmessungen/
-results/
-analytics/
+/Messwerte Langzeitmessungen/
+/results/
+/analytics/
 marktdaten.json
 messdaten_inventar.json
 

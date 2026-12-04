@@ -8,24 +8,21 @@ Die lokale Analytics-GUI verbindet Messreihen zur Netzfrequenz, Spannung, THD un
 2. Dieses Repository herunterladen oder klonen.
 3. `Analytics-starten.cmd` im Projektordner doppelklicken.
 
-Beim ersten Start installiert das Skript die npm-Abhängigkeiten und erstellt die statische GUI. Das kann einige Minuten dauern. Danach öffnet sich `http://127.0.0.1:8766/analytics/` im Browser. Das Konsolenfenster muss während der Nutzung geöffnet bleiben; mit **Strg+C** beenden. Weitere Starts verwenden den vorhandenen Build und gehen entsprechend schneller.
+Der fertige GUI-Build liegt bereits im Repository. Das Skript startet deshalb direkt den lokalen Server und öffnet `http://127.0.0.1:8766/analytics/`. Es lädt beim normalen Start keine npm-Pakete herunter und baut nichts neu. Das Konsolenfenster muss während der Nutzung geöffnet bleiben; mit **Strg+C** beenden.
 
 Es wird **kein Python**, ENTSO-E-API-Key oder Powermonitor-Zugang für die GUI benötigt. Die verwendeten Zeitreihen sind im Repository enthalten. Der lokale Server bindet ausschließlich an `127.0.0.1`.
 
 ### Manueller Start oder andere Betriebssysteme
 
-Im Verzeichnis `editor/web`:
+Im Verzeichnis `editor/web` genügt für den mitgelieferten Build:
 
 ```sh
-npm ci
-npm run check:data
-npm run build:local
-npm run serve:local
+node local-server.mjs
 ```
 
-Danach `http://127.0.0.1:8766/analytics/` öffnen. Node.js und npm sind die einzigen Laufzeitvoraussetzungen. Wenn der Port belegt ist, kann der Server mit `ANALYTICS_PORT` auf einem anderen Port gestartet werden. Unter PowerShell beispielsweise: `$env:ANALYTICS_PORT=8767; npm run serve:local`.
+Danach `http://127.0.0.1:8766/analytics/` öffnen. Node.js ist die einzige Laufzeitvoraussetzung. Wenn der Port belegt ist, kann der Server mit `ANALYTICS_PORT` auf einem anderen Port gestartet werden. Unter PowerShell beispielsweise: `$env:ANALYTICS_PORT=8767; node local-server.mjs`.
 
-Nach Änderungen an Quellcode oder Daten `npm run build:local` erneut ausführen und den Server neu starten. Für eine unveränderte Installation genügt `Analytics-starten.cmd`.
+Nur nach Änderungen an Quellcode oder den eingebundenen Daten neu bauen: im Verzeichnis `editor/web` zuerst `npm ci`, anschließend `npm run check:data` und `npm run build:local`. Danach den Server neu starten. `Analytics-starten.cmd` baut nur dann selbst, wenn der mitgelieferte Build fehlt.
 
 ## Daten und Ablage
 
@@ -33,7 +30,7 @@ Nach Änderungen an Quellcode oder Daten `npm run build:local` erneut ausführen
 - `editor/web/lib/zusatz-*.json` und `editor/web/lib/entsoe-catalog.ts`: Quellenkatalog und Anzeigenamen.
 - `editor/web/lib/explorer-defaults.ts`: mitgelieferte Vorlagen.
 - `editor/web/saved-evaluations.json`: eigene Auswertungen aus „Meine Auswertungen“, einschließlich Namen, Ordnern, Quellen, Operatoren und Darstellung. Der lokale Server aktualisiert diese Datei beim Speichern oder Löschen.
-- `editor/web/out/`: aus dem Quellcode und `public/` erzeugter Build; wird nicht versioniert.
+- `editor/web/out/`: aus dem Quellcode und `public/` erzeugter Build; wird für den schnellen Start mitversioniert.
 
 Der Wind- und PV-Anteil an der Last wird in der GUI aus Solar, Offshore-Wind, Onshore-Wind und Last berechnet und hat deshalb keine eigene JSON-Datei. Regionale Erzeugungswerte sind **Schätzungen beziehungsweise Modelle** und keine gemessenen Einspeisungen. Die historischen Marktdaten im Repository sind ein fester Datenstand; der normale GUI-Start aktualisiert sie nicht automatisch.
 
@@ -43,4 +40,4 @@ Die ursprünglichen `.7z`-Messarchive, entpackte Rohdateien und explorative `res
 
 ## Repository
 
-Das Repository enthält den GUI-Quellcode und die vollständigen lokalen GUI-Daten unter `editor/web/public/lokal/`. Generierte Builds, `node_modules`, lokale Umgebungen und Roharchive stehen in `.gitignore`. Es ist kein Remote konfiguriert; ein späterer Push ist eine getrennte Entscheidung.
+Das Repository enthält den GUI-Quellcode, den fertigen Build und die vollständigen lokalen GUI-Daten unter `editor/web/public/lokal/`. `node_modules`, lokale Umgebungen und Roharchive stehen in `.gitignore`. Nach einem erneuten Build gehört der aktualisierte Inhalt von `editor/web/out/` in denselben Commit wie die Quellcodeänderung.
