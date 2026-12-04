@@ -4,6 +4,7 @@ editor/web/.next/
 editor/web/out-time-window/
 editor/web/build.log
 editor/web/*.tsbuildinfo
+/.comparison-cache/
 /node-v*-win-*.zip
 
 # Raw measurements and derived exploratory results are not read by the GUI.

@@ -33,6 +33,8 @@ Nur nach Änderungen an Quellcode oder den eingebundenen Daten neu bauen: im Ver
 
 ## Daten und Ablage
 
+Zusätzlich zu den eigenen Messkampagnen sind Juli 2025, Oktober 2025 und Juli 2026 als Vergleichsmonate auswählbar. Ihre Netzfrequenz stammt von Energy-Charts / Fraunhofer ISE in Freiburg. Quelle, Berechnung, Datenlücken und Grenzen der regionalen Modelle sind in [COMPARISON_DATA.md](COMPARISON_DATA.md) beschrieben.
+
 - `editor/web/public/lokal/*.json`: **alle 100 von der GUI verwendeten lokalen Datenreihen**, darunter Messwerte, Harmonische, Strommarkt, NRV, Ausgleichsenergiepreise und regionale Näherungen für Bonn und Mainz. Zusammen etwa 14,7 MiB. `npm run check:data` prüft, ob die im Quellenkatalog genannten Dateien vorhanden und lesbar sind.
 - `editor/web/lib/zusatz-*.json` und `editor/web/lib/entsoe-catalog.ts`: Quellenkatalog und Anzeigenamen.
 - `editor/web/lib/explorer-defaults.ts`: mitgelieferte Vorlagen.

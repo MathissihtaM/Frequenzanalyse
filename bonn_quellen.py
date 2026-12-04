@@ -29,12 +29,14 @@ def capacity(tech, region):
     if tech=="storage":
         extra = """and Technologie_label='Batterie' and (Nettonennleistung>=1000 or SpeMaStRNummer in
         (select MaStRNummer from read_parquet(?) where NutzbareSpeicherkapazitaet>=1000))"""
+    first_date=min(t[:10] for t in LOAD)
+    last_date=max(t[:10] for t in LOAD)
     query = f"""with units as (
         select coalesce(Breitengrad,latitude) lat, coalesce(Laengengrad,longitude) lon,
         Inbetriebnahmedatum first_day, Nettonennleistung/1000 mw
         from read_parquet(?) a left join read_parquet(?) p on a.Postleitzahl=p.postal_code
-        where EinheitBetriebsstatus_label='In Betrieb' and Nettonennleistung>0 and Inbetriebnahmedatum<='2026-11-15' {extra})
-        select greatest(first_day,date '2026-09-29'),sum(mw) from units
+        where EinheitBetriebsstatus_label='In Betrieb' and Nettonennleistung>0 and Inbetriebnahmedatum<='{last_date}' {extra})
+        select greatest(first_day,date '{first_date}'),sum(mw) from units
         where 12742*asin(sqrt(sin(radians(lat-{region.lat})/2)^2+
           cos(radians(lat))*cos(radians({region.lat}))*sin(radians(lon-{region.lon})/2)^2))<=50 group by 1 order by 1"""
     args = [assets,postal]
@@ -46,7 +48,8 @@ def capacity(tech, region):
     return {t:sum(mw for day,mw in rows if day<=date) for t,date in dates.items()}
 
 def weather(region=BONN):
-    url="https://archive-api.open-meteo.com/v1/archive?"+urllib.parse.urlencode(dict(latitude=region.lat,longitude=region.lon,start_date="2026-09-30",end_date="2026-11-16",hourly="shortwave_radiation,wind_speed_100m",wind_speed_unit="ms",timezone="UTC"))
+    last=(datetime.fromisoformat(max(LOAD))+timedelta(days=1)).strftime('%Y-%m-%d')
+    url="https://archive-api.open-meteo.com/v1/archive?"+urllib.parse.urlencode(dict(latitude=region.lat,longitude=region.lon,start_date=min(LOAD)[:10],end_date=last,hourly="shortwave_radiation,wind_speed_100m",wind_speed_unit="ms",timezone="UTC"))
     h=request(url)["hourly"]
     lookup={t:(g,v) for t,g,v in zip(h["time"],h["shortwave_radiation"],h["wind_speed_100m"])}
     pv,wind={},{}
@@ -65,11 +68,18 @@ def weather(region=BONN):
         publish(region.key+"-"+key,region.name+" · "+label+" (Wettermodell, stündlich)",p,group=region.group,source=url)
 
 def batteries(region=BONN):
-    times=sorted({datetime.fromisoformat(t).isocalendar().week for t in LOAD})
+    times=sorted({tuple(datetime.fromisoformat(t).isocalendar()[:2]) for t in LOAD})
     output,usage={},{}
     names=set()
-    for week in times:
-        rows=request(f"https://www.energy-charts.info/charts/power/data_unit_eex/de/week_battery_unit_2026_{week:02}.json")
+    for year,week in times:
+        from urllib.error import HTTPError
+        try:
+            rows=request(f"https://www.energy-charts.info/charts/power/data_unit_eex/de/week_battery_unit_{year}_{week:02}.json")
+        except HTTPError as exc:
+            if exc.code==404:
+                print('Keine Batterie-Stichprobe',year,week,flush=True)
+                continue
+            raise
         assets=[s for s in rows if s["name"][0]["en"] not in ("Sum","Installed capacity in operation") and "consumption" not in s["name"][0]["en"].lower()]
         installed=next(s["data"] for s in rows if s["name"][0]["en"]=="Installed capacity in operation")
         rated=max(v for v in installed if v is not None)
