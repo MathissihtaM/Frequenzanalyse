@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": "local-beispiel-pv-mainz",
+    "name": "Beispiel · Δ PV und Frequenzsteigung (Mainz) · r = 0,75440",
+    "folder": "Beispiele/Markt und Frequenz",
+    "config": {
+      "series": [
+        {
+          "variableName": "x",
+          "displayName": "Δ PV",
+          "sourceFormula": "",
+          "color": "#216956",
+          "sources": [
+            {
+              "catalogId": "gen.B16",
+              "zone": "DE_LU",
+              "pipeline": [
+                {
+                  "operatorId": "diff",
+                  "params": {}
+                },
+                {
+                  "operatorId": "recurring_time_filter",
+                  "params": {
+                    "weekly": 0,
+                    "startTime": 360,
+                    "endTime": 1200
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "variableName": "y",
+          "displayName": "Frequenzsteigung (Stundenmittel)",
+          "sourceFormula": "",
+          "color": "#9d593c",
+          "sources": [
+            {
+              "catalogId": "freq",
+              "zone": "DE_LU",
+              "pipeline": [
+                {
+                  "operatorId": "quarter_hour_slope",
+                  "params": {}
+                },
+                {
+                  "operatorId": "rolling_mean",
+                  "params": {
+                    "hours": 1
+                  }
+                },
+                {
+                  "operatorId": "recurring_time_filter",
+                  "params": {
+                    "weekly": 0,
+                    "startTime": 360,
+                    "endTime": 1200
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "chartType": "line",
+      "presetId": "all",
+      "customStartStr": "",
+      "customEndStr": "",
+      "plotMode": "xy",
+      "xyAxisX": "x",
+      "xyAxisY": "y",
+      "xyFitMode": "line",
+      "xyzAxisX": "",
+      "xyzAxisY": "",
+      "xyzAxisZ": "",
+      "xyzFitMode": "plane",
+      "measurementRunIds": [
+        "mainz"
+      ]
+    },
+    "pvDaytimeReviewed": true,
+    "savedAt": "2026-12-04T08:33:01.657Z"
+  }
+]
