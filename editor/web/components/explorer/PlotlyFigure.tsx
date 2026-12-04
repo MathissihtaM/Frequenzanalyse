@@ -1,5 +1,6 @@
 "use client";
 import { displayNumber, plotNumberFormat } from "@/lib/explorer-number-format";
+import { plotlySeriesRows, type PlotRow } from "@/lib/plotly-series-rows";
 import {useEffect, useRef, useState, type RefObject} from "react";
 import type * as Plotly from "plotly.js";
 
@@ -8,7 +9,7 @@ type Series = {key:string; label:string; unit:string; color:string};
 type Point = {x:number; y:number; z?:number; t:number};
 type Range = [number,number];
 type Spec = {
-  mode:string; type?:string; rows?:Record<string,number|null>[]; domain?:Range;
+  mode:string; type?:string; rows?:PlotRow[]; domain?:Range;
   series?:Series[]; median?:boolean; bands?:number[]; period?:string;
   points?:Point[]; labels?:string[]; fits?:{x:number;y:number}[][]; curve?:boolean;
   grid?:{xGrid:number[];yGrid:number[];zGrid:number[][]};
@@ -95,14 +96,10 @@ function figure(spec:Spec, formatTime:(t:number)=>string) {
   const input=spec.rows??[];
   const rows=spec.mode==="time" ? input.flatMap((row,i) =>
     i && Number(row.t)-Number(input[i-1].t)>900000
-      ? [{t:Number(input[i-1].t)+900000} as Record<string,number|null>,row] : [row]) : input;
+      ? [{t:Number(input[i-1].t)+900000} as PlotRow,row] : [row]) : input;
   const series=spec.series??[],units=[...new Set(series.map(s=>s.unit))];
   const profile=spec.mode==="diurnal";
-  const timestamps=rows.map(r=>Number(r.t));
-  const x=timestamps.map(t=>profile?t:new Date(t).toISOString());
-  const values=(key:string)=>rows.map(r=>r[key]??null);
   const domain=spec.domain;
-  const times=timestamps.map(t=>profile?formatTime(t):stamp(t));
   layout.hovermode="x unified";layout.barmode="group";
   layout.xaxis={...axis,type:profile?"linear":"date",
     range:domain?.map(t=>profile?t:new Date(t).toISOString()),
@@ -121,6 +118,11 @@ function figure(spec:Spec, formatTime:(t:number)=>string) {
     Object.assign(layout,{[id]:{...numericAxis,title:{text:unit},...(i?{overlaying:"y",side:"right",anchor:"free",autoshift:true,position:layout.xaxis!.domain![1],showgrid:false}:{})}});
   });
   for(const s of series){
+    const channelRows=plotlySeriesRows(rows,s.key);
+    const timestamps=channelRows.map(row=>Number(row.t));
+    const x=timestamps.map(t=>profile?t:new Date(t).toISOString());
+    const values=(key:string)=>channelRows.map(row=>row[key]??null);
+    const times=timestamps.map(t=>profile?formatTime(t):stamp(t));
     const index=units.indexOf(s.unit);
     const yaxis=index?"y"+(index+1):"y";
     const line={color:s.color,width:1.6};
