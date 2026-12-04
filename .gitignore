@@ -5,7 +5,6 @@ editor/web/out-time-window/
 editor/web/build.log
 editor/web/*.tsbuildinfo
 /node-v*-win-*/
-/node-v*-win-*.zip
 
 # Raw measurements and derived exploratory results are not read by the GUI.
 # All GUI data lives in editor/web/public/lokal/ and is tracked.

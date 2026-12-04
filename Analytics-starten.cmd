@@ -1,23 +1,26 @@
 @echo off
 setlocal
+set "NODE_ARCH_FOR_ANALYTICS=x64"
+if /I "%PROCESSOR_ARCHITECTURE%"=="ARM64" set "NODE_ARCH_FOR_ANALYTICS=arm64"
+if /I "%PROCESSOR_ARCHITEW6432%"=="ARM64" set "NODE_ARCH_FOR_ANALYTICS=arm64"
 
 where node >nul 2>nul
 if errorlevel 1 (
-  for /d %%D in ("%~dp0node-v*-win-*") do if exist "%%~fD\node.exe" set "PATH=%%~fD;%PATH%"
+  for /d %%D in ("%~dp0node-v*-win-%NODE_ARCH_FOR_ANALYTICS%") do if exist "%%~fD\node.exe" set "PATH=%%~fD;%PATH%"
   where node >nul 2>nul
   if errorlevel 1 (
-    for %%Z in ("%~dp0node-v*-win-*.zip") do if not defined NODE_ZIP_FOR_ANALYTICS if exist "%%~fZ" (
+    for %%Z in ("%~dp0node-v*-win-%NODE_ARCH_FOR_ANALYTICS%.zip") do if not defined NODE_ZIP_FOR_ANALYTICS if exist "%%~fZ" (
       set "NODE_ZIP_FOR_ANALYTICS=%%~fZ"
       echo Entpacke die lokale Node.js-ZIP-Datei ...
       "%SystemRoot%\System32\tar.exe" -xf "%%~fZ" -C "%~dp0."
       if errorlevel 1 goto failed
     )
-    for /d %%D in ("%~dp0node-v*-win-*") do if exist "%%~fD\node.exe" set "PATH=%%~fD;%PATH%"
+    for /d %%D in ("%~dp0node-v*-win-%NODE_ARCH_FOR_ANALYTICS%") do if exist "%%~fD\node.exe" set "PATH=%%~fD;%PATH%"
   )
 )
 where node >nul 2>nul
 if errorlevel 1 (
-  echo Node.js fehlt. Lege das offizielle Windows-ZIP von Node.js neben Analytics-starten.cmd.
+  echo Node.js fehlt. Lege das passende Windows-%NODE_ARCH_FOR_ANALYTICS%-ZIP neben Analytics-starten.cmd.
   pause
   exit /b 1
 )
@@ -41,8 +44,9 @@ if not exist "out\analytics\index.html" (
   if errorlevel 1 goto failed
 )
 
-echo Oeffne http://127.0.0.1:8766/analytics/
-start "" "http://127.0.0.1:8766/analytics/"
+if not defined ANALYTICS_PORT set "ANALYTICS_PORT=8766"
+echo Oeffne http://127.0.0.1:%ANALYTICS_PORT%/analytics/
+if not "%ANALYTICS_NO_BROWSER%"=="1" start "" "http://127.0.0.1:%ANALYTICS_PORT%/analytics/"
 node local-server.mjs
 exit /b %errorlevel%
 
