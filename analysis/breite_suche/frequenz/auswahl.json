@@ -1,0 +1,1666 @@
+[
+  {
+    "pair": [
+      "ce-bilanzsaldo",
+      "Differenz",
+      "Niveau",
+      0
+    ],
+    "region": "CE",
+    "score": 0.23163547114862315,
+    "train2025_score": 0.2734727885551178,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2244,
+        "days": 31,
+        "r_raw": -0.5888555546935385,
+        "r_clean": -0.2735366488010603,
+        "r_within_day": -0.2920510132988585,
+        "r_first_second_half": [
+          -0.23851137866511057,
+          -0.34574293601904593
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 1507,
+        "days": 31,
+        "r_raw": -0.41151451926636123,
+        "r_clean": -0.2734727885551178,
+        "r_within_day": -0.3033149918141464,
+        "r_first_second_half": [
+          -0.23872345702471273,
+          -0.29738460145199325
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2831,
+        "days": 31,
+        "r_raw": -0.29599857811162444,
+        "r_clean": -0.2471637595566773,
+        "r_within_day": -0.25882588475722745,
+        "r_first_second_half": [
+          -0.2517302664826248,
+          -0.23319133474256315
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2810,
+        "days": 30,
+        "r_raw": -0.27177863112172146,
+        "r_clean": -0.23163547114862315,
+        "r_within_day": -0.26968423897947574,
+        "r_first_second_half": [
+          -0.21056108453822203,
+          -0.24723189323050837
+        ],
+        "r_before_dst": -0.2121890683075676
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.2050125744261401,
+        "r_clean": -0.18513572225633657,
+        "r_within_day": -0.24872157691915023,
+        "r_first_second_half": [
+          -0.1696335179028818,
+          -0.1958138745450249
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanzsaldo",
+      "Wert",
+      "Niveau · Mittel 1 h",
+      0
+    ],
+    "region": "CE",
+    "score": 0.2302426356708236,
+    "train2025_score": 0.24285111921423552,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2260,
+        "days": 31,
+        "r_raw": -0.16488410401933584,
+        "r_clean": -0.24285111921423552,
+        "r_within_day": -0.295408768495159,
+        "r_first_second_half": [
+          -0.18659888979034978,
+          -0.32059525178185355
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 1559,
+        "days": 31,
+        "r_raw": -0.24472733007454978,
+        "r_clean": -0.26761570563260273,
+        "r_within_day": -0.3217308902630271,
+        "r_first_second_half": [
+          -0.29316113085175066,
+          -0.20928492733597212
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2749,
+        "days": 31,
+        "r_raw": -0.2225396765990801,
+        "r_clean": -0.2672229561182827,
+        "r_within_day": -0.25560803924537523,
+        "r_first_second_half": [
+          -0.27630297830753786,
+          -0.24779817062297482
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2816,
+        "days": 30,
+        "r_raw": -0.24006634046656058,
+        "r_clean": -0.2302426356708236,
+        "r_within_day": -0.27418385202140777,
+        "r_first_second_half": [
+          -0.14048706280720052,
+          -0.2920468174447991
+        ],
+        "r_before_dst": -0.14338010797149195
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.5135779707782349,
+        "r_clean": -0.496460881079466,
+        "r_within_day": -0.3999503137950259,
+        "r_first_second_half": [
+          -0.5638257748238104,
+          -0.041036547085051944
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanz-lastanteil",
+      "Differenz",
+      "Niveau",
+      0
+    ],
+    "region": "CE",
+    "score": 0.22695043208173107,
+    "train2025_score": 0.26406530231349884,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2224,
+        "days": 31,
+        "r_raw": -0.5889534097304929,
+        "r_clean": -0.2678499365168799,
+        "r_within_day": -0.2860664969695485,
+        "r_first_second_half": [
+          -0.23937348441851164,
+          -0.3282123601478302
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 1479,
+        "days": 31,
+        "r_raw": -0.4098248109374813,
+        "r_clean": -0.26406530231349884,
+        "r_within_day": -0.29194589000264676,
+        "r_first_second_half": [
+          -0.24806404858538264,
+          -0.2747517040199881
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2595,
+        "days": 30,
+        "r_raw": -0.3131356060419904,
+        "r_clean": -0.25904430310849874,
+        "r_within_day": -0.27582748847481353,
+        "r_first_second_half": [
+          -0.27898787521071805,
+          -0.22904177009864757
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2708,
+        "days": 29,
+        "r_raw": -0.2687145653108949,
+        "r_clean": -0.22695043208173107,
+        "r_within_day": -0.2651673280460299,
+        "r_first_second_half": [
+          -0.2168097804202,
+          -0.2394571593288553
+        ],
+        "r_before_dst": -0.21373825900274612
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.19402529289007844,
+        "r_clean": -0.17292174075976866,
+        "r_within_day": -0.23320925252043948,
+        "r_first_second_half": [
+          -0.16206521918412947,
+          -0.1858876550837153
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanzsaldo",
+      "Mittel 1 h",
+      "Niveau · Mittel 1 h",
+      15
+    ],
+    "region": "CE",
+    "score": 0.22687235475043788,
+    "train2025_score": 0.23072553246032815,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 2205,
+        "days": 31,
+        "r_raw": -0.15164470172164607,
+        "r_clean": -0.23072553246032815,
+        "r_within_day": -0.2851695582406008,
+        "r_first_second_half": [
+          -0.173253975189016,
+          -0.3153976653368942
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 1422,
+        "days": 30,
+        "r_raw": -0.2178694827906128,
+        "r_clean": -0.2465398279028205,
+        "r_within_day": -0.30020253521073165,
+        "r_first_second_half": [
+          -0.27343030407842794,
+          -0.17953036710824924
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 2737,
+        "days": 31,
+        "r_raw": -0.2145379516381312,
+        "r_clean": -0.26518479659670124,
+        "r_within_day": -0.25061423120277043,
+        "r_first_second_half": [
+          -0.28350588562438384,
+          -0.23647618496876047
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 2791,
+        "days": 30,
+        "r_raw": -0.2391357989157556,
+        "r_clean": -0.22687235475043788,
+        "r_within_day": -0.26967194343965833,
+        "r_first_second_half": [
+          -0.13502161399384435,
+          -0.2901368645865822
+        ],
+        "r_before_dst": -0.13847794028701613
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 649,
+        "days": 7,
+        "r_raw": -0.5255304674015469,
+        "r_clean": -0.5017458841463508,
+        "r_within_day": -0.3934986482253082,
+        "r_first_second_half": [
+          -0.5944556506994787,
+          -0.004312979840537803
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanz-lastanteil",
+      "Mittel 1 h",
+      "Niveau · Mittel 1 h",
+      15
+    ],
+    "region": "CE",
+    "score": 0.21830009650797835,
+    "train2025_score": 0.22072421381296287,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 2177,
+        "days": 31,
+        "r_raw": -0.14181555872003035,
+        "r_clean": -0.22072421381296287,
+        "r_within_day": -0.28090055534892433,
+        "r_first_second_half": [
+          -0.17495427313395642,
+          -0.2926273554136081
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 1394,
+        "days": 30,
+        "r_raw": -0.21974133795343798,
+        "r_clean": -0.2592501657760458,
+        "r_within_day": -0.31411496025863267,
+        "r_first_second_half": [
+          -0.2980072208668086,
+          -0.17369931609761943
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 2504,
+        "days": 30,
+        "r_raw": -0.20483892530880632,
+        "r_clean": -0.24763927249691028,
+        "r_within_day": -0.19451902104248156,
+        "r_first_second_half": [
+          -0.2270904990097037,
+          -0.23451892870025018
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 2687,
+        "days": 29,
+        "r_raw": -0.23338507337104844,
+        "r_clean": -0.21830009650797835,
+        "r_within_day": -0.22250600278541094,
+        "r_first_second_half": [
+          -0.12164323538890866,
+          -0.30211263376464004
+        ],
+        "r_before_dst": -0.14245623781087413
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 649,
+        "days": 7,
+        "r_raw": -0.4981663142038008,
+        "r_clean": -0.4687874663912765,
+        "r_within_day": -0.38242080941439327,
+        "r_first_second_half": [
+          -0.5625975369908381,
+          0.04142794869503021
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanz-lastanteil",
+      "Wert",
+      "Niveau · Mittel 1 h",
+      0
+    ],
+    "region": "CE",
+    "score": 0.21760566790613295,
+    "train2025_score": 0.23651904714718022,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2244,
+        "days": 31,
+        "r_raw": -0.15844424371713808,
+        "r_clean": -0.23651904714718022,
+        "r_within_day": -0.2932588115752495,
+        "r_first_second_half": [
+          -0.19051730193403907,
+          -0.300169045496474
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 1531,
+        "days": 31,
+        "r_raw": -0.24321302644852866,
+        "r_clean": -0.27634155535530874,
+        "r_within_day": -0.33771796843859136,
+        "r_first_second_half": [
+          -0.31269912849285647,
+          -0.19800798208015474
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2524,
+        "days": 30,
+        "r_raw": -0.21927111739632765,
+        "r_clean": -0.2563051825654886,
+        "r_within_day": -0.21360370929719782,
+        "r_first_second_half": [
+          -0.23438798978585848,
+          -0.24474458442265462
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2715,
+        "days": 29,
+        "r_raw": -0.23059672505923187,
+        "r_clean": -0.21760566790613295,
+        "r_within_day": -0.22992323305126794,
+        "r_first_second_half": [
+          -0.13007532569628075,
+          -0.2965144597518269
+        ],
+        "r_before_dst": -0.14722860212772607
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.4852837562129903,
+        "r_clean": -0.46311937080896753,
+        "r_within_day": -0.38554866514908626,
+        "r_first_second_half": [
+          -0.5322533234670389,
+          0.0004771116812786553
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanzsaldo",
+      "Mittel 1 h",
+      "Niveau · Mittel 1 h",
+      60
+    ],
+    "region": "CE",
+    "score": 0.20956830724610934,
+    "train2025_score": 0.24306694602397477,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 60,
+        "pv_06_20": false,
+        "n": 2202,
+        "days": 31,
+        "r_raw": -0.1884657651806349,
+        "r_clean": -0.24306694602397477,
+        "r_within_day": -0.3020655727573821,
+        "r_first_second_half": [
+          -0.15191929567173632,
+          -0.3628291549650349
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 60,
+        "pv_06_20": false,
+        "n": 1419,
+        "days": 31,
+        "r_raw": -0.26939211499960863,
+        "r_clean": -0.25731714349003826,
+        "r_within_day": -0.3146214346032158,
+        "r_first_second_half": [
+          -0.2971807678404156,
+          -0.15727760430813162
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 60,
+        "pv_06_20": false,
+        "n": 2734,
+        "days": 31,
+        "r_raw": -0.2032661765486702,
+        "r_clean": -0.2306019507494891,
+        "r_within_day": -0.20974403444059705,
+        "r_first_second_half": [
+          -0.21334464270598064,
+          -0.231630795216826
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 60,
+        "pv_06_20": false,
+        "n": 2788,
+        "days": 30,
+        "r_raw": -0.23009989860529764,
+        "r_clean": -0.20956830724610934,
+        "r_within_day": -0.2386550324610914,
+        "r_first_second_half": [
+          -0.10391829704286924,
+          -0.2901942086211013
+        ],
+        "r_before_dst": -0.11077264641759715
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 60,
+        "pv_06_20": false,
+        "n": 646,
+        "days": 7,
+        "r_raw": -0.5026894420864035,
+        "r_clean": -0.5034923774112494,
+        "r_within_day": -0.40639018609911887,
+        "r_first_second_half": [
+          -0.5535017944800572,
+          -0.018864063046049907
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanz-lastanteil",
+      "Mittel 1 h",
+      "Niveau · Mittel 1 h",
+      60
+    ],
+    "region": "CE",
+    "score": 0.20362692974404453,
+    "train2025_score": 0.23360142230515982,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 60,
+        "pv_06_20": false,
+        "n": 2174,
+        "days": 31,
+        "r_raw": -0.17513800185277054,
+        "r_clean": -0.23360142230515982,
+        "r_within_day": -0.29511890323162726,
+        "r_first_second_half": [
+          -0.1554415706364505,
+          -0.3391205609877806
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 60,
+        "pv_06_20": false,
+        "n": 1391,
+        "days": 30,
+        "r_raw": -0.2665213883341135,
+        "r_clean": -0.2657966470289001,
+        "r_within_day": -0.32945246820601193,
+        "r_first_second_half": [
+          -0.3114706205071817,
+          -0.15751749265395273
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 60,
+        "pv_06_20": false,
+        "n": 2504,
+        "days": 30,
+        "r_raw": -0.20086596186274475,
+        "r_clean": -0.21839706092238817,
+        "r_within_day": -0.16403375905156703,
+        "r_first_second_half": [
+          -0.1743804355282481,
+          -0.22215115008249717
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 60,
+        "pv_06_20": false,
+        "n": 2684,
+        "days": 30,
+        "r_raw": -0.22426246022374408,
+        "r_clean": -0.20362692974404453,
+        "r_within_day": -0.19778957565386998,
+        "r_first_second_half": [
+          -0.09729361531624621,
+          -0.30400805390704244
+        ],
+        "r_before_dst": -0.11936472827341812
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Mittel 1 h",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": 60,
+        "pv_06_20": false,
+        "n": 646,
+        "days": 7,
+        "r_raw": -0.4745039298223641,
+        "r_clean": -0.46697004171953604,
+        "r_within_day": -0.3873795672545575,
+        "r_first_second_half": [
+          -0.5222046495112104,
+          0.03215677047887017
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanzsaldo",
+      "Differenz",
+      "Niveau ohne Stundenrampe",
+      0
+    ],
+    "region": "CE",
+    "score": 0.20233404721830842,
+    "train2025_score": 0.20233404721830842,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2244,
+        "days": 31,
+        "r_raw": -0.23655239823547514,
+        "r_clean": -0.22790145924424998,
+        "r_within_day": -0.22793868727282146,
+        "r_first_second_half": [
+          -0.1938217014942897,
+          -0.29467356444515547
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 1507,
+        "days": 31,
+        "r_raw": -0.09603282794795931,
+        "r_clean": -0.20233404721830842,
+        "r_within_day": -0.20566909800085445,
+        "r_first_second_half": [
+          -0.202268396705866,
+          -0.22526837590811571
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2744,
+        "days": 31,
+        "r_raw": -0.10402289970968838,
+        "r_clean": -0.2260312070899488,
+        "r_within_day": -0.22610976567343036,
+        "r_first_second_half": [
+          -0.2253562251720781,
+          -0.22369037128728148
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2810,
+        "days": 30,
+        "r_raw": -0.10105837888678289,
+        "r_clean": -0.22126435272233894,
+        "r_within_day": -0.22135172868335287,
+        "r_first_second_half": [
+          -0.17241657838510097,
+          -0.2721801711310473
+        ],
+        "r_before_dst": -0.19987613206326232
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.13145393683455658,
+        "r_clean": -0.14888147933585538,
+        "r_within_day": -0.1488674849978585,
+        "r_first_second_half": [
+          -0.09826016912377507,
+          -0.22331856999917862
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanzsaldo",
+      "Wert",
+      "Niveau · Mittel 1 h",
+      -15
+    ],
+    "region": "CE",
+    "score": 0.19732069662415944,
+    "train2025_score": 0.19732069662415944,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": -15,
+        "pv_06_20": false,
+        "n": 2260,
+        "days": 31,
+        "r_raw": -0.11701307390909937,
+        "r_clean": -0.19732069662415944,
+        "r_within_day": -0.23752619367382583,
+        "r_first_second_half": [
+          -0.151330625494633,
+          -0.26227150317168674
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": -15,
+        "pv_06_20": false,
+        "n": 1559,
+        "days": 31,
+        "r_raw": -0.19129206894050332,
+        "r_clean": -0.2209077282391076,
+        "r_within_day": -0.25639069335088066,
+        "r_first_second_half": [
+          -0.2438550170756588,
+          -0.17601571326338006
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": -15,
+        "pv_06_20": false,
+        "n": 2748,
+        "days": 31,
+        "r_raw": -0.1964010023977423,
+        "r_clean": -0.24810501364456444,
+        "r_within_day": -0.2298352794949737,
+        "r_first_second_half": [
+          -0.27866143730198,
+          -0.20942403188571596
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": -15,
+        "pv_06_20": false,
+        "n": 2816,
+        "days": 30,
+        "r_raw": -0.21387505091752146,
+        "r_clean": -0.20434326583269025,
+        "r_within_day": -0.2346940146314214,
+        "r_first_second_half": [
+          -0.12537960656183406,
+          -0.2544976999180436
+        ],
+        "r_before_dst": -0.12188954130597936
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": -15,
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.48752665205098955,
+        "r_clean": -0.468623476787926,
+        "r_within_day": -0.33071254714098763,
+        "r_first_second_half": [
+          -0.5457041541816164,
+          0.007089826933353809
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanzsaldo",
+      "Differenz",
+      "Anteil über 50 Hz",
+      0
+    ],
+    "region": "CE",
+    "score": 0.1943510785859696,
+    "train2025_score": 0.22302823025620894,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Anteil über 50 Hz",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2244,
+        "days": 31,
+        "r_raw": -0.4719761682826076,
+        "r_clean": -0.2508360490844865,
+        "r_within_day": -0.265163649141433,
+        "r_first_second_half": [
+          -0.21505123972460077,
+          -0.33045381374164673
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Anteil über 50 Hz",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 1507,
+        "days": 31,
+        "r_raw": -0.32827395844574675,
+        "r_clean": -0.22302823025620894,
+        "r_within_day": -0.24068561080409306,
+        "r_first_second_half": [
+          -0.15832271018085173,
+          -0.27111363596122456
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Anteil über 50 Hz",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2831,
+        "days": 31,
+        "r_raw": -0.23338343073446388,
+        "r_clean": -0.19799244080446085,
+        "r_within_day": -0.2070713010252506,
+        "r_first_second_half": [
+          -0.1959444850389046,
+          -0.19762637501094207
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Anteil über 50 Hz",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2810,
+        "days": 30,
+        "r_raw": -0.22595850835689582,
+        "r_clean": -0.1943510785859696,
+        "r_within_day": -0.22168622155363998,
+        "r_first_second_half": [
+          -0.15699056647343704,
+          -0.21882996973593774
+        ],
+        "r_before_dst": -0.1731224372408474
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Anteil über 50 Hz",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.18137082765589133,
+        "r_clean": -0.17238094782479307,
+        "r_within_day": -0.21649273633425636,
+        "r_first_second_half": [
+          -0.1578313567907051,
+          -0.18437648223732672
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanzsaldo",
+      "Wert",
+      "Niveau",
+      15
+    ],
+    "region": "CE",
+    "score": 0.19375802540012843,
+    "train2025_score": 0.19375802540012843,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 2262,
+        "days": 31,
+        "r_raw": -0.14407390826242428,
+        "r_clean": -0.19375802540012843,
+        "r_within_day": -0.21542044532333363,
+        "r_first_second_half": [
+          -0.16609893582146368,
+          -0.22846703684621292
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 1561,
+        "days": 31,
+        "r_raw": -0.15823505574251517,
+        "r_clean": -0.2107081990127313,
+        "r_within_day": -0.22786472052462617,
+        "r_first_second_half": [
+          -0.2309736280171569,
+          -0.16915357155748156
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 2836,
+        "days": 31,
+        "r_raw": -0.1814468821207663,
+        "r_clean": -0.20321878507164795,
+        "r_within_day": -0.19003136128981724,
+        "r_first_second_half": [
+          -0.21940728719812005,
+          -0.18020263076898424
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 2818,
+        "days": 30,
+        "r_raw": -0.20807631904804785,
+        "r_clean": -0.20036059058175468,
+        "r_within_day": -0.21733361765221137,
+        "r_first_second_half": [
+          -0.1285520236182131,
+          -0.25572233840624364
+        ],
+        "r_before_dst": -0.13296896045856899
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Niveau",
+        "market_lag_minutes": 15,
+        "pv_06_20": false,
+        "n": 658,
+        "days": 7,
+        "r_raw": -0.4356552935720253,
+        "r_clean": -0.4391299724804329,
+        "r_within_day": -0.3177234525972907,
+        "r_first_second_half": [
+          -0.4976718773053864,
+          -0.07509490994882614
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanz-lastanteil",
+      "Differenz",
+      "Niveau ohne Stundenrampe",
+      0
+    ],
+    "region": "CE",
+    "score": 0.1929486690578283,
+    "train2025_score": 0.1929486690578283,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2224,
+        "days": 31,
+        "r_raw": -0.23235683095948745,
+        "r_clean": -0.21974795363614053,
+        "r_within_day": -0.2198074561474117,
+        "r_first_second_half": [
+          -0.19175802202757652,
+          -0.27593133344473575
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 1479,
+        "days": 31,
+        "r_raw": -0.08935688041652819,
+        "r_clean": -0.1929486690578283,
+        "r_within_day": -0.19709087411985457,
+        "r_first_second_half": [
+          -0.19792629234180292,
+          -0.2104850003991064
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2514,
+        "days": 30,
+        "r_raw": -0.11945075090252676,
+        "r_clean": -0.234942733810896,
+        "r_within_day": -0.23503998292679326,
+        "r_first_second_half": [
+          -0.24147526885589574,
+          -0.2223806037549756
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2708,
+        "days": 29,
+        "r_raw": -0.10209224661061689,
+        "r_clean": -0.21699574744931444,
+        "r_within_day": -0.21707261242966172,
+        "r_first_second_half": [
+          -0.18044988823572902,
+          -0.2664571384742038
+        ],
+        "r_before_dst": -0.20300521915149106
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.11870100691767063,
+        "r_clean": -0.13598554273692556,
+        "r_within_day": -0.13596030236639614,
+        "r_first_second_half": [
+          -0.09008744349992164,
+          -0.208108301724428
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanz-lastanteil",
+      "Wert",
+      "Niveau · Maximum 1 h",
+      0
+    ],
+    "region": "CE",
+    "score": 0.19182327647780925,
+    "train2025_score": 0.19611751965647503,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Maximum 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2244,
+        "days": 31,
+        "r_raw": -0.13892678621503562,
+        "r_clean": -0.19611751965647503,
+        "r_within_day": -0.22573007194733,
+        "r_first_second_half": [
+          -0.1931160166994552,
+          -0.1872616769741602
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Maximum 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 1531,
+        "days": 31,
+        "r_raw": -0.24123984621538858,
+        "r_clean": -0.2665543808842747,
+        "r_within_day": -0.26083371298006397,
+        "r_first_second_half": [
+          -0.3135320522476853,
+          -0.18923251471153135
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Maximum 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2524,
+        "days": 30,
+        "r_raw": -0.21607310361834586,
+        "r_clean": -0.20284974511223708,
+        "r_within_day": -0.16679614481005128,
+        "r_first_second_half": [
+          -0.2045219887481923,
+          -0.17604893057587423
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Maximum 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2715,
+        "days": 29,
+        "r_raw": -0.18517097248061049,
+        "r_clean": -0.19182327647780925,
+        "r_within_day": -0.1772109759977977,
+        "r_first_second_half": [
+          -0.12406654678792962,
+          -0.2579330584938173
+        ],
+        "r_before_dst": -0.13156254344357118
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Maximum 1 h",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.42157015627344674,
+        "r_clean": -0.39398615321361236,
+        "r_within_day": -0.3080426301411565,
+        "r_first_second_half": [
+          -0.44197293977930957,
+          -0.004084149784049074
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanz-lastanteil",
+      "Wert",
+      "Niveau · Mittel 1 h",
+      -15
+    ],
+    "region": "CE",
+    "score": 0.19098641869129926,
+    "train2025_score": 0.19098641869129926,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": -15,
+        "pv_06_20": false,
+        "n": 2244,
+        "days": 31,
+        "r_raw": -0.11170504028300349,
+        "r_clean": -0.19098641869129926,
+        "r_within_day": -0.23630173410439548,
+        "r_first_second_half": [
+          -0.1544702666085813,
+          -0.24395094729772168
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": -15,
+        "pv_06_20": false,
+        "n": 1531,
+        "days": 31,
+        "r_raw": -0.19084536208808023,
+        "r_clean": -0.2315880145788545,
+        "r_within_day": -0.2723915821640816,
+        "r_first_second_half": [
+          -0.26343482439084487,
+          -0.16574504148764857
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": -15,
+        "pv_06_20": false,
+        "n": 2522,
+        "days": 30,
+        "r_raw": -0.18720460101899775,
+        "r_clean": -0.23175454646731816,
+        "r_within_day": -0.17945844129917185,
+        "r_first_second_half": [
+          -0.22777792665507313,
+          -0.20748713475022496
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": -15,
+        "pv_06_20": false,
+        "n": 2715,
+        "days": 29,
+        "r_raw": -0.20692600575669876,
+        "r_clean": -0.19402875558346652,
+        "r_within_day": -0.19160017198737267,
+        "r_first_second_half": [
+          -0.11302397963220506,
+          -0.26375497550190774
+        ],
+        "r_before_dst": -0.12516342061399133
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "market": "ce-bilanz-lastanteil",
+        "operator": "Wert",
+        "frequency": "Niveau · Mittel 1 h",
+        "market_lag_minutes": -15,
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.4601776913967987,
+        "r_clean": -0.43700323476240677,
+        "r_within_day": -0.3192790390061335,
+        "r_first_second_half": [
+          -0.5163731899431881,
+          0.045955671122658054
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "nrv-op",
+      "Differenz",
+      "Niveau",
+      0
+    ],
+    "region": "DE",
+    "score": 0.1867212682462377,
+    "train2025_score": 0.1867212682462377,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "DE",
+        "market": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2967,
+        "days": 31,
+        "r_raw": -0.15571507055000003,
+        "r_clean": -0.19667105945421703,
+        "r_within_day": -0.21122652439353293,
+        "r_first_second_half": [
+          -0.18147462903674488,
+          -0.2141429277614991
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "DE",
+        "market": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2971,
+        "days": 31,
+        "r_raw": -0.16923798555845784,
+        "r_clean": -0.1867212682462377,
+        "r_within_day": -0.21008312257570932,
+        "r_first_second_half": [
+          -0.153066927447243,
+          -0.21604817522159972
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "DE",
+        "market": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2850,
+        "days": 31,
+        "r_raw": -0.15272398818646785,
+        "r_clean": -0.20955164443143293,
+        "r_within_day": -0.2201209727129139,
+        "r_first_second_half": [
+          -0.2222700820191506,
+          -0.18877742044098458
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "DE",
+        "market": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 2879,
+        "days": 30,
+        "r_raw": -0.17781125308310744,
+        "r_clean": -0.2034825428980601,
+        "r_within_day": -0.23697805016552742,
+        "r_first_second_half": [
+          -0.19481631354977758,
+          -0.19775602013866442
+        ],
+        "r_before_dst": -0.19249099777260412
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "DE",
+        "market": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Niveau",
+        "market_lag_minutes": 0,
+        "pv_06_20": false,
+        "n": 671,
+        "days": 7,
+        "r_raw": -0.1790200322202588,
+        "r_clean": -0.16501910956356058,
+        "r_within_day": -0.2116019207060121,
+        "r_first_second_half": [
+          -0.14079582085788173,
+          -0.17539875493544732
+        ]
+      }
+    ]
+  }
+]

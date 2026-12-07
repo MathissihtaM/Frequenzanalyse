@@ -1,0 +1,20 @@
+{
+  "input_hashes_unchanged": true,
+  "rows": 1730,
+  "same_channel_pairs_excluded": true,
+  "frequency_slope_pairs_excluded": true,
+  "independent_least_squares": [
+    {
+      "period": "Mainz Oktober",
+      "n": 2880,
+      "r_independent_least_squares": 0.6440251893032011,
+      "r_saved": 0.6440251893032007
+    },
+    {
+      "period": "Bonn November",
+      "n": 672,
+      "r_independent_least_squares": 0.30939713310017714,
+      "r_saved": 0.309397133100177
+    }
+  ]
+}

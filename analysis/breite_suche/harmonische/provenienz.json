@@ -1,0 +1,1253 @@
+{
+  "input_hashes_sha256": {
+    "DE_LU-2026-10-generation.json.gz": "084a404202f7d7d23bbb8bc737e948df71a0622f67491fdb2a3ca93d2fa9c63d",
+    "DE_LU-2026-11-generation.json.gz": "23f1484c56895aa18efbe2117f05cfaf99d1d13bd4319f3ae3c84c6ad5ceb410",
+    "DE_LU-2026-10-load.json.gz": "1fb9615461dbcdb6462c2344f188c8f563e60663e4700a6f8397420eb38988f3",
+    "DE_LU-2026-11-load.json.gz": "601aeecd651951c26d3085767a643c6adba22c76ff3d33136ac834daa33a4820",
+    "DE_LU-2026-10-price.json.gz": "ba005edd8e26d4cb7a32d26571a0ab3edcd671a8a24af72e38cf79647cf5f3d3",
+    "DE_LU-2026-11-price.json.gz": "776a5ee2977417a4aa20da0548fa2417f78fcd8d331495c31927477dad7ddf24",
+    "DE_LU-2026-10-imbalance.json.gz": "1eae28504e70af80a7a97ed8ceff841b94da0432304ba984af33b48fba46de56",
+    "DE_LU-2026-11-imbalance.json.gz": "c2cd241906cc47a26a4c88ce4f13944296f2b248e597763254fbf3af4ab1a3c3",
+    "DE_LU-2026-10-balancing_price.json.gz": "a6001f8eba019390934cc17a28edad1d2e9ab9bce9dbc4e23d4c60bbb9fd5499",
+    "DE_LU-2026-11-balancing_price.json.gz": "09506aef1eddd328b27ba6698b7a21004f4751842bbe40bf9fba6969e56f4d06",
+    "NL-2026-10-generation.json.gz": "ca987abc6ec61d1f29580b027ea775ae34b75c7a727a39a3805796356f4eced2",
+    "NL-2026-11-generation.json.gz": "383a34c478623c6519d2bc30dff55f53bf622f01b4ae140d29d9cc6af7d3ba59",
+    "NL-2026-10-load.json.gz": "586fac8e3d0bb2dd2987099efbad6dc4092a4f3d0c3b5e961c407450c06887ea",
+    "NL-2026-11-load.json.gz": "c482498e40b74e41e815f0f29b2181e1e0c11d4ce28dd777c5ef30d8006893f9",
+    "NL-2026-10-price.json.gz": "55e16deee99a290aadc7886b1b358ee02dda5f7322a4af812bbbd614278848aa",
+    "NL-2026-11-price.json.gz": "5bde2162218040c010140724821769c92b012d200efbcfca7b5ab85895f48dc7",
+    "NL-2026-10-imbalance.json.gz": "47621063a7c2043688882ccf8d253c8fa6f58bda03764166889a5bcd3d17fa41",
+    "NL-2026-11-imbalance.json.gz": "b3e2e39ea7c1086b54d4bf94d25da7c9d043d738905bfdbf9c03f24092c760ea",
+    "NL-2026-10-balancing_price.json.gz": "77834e8b5ff81e31326b449ff2e52c43464f80e24c965b8ec27d238a5bf3c8d2",
+    "NL-2026-11-balancing_price.json.gz": "1858369b7c70fa3ca8b481d3b5d9dde40634e0d247554fdb2f566f75edc60604",
+    "BE-2026-10-generation.json.gz": "d03786e0f1c116c5468540d7c3755026457934b903a41416f5e3f4f6a7fad59a",
+    "BE-2026-11-generation.json.gz": "10fe5d90541eab75d00977a62965d979dd76372b2f189df3b1d71f437388dcab",
+    "BE-2026-10-load.json.gz": "72f532bb8607c44eaaa803bd396dbefca476b2173c106549f9d3221fbbf16926",
+    "BE-2026-11-load.json.gz": "05533a8924eb1ab52335049498e73174dc90f4db6bf3d9dd21f34c594c3829d4",
+    "BE-2026-10-price.json.gz": "d2f6b9cbff7654e05b3f445b7fe9a13719f6284031d18f2897389d1c19be3694",
+    "BE-2026-11-price.json.gz": "9cf2508139ef09c34b6c559a103cb8883bc66fa401af40db90fce7934fc31466",
+    "BE-2026-10-imbalance.json.gz": "179d7e67ff6bb28fad767046a63ae07bac3efec85f9b9bbef0cc7b9a77491636",
+    "BE-2026-11-imbalance.json.gz": "8131217eb58064a2e3164cf3c805426ca7cc97227b857bb60be71291ada70b52",
+    "BE-2026-10-balancing_price.json.gz": "bab7d018925e758e3e334a0ad0e02238900636f5512d494e1a57ce8a54dddf65",
+    "BE-2026-11-balancing_price.json.gz": "b4dede4361b19c661100b48eabbea3f5472039a8088972d0376e4e2fedef2ac9",
+    "FR-2026-10-generation.json.gz": "abf247a33e5412e9ef45acf5f8c488145405292319475a5cd1686bd1dcb6eee3",
+    "FR-2026-11-generation.json.gz": "a92ef43ba16d3b0d68d7f46995c8010ba3b4bc8c7bf440f6bbb9261d7fcabc22",
+    "FR-2026-10-load.json.gz": "5b0b4fb90220e344f897812ffb01ed7a0907405db83dd9374ad3a08180b04d62",
+    "FR-2026-11-load.json.gz": "3ba27c74949df38d01a60d35de91a59c5abe0418c68eea077777b7db92490a46",
+    "FR-2026-10-price.json.gz": "60ed2ce42f83826ed2bafd607a2487e1054b651605a0c3a3ccc03cc2f813a42b",
+    "FR-2026-11-price.json.gz": "e32a9709553f2eb2fceb78228dc88f3ef0ac944d236fda48f780fa98cd33c948",
+    "FR-2026-10-imbalance.json.gz": "862c0b81623f190f608e559faa6202f80da80e24792f7e5a8840ce0b59b32c2b",
+    "FR-2026-11-imbalance.json.gz": "4813fb27dd6a1e8ef64da0f16e1b0ac5f47e1ddd586a1091297e78ded093d337",
+    "FR-2026-10-balancing_price.json.gz": "423bf7b9764db0936f5aced5280cbc830a18979901626fde2a124ce732af886c",
+    "FR-2026-11-balancing_price.json.gz": "38f257703e93da85fedb79982a110e512eb41c2ffe7d7f14e79d81e2ce727cf7",
+    "local/nrv-op": "b0551be1fe501a2f668779d410267db52a5b9801f27b42da9f76dd60e53f40e8",
+    "local/nrv-qs": "62d5794d79b0c4fbdc5325d1730d852a79f3b0a8eecde5a143a7fc8c525246cc",
+    "local/h0": "8c5e7f0b3a53189c17601701a25fed6c2caee1828193f1ce2acffabaeb261b6d",
+    "local/h1": "3c416d37dae3f09eedc33c94bddb7ae4c0305cd54be365e793309fbd4524b636",
+    "local/h2": "3dbe0e6305f07f84802ed385a2aeddcb6fc3b76b7787673f52b8f3a2376036ad",
+    "local/h3": "09e3ae35c2a6a2964765a79835d4b987e0af975ef8947fe8fd8d3132f9fc30c0",
+    "local/h4": "30a8a772873a4819ae1b996f01f672592f305d24c46621b7efcfae8c9d76d02e",
+    "local/h5": "df495aa768373e6d89ff50bf51e19427d6b0e7a61f35f8d349098d60e4f4d0c3",
+    "local/h6": "85500caba0af2cf9a343858235a57bcc6176b13b9157b7d4b03e97fa0bd0f0ae",
+    "local/h7": "f22db81f0f32d0158c1821f62872786081abf59820065c68065e470adbb6b0a3",
+    "local/h8": "8551fc5f0856fce730b3289cff26d91c99061fa0a254f16e8c0aaa80480d9d3f",
+    "local/h9": "30fae1a70e43e96a863e2875fa3690414970712727784be06453d5fa208508bf",
+    "local/h10": "8d8f3a017abfba0c3b5c4e95c4deaebf15154c9c441c057bad6c1f83bf202a07",
+    "local/h11": "b960aafb953a169514c25f02f6082ae96ca345e62c079bcc566c58d488ac9ea1",
+    "local/h12": "d02b13d8595efd62ccf3bf7d84722ab97959947a3a2178f8d86729304b267e6f",
+    "local/h13": "697484d3fdd5537582a9aa990de32a01491a474560f64fa54621fbf35da9751d",
+    "local/h14": "b9d2a09cfc962f1c7d474a7a9552c8c1b7bd1b9d0635b1e08345d3f93ee0150c",
+    "local/h15": "a57a3cabd22279ba69d47ea7f08cd167911b6ed4bf9b3a00da0df375cfeb2f79",
+    "local/h16": "06e4b1e695625b8f5db1a7c1e23d9c2a725be9559ed00abac850e51d37680619",
+    "local/h17": "05f7f13cd7bc65e3b8f10da9b6e5613b9f1cbece03bfb2e26ea4f571a3788245",
+    "local/h18": "c00d12d2c36d89b949587a60876f029f8990b89d95649dd3af41f307798ba217",
+    "local/h19": "15c81456c7055811b70125c147a9b0d24395a67959fa85299f6846620afbd3c9",
+    "local/h20": "30a3d78efbd0ed3913daf515d286a45f880ee5568f0138b3e5308fc4ff5eca0e",
+    "local/h21": "012abd310b71ccf1031fa0b670dbfca58a22273514288052121151897923136b",
+    "local/h22": "2c871c4b496c9bf4a1793623ab87f37f5b81dfdacf77f5e1df38231f1d79858f",
+    "local/h23": "46943b97de868f0745a6ae5f9251f4117da0bbc53a0ed16e0672c993858e1294",
+    "local/h24": "d9440e6ef65a8e015e1d93ad70792796586b30629320b6192ad35bfc6ba37365",
+    "local/h25": "2e25f2ff3f46c1d53351d679ec6db355255ffe0ad8202eef7f5724a3747058ed",
+    "local/h26": "712e0c3303e302a07c63647c172bcfbe590d1d4e5c94456d513c208bc1476d66",
+    "local/h27": "06f69744cc54327c2d683ea484f7122308462e181e251f1f8f82d9ba28e8186f",
+    "local/h28": "2fdced457a1cffa6d15850b33a4696adc192902fe1a377c64e33e48c5bed9751",
+    "local/h29": "a1f4c70f74dd364e2f2d973d25a53cca675d8eeafbdaf21fe2e654fdda83644f",
+    "local/h30": "17d7c2dc140be60b943ba136a97fe8db68f1c551113ea464ee2dadf6751eccf5",
+    "local/h31": "fb36b723ddfc85b363bd19659631e9bb956f2c32a894265dc073f4b1a61408e0",
+    "local/h32": "abd94e9171216362919d9f37341194a0886195b719fe3ecbe5cf6a88ec95c7e2",
+    "local/h33": "3aa7c0d9cb1e953a6a873be662e8db08fa678469f123f9dfb98f69703da2a45a",
+    "local/h34": "46f4f8bca3fd82b730ca822f4f64146da981109319be726c4a1324ddfa780fa6",
+    "local/h35": "ae13310930ed3f0da119b27a6b6bcf6dbe57355d0729eb1aeca1b4db5b33d7f0",
+    "local/h36": "c8418293c8d2b625b0039f58daa50bd89511a72e1b4089a72fd9426c7eea7564",
+    "local/h37": "cddfa9b2663661d8af66b72cfbef4e6f6253cc236d748a8c1609d9257711e5ca",
+    "local/h38": "744e6f1cbb4ba2bbeb1ea5a03260ac44631a74a384e780b469468e083d3247fd",
+    "local/h39": "137bd734fb81f160b55ee93a90ed2e48f5525109de9d5a8ee60505a36b86b8e4",
+    "local/h40": "f33ea2fe0cd912071c4b86509311558c6037e9d8d1848a2fe02b4f2558428801",
+    "local/h41": "099717961e5bb19680e41648c1c1dff4be61c13db3fead73c94197e2197e7998",
+    "local/h42": "8053605c90a915d9f922f666b080a12b4781e1438153bbc7e325d970c6e6590a",
+    "local/h43": "5bfb967bfc136667f119672b693b41f8d03ecf7d5bc7b898694bad1aa9142c68",
+    "local/h44": "91c29872f024117a9c7c21333832157e7393ae6706b1b900ec33fdd86d4e495f",
+    "local/h45": "6b1a401e1b1b193ca43ecf596d56774af7ec4869f5782c5d76e212bfeee113f9",
+    "local/h46": "067d5dc8279eda5332325aa18cf617c5f37ef184781806095018ccbfa8aa0282",
+    "local/h47": "31a32d14cc271d5a70694405e311002280a044feabac6b160943e64c0d9843c2",
+    "local/h48": "cf3839fd5669617f28edecaa5bdb3263699f60c1bb6086c844523a173fbc1bbb",
+    "local/h49": "84391a5b71fa2e457af10c500e1ccc8efd9cf97114ee3aa13b1e59a11085f14b",
+    "local/h50": "e79ba9f83c9bde80b2c2b8795e9cbd10cb3c6dfff4c1c5eab5c998149ea30dfc",
+    "local/thd": "f46fb51a8ed5257d6ce7364e82ad98774430471fda541c408ee40ab27f371eda",
+    "local/spannung": "d8f3c125ff64a76d077bc1e0865ef95b3d76e08e9971a18131336012d7d7803f"
+  },
+  "labels": {
+    "DE_LU:gen:B01": "DE · Biomasse",
+    "DE_LU:gen:B02": "DE · Braunkohle",
+    "DE_LU:gen:B03": "DE · Kohlegas",
+    "DE_LU:gen:B04": "DE · Gas",
+    "DE_LU:gen:B05": "DE · Steinkohle",
+    "DE_LU:gen:B06": "DE · Öl",
+    "DE_LU:gen:B09": "DE · Geothermie",
+    "DE_LU:gen:B10": "DE · Pumpspeicher",
+    "DE_LU:gen:B11": "DE · Laufwasser",
+    "DE_LU:gen:B12": "DE · Speicherwasser",
+    "DE_LU:gen:B15": "DE · sonstige EE",
+    "DE_LU:gen:B16": "DE · PV",
+    "DE_LU:gen:B17": "DE · Abfall",
+    "DE_LU:gen:B18": "DE · Offshore-Wind",
+    "DE_LU:gen:B19": "DE · Onshore-Wind",
+    "DE_LU:gen:B20": "DE · Sonstige",
+    "DE_LU:load": "DE · Last",
+    "DE_LU:price": "DE · Day-Ahead-Preis",
+    "DE_LU:balancing_price_A04": "DE · Ausgleichsenergie Überschuss",
+    "DE_LU:balancing_price_A05": "DE · Ausgleichsenergie Defizit",
+    "DE_LU:Wind": "DE · Wind",
+    "DE_LU:Wind+PV": "DE · Wind+PV",
+    "DE_LU:Residuallast": "DE · Residuallast",
+    "DE_LU:Wind+PV/Last": "DE · Wind+PV/Last",
+    "DE_LU:PV/Last": "DE · PV/Last",
+    "DE_LU:Gas+Kohle+Biomasse": "DE · Gas+Kohle+Biomasse",
+    "DE_LU:Gas+Kohle+Biomasse/Last": "DE · Gas+Kohle+Biomasse/Last",
+    "DE_LU:Synchron-Näherung/Last": "DE · Synchron-Näherung/Last",
+    "NL:gen:B01": "NL · Biomasse",
+    "NL:gen:B04": "NL · Gas",
+    "NL:gen:B05": "NL · Steinkohle",
+    "NL:gen:B11": "NL · Laufwasser",
+    "NL:gen:B14": "NL · Kernenergie",
+    "NL:gen:B16": "NL · PV",
+    "NL:gen:B17": "NL · Abfall",
+    "NL:gen:B18": "NL · Offshore-Wind",
+    "NL:gen:B19": "NL · Onshore-Wind",
+    "NL:gen:B20": "NL · Sonstige",
+    "NL:load": "NL · Last",
+    "NL:price": "NL · Day-Ahead-Preis",
+    "NL:balancing_price_A04": "NL · Ausgleichsenergie Überschuss",
+    "NL:balancing_price_A05": "NL · Ausgleichsenergie Defizit",
+    "NL:balance": "NL · Bilanzsaldo (Defizit positiv)",
+    "NL:Wind": "NL · Wind",
+    "NL:Wind+PV": "NL · Wind+PV",
+    "NL:Residuallast": "NL · Residuallast",
+    "NL:Wind+PV/Last": "NL · Wind+PV/Last",
+    "NL:PV/Last": "NL · PV/Last",
+    "NL:Gas+Kohle+Biomasse": "NL · Gas+Kohle+Biomasse",
+    "NL:Gas+Kohle+Biomasse/Last": "NL · Gas+Kohle+Biomasse/Last",
+    "NL:Synchron-Näherung/Last": "NL · Synchron-Näherung/Last",
+    "BE:gen:B01": "BE · Biomasse",
+    "BE:gen:B04": "BE · Gas",
+    "BE:gen:B06": "BE · Öl",
+    "BE:gen:B10": "BE · Pumpspeicher",
+    "BE:gen:B11": "BE · Laufwasser",
+    "BE:gen:B14": "BE · Kernenergie",
+    "BE:gen:B16": "BE · PV",
+    "BE:gen:B17": "BE · Abfall",
+    "BE:gen:B18": "BE · Offshore-Wind",
+    "BE:gen:B19": "BE · Onshore-Wind",
+    "BE:gen:B20": "BE · Sonstige",
+    "BE:gen:B25": "BE · Speicher B25",
+    "BE:load": "BE · Last",
+    "BE:price": "BE · Day-Ahead-Preis",
+    "BE:balancing_price_A04": "BE · Ausgleichsenergie Überschuss",
+    "BE:balancing_price_A05": "BE · Ausgleichsenergie Defizit",
+    "BE:balance": "BE · Bilanzsaldo (Defizit positiv)",
+    "BE:Wind": "BE · Wind",
+    "BE:Wind+PV": "BE · Wind+PV",
+    "BE:Residuallast": "BE · Residuallast",
+    "BE:Wind+PV/Last": "BE · Wind+PV/Last",
+    "BE:PV/Last": "BE · PV/Last",
+    "BE:Gas+Kohle+Biomasse": "BE · Gas+Kohle+Biomasse",
+    "BE:Gas+Kohle+Biomasse/Last": "BE · Gas+Kohle+Biomasse/Last",
+    "BE:Synchron-Näherung/Last": "BE · Synchron-Näherung/Last",
+    "FR:gen:B01": "FR · Biomasse",
+    "FR:gen:B04": "FR · Gas",
+    "FR:gen:B06": "FR · Öl",
+    "FR:gen:B10": "FR · Pumpspeicher",
+    "FR:gen:B11": "FR · Laufwasser",
+    "FR:gen:B12": "FR · Speicherwasser",
+    "FR:gen:B14": "FR · Kernenergie",
+    "FR:gen:B16": "FR · PV",
+    "FR:gen:B17": "FR · Abfall",
+    "FR:gen:B18": "FR · Offshore-Wind",
+    "FR:gen:B19": "FR · Onshore-Wind",
+    "FR:gen:B25": "FR · Speicher B25",
+    "FR:gen:B05": "FR · Steinkohle",
+    "FR:load": "FR · Last",
+    "FR:price": "FR · Day-Ahead-Preis",
+    "FR:balancing_price_A04": "FR · Ausgleichsenergie Überschuss",
+    "FR:balancing_price_A05": "FR · Ausgleichsenergie Defizit",
+    "FR:balance": "FR · Bilanzsaldo (Defizit positiv)",
+    "FR:Wind": "FR · Wind",
+    "FR:Wind+PV": "FR · Wind+PV",
+    "FR:Residuallast": "FR · Residuallast",
+    "FR:Wind+PV/Last": "FR · Wind+PV/Last",
+    "FR:PV/Last": "FR · PV/Last",
+    "FR:Gas+Kohle+Biomasse": "FR · Gas+Kohle+Biomasse",
+    "FR:Gas+Kohle+Biomasse/Last": "FR · Gas+Kohle+Biomasse/Last",
+    "FR:Synchron-Näherung/Last": "FR · Synchron-Näherung/Last",
+    "DE_LU:nrv-op": "DE · NRV-Saldo · betrieblich",
+    "DE_LU:nrv-qs": "DE · NRV-Saldo · qualitätsgesichert",
+    "h0": "Leistungsharmonische H0",
+    "h1": "Leistungsharmonische H1",
+    "h2": "Leistungsharmonische H2",
+    "h3": "Leistungsharmonische H3",
+    "h4": "Leistungsharmonische H4",
+    "h5": "Leistungsharmonische H5",
+    "h6": "Leistungsharmonische H6",
+    "h7": "Leistungsharmonische H7",
+    "h8": "Leistungsharmonische H8",
+    "h9": "Leistungsharmonische H9",
+    "h10": "Leistungsharmonische H10",
+    "h11": "Leistungsharmonische H11",
+    "h12": "Leistungsharmonische H12",
+    "h13": "Leistungsharmonische H13",
+    "h14": "Leistungsharmonische H14",
+    "h15": "Leistungsharmonische H15",
+    "h16": "Leistungsharmonische H16",
+    "h17": "Leistungsharmonische H17",
+    "h18": "Leistungsharmonische H18",
+    "h19": "Leistungsharmonische H19",
+    "h20": "Leistungsharmonische H20",
+    "h21": "Leistungsharmonische H21",
+    "h22": "Leistungsharmonische H22",
+    "h23": "Leistungsharmonische H23",
+    "h24": "Leistungsharmonische H24",
+    "h25": "Leistungsharmonische H25",
+    "h26": "Leistungsharmonische H26",
+    "h27": "Leistungsharmonische H27",
+    "h28": "Leistungsharmonische H28",
+    "h29": "Leistungsharmonische H29",
+    "h30": "Leistungsharmonische H30",
+    "h31": "Leistungsharmonische H31",
+    "h32": "Leistungsharmonische H32",
+    "h33": "Leistungsharmonische H33",
+    "h34": "Leistungsharmonische H34",
+    "h35": "Leistungsharmonische H35",
+    "h36": "Leistungsharmonische H36",
+    "h37": "Leistungsharmonische H37",
+    "h38": "Leistungsharmonische H38",
+    "h39": "Leistungsharmonische H39",
+    "h40": "Leistungsharmonische H40",
+    "h41": "Leistungsharmonische H41",
+    "h42": "Leistungsharmonische H42",
+    "h43": "Leistungsharmonische H43",
+    "h44": "Leistungsharmonische H44",
+    "h45": "Leistungsharmonische H45",
+    "h46": "Leistungsharmonische H46",
+    "h47": "Leistungsharmonische H47",
+    "h48": "Leistungsharmonische H48",
+    "h49": "Leistungsharmonische H49",
+    "h50": "Leistungsharmonische H50",
+    "thd": "THD W L1N",
+    "spannung": "Spannung L1–N",
+    "harmonic_l2": "L2-Norm signierter Leistungsharmonischer H3–H19",
+    "harmonic_sum": "Summe signierter Leistungsharmonischer H3–H19"
+  },
+  "units": {
+    "DE_LU:gen:B01": "MW",
+    "DE_LU:gen:B02": "MW",
+    "DE_LU:gen:B03": "MW",
+    "DE_LU:gen:B04": "MW",
+    "DE_LU:gen:B05": "MW",
+    "DE_LU:gen:B06": "MW",
+    "DE_LU:gen:B09": "MW",
+    "DE_LU:gen:B10": "MW",
+    "DE_LU:gen:B11": "MW",
+    "DE_LU:gen:B12": "MW",
+    "DE_LU:gen:B15": "MW",
+    "DE_LU:gen:B16": "MW",
+    "DE_LU:gen:B17": "MW",
+    "DE_LU:gen:B18": "MW",
+    "DE_LU:gen:B19": "MW",
+    "DE_LU:gen:B20": "MW",
+    "DE_LU:load": "MW",
+    "DE_LU:price": "EUR/MWh",
+    "DE_LU:balancing_price_A04": "EUR/MWh",
+    "DE_LU:balancing_price_A05": "EUR/MWh",
+    "DE_LU:Wind": "MW",
+    "DE_LU:Wind+PV": "MW",
+    "DE_LU:Residuallast": "MW",
+    "DE_LU:Wind+PV/Last": "%",
+    "DE_LU:PV/Last": "%",
+    "DE_LU:Gas+Kohle+Biomasse": "MW",
+    "DE_LU:Gas+Kohle+Biomasse/Last": "%",
+    "DE_LU:Synchron-Näherung/Last": "%",
+    "NL:gen:B01": "MW",
+    "NL:gen:B04": "MW",
+    "NL:gen:B05": "MW",
+    "NL:gen:B11": "MW",
+    "NL:gen:B14": "MW",
+    "NL:gen:B16": "MW",
+    "NL:gen:B17": "MW",
+    "NL:gen:B18": "MW",
+    "NL:gen:B19": "MW",
+    "NL:gen:B20": "MW",
+    "NL:load": "MW",
+    "NL:price": "EUR/MWh",
+    "NL:balancing_price_A04": "EUR/MWh",
+    "NL:balancing_price_A05": "EUR/MWh",
+    "NL:balance": "MW",
+    "NL:Wind": "MW",
+    "NL:Wind+PV": "MW",
+    "NL:Residuallast": "MW",
+    "NL:Wind+PV/Last": "%",
+    "NL:PV/Last": "%",
+    "NL:Gas+Kohle+Biomasse": "MW",
+    "NL:Gas+Kohle+Biomasse/Last": "%",
+    "NL:Synchron-Näherung/Last": "%",
+    "BE:gen:B01": "MW",
+    "BE:gen:B04": "MW",
+    "BE:gen:B06": "MW",
+    "BE:gen:B10": "MW",
+    "BE:gen:B11": "MW",
+    "BE:gen:B14": "MW",
+    "BE:gen:B16": "MW",
+    "BE:gen:B17": "MW",
+    "BE:gen:B18": "MW",
+    "BE:gen:B19": "MW",
+    "BE:gen:B20": "MW",
+    "BE:gen:B25": "MW",
+    "BE:load": "MW",
+    "BE:price": "EUR/MWh",
+    "BE:balancing_price_A04": "EUR/MWh",
+    "BE:balancing_price_A05": "EUR/MWh",
+    "BE:balance": "MW",
+    "BE:Wind": "MW",
+    "BE:Wind+PV": "MW",
+    "BE:Residuallast": "MW",
+    "BE:Wind+PV/Last": "%",
+    "BE:PV/Last": "%",
+    "BE:Gas+Kohle+Biomasse": "MW",
+    "BE:Gas+Kohle+Biomasse/Last": "%",
+    "BE:Synchron-Näherung/Last": "%",
+    "FR:gen:B01": "MW",
+    "FR:gen:B04": "MW",
+    "FR:gen:B06": "MW",
+    "FR:gen:B10": "MW",
+    "FR:gen:B11": "MW",
+    "FR:gen:B12": "MW",
+    "FR:gen:B14": "MW",
+    "FR:gen:B16": "MW",
+    "FR:gen:B17": "MW",
+    "FR:gen:B18": "MW",
+    "FR:gen:B19": "MW",
+    "FR:gen:B25": "MW",
+    "FR:gen:B05": "MW",
+    "FR:load": "MW",
+    "FR:price": "EUR/MWh",
+    "FR:balancing_price_A04": "EUR/MWh",
+    "FR:balancing_price_A05": "EUR/MWh",
+    "FR:balance": "MW",
+    "FR:Wind": "MW",
+    "FR:Wind+PV": "MW",
+    "FR:Residuallast": "MW",
+    "FR:Wind+PV/Last": "%",
+    "FR:PV/Last": "%",
+    "FR:Gas+Kohle+Biomasse": "MW",
+    "FR:Gas+Kohle+Biomasse/Last": "%",
+    "FR:Synchron-Näherung/Last": "%",
+    "DE_LU:nrv-op": "MW",
+    "DE_LU:nrv-qs": "MW",
+    "h0": "%",
+    "h1": "%",
+    "h2": "%",
+    "h3": "%",
+    "h4": "%",
+    "h5": "%",
+    "h6": "%",
+    "h7": "%",
+    "h8": "%",
+    "h9": "%",
+    "h10": "%",
+    "h11": "%",
+    "h12": "%",
+    "h13": "%",
+    "h14": "%",
+    "h15": "%",
+    "h16": "%",
+    "h17": "%",
+    "h18": "%",
+    "h19": "%",
+    "h20": "%",
+    "h21": "%",
+    "h22": "%",
+    "h23": "%",
+    "h24": "%",
+    "h25": "%",
+    "h26": "%",
+    "h27": "%",
+    "h28": "%",
+    "h29": "%",
+    "h30": "%",
+    "h31": "%",
+    "h32": "%",
+    "h33": "%",
+    "h34": "%",
+    "h35": "%",
+    "h36": "%",
+    "h37": "%",
+    "h38": "%",
+    "h39": "%",
+    "h40": "%",
+    "h41": "%",
+    "h42": "%",
+    "h43": "%",
+    "h44": "%",
+    "h45": "%",
+    "h46": "%",
+    "h47": "%",
+    "h48": "%",
+    "h49": "%",
+    "h50": "%",
+    "thd": "Exportwert",
+    "spannung": "V",
+    "harmonic_l2": "%",
+    "harmonic_sum": "%"
+  },
+  "source_metadata": {
+    "DE_LU:gen:B01": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B02": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B03": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B04": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B05": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B06": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B09": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B10": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B11": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B12": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B15": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B16": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B17": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B18": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B19": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:gen:B20": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:load": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "DE_LU:price": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "DE_LU:balancing_price_A04": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "DE_LU:balancing_price_A05": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "DE_LU:Wind": {
+      "components": [
+        "B18",
+        "B19"
+      ]
+    },
+    "DE_LU:Wind+PV": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "DE_LU:Residuallast": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "DE_LU:Wind+PV/Last": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "DE_LU:PV/Last": {
+      "components": [
+        "B16"
+      ]
+    },
+    "DE_LU:Gas+Kohle+Biomasse": {
+      "components": [
+        "B01",
+        "B02",
+        "B04",
+        "B05"
+      ]
+    },
+    "DE_LU:Gas+Kohle+Biomasse/Last": {
+      "components": [
+        "B01",
+        "B02",
+        "B04",
+        "B05"
+      ]
+    },
+    "DE_LU:Synchron-Näherung/Last": {
+      "components": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B09",
+        "B10",
+        "B11",
+        "B12",
+        "B17"
+      ]
+    },
+    "NL:gen:B01": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:gen:B04": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:gen:B05": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:gen:B11": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:gen:B14": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:gen:B16": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:gen:B17": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:gen:B18": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:gen:B19": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:gen:B20": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:load": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:price": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "NL:balancing_price_A04": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "NL:balancing_price_A05": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "NL:balance": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "NL:Wind": {
+      "components": [
+        "B18",
+        "B19"
+      ]
+    },
+    "NL:Wind+PV": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "NL:Residuallast": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "NL:Wind+PV/Last": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "NL:PV/Last": {
+      "components": [
+        "B16"
+      ]
+    },
+    "NL:Gas+Kohle+Biomasse": {
+      "components": [
+        "B01",
+        "B04",
+        "B05"
+      ]
+    },
+    "NL:Gas+Kohle+Biomasse/Last": {
+      "components": [
+        "B01",
+        "B04",
+        "B05"
+      ]
+    },
+    "NL:Synchron-Näherung/Last": {
+      "components": [
+        "B01",
+        "B04",
+        "B05",
+        "B11",
+        "B14",
+        "B17"
+      ]
+    },
+    "BE:gen:B01": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B04": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B06": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B10": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B11": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B14": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B16": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B17": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B18": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B19": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B20": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:gen:B25": {
+      "nativeResolutionSeconds": [
+        3600
+      ],
+      "currencies": []
+    },
+    "BE:load": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "BE:price": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "BE:balancing_price_A04": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "BE:balancing_price_A05": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "BE:balance": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "BE:Wind": {
+      "components": [
+        "B18",
+        "B19"
+      ]
+    },
+    "BE:Wind+PV": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "BE:Residuallast": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "BE:Wind+PV/Last": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "BE:PV/Last": {
+      "components": [
+        "B16"
+      ]
+    },
+    "BE:Gas+Kohle+Biomasse": {
+      "components": [
+        "B01",
+        "B04"
+      ]
+    },
+    "BE:Gas+Kohle+Biomasse/Last": {
+      "components": [
+        "B01",
+        "B04"
+      ]
+    },
+    "BE:Synchron-Näherung/Last": {
+      "components": [
+        "B01",
+        "B04",
+        "B06",
+        "B10",
+        "B11",
+        "B14",
+        "B17"
+      ]
+    },
+    "FR:gen:B01": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B04": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B06": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B10": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B11": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B12": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B14": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B16": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B17": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B18": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B19": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B25": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:gen:B05": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:load": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:price": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "FR:balancing_price_A04": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "FR:balancing_price_A05": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": [
+        "EUR"
+      ]
+    },
+    "FR:balance": {
+      "nativeResolutionSeconds": [
+        900
+      ],
+      "currencies": []
+    },
+    "FR:Wind": {
+      "components": [
+        "B18",
+        "B19"
+      ]
+    },
+    "FR:Wind+PV": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "FR:Residuallast": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "FR:Wind+PV/Last": {
+      "components": [
+        "B16",
+        "B18",
+        "B19"
+      ]
+    },
+    "FR:PV/Last": {
+      "components": [
+        "B16"
+      ]
+    },
+    "FR:Gas+Kohle+Biomasse": {
+      "components": [
+        "B01",
+        "B04",
+        "B05"
+      ]
+    },
+    "FR:Gas+Kohle+Biomasse/Last": {
+      "components": [
+        "B01",
+        "B04",
+        "B05"
+      ]
+    },
+    "FR:Synchron-Näherung/Last": {
+      "components": [
+        "B01",
+        "B04",
+        "B05",
+        "B06",
+        "B10",
+        "B11",
+        "B12",
+        "B14",
+        "B17"
+      ]
+    },
+    "DE_LU:nrv-op": {},
+    "DE_LU:nrv-qs": {},
+    "h0": {},
+    "h1": {},
+    "h2": {},
+    "h3": {},
+    "h4": {},
+    "h5": {},
+    "h6": {},
+    "h7": {},
+    "h8": {},
+    "h9": {},
+    "h10": {},
+    "h11": {},
+    "h12": {},
+    "h13": {},
+    "h14": {},
+    "h15": {},
+    "h16": {},
+    "h17": {},
+    "h18": {},
+    "h19": {},
+    "h20": {},
+    "h21": {},
+    "h22": {},
+    "h23": {},
+    "h24": {},
+    "h25": {},
+    "h26": {},
+    "h27": {},
+    "h28": {},
+    "h29": {},
+    "h30": {},
+    "h31": {},
+    "h32": {},
+    "h33": {},
+    "h34": {},
+    "h35": {},
+    "h36": {},
+    "h37": {},
+    "h38": {},
+    "h39": {},
+    "h40": {},
+    "h41": {},
+    "h42": {},
+    "h43": {},
+    "h44": {},
+    "h45": {},
+    "h46": {},
+    "h47": {},
+    "h48": {},
+    "h49": {},
+    "h50": {},
+    "thd": {},
+    "spannung": {},
+    "harmonic_l2": {
+      "components": [
+        "h3",
+        "h5",
+        "h7",
+        "h11",
+        "h13",
+        "h17",
+        "h19"
+      ]
+    },
+    "harmonic_sum": {
+      "components": [
+        "h3",
+        "h5",
+        "h7",
+        "h11",
+        "h13",
+        "h17",
+        "h19"
+      ]
+    }
+  },
+  "market_sources": 104,
+  "network_sources": [
+    "h3",
+    "h5",
+    "h7",
+    "h9",
+    "h11",
+    "h13",
+    "h17",
+    "h19",
+    "thd",
+    "spannung",
+    "harmonic_l2",
+    "harmonic_sum"
+  ],
+  "periods": [
+    [
+      "Mainz",
+      "2026-09-30T22:00Z",
+      "2026-10-30T22:00Z"
+    ],
+    [
+      "Bonn",
+      "2026-11-08T23:00Z",
+      "2026-11-15T23:00Z"
+    ]
+  ],
+  "calculations": 63280,
+  "pairs_both_campaigns": 20580,
+  "excluded_constant": [
+    "h0",
+    "h1",
+    "h2",
+    "h4",
+    "h6",
+    "h8",
+    "h10",
+    "h12",
+    "h14",
+    "h15",
+    "h16",
+    "h18",
+    "h20",
+    "h21",
+    "h22",
+    "h23",
+    "h24",
+    "h25",
+    "h26",
+    "h27",
+    "h28",
+    "h29",
+    "h30",
+    "h31",
+    "h32",
+    "h33",
+    "h34",
+    "h35",
+    "h36",
+    "h37",
+    "h38",
+    "h39",
+    "h40",
+    "h41",
+    "h42",
+    "h43",
+    "h44",
+    "h45",
+    "h46",
+    "h47",
+    "h48",
+    "h49",
+    "h50"
+  ],
+  "excluded_h1": "Only ±100; fundamental normalization/sign, not harmonic distortion",
+  "original_resolution_note": "BE generation is native 60 minutes; repeated quarter-hour means are not independent observations."
+}

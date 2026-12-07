@@ -1,0 +1,218 @@
+[
+  {
+    "period": "Mainz",
+    "key": "h3",
+    "n": 2880,
+    "distinct": 592,
+    "nonzero_fraction": 0.5930555555555556,
+    "std": 0.003801487278928456,
+    "fragile": false
+  },
+  {
+    "period": "Mainz",
+    "key": "h5",
+    "n": 2880,
+    "distinct": 1175,
+    "nonzero_fraction": 1.0,
+    "std": 0.005750960547513468,
+    "fragile": false
+  },
+  {
+    "period": "Mainz",
+    "key": "h7",
+    "n": 2880,
+    "distinct": 717,
+    "nonzero_fraction": 1.0,
+    "std": 0.003103935624154488,
+    "fragile": false
+  },
+  {
+    "period": "Mainz",
+    "key": "h9",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "std": 0.0,
+    "fragile": true
+  },
+  {
+    "period": "Mainz",
+    "key": "h11",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "std": 0.0,
+    "fragile": true
+  },
+  {
+    "period": "Mainz",
+    "key": "h13",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "std": 0.0,
+    "fragile": true
+  },
+  {
+    "period": "Mainz",
+    "key": "h17",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "std": 0.0,
+    "fragile": true
+  },
+  {
+    "period": "Mainz",
+    "key": "h19",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "std": 0.0,
+    "fragile": true
+  },
+  {
+    "period": "Mainz",
+    "key": "thd",
+    "n": 2880,
+    "distinct": 1140,
+    "nonzero_fraction": 1.0,
+    "std": 0.005748743624481437,
+    "fragile": false
+  },
+  {
+    "period": "Mainz",
+    "key": "spannung",
+    "n": 2880,
+    "distinct": 2866,
+    "nonzero_fraction": 1.0,
+    "std": 1.010802270614783,
+    "fragile": false
+  },
+  {
+    "period": "Mainz",
+    "key": "harmonic_l2",
+    "n": 2880,
+    "distinct": 2578,
+    "nonzero_fraction": 1.0,
+    "std": 0.005104845645031256,
+    "fragile": false
+  },
+  {
+    "period": "Mainz",
+    "key": "harmonic_sum",
+    "n": 2880,
+    "distinct": 1901,
+    "nonzero_fraction": 1.0,
+    "std": 0.006562634632877738,
+    "fragile": false
+  },
+  {
+    "period": "Bonn",
+    "key": "h3",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "std": 0.0,
+    "fragile": true
+  },
+  {
+    "period": "Bonn",
+    "key": "h5",
+    "n": 672,
+    "distinct": 506,
+    "nonzero_fraction": 0.9538690476190477,
+    "std": 0.0036079114192264753,
+    "fragile": false
+  },
+  {
+    "period": "Bonn",
+    "key": "h7",
+    "n": 672,
+    "distinct": 570,
+    "nonzero_fraction": 0.9241071428571429,
+    "std": 0.005544784735664674,
+    "fragile": false
+  },
+  {
+    "period": "Bonn",
+    "key": "h9",
+    "n": 672,
+    "distinct": 17,
+    "nonzero_fraction": 0.026785714285714284,
+    "std": 2.6483524860457525e-05,
+    "fragile": true
+  },
+  {
+    "period": "Bonn",
+    "key": "h11",
+    "n": 672,
+    "distinct": 550,
+    "nonzero_fraction": 0.9211309523809523,
+    "std": 0.0036769068735724676,
+    "fragile": false
+  },
+  {
+    "period": "Bonn",
+    "key": "h13",
+    "n": 672,
+    "distinct": 598,
+    "nonzero_fraction": 0.9747023809523809,
+    "std": 0.003637864484438391,
+    "fragile": false
+  },
+  {
+    "period": "Bonn",
+    "key": "h17",
+    "n": 672,
+    "distinct": 176,
+    "nonzero_fraction": 0.43898809523809523,
+    "std": 0.00021090896973832634,
+    "fragile": false
+  },
+  {
+    "period": "Bonn",
+    "key": "h19",
+    "n": 672,
+    "distinct": 152,
+    "nonzero_fraction": 0.3244047619047619,
+    "std": 0.0006182059328898398,
+    "fragile": false
+  },
+  {
+    "period": "Bonn",
+    "key": "thd",
+    "n": 672,
+    "distinct": 615,
+    "nonzero_fraction": 1.0,
+    "std": 0.007353213989735694,
+    "fragile": false
+  },
+  {
+    "period": "Bonn",
+    "key": "spannung",
+    "n": 672,
+    "distinct": 672,
+    "nonzero_fraction": 1.0,
+    "std": 1.1310439082457433,
+    "fragile": false
+  },
+  {
+    "period": "Bonn",
+    "key": "harmonic_l2",
+    "n": 672,
+    "distinct": 658,
+    "nonzero_fraction": 0.9940476190476191,
+    "std": 0.00547401618241471,
+    "fragile": false
+  },
+  {
+    "period": "Bonn",
+    "key": "harmonic_sum",
+    "n": 672,
+    "distinct": 654,
+    "nonzero_fraction": 0.9940476190476191,
+    "std": 0.010121668585626825,
+    "fragile": false
+  }
+]

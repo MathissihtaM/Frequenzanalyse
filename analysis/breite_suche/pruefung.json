@@ -1,0 +1,25 @@
+{
+  "rows_checked": {
+    "frequenz": 169620,
+    "laenderfrequenz": 45244,
+    "harmonische": 63280,
+    "netz": 1730
+  },
+  "total": 279874,
+  "input_fingerprints_checked": 845,
+  "harmonic_market_countries": [
+    "DE",
+    "NL",
+    "BE",
+    "FR"
+  ],
+  "market_market_pairs_included": false,
+  "frequency_slope_features_included": false,
+  "source_fingerprints_unchanged": true,
+  "independent_controls": [
+    "NL against direct reconstructed minute means",
+    "30 focused frequency/market recalculations",
+    "selected harmonics paired reconstructions and day bootstrap",
+    "network correlations via joint OLS clock/date controls"
+  ]
+}

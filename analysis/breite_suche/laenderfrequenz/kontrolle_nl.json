@@ -1,0 +1,176 @@
+{
+  "independent_recalculation_agrees": true,
+  "bootstrap_note": "2000 local-calendar-day resamples; monthly daily profiles refitted, no correction for screening selection.",
+  "rows": [
+    {
+      "period": "Juli 2025",
+      "frequency": "Frequenzniveau",
+      "n": 2976,
+      "r_raw": -0.45880033484625843,
+      "r_clean": -0.34392855419623014,
+      "r_clock_and_day": -0.3682668612772857,
+      "r_halves": [
+        -0.3400644792157198,
+        -0.35647529563339925
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.3841395175142075,
+        -0.30597316638261035
+      ]
+    },
+    {
+      "period": "Juli 2025",
+      "frequency": "Niveau ohne Stundenrampe",
+      "n": 2976,
+      "r_raw": -0.3609267325417173,
+      "r_clean": -0.3280326641583205,
+      "r_clock_and_day": -0.32889146998128754,
+      "r_halves": [
+        -0.3169926718095009,
+        -0.3364651158902124
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.3640003239865683,
+        -0.29259453421937626
+      ]
+    },
+    {
+      "period": "Oktober 2025",
+      "frequency": "Frequenzniveau",
+      "n": 2976,
+      "r_raw": -0.3523062077875561,
+      "r_clean": -0.3281877029132639,
+      "r_clock_and_day": -0.38333447871742454,
+      "r_halves": [
+        -0.3732001425140138,
+        -0.2957977891942681
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.38433175018816085,
+        -0.2707084836752742
+      ]
+    },
+    {
+      "period": "Oktober 2025",
+      "frequency": "Niveau ohne Stundenrampe",
+      "n": 2976,
+      "r_raw": -0.24491276185360764,
+      "r_clean": -0.2597125476815922,
+      "r_clock_and_day": -0.26723862631108874,
+      "r_halves": [
+        -0.32008117774431927,
+        -0.20776502933941302
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.2990608815278156,
+        -0.22026039971957864
+      ]
+    },
+    {
+      "period": "Juli 2026",
+      "frequency": "Frequenzniveau",
+      "n": 2848,
+      "r_raw": -0.4689956913294577,
+      "r_clean": -0.424406281479,
+      "r_clock_and_day": -0.43998995120604617,
+      "r_halves": [
+        -0.4272731768674974,
+        -0.4113855611539736
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.4682215839538714,
+        -0.3807912616795391
+      ]
+    },
+    {
+      "period": "Juli 2026",
+      "frequency": "Niveau ohne Stundenrampe",
+      "n": 2761,
+      "r_raw": -0.2979705363466589,
+      "r_clean": -0.30126093211551386,
+      "r_clock_and_day": -0.30900930637294566,
+      "r_halves": [
+        -0.280126932273812,
+        -0.3228174630595667
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.3325552986702784,
+        -0.26734268995443317
+      ]
+    },
+    {
+      "period": "Oktober 2026",
+      "frequency": "Frequenzniveau",
+      "n": 2876,
+      "r_raw": -0.33552255536635645,
+      "r_clean": -0.2970521637815557,
+      "r_clock_and_day": -0.35851783550009036,
+      "r_halves": [
+        -0.3194079209922737,
+        -0.27715167090423903
+      ],
+      "r_before_dst": -0.2948796986047922,
+      "day_bootstrap_95pct": [
+        -0.34821781902083526,
+        -0.24849656216398583
+      ]
+    },
+    {
+      "period": "Oktober 2026",
+      "frequency": "Niveau ohne Stundenrampe",
+      "n": 2876,
+      "r_raw": -0.2757021699891882,
+      "r_clean": -0.2615355938732689,
+      "r_clock_and_day": -0.2669219357758921,
+      "r_halves": [
+        -0.2416626799881819,
+        -0.2846899335446214
+      ],
+      "r_before_dst": -0.26014464321264985,
+      "day_bootstrap_95pct": [
+        -0.30119435725514754,
+        -0.22641705904636103
+      ]
+    },
+    {
+      "period": "Bonn November 2026",
+      "frequency": "Frequenzniveau",
+      "n": 671,
+      "r_raw": -0.31194225177994017,
+      "r_clean": -0.2815470919728383,
+      "r_clock_and_day": -0.3000650842022771,
+      "r_halves": [
+        -0.2552518839023068,
+        -0.2081242099892233
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.37168836784706627,
+        -0.19696184434238315
+      ]
+    },
+    {
+      "period": "Bonn November 2026",
+      "frequency": "Niveau ohne Stundenrampe",
+      "n": 671,
+      "r_raw": -0.25757729456090234,
+      "r_clean": -0.22617402282952884,
+      "r_clock_and_day": -0.2313036970798349,
+      "r_halves": [
+        -0.24824000974998556,
+        -0.2136009362197234
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.3039746086293346,
+        -0.15222262953326837
+      ]
+    }
+  ]
+}

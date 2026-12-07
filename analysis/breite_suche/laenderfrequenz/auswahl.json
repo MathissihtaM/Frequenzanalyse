@@ -1,0 +1,1322 @@
+[
+  {
+    "pair": [
+      "NL",
+      "Bilanzsaldo",
+      "Wert",
+      "Frequenzniveau"
+    ],
+    "score": 0.2970521637815557,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "NL",
+        "market": "Bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Frequenzniveau",
+        "n": 2976,
+        "pv_06_20": false,
+        "r_raw": -0.4588003348462582,
+        "r_clean": -0.3439285541962303
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "NL",
+        "market": "Bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Frequenzniveau",
+        "n": 2976,
+        "pv_06_20": false,
+        "r_raw": -0.35230620778755617,
+        "r_clean": -0.32818770291326377
+      },
+      {
+        "period": "Juli 2026",
+        "area": "NL",
+        "market": "Bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Frequenzniveau",
+        "n": 2848,
+        "pv_06_20": false,
+        "r_raw": -0.46899569132945773,
+        "r_clean": -0.4244062814789999
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "NL",
+        "market": "Bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Frequenzniveau",
+        "n": 2876,
+        "pv_06_20": false,
+        "r_raw": -0.33552255536635633,
+        "r_clean": -0.2970521637815557
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "NL",
+        "market": "Bilanzsaldo",
+        "operator": "Wert",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.31194225177994006,
+        "r_clean": -0.2815470919728381
+      }
+    ]
+  },
+  {
+    "pair": [
+      "DE_LU",
+      "Bilanzsaldo",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.18132957983233636,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "DE_LU",
+        "market": "Bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.15463745222449732,
+        "r_clean": -0.19560398331082263
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "DE_LU",
+        "market": "Bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2979,
+        "pv_06_20": false,
+        "r_raw": -0.1656549399715193,
+        "r_clean": -0.18132957983233636
+      },
+      {
+        "period": "Juli 2026",
+        "area": "DE_LU",
+        "market": "Bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.15496354392488337,
+        "r_clean": -0.2092807678460359
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "DE_LU",
+        "market": "Bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.18577027473999103,
+        "r_clean": -0.20369341616076855
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "DE_LU",
+        "market": "Bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.18216913398988974,
+        "r_clean": -0.16639609182834567
+      }
+    ]
+  },
+  {
+    "pair": [
+      "FR",
+      "Bilanzsaldo",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.13830815537723484,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "FR",
+        "market": "Bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.34616210124257285,
+        "r_clean": -0.19096764668595698
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "FR",
+        "market": "Bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2979,
+        "pv_06_20": false,
+        "r_raw": -0.23896417273508538,
+        "r_clean": -0.13830815537723484
+      },
+      {
+        "period": "Juli 2026",
+        "area": "FR",
+        "market": "Bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.22122096981822298,
+        "r_clean": -0.1679588664881938
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "FR",
+        "market": "Bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.21705673814260365,
+        "r_clean": -0.16097358568597758
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "FR",
+        "market": "Bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.11210591728236592,
+        "r_clean": -0.09429594331010101
+      }
+    ]
+  },
+  {
+    "pair": [
+      "MK",
+      "Last",
+      "Wert",
+      "Frequenzniveau"
+    ],
+    "score": 0.11920079600755645,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "MK",
+        "market": "Last",
+        "operator": "Wert",
+        "frequency": "Frequenzniveau",
+        "n": 2976,
+        "pv_06_20": false,
+        "r_raw": -0.034788699140807684,
+        "r_clean": -0.1788123241317572
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "MK",
+        "market": "Last",
+        "operator": "Wert",
+        "frequency": "Frequenzniveau",
+        "n": 2980,
+        "pv_06_20": false,
+        "r_raw": -0.10907671098098708,
+        "r_clean": -0.13268395013432116
+      },
+      {
+        "period": "Juli 2026",
+        "area": "MK",
+        "market": "Last",
+        "operator": "Wert",
+        "frequency": "Frequenzniveau",
+        "n": 2851,
+        "pv_06_20": false,
+        "r_raw": -0.20311797187788383,
+        "r_clean": -0.11920079600755645
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "MK",
+        "market": "Last",
+        "operator": "Wert",
+        "frequency": "Frequenzniveau",
+        "n": 2880,
+        "pv_06_20": false,
+        "r_raw": -0.1617813803361479,
+        "r_clean": -0.18501469166413495
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "MK",
+        "market": "Last",
+        "operator": "Wert",
+        "frequency": "Frequenzniveau",
+        "n": 672,
+        "pv_06_20": false,
+        "r_raw": -0.29408092710973305,
+        "r_clean": -0.5927373634378057
+      }
+    ]
+  },
+  {
+    "pair": [
+      "HU",
+      "B04",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.09819242375406215,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "HU",
+        "market": "B04",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.3009233022240291,
+        "r_clean": -0.14558243896301454
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "HU",
+        "market": "B04",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2979,
+        "pv_06_20": false,
+        "r_raw": -0.21163395910608254,
+        "r_clean": -0.12163529725701806
+      },
+      {
+        "period": "Juli 2026",
+        "area": "HU",
+        "market": "B04",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.12247503619134824,
+        "r_clean": -0.09819242375406215
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "HU",
+        "market": "B04",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.215179918820285,
+        "r_clean": -0.09905798171777233
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "HU",
+        "market": "B04",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.2528929841003774,
+        "r_clean": -0.155552427332988
+      }
+    ]
+  },
+  {
+    "pair": [
+      "HU",
+      "Gas Kohle Biomasse",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.09777939889815097,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "HU",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.30585984243079634,
+        "r_clean": -0.14980259695815348
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "HU",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2979,
+        "pv_06_20": false,
+        "r_raw": -0.2169377524966331,
+        "r_clean": -0.12314261477625114
+      },
+      {
+        "period": "Juli 2026",
+        "area": "HU",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.12945727917968228,
+        "r_clean": -0.09777939889815097
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "HU",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.21843228741208814,
+        "r_clean": -0.09862408395721457
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "HU",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.2687611884601849,
+        "r_clean": -0.16674143612707581
+      }
+    ]
+  },
+  {
+    "pair": [
+      "RO",
+      "Gas Kohle Biomasse",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.09480823969695328,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "RO",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.2272987999001696,
+        "r_clean": -0.14475219629279207
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "RO",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2977,
+        "pv_06_20": false,
+        "r_raw": -0.14384886962788554,
+        "r_clean": -0.11972881918609288
+      },
+      {
+        "period": "Juli 2026",
+        "area": "RO",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.119592728188233,
+        "r_clean": -0.14270651049329358
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "RO",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.1266485976408656,
+        "r_clean": -0.09480823969695328
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "RO",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.05881574760875932,
+        "r_clean": 0.02052872122248308
+      }
+    ]
+  },
+  {
+    "pair": [
+      "DE_LU",
+      "B10",
+      "Betrag Differenz",
+      "Unruhe ohne Viertelstundenrampe"
+    ],
+    "score": 0.09416392399853454,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "DE_LU",
+        "market": "B10",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": 0.24415528009719983,
+        "r_clean": 0.12755574126188443
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "DE_LU",
+        "market": "B10",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 2979,
+        "pv_06_20": false,
+        "r_raw": 0.22462860329045634,
+        "r_clean": 0.09416392399853454
+      },
+      {
+        "period": "Juli 2026",
+        "area": "DE_LU",
+        "market": "B10",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": 0.21924187698193656,
+        "r_clean": 0.12780768793067487
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "DE_LU",
+        "market": "B10",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": 0.3091085193698193,
+        "r_clean": 0.201973693134144
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "DE_LU",
+        "market": "B10",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": 0.04166277666511172,
+        "r_clean": -0.015440554012132306
+      }
+    ]
+  },
+  {
+    "pair": [
+      "RO",
+      "B02",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.0938538373436137,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "RO",
+        "market": "B02",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.222942177259786,
+        "r_clean": -0.130953536676487
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "RO",
+        "market": "B02",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2977,
+        "pv_06_20": false,
+        "r_raw": -0.12690023451624255,
+        "r_clean": -0.11376161052032968
+      },
+      {
+        "period": "Juli 2026",
+        "area": "RO",
+        "market": "B02",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.13151943522213497,
+        "r_clean": -0.13019778018339676
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "RO",
+        "market": "B02",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.11852868331024471,
+        "r_clean": -0.0938538373436137
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "RO",
+        "market": "B02",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": 0.0020131024193252183,
+        "r_clean": 0.01123122040027166
+      }
+    ]
+  },
+  {
+    "pair": [
+      "IT_NORD",
+      "Last",
+      "Differenz",
+      "Niveau ohne Stundenrampe"
+    ],
+    "score": 0.0938339212580773,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "IT_NORD",
+        "market": "Last",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.04153489986921331,
+        "r_clean": -0.11068040999063351
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "IT_NORD",
+        "market": "Last",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "n": 2979,
+        "pv_06_20": false,
+        "r_raw": -0.060972768236296854,
+        "r_clean": -0.09664700479542639
+      },
+      {
+        "period": "Juli 2026",
+        "area": "IT_NORD",
+        "market": "Last",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "n": 2763,
+        "pv_06_20": false,
+        "r_raw": -0.037230427587493765,
+        "r_clean": -0.0938339212580773
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "IT_NORD",
+        "market": "Last",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.05835060463567903,
+        "r_clean": -0.10638968137682232
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "IT_NORD",
+        "market": "Last",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.07025512319293992,
+        "r_clean": -0.12449479988750131
+      }
+    ]
+  },
+  {
+    "pair": [
+      "RO",
+      "Kohle",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.09219109573354811,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "RO",
+        "market": "Kohle",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.22487897239578522,
+        "r_clean": -0.13216578977478238
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "RO",
+        "market": "Kohle",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2977,
+        "pv_06_20": false,
+        "r_raw": -0.12681958561090612,
+        "r_clean": -0.1137885847772873
+      },
+      {
+        "period": "Juli 2026",
+        "area": "RO",
+        "market": "Kohle",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.12929250385112165,
+        "r_clean": -0.13121110383983872
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "RO",
+        "market": "Kohle",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.11729603400786176,
+        "r_clean": -0.09219109573354811
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "RO",
+        "market": "Kohle",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": 0.0015924296814697225,
+        "r_clean": 0.007383204004551859
+      }
+    ]
+  },
+  {
+    "pair": [
+      "IT_NORD",
+      "B04",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.09143058157289992,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "IT_NORD",
+        "market": "B04",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.31235280626292816,
+        "r_clean": -0.09143058157289992
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "IT_NORD",
+        "market": "B04",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2979,
+        "pv_06_20": false,
+        "r_raw": -0.2577253745850853,
+        "r_clean": -0.10825602750401728
+      },
+      {
+        "period": "Juli 2026",
+        "area": "IT_NORD",
+        "market": "B04",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.21239141247617416,
+        "r_clean": -0.12391018818500699
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "IT_NORD",
+        "market": "B04",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.23967141056952473,
+        "r_clean": -0.13541289556841796
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "IT_NORD",
+        "market": "B04",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.18935901734006297,
+        "r_clean": -0.13865881984410217
+      }
+    ]
+  },
+  {
+    "pair": [
+      "IT_NORD",
+      "Gas Kohle Biomasse",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.08974989842386223,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "IT_NORD",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.3107946225395145,
+        "r_clean": -0.08974989842386223
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "IT_NORD",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2979,
+        "pv_06_20": false,
+        "r_raw": -0.25809159943602716,
+        "r_clean": -0.10855887538893484
+      },
+      {
+        "period": "Juli 2026",
+        "area": "IT_NORD",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.21255115574680244,
+        "r_clean": -0.123998217171574
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "IT_NORD",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.2396086396887481,
+        "r_clean": -0.13545998819569186
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "IT_NORD",
+        "market": "Gas Kohle Biomasse",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 483,
+        "pv_06_20": false,
+        "r_raw": -0.19978399563079893,
+        "r_clean": -0.1064286261482139
+      }
+    ]
+  },
+  {
+    "pair": [
+      "IT_NORD",
+      "Residuallast",
+      "Betrag Differenz",
+      "Unruhe ohne Viertelstundenrampe"
+    ],
+    "score": 0.08703904779747271,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "IT_NORD",
+        "market": "Residuallast",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 1736,
+        "pv_06_20": true,
+        "r_raw": 0.17227356959976572,
+        "r_clean": 0.08784413379259895
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "IT_NORD",
+        "market": "Residuallast",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 1736,
+        "pv_06_20": true,
+        "r_raw": 0.3466436439577806,
+        "r_clean": 0.20576053858513946
+      },
+      {
+        "period": "Juli 2026",
+        "area": "IT_NORD",
+        "market": "Residuallast",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 1680,
+        "pv_06_20": true,
+        "r_raw": 0.23202938181411573,
+        "r_clean": 0.08703904779747271
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "IT_NORD",
+        "market": "Residuallast",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 1680,
+        "pv_06_20": true,
+        "r_raw": 0.34437039184884116,
+        "r_clean": 0.21856579950822613
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "IT_NORD",
+        "market": "Residuallast",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 392,
+        "pv_06_20": true,
+        "r_raw": 0.31067299936184345,
+        "r_clean": 0.17044816339741842
+      }
+    ]
+  },
+  {
+    "pair": [
+      "FR",
+      "B12",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.08423169640059214,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "FR",
+        "market": "B12",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.26250614726570926,
+        "r_clean": -0.1406523813387188
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "FR",
+        "market": "B12",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2974,
+        "pv_06_20": false,
+        "r_raw": -0.17961577426461425,
+        "r_clean": -0.11138043783336801
+      },
+      {
+        "period": "Juli 2026",
+        "area": "FR",
+        "market": "B12",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.18263697578925733,
+        "r_clean": -0.14216412982440926
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "FR",
+        "market": "B12",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.17775169342554933,
+        "r_clean": -0.08423169640059214
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "FR",
+        "market": "B12",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.16945748999412857,
+        "r_clean": -0.12439798142506767
+      }
+    ]
+  },
+  {
+    "pair": [
+      "IT_NORD",
+      "Wind und PV / Last",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.08420216499419056,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "IT_NORD",
+        "market": "Wind und PV / Last",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 1736,
+        "pv_06_20": true,
+        "r_raw": 0.19041363497132718,
+        "r_clean": 0.08420216499419056
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "IT_NORD",
+        "market": "Wind und PV / Last",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 1736,
+        "pv_06_20": true,
+        "r_raw": 0.2642489237656836,
+        "r_clean": 0.10064402807259226
+      },
+      {
+        "period": "Juli 2026",
+        "area": "IT_NORD",
+        "market": "Wind und PV / Last",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 1680,
+        "pv_06_20": true,
+        "r_raw": 0.2261897265447854,
+        "r_clean": 0.11097862025474102
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "IT_NORD",
+        "market": "Wind und PV / Last",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 1680,
+        "pv_06_20": true,
+        "r_raw": 0.3052712824098488,
+        "r_clean": 0.12973658188261503
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "IT_NORD",
+        "market": "Wind und PV / Last",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 392,
+        "pv_06_20": true,
+        "r_raw": 0.21435654542401295,
+        "r_clean": 0.06301296108503483
+      }
+    ]
+  },
+  {
+    "pair": [
+      "CZ",
+      "B05",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.08144513395264004,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "CZ",
+        "market": "B05",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.10509870468877709,
+        "r_clean": -0.0815255352319678
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "CZ",
+        "market": "B05",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2977,
+        "pv_06_20": false,
+        "r_raw": -0.14823376800447643,
+        "r_clean": -0.08144513395264004
+      },
+      {
+        "period": "Juli 2026",
+        "area": "CZ",
+        "market": "B05",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.14159734304253543,
+        "r_clean": -0.09351221025002505
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "CZ",
+        "market": "B05",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.12443256373786665,
+        "r_clean": -0.10366884377044172
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "CZ",
+        "market": "B05",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.0895828455096853,
+        "r_clean": -0.048027528151715584
+      }
+    ]
+  },
+  {
+    "pair": [
+      "PL",
+      "Kohle",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.0780333406848004,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "PL",
+        "market": "Kohle",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.3643639323626195,
+        "r_clean": -0.1567760415436035
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "PL",
+        "market": "Kohle",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2979,
+        "pv_06_20": false,
+        "r_raw": -0.3234146372050768,
+        "r_clean": -0.188950995435005
+      },
+      {
+        "period": "Juli 2026",
+        "area": "PL",
+        "market": "Kohle",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.26918885272344895,
+        "r_clean": -0.0780333406848004
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "PL",
+        "market": "Kohle",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.24346409746236058,
+        "r_clean": -0.0862162659818243
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "PL",
+        "market": "Kohle",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.24240567089759166,
+        "r_clean": -0.1449101442836774
+      }
+    ]
+  },
+  {
+    "pair": [
+      "PL",
+      "B05",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "score": 0.0780267593590856,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "PL",
+        "market": "B05",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2975,
+        "pv_06_20": false,
+        "r_raw": -0.36710543534749407,
+        "r_clean": -0.16036876134734687
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "PL",
+        "market": "B05",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2979,
+        "pv_06_20": false,
+        "r_raw": -0.310596668066769,
+        "r_clean": -0.18970729833730232
+      },
+      {
+        "period": "Juli 2026",
+        "area": "PL",
+        "market": "B05",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2850,
+        "pv_06_20": false,
+        "r_raw": -0.25644396117794005,
+        "r_clean": -0.0780267593590856
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "PL",
+        "market": "B05",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 2879,
+        "pv_06_20": false,
+        "r_raw": -0.2183317550557771,
+        "r_clean": -0.09435624978804844
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "PL",
+        "market": "B05",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "n": 671,
+        "pv_06_20": false,
+        "r_raw": -0.2098605239478287,
+        "r_clean": -0.13163494229841047
+      }
+    ]
+  },
+  {
+    "pair": [
+      "FR",
+      "Residuallast",
+      "Betrag Differenz",
+      "Unruhe ohne Viertelstundenrampe"
+    ],
+    "score": 0.07625692662790134,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "area": "FR",
+        "market": "Residuallast",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 1736,
+        "pv_06_20": true,
+        "r_raw": 0.22922610689848308,
+        "r_clean": 0.14055522387505542
+      },
+      {
+        "period": "Oktober 2025",
+        "area": "FR",
+        "market": "Residuallast",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 1725,
+        "pv_06_20": true,
+        "r_raw": 0.28685143618227255,
+        "r_clean": 0.23439155423604988
+      },
+      {
+        "period": "Juli 2026",
+        "area": "FR",
+        "market": "Residuallast",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 1671,
+        "pv_06_20": true,
+        "r_raw": 0.2242312321342619,
+        "r_clean": 0.07625692662790134
+      },
+      {
+        "period": "Oktober 2026",
+        "area": "FR",
+        "market": "Residuallast",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 1668,
+        "pv_06_20": true,
+        "r_raw": 0.19719249996974847,
+        "r_clean": 0.18373480478082552
+      },
+      {
+        "period": "Bonn November 2026",
+        "area": "FR",
+        "market": "Residuallast",
+        "operator": "Betrag Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "n": 392,
+        "pv_06_20": true,
+        "r_raw": 0.271938378266209,
+        "r_clean": 0.26079266711217863
+      }
+    ]
+  }
+]

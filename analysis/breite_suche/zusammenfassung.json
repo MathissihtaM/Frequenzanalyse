@@ -1,0 +1,739 @@
+{
+  "calculations_by_branch": {
+    "Frequenz gegen DE/CE": 169620,
+    "Frequenz gegen einzelne europäische Meldegebiete": 45244,
+    "Harmonische/THD/Spannung gegen DE/NL/BE/FR": 63280,
+    "Netzdaten untereinander": 1730
+  },
+  "total": 279874,
+  "harmonic_market_scope": [
+    "DE",
+    "NL",
+    "BE",
+    "FR"
+  ],
+  "excluded_regions": [
+    "Turkey",
+    "Ukraine",
+    "North Africa"
+  ],
+  "no_market_market_correlations": true,
+  "frequency_slopes_used": false,
+  "nl_balance_frequency": [
+    {
+      "period": "Juli 2025",
+      "frequency": "Frequenzniveau",
+      "n": 2976,
+      "r_raw": -0.45880033484625843,
+      "r_clean": -0.34392855419623014,
+      "r_clock_and_day": -0.3682668612772857,
+      "r_halves": [
+        -0.3400644792157198,
+        -0.35647529563339925
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.3841395175142075,
+        -0.30597316638261035
+      ]
+    },
+    {
+      "period": "Oktober 2025",
+      "frequency": "Frequenzniveau",
+      "n": 2976,
+      "r_raw": -0.3523062077875561,
+      "r_clean": -0.3281877029132639,
+      "r_clock_and_day": -0.38333447871742454,
+      "r_halves": [
+        -0.3732001425140138,
+        -0.2957977891942681
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.38433175018816085,
+        -0.2707084836752742
+      ]
+    },
+    {
+      "period": "Juli 2026",
+      "frequency": "Frequenzniveau",
+      "n": 2848,
+      "r_raw": -0.4689956913294577,
+      "r_clean": -0.424406281479,
+      "r_clock_and_day": -0.43998995120604617,
+      "r_halves": [
+        -0.4272731768674974,
+        -0.4113855611539736
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.4682215839538714,
+        -0.3807912616795391
+      ]
+    },
+    {
+      "period": "Oktober 2026",
+      "frequency": "Frequenzniveau",
+      "n": 2876,
+      "r_raw": -0.33552255536635645,
+      "r_clean": -0.2970521637815557,
+      "r_clock_and_day": -0.35851783550009036,
+      "r_halves": [
+        -0.3194079209922737,
+        -0.27715167090423903
+      ],
+      "r_before_dst": -0.2948796986047922,
+      "day_bootstrap_95pct": [
+        -0.34821781902083526,
+        -0.24849656216398583
+      ]
+    },
+    {
+      "period": "Bonn November 2026",
+      "frequency": "Frequenzniveau",
+      "n": 671,
+      "r_raw": -0.31194225177994017,
+      "r_clean": -0.2815470919728383,
+      "r_clock_and_day": -0.3000650842022771,
+      "r_halves": [
+        -0.2552518839023068,
+        -0.2081242099892233
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.37168836784706627,
+        -0.19696184434238315
+      ]
+    }
+  ],
+  "nl_balance_frequency_without_hourly_ramp": [
+    {
+      "period": "Juli 2025",
+      "frequency": "Niveau ohne Stundenrampe",
+      "n": 2976,
+      "r_raw": -0.3609267325417173,
+      "r_clean": -0.3280326641583205,
+      "r_clock_and_day": -0.32889146998128754,
+      "r_halves": [
+        -0.3169926718095009,
+        -0.3364651158902124
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.3640003239865683,
+        -0.29259453421937626
+      ]
+    },
+    {
+      "period": "Oktober 2025",
+      "frequency": "Niveau ohne Stundenrampe",
+      "n": 2976,
+      "r_raw": -0.24491276185360764,
+      "r_clean": -0.2597125476815922,
+      "r_clock_and_day": -0.26723862631108874,
+      "r_halves": [
+        -0.32008117774431927,
+        -0.20776502933941302
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.2990608815278156,
+        -0.22026039971957864
+      ]
+    },
+    {
+      "period": "Juli 2026",
+      "frequency": "Niveau ohne Stundenrampe",
+      "n": 2761,
+      "r_raw": -0.2979705363466589,
+      "r_clean": -0.30126093211551386,
+      "r_clock_and_day": -0.30900930637294566,
+      "r_halves": [
+        -0.280126932273812,
+        -0.3228174630595667
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.3325552986702784,
+        -0.26734268995443317
+      ]
+    },
+    {
+      "period": "Oktober 2026",
+      "frequency": "Niveau ohne Stundenrampe",
+      "n": 2876,
+      "r_raw": -0.2757021699891882,
+      "r_clean": -0.2615355938732689,
+      "r_clock_and_day": -0.2669219357758921,
+      "r_halves": [
+        -0.2416626799881819,
+        -0.2846899335446214
+      ],
+      "r_before_dst": -0.26014464321264985,
+      "day_bootstrap_95pct": [
+        -0.30119435725514754,
+        -0.22641705904636103
+      ]
+    },
+    {
+      "period": "Bonn November 2026",
+      "frequency": "Niveau ohne Stundenrampe",
+      "n": 671,
+      "r_raw": -0.25757729456090234,
+      "r_clean": -0.22617402282952884,
+      "r_clock_and_day": -0.2313036970798349,
+      "r_halves": [
+        -0.24824000974998556,
+        -0.2136009362197234
+      ],
+      "r_before_dst": null,
+      "day_bootstrap_95pct": [
+        -0.3039746086293346,
+        -0.15222262953326837
+      ]
+    }
+  ],
+  "ce_residual_change_ramp_free_unrest": [
+    {
+      "name": "CE Residuallast / rampenfreie Unruhe",
+      "period": "Juli 2025",
+      "market": "ce-residuallast",
+      "operator": "Betrag der Differenz",
+      "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+      "market_lag_minutes": 0,
+      "n": 1722,
+      "r_raw": 0.4851978196721126,
+      "r_clean": 0.26697579387532383,
+      "r_within_day": 0.2262402516851978,
+      "r_first_second_half": [
+        0.19494566629653073,
+        0.34493715572102546
+      ],
+      "day_bootstrap_95pct": [
+        0.16982722271157227,
+        0.3562331924645606
+      ]
+    },
+    {
+      "name": "CE Residuallast / rampenfreie Unruhe",
+      "period": "Oktober 2025",
+      "market": "ce-residuallast",
+      "operator": "Betrag der Differenz",
+      "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+      "market_lag_minutes": 0,
+      "n": 1670,
+      "r_raw": 0.5371197075996573,
+      "r_clean": 0.3582698226999078,
+      "r_within_day": 0.36390680460468683,
+      "r_first_second_half": [
+        0.2525437916430257,
+        0.36588852190623405
+      ],
+      "day_bootstrap_95pct": [
+        0.26729562642080457,
+        0.4489383805247545
+      ]
+    },
+    {
+      "name": "CE Residuallast / rampenfreie Unruhe",
+      "period": "Juli 2026",
+      "market": "ce-residuallast",
+      "operator": "Betrag der Differenz",
+      "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+      "market_lag_minutes": 0,
+      "n": 1499,
+      "r_raw": 0.5090562522475564,
+      "r_clean": -0.004411820851659452,
+      "r_within_day": -0.013171783859715526,
+      "r_first_second_half": [
+        -0.04677335984498704,
+        0.025024221593948025
+      ],
+      "day_bootstrap_95pct": [
+        -0.12910352300921707,
+        0.10849376394850883
+      ]
+    },
+    {
+      "name": "CE Residuallast / rampenfreie Unruhe",
+      "period": "Oktober 2026",
+      "market": "ce-residuallast",
+      "operator": "Betrag der Differenz",
+      "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+      "market_lag_minutes": 0,
+      "n": 1629,
+      "r_raw": 0.5911860886810425,
+      "r_clean": 0.43979425701476993,
+      "r_within_day": 0.4157618094638565,
+      "r_first_second_half": [
+        0.3632762494716702,
+        0.42020339909499715
+      ],
+      "day_bootstrap_95pct": [
+        0.3758897888445587,
+        0.4993060618837192
+      ],
+      "r_before_dst": 0.4096932387181716
+    },
+    {
+      "name": "CE Residuallast / rampenfreie Unruhe",
+      "period": "Bonn November 2026",
+      "market": "ce-residuallast",
+      "operator": "Betrag der Differenz",
+      "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+      "market_lag_minutes": 0,
+      "n": 392,
+      "r_raw": 0.5795510413613167,
+      "r_clean": 0.45487493180954686,
+      "r_within_day": 0.4108579893698565,
+      "r_first_second_half": [
+        0.05154617084866456,
+        0.563587765081269
+      ],
+      "day_bootstrap_95pct": [
+        0.13268793693091321,
+        0.6182668076622342
+      ]
+    }
+  ],
+  "belgian_balancing_price_h11_bonn": {
+    "period": "Bonn",
+    "pair": [
+      "BE:balancing_price_A04",
+      "Minimum 1h",
+      "h11",
+      "Mittel 1h"
+    ],
+    "n": 669,
+    "r_raw": 0.7217082422309387,
+    "r_clock_clean": 0.7538957128848136,
+    "r_within_day": 0.5860417654863179,
+    "spearman_of_residuals": 0.6440208532803878,
+    "day_bootstrap_95pct": [
+      0.3004209873951265,
+      0.7266809088657233
+    ],
+    "bootstrap_replicates": 500,
+    "leave_one_day_out": [
+      {
+        "omitted_day": "2026-11-09",
+        "r": 0.6129069574516907
+      },
+      {
+        "omitted_day": "2026-11-10",
+        "r": 0.564166777412674
+      },
+      {
+        "omitted_day": "2026-11-11",
+        "r": 0.6431898928645029
+      },
+      {
+        "omitted_day": "2026-11-12",
+        "r": 0.6022087425105191
+      },
+      {
+        "omitted_day": "2026-11-13",
+        "r": 0.6059615722022375
+      },
+      {
+        "omitted_day": "2026-11-14",
+        "r": 0.5561820427276835
+      },
+      {
+        "omitted_day": "2026-11-15",
+        "r": 0.5491944516957334
+      }
+    ],
+    "r_first_half": 0.35874551666275295,
+    "r_second_half": 0.3189621484037218,
+    "r_before_dst": null
+  },
+  "belgian_price_h11_additional_controls": {
+    "period": "Bonn, 9.–15. November 2026",
+    "n": 669,
+    "target": "BE Ausgleichsenergiepreis (Minimum 1 h) versus Leistungsharmonische H11 (Mittel 1 h)",
+    "method": "First remove local-time quarter-hour profile and individual date means from price, H11, and every control on identical observations. Then regress both targets on the same standardized linear controls and intercept and correlate residuals.",
+    "parameter_search": false,
+    "rows": [
+      {
+        "controls": [],
+        "r_partial": 0.5860417654863179
+      },
+      {
+        "controls": [
+          "DE Last aktuell"
+        ],
+        "r_partial": 0.4504661365915942
+      },
+      {
+        "controls": [
+          "DE Last Mittel 1 h"
+        ],
+        "r_partial": 0.42910605225859755
+      },
+      {
+        "controls": [
+          "DE Last aktuell",
+          "DE Last Mittel 1 h"
+        ],
+        "r_partial": 0.424141308202282
+      },
+      {
+        "controls": [
+          "Spannung Mittel 1 h"
+        ],
+        "r_partial": 0.563467196935555
+      },
+      {
+        "controls": [
+          "DE Last Mittel 1 h",
+          "Spannung Mittel 1 h"
+        ],
+        "r_partial": 0.43786708347356595
+      },
+      {
+        "controls": [
+          "DE Last aktuell",
+          "DE Last Mittel 1 h",
+          "Spannung Mittel 1 h"
+        ],
+        "r_partial": 0.436700975400837
+      }
+    ],
+    "h11_control_correlations": {
+      "DE Last aktuell": 0.5460711299745942,
+      "DE Last Mittel 1 h": 0.572653732205804,
+      "Spannung Mittel 1 h": 0.3785928003278767
+    },
+    "caution": "Descriptive partial correlations after exploratory selection, no causal or exogeneity claim. German aggregate load and local voltage are proxies, not all local load/equipment factors."
+  },
+  "belgian_price_h11_alternative_operators": {
+    "Wert": 0.43769692004333993,
+    "Betrag": 0.43769692004333993,
+    "Differenz": -0.007555292862044641,
+    "Betrag Differenz": 0.0326998304575556,
+    "Mittel 1h": 0.5445532186882072
+  },
+  "de_load_abs_h7": {
+    "pair": [
+      "DE_LU:load",
+      "Wert",
+      "h7",
+      "Betrag"
+    ],
+    "score": 0.17786227147693542,
+    "same_sign": true,
+    "halves_same_sign": true,
+    "fragile": false,
+    "periods": [
+      {
+        "period": "Mainz",
+        "country": "DE_LU",
+        "market": "DE_LU:load",
+        "market_op": "Wert",
+        "network": "h7",
+        "network_op": "Betrag",
+        "pv_06_20": false,
+        "n": 2880,
+        "r_raw": -0.1323116954219604,
+        "r_clock_clean": 0.2089160606682903,
+        "r_within_day": 0.17786227147693542,
+        "r_first_half": 0.23336345430212613,
+        "r_second_half": 0.09256045399400274,
+        "r_before_dst": 0.18873585796390144
+      },
+      {
+        "period": "Bonn",
+        "country": "DE_LU",
+        "market": "DE_LU:load",
+        "market_op": "Wert",
+        "network": "h7",
+        "network_op": "Betrag",
+        "pv_06_20": false,
+        "n": 672,
+        "r_raw": 0.8130879052291451,
+        "r_clock_clean": 0.6016576543011647,
+        "r_within_day": 0.4479548246500163,
+        "r_first_half": 0.3256041159134894,
+        "r_second_half": 0.12197260332500456,
+        "r_before_dst": null
+      }
+    ]
+  },
+  "de_pv_h3_mainz": {
+    "period": "Mainz",
+    "pair": [
+      "DE_LU:gen:B16",
+      "Maximum 1h",
+      "h3",
+      "Wert"
+    ],
+    "n": 1680,
+    "r_raw": 0.3412443890415162,
+    "r_clock_clean": 0.491374601190163,
+    "r_within_day": 0.34742458746218796,
+    "spearman_of_residuals": 0.3700418003063554,
+    "day_bootstrap_95pct": [
+      0.24389812474536,
+      0.45113354484444174
+    ],
+    "bootstrap_replicates": 500,
+    "leave_one_day_out": [
+      {
+        "omitted_day": "2026-10-01",
+        "r": 0.3524177773064227
+      },
+      {
+        "omitted_day": "2026-10-02",
+        "r": 0.34771652193119346
+      },
+      {
+        "omitted_day": "2026-10-03",
+        "r": 0.3409010452651793
+      },
+      {
+        "omitted_day": "2026-10-04",
+        "r": 0.3364023622124842
+      },
+      {
+        "omitted_day": "2026-10-05",
+        "r": 0.3343159705275464
+      },
+      {
+        "omitted_day": "2026-10-06",
+        "r": 0.341554584243358
+      },
+      {
+        "omitted_day": "2026-10-07",
+        "r": 0.33226496084425117
+      },
+      {
+        "omitted_day": "2026-10-08",
+        "r": 0.3510824640893332
+      },
+      {
+        "omitted_day": "2026-10-09",
+        "r": 0.3468643378310706
+      },
+      {
+        "omitted_day": "2026-10-10",
+        "r": 0.35903691746240024
+      },
+      {
+        "omitted_day": "2026-10-11",
+        "r": 0.348254345069323
+      },
+      {
+        "omitted_day": "2026-10-12",
+        "r": 0.3523874691263939
+      },
+      {
+        "omitted_day": "2026-10-13",
+        "r": 0.3608867256741021
+      },
+      {
+        "omitted_day": "2026-10-14",
+        "r": 0.34918139810065796
+      },
+      {
+        "omitted_day": "2026-10-15",
+        "r": 0.3498133858708269
+      },
+      {
+        "omitted_day": "2026-10-16",
+        "r": 0.34702906547254014
+      },
+      {
+        "omitted_day": "2026-10-17",
+        "r": 0.35348411800324725
+      },
+      {
+        "omitted_day": "2026-10-18",
+        "r": 0.3753909541078151
+      },
+      {
+        "omitted_day": "2026-10-19",
+        "r": 0.3580006778941966
+      },
+      {
+        "omitted_day": "2026-10-20",
+        "r": 0.3513429471997706
+      },
+      {
+        "omitted_day": "2026-10-21",
+        "r": 0.3420838012038968
+      },
+      {
+        "omitted_day": "2026-10-22",
+        "r": 0.3435034566926773
+      },
+      {
+        "omitted_day": "2026-10-23",
+        "r": 0.3182308636849811
+      },
+      {
+        "omitted_day": "2026-10-24",
+        "r": 0.35001890760849286
+      },
+      {
+        "omitted_day": "2026-10-25",
+        "r": 0.34154259988409935
+      },
+      {
+        "omitted_day": "2026-10-26",
+        "r": 0.34487287386818605
+      },
+      {
+        "omitted_day": "2026-10-27",
+        "r": 0.34037275583452764
+      },
+      {
+        "omitted_day": "2026-10-28",
+        "r": 0.34995494542309385
+      },
+      {
+        "omitted_day": "2026-10-29",
+        "r": 0.358639803473985
+      },
+      {
+        "omitted_day": "2026-10-30",
+        "r": 0.34466793283182395
+      }
+    ],
+    "r_first_half": 0.2589809246660811,
+    "r_second_half": 0.24696918896123032,
+    "r_before_dst": 0.33866297032896636
+  },
+  "related_network_quantities": [
+    {
+      "pair": [
+        "thd",
+        "Wert",
+        "h5",
+        "Betrag"
+      ],
+      "score": 0.309397133100177,
+      "same_sign": true,
+      "stable_halves": true,
+      "rows": [
+        {
+          "period": "Mainz Oktober",
+          "left": "thd",
+          "left_operator": "Wert",
+          "right": "h5",
+          "right_operator": "Betrag",
+          "n": 2880,
+          "r_raw": 0.8491910192337464,
+          "r_clock": 0.8399211430309526,
+          "r_day": 0.7063787349317562,
+          "r_clean": 0.6440251893032007,
+          "r_halves": [
+            0.6428257069929434,
+            0.603688018855638
+          ],
+          "r_before_dst": 0.6429298791886481,
+          "part_whole_warning": true,
+          "units": [
+            "Exportwert",
+            "%"
+          ],
+          "day_bootstrap_95pct": [
+            0.5694098239218514,
+            0.7031627804349815
+          ]
+        },
+        {
+          "period": "Bonn November",
+          "left": "thd",
+          "left_operator": "Wert",
+          "right": "h5",
+          "right_operator": "Betrag",
+          "n": 672,
+          "r_raw": -0.042580290441860354,
+          "r_clock": 0.15276960247915303,
+          "r_day": -0.06789429537640687,
+          "r_clean": 0.309397133100177,
+          "r_halves": [
+            0.1491844162742597,
+            0.07996997566181677
+          ],
+          "r_before_dst": null,
+          "part_whole_warning": true,
+          "units": [
+            "Exportwert",
+            "%"
+          ],
+          "day_bootstrap_95pct": [
+            0.06561701551611546,
+            0.5434747259810245
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        "thd",
+        "Wert",
+        "h7",
+        "Betrag"
+      ],
+      "score": 0.3011937429314103,
+      "same_sign": true,
+      "stable_halves": true,
+      "rows": [
+        {
+          "period": "Mainz Oktober",
+          "left": "thd",
+          "left_operator": "Wert",
+          "right": "h7",
+          "right_operator": "Betrag",
+          "n": 2880,
+          "r_raw": 0.3249738138608822,
+          "r_clock": 0.31304113140510437,
+          "r_day": 0.33430082901822167,
+          "r_clean": 0.3011937429314103,
+          "r_halves": [
+            0.2976330790652859,
+            0.3478176986179113
+          ],
+          "r_before_dst": 0.31074427225277834,
+          "part_whole_warning": true,
+          "units": [
+            "Exportwert",
+            "%"
+          ],
+          "day_bootstrap_95pct": [
+            0.18884927490978426,
+            0.40337383461791243
+          ]
+        },
+        {
+          "period": "Bonn November",
+          "left": "thd",
+          "left_operator": "Wert",
+          "right": "h7",
+          "right_operator": "Betrag",
+          "n": 672,
+          "r_raw": 0.7509324474482235,
+          "r_clock": 0.5596864751527606,
+          "r_day": 0.7693905279422861,
+          "r_clean": 0.507249359478637,
+          "r_halves": [
+            0.44824007690847983,
+            0.5325445542458336
+          ],
+          "r_before_dst": null,
+          "part_whole_warning": true,
+          "units": [
+            "Exportwert",
+            "%"
+          ],
+          "day_bootstrap_95pct": [
+            0.3930647316930313,
+            0.5974201175308791
+          ]
+        }
+      ]
+    }
+  ]
+}

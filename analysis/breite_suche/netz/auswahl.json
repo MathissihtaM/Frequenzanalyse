@@ -1,0 +1,652 @@
+[
+  {
+    "pair": [
+      "thd",
+      "Wert",
+      "h5",
+      "Betrag"
+    ],
+    "score": 0.309397133100177,
+    "same_sign": true,
+    "stable_halves": true,
+    "rows": [
+      {
+        "period": "Mainz Oktober",
+        "left": "thd",
+        "left_operator": "Wert",
+        "right": "h5",
+        "right_operator": "Betrag",
+        "n": 2880,
+        "r_raw": 0.8491910192337464,
+        "r_clock": 0.8399211430309526,
+        "r_day": 0.7063787349317562,
+        "r_clean": 0.6440251893032007,
+        "r_halves": [
+          0.6428257069929434,
+          0.603688018855638
+        ],
+        "r_before_dst": 0.6429298791886481,
+        "part_whole_warning": true,
+        "units": [
+          "Exportwert",
+          "%"
+        ],
+        "day_bootstrap_95pct": [
+          0.5694098239218514,
+          0.7031627804349815
+        ]
+      },
+      {
+        "period": "Bonn November",
+        "left": "thd",
+        "left_operator": "Wert",
+        "right": "h5",
+        "right_operator": "Betrag",
+        "n": 672,
+        "r_raw": -0.042580290441860354,
+        "r_clock": 0.15276960247915303,
+        "r_day": -0.06789429537640687,
+        "r_clean": 0.309397133100177,
+        "r_halves": [
+          0.1491844162742597,
+          0.07996997566181677
+        ],
+        "r_before_dst": null,
+        "part_whole_warning": true,
+        "units": [
+          "Exportwert",
+          "%"
+        ],
+        "day_bootstrap_95pct": [
+          0.06561701551611546,
+          0.5434747259810245
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "thd",
+      "Wert",
+      "h7",
+      "Betrag"
+    ],
+    "score": 0.3011937429314103,
+    "same_sign": true,
+    "stable_halves": true,
+    "rows": [
+      {
+        "period": "Mainz Oktober",
+        "left": "thd",
+        "left_operator": "Wert",
+        "right": "h7",
+        "right_operator": "Betrag",
+        "n": 2880,
+        "r_raw": 0.3249738138608822,
+        "r_clock": 0.31304113140510437,
+        "r_day": 0.33430082901822167,
+        "r_clean": 0.3011937429314103,
+        "r_halves": [
+          0.2976330790652859,
+          0.3478176986179113
+        ],
+        "r_before_dst": 0.31074427225277834,
+        "part_whole_warning": true,
+        "units": [
+          "Exportwert",
+          "%"
+        ],
+        "day_bootstrap_95pct": [
+          0.18884927490978426,
+          0.40337383461791243
+        ]
+      },
+      {
+        "period": "Bonn November",
+        "left": "thd",
+        "left_operator": "Wert",
+        "right": "h7",
+        "right_operator": "Betrag",
+        "n": 672,
+        "r_raw": 0.7509324474482235,
+        "r_clock": 0.5596864751527606,
+        "r_day": 0.7693905279422861,
+        "r_clean": 0.507249359478637,
+        "r_halves": [
+          0.44824007690847983,
+          0.5325445542458336
+        ],
+        "r_before_dst": null,
+        "part_whole_warning": true,
+        "units": [
+          "Exportwert",
+          "%"
+        ],
+        "day_bootstrap_95pct": [
+          0.3930647316930313,
+          0.5974201175308791
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "spannung",
+      "Differenz",
+      "h5",
+      "Differenz"
+    ],
+    "score": 0.11100454238532703,
+    "same_sign": true,
+    "stable_halves": true,
+    "rows": [
+      {
+        "period": "Mainz Oktober",
+        "left": "spannung",
+        "left_operator": "Differenz",
+        "right": "h5",
+        "right_operator": "Differenz",
+        "n": 2879,
+        "r_raw": 0.10668047248599735,
+        "r_clock": 0.11115965938390067,
+        "r_day": 0.10652483508041935,
+        "r_clean": 0.11100454238532703,
+        "r_halves": [
+          0.11243585334729088,
+          0.1130871854664375
+        ],
+        "r_before_dst": 0.13778364405852,
+        "part_whole_warning": false,
+        "units": [
+          "V",
+          "%"
+        ],
+        "day_bootstrap_95pct": [
+          0.07170124824436944,
+          0.14961380046275596
+        ]
+      },
+      {
+        "period": "Bonn November",
+        "left": "spannung",
+        "left_operator": "Differenz",
+        "right": "h5",
+        "right_operator": "Differenz",
+        "n": 671,
+        "r_raw": 0.11245874408327855,
+        "r_clock": 0.11091991280545328,
+        "r_day": 0.11355266165646602,
+        "r_clean": 0.11227989265274349,
+        "r_halves": [
+          0.05944568451057427,
+          0.11383398880360918
+        ],
+        "r_before_dst": null,
+        "part_whole_warning": false,
+        "units": [
+          "V",
+          "%"
+        ],
+        "day_bootstrap_95pct": [
+          0.04125241260970294,
+          0.18081766514315697
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "spannung",
+      "Wert",
+      "h7",
+      "Betrag"
+    ],
+    "score": 0.06971052922421118,
+    "same_sign": true,
+    "stable_halves": false,
+    "rows": [
+      {
+        "period": "Mainz Oktober",
+        "left": "spannung",
+        "left_operator": "Wert",
+        "right": "h7",
+        "right_operator": "Betrag",
+        "n": 2880,
+        "r_raw": 0.049323005978899936,
+        "r_clock": -0.13260260797780113,
+        "r_day": 0.25074924895089046,
+        "r_clean": 0.06971052922421118,
+        "r_halves": [
+          0.15997879562775472,
+          -0.011117500583516522
+        ],
+        "r_before_dst": 0.06331717941836454,
+        "part_whole_warning": false,
+        "units": [
+          "V",
+          "%"
+        ],
+        "day_bootstrap_95pct": [
+          -0.03969852852235939,
+          0.17261018799479397
+        ]
+      },
+      {
+        "period": "Bonn November",
+        "left": "spannung",
+        "left_operator": "Wert",
+        "right": "h7",
+        "right_operator": "Betrag",
+        "n": 672,
+        "r_raw": 0.3107835118412593,
+        "r_clock": 0.2812041443867635,
+        "r_day": 0.25994671643925366,
+        "r_clean": 0.16572680321861769,
+        "r_halves": [
+          -0.054804336447286446,
+          0.07867272514406075
+        ],
+        "r_before_dst": null,
+        "part_whole_warning": false,
+        "units": [
+          "V",
+          "%"
+        ],
+        "day_bootstrap_95pct": [
+          -0.05135492502460024,
+          0.41556382031919
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "spannung",
+      "Mittel 1 h",
+      "Frequenzniveau",
+      "Wert"
+    ],
+    "score": 0.0637241559107772,
+    "same_sign": true,
+    "stable_halves": false,
+    "rows": [
+      {
+        "period": "Mainz Oktober",
+        "left": "spannung",
+        "left_operator": "Mittel 1 h",
+        "right": "Frequenzniveau",
+        "right_operator": "Wert",
+        "n": 2877,
+        "r_raw": 0.07834169943604229,
+        "r_clock": 0.13829220286465652,
+        "r_day": 0.015360137667672994,
+        "r_clean": 0.07389165429775958,
+        "r_halves": [
+          -0.046924348519986295,
+          0.14900620057958497
+        ],
+        "r_before_dst": 0.020035360630333825,
+        "part_whole_warning": false,
+        "units": [
+          "V",
+          "mHz"
+        ],
+        "day_bootstrap_95pct": [
+          -0.0017003165273442597,
+          0.15393386317206456
+        ]
+      },
+      {
+        "period": "Bonn November",
+        "left": "spannung",
+        "left_operator": "Mittel 1 h",
+        "right": "Frequenzniveau",
+        "right_operator": "Wert",
+        "n": 669,
+        "r_raw": 0.051925890678314365,
+        "r_clock": 0.052440300190653495,
+        "r_day": 0.061197456742732456,
+        "r_clean": 0.0637241559107772,
+        "r_halves": [
+          0.0018110977505606787,
+          0.16867493531728764
+        ],
+        "r_before_dst": null,
+        "part_whole_warning": false,
+        "units": [
+          "V",
+          "mHz"
+        ],
+        "day_bootstrap_95pct": [
+          -0.06772165756732515,
+          0.174759457391809
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "h5",
+      "Differenz",
+      "h7",
+      "Differenz"
+    ],
+    "score": 0.06137454882968376,
+    "same_sign": true,
+    "stable_halves": true,
+    "rows": [
+      {
+        "period": "Mainz Oktober",
+        "left": "h5",
+        "left_operator": "Differenz",
+        "right": "h7",
+        "right_operator": "Differenz",
+        "n": 2879,
+        "r_raw": 0.05291349196406736,
+        "r_clock": 0.0612051091502208,
+        "r_day": 0.05309751299049965,
+        "r_clean": 0.06137454882968376,
+        "r_halves": [
+          0.07123557343985523,
+          0.05825893047986571
+        ],
+        "r_before_dst": 0.06397942654006149,
+        "part_whole_warning": false,
+        "units": [
+          "%",
+          "%"
+        ],
+        "day_bootstrap_95pct": [
+          0.018282187530517923,
+          0.10492737922342815
+        ]
+      },
+      {
+        "period": "Bonn November",
+        "left": "h5",
+        "left_operator": "Differenz",
+        "right": "h7",
+        "right_operator": "Differenz",
+        "n": 671,
+        "r_raw": 0.20572994710285242,
+        "r_clock": 0.2628471066004963,
+        "r_day": 0.20625815994394553,
+        "r_clean": 0.2635397128756716,
+        "r_halves": [
+          0.1082810268274607,
+          0.3075783782408888
+        ],
+        "r_before_dst": null,
+        "part_whole_warning": false,
+        "units": [
+          "%",
+          "%"
+        ],
+        "day_bootstrap_95pct": [
+          0.16001453974945012,
+          0.35608358985611954
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "spannung",
+      "Betrag der Differenz",
+      "thd",
+      "Wert"
+    ],
+    "score": 0.05421111479753115,
+    "same_sign": true,
+    "stable_halves": true,
+    "rows": [
+      {
+        "period": "Mainz Oktober",
+        "left": "spannung",
+        "left_operator": "Betrag der Differenz",
+        "right": "thd",
+        "right_operator": "Wert",
+        "n": 2879,
+        "r_raw": 0.06872578875798263,
+        "r_clock": 0.07899793770826581,
+        "r_day": -0.05283223554134116,
+        "r_clean": -0.05421111479753115,
+        "r_halves": [
+          -0.07215435209209511,
+          -0.05870815302900688
+        ],
+        "r_before_dst": -0.05908402213200078,
+        "part_whole_warning": true,
+        "units": [
+          "V",
+          "Exportwert"
+        ],
+        "day_bootstrap_95pct": [
+          -0.09160283903448914,
+          -0.013071973844967503
+        ]
+      },
+      {
+        "period": "Bonn November",
+        "left": "spannung",
+        "left_operator": "Betrag der Differenz",
+        "right": "thd",
+        "right_operator": "Wert",
+        "n": 671,
+        "r_raw": -0.038556956795204156,
+        "r_clock": -0.10889198368807762,
+        "r_day": -0.012407546486690646,
+        "r_clean": -0.07765945872112283,
+        "r_halves": [
+          -0.055872363126011106,
+          -0.0881698090126919
+        ],
+        "r_before_dst": null,
+        "part_whole_warning": true,
+        "units": [
+          "V",
+          "Exportwert"
+        ],
+        "day_bootstrap_95pct": [
+          -0.13220219392078192,
+          -0.02011781434706166
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "h5",
+      "Betrag",
+      "Frequenzbetrag",
+      "Wert"
+    ],
+    "score": 0.04339484558062292,
+    "same_sign": true,
+    "stable_halves": false,
+    "rows": [
+      {
+        "period": "Mainz Oktober",
+        "left": "h5",
+        "left_operator": "Betrag",
+        "right": "Frequenzbetrag",
+        "right_operator": "Wert",
+        "n": 2880,
+        "r_raw": 0.04065265258602654,
+        "r_clock": 0.020108749012392086,
+        "r_day": 0.007130794846121672,
+        "r_clean": -0.04339484558062292,
+        "r_halves": [
+          -0.0726431366041017,
+          0.009168076589976471
+        ],
+        "r_before_dst": -0.04079690424228642,
+        "part_whole_warning": false,
+        "units": [
+          "%",
+          "mHz"
+        ],
+        "day_bootstrap_95pct": [
+          -0.08279324894385902,
+          -0.0038408954941536342
+        ]
+      },
+      {
+        "period": "Bonn November",
+        "left": "h5",
+        "left_operator": "Betrag",
+        "right": "Frequenzbetrag",
+        "right_operator": "Wert",
+        "n": 672,
+        "r_raw": -0.11042922892223347,
+        "r_clock": -0.116438992618556,
+        "r_day": -0.10270065673789318,
+        "r_clean": -0.10579410087302482,
+        "r_halves": [
+          -0.0632361977983954,
+          -0.09538975558019203
+        ],
+        "r_before_dst": null,
+        "part_whole_warning": false,
+        "units": [
+          "%",
+          "mHz"
+        ],
+        "day_bootstrap_95pct": [
+          -0.2773299905098393,
+          0.03809833841118005
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "thd",
+      "Differenz",
+      "Frequenzniveau ohne Stundenrampe",
+      "Wert"
+    ],
+    "score": 0.03620149873199303,
+    "same_sign": true,
+    "stable_halves": false,
+    "rows": [
+      {
+        "period": "Mainz Oktober",
+        "left": "thd",
+        "left_operator": "Differenz",
+        "right": "Frequenzniveau ohne Stundenrampe",
+        "right_operator": "Wert",
+        "n": 2879,
+        "r_raw": 0.02798521153878904,
+        "r_clock": 0.036187098291655485,
+        "r_day": 0.027998381976396827,
+        "r_clean": 0.03620149873199303,
+        "r_halves": [
+          0.060164918814754276,
+          0.01577310777920119
+        ],
+        "r_before_dst": 0.027436400808197106,
+        "part_whole_warning": true,
+        "units": [
+          "Exportwert",
+          "mHz"
+        ],
+        "day_bootstrap_95pct": [
+          -0.0036843858413952027,
+          0.0830321839764069
+        ]
+      },
+      {
+        "period": "Bonn November",
+        "left": "thd",
+        "left_operator": "Differenz",
+        "right": "Frequenzniveau ohne Stundenrampe",
+        "right_operator": "Wert",
+        "n": 671,
+        "r_raw": 0.047449968276525395,
+        "r_clock": 0.055529350588121,
+        "r_day": 0.047457426187429555,
+        "r_clean": 0.055576094564690766,
+        "r_halves": [
+          0.06506981213500686,
+          -0.02625350895285395
+        ],
+        "r_before_dst": null,
+        "part_whole_warning": true,
+        "units": [
+          "Exportwert",
+          "mHz"
+        ],
+        "day_bootstrap_95pct": [
+          -0.04092674160747312,
+          0.1711062877037954
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "spannung",
+      "Differenz",
+      "Frequenzniveau ohne Stundenrampe",
+      "Wert"
+    ],
+    "score": 0.029930147129565706,
+    "same_sign": true,
+    "stable_halves": true,
+    "rows": [
+      {
+        "period": "Mainz Oktober",
+        "left": "spannung",
+        "left_operator": "Differenz",
+        "right": "Frequenzniveau ohne Stundenrampe",
+        "right_operator": "Wert",
+        "n": 2879,
+        "r_raw": 0.036571489380235564,
+        "r_clock": 0.02991989142087294,
+        "r_day": 0.03658172126307777,
+        "r_clean": 0.029930147129565706,
+        "r_halves": [
+          0.03634687934161511,
+          0.013256017212030994
+        ],
+        "r_before_dst": 0.026492880699149676,
+        "part_whole_warning": false,
+        "units": [
+          "V",
+          "mHz"
+        ],
+        "day_bootstrap_95pct": [
+          -0.008017510481801732,
+          0.06891520677384318
+        ]
+      },
+      {
+        "period": "Bonn November",
+        "left": "spannung",
+        "left_operator": "Differenz",
+        "right": "Frequenzniveau ohne Stundenrampe",
+        "right_operator": "Wert",
+        "n": 671,
+        "r_raw": 0.10795419118137853,
+        "r_clock": 0.12714302002555092,
+        "r_day": 0.10794875752175001,
+        "r_clean": 0.1271342909962609,
+        "r_halves": [
+          0.09562757748048094,
+          0.11210593888899831
+        ],
+        "r_before_dst": null,
+        "part_whole_warning": false,
+        "units": [
+          "V",
+          "mHz"
+        ],
+        "day_bootstrap_95pct": [
+          0.02140486721561157,
+          0.20880941591511515
+        ]
+      }
+    ]
+  }
+]

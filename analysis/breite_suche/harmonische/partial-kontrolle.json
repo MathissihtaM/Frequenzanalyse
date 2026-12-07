@@ -1,0 +1,59 @@
+{
+  "period": "Bonn, 9.–15. November 2026",
+  "n": 669,
+  "target": "BE Ausgleichsenergiepreis (Minimum 1 h) versus Leistungsharmonische H11 (Mittel 1 h)",
+  "method": "First remove local-time quarter-hour profile and individual date means from price, H11, and every control on identical observations. Then regress both targets on the same standardized linear controls and intercept and correlate residuals.",
+  "parameter_search": false,
+  "rows": [
+    {
+      "controls": [],
+      "r_partial": 0.5860417654863179
+    },
+    {
+      "controls": [
+        "DE Last aktuell"
+      ],
+      "r_partial": 0.4504661365915942
+    },
+    {
+      "controls": [
+        "DE Last Mittel 1 h"
+      ],
+      "r_partial": 0.42910605225859755
+    },
+    {
+      "controls": [
+        "DE Last aktuell",
+        "DE Last Mittel 1 h"
+      ],
+      "r_partial": 0.424141308202282
+    },
+    {
+      "controls": [
+        "Spannung Mittel 1 h"
+      ],
+      "r_partial": 0.563467196935555
+    },
+    {
+      "controls": [
+        "DE Last Mittel 1 h",
+        "Spannung Mittel 1 h"
+      ],
+      "r_partial": 0.43786708347356595
+    },
+    {
+      "controls": [
+        "DE Last aktuell",
+        "DE Last Mittel 1 h",
+        "Spannung Mittel 1 h"
+      ],
+      "r_partial": 0.436700975400837
+    }
+  ],
+  "h11_control_correlations": {
+    "DE Last aktuell": 0.5460711299745942,
+    "DE Last Mittel 1 h": 0.572653732205804,
+    "Spannung Mittel 1 h": 0.3785928003278767
+  },
+  "caution": "Descriptive partial correlations after exploratory selection, no causal or exogeneity claim. German aggregate load and local voltage are proxies, not all local load/equipment factors."
+}

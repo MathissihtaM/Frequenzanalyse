@@ -1,0 +1,608 @@
+[
+  {
+    "name": "CE Residuallast / Streuung",
+    "period": "Juli 2025",
+    "market": "ce-residuallast",
+    "operator": "Betrag der Differenz",
+    "frequency": "Streuung · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1722,
+    "r_raw": 0.6288450379097362,
+    "r_clean": 0.30669318684823327,
+    "r_within_day": 0.2554611723287123,
+    "r_first_second_half": [
+      0.2346508387946128,
+      0.39490434699241356
+    ],
+    "day_bootstrap_95pct": [
+      0.2234637613285068,
+      0.3825841913878194
+    ]
+  },
+  {
+    "name": "CE Residuallast / rampenfreie Unruhe",
+    "period": "Juli 2025",
+    "market": "ce-residuallast",
+    "operator": "Betrag der Differenz",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1722,
+    "r_raw": 0.4851978196721126,
+    "r_clean": 0.26697579387532383,
+    "r_within_day": 0.2262402516851978,
+    "r_first_second_half": [
+      0.19494566629653073,
+      0.34493715572102546
+    ],
+    "day_bootstrap_95pct": [
+      0.16982722271157227,
+      0.3562331924645606
+    ]
+  },
+  {
+    "name": "CE Pumpspeicher / rampenfreie Unruhe",
+    "period": "Juli 2025",
+    "market": "ce-pumpspeicher",
+    "operator": "Betrag der Differenz",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 2973,
+    "r_raw": 0.3097324911558023,
+    "r_clean": 0.15973632246722,
+    "r_within_day": 0.15801470951799715,
+    "r_first_second_half": [
+      0.14140591786446718,
+      0.18981920008881129
+    ],
+    "day_bootstrap_95pct": [
+      0.09556742095744834,
+      0.2146747923111161
+    ]
+  },
+  {
+    "name": "CE Bilanzsaldo / mittlere Frequenz",
+    "period": "Juli 2025",
+    "market": "ce-bilanzsaldo",
+    "operator": "Wert",
+    "frequency": "Niveau · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 2260,
+    "r_raw": -0.16488410401933584,
+    "r_clean": -0.24285111921423552,
+    "r_within_day": -0.295408768495159,
+    "r_first_second_half": [
+      -0.18659888979034978,
+      -0.32059525178185355
+    ],
+    "day_bootstrap_95pct": [
+      -0.3290382659888045,
+      -0.1580541471144732
+    ]
+  },
+  {
+    "name": "DE PV / Streuung",
+    "period": "Juli 2025",
+    "market": "solar",
+    "operator": "Mittel 1 h",
+    "frequency": "Streuung · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1736,
+    "r_raw": -0.18476487544926484,
+    "r_clean": 0.17507527290126215,
+    "r_within_day": 0.030561172400599853,
+    "r_first_second_half": [
+      0.0830490950096423,
+      0.259292301173113
+    ],
+    "day_bootstrap_95pct": [
+      0.07563184827018495,
+      0.2804641826050132
+    ]
+  },
+  {
+    "name": "Bonn-Einzelbefund Wind+PV",
+    "period": "Juli 2025",
+    "market": "de-berechnet-wind-pv",
+    "operator": "Mittel 1 h",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": -60,
+    "n": 1612,
+    "r_raw": -0.055433374247986174,
+    "r_clean": 0.1329532064743776,
+    "r_within_day": -0.07939601464937479,
+    "r_first_second_half": [
+      -0.07583551701741573,
+      0.24154246576076843
+    ],
+    "day_bootstrap_95pct": [
+      0.000487959160228169,
+      0.25963260170072533
+    ]
+  },
+  {
+    "name": "CE Residuallast / Streuung",
+    "period": "Oktober 2025",
+    "market": "ce-residuallast",
+    "operator": "Betrag der Differenz",
+    "frequency": "Streuung · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1670,
+    "r_raw": 0.5941060378960082,
+    "r_clean": 0.4792377920371291,
+    "r_within_day": 0.461137948316636,
+    "r_first_second_half": [
+      0.3805113099249216,
+      0.4434734686477396
+    ],
+    "day_bootstrap_95pct": [
+      0.3944646417035897,
+      0.564945393845911
+    ]
+  },
+  {
+    "name": "CE Residuallast / rampenfreie Unruhe",
+    "period": "Oktober 2025",
+    "market": "ce-residuallast",
+    "operator": "Betrag der Differenz",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1670,
+    "r_raw": 0.5371197075996573,
+    "r_clean": 0.3582698226999078,
+    "r_within_day": 0.36390680460468683,
+    "r_first_second_half": [
+      0.2525437916430257,
+      0.36588852190623405
+    ],
+    "day_bootstrap_95pct": [
+      0.26729562642080457,
+      0.4489383805247545
+    ]
+  },
+  {
+    "name": "CE Pumpspeicher / rampenfreie Unruhe",
+    "period": "Oktober 2025",
+    "market": "ce-pumpspeicher",
+    "operator": "Betrag der Differenz",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 2963,
+    "r_raw": 0.3907252090263239,
+    "r_clean": 0.1749366119701853,
+    "r_within_day": 0.186884668389205,
+    "r_first_second_half": [
+      0.15601104539786856,
+      0.15913402756080408
+    ],
+    "day_bootstrap_95pct": [
+      0.110304507291854,
+      0.24157504242247135
+    ]
+  },
+  {
+    "name": "CE Bilanzsaldo / mittlere Frequenz",
+    "period": "Oktober 2025",
+    "market": "ce-bilanzsaldo",
+    "operator": "Wert",
+    "frequency": "Niveau · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1559,
+    "r_raw": -0.24472733007454978,
+    "r_clean": -0.26761570563260273,
+    "r_within_day": -0.3217308902630271,
+    "r_first_second_half": [
+      -0.29316113085175066,
+      -0.20928492733597212
+    ],
+    "day_bootstrap_95pct": [
+      -0.4051183339308529,
+      -0.1050322754048784
+    ]
+  },
+  {
+    "name": "DE PV / Streuung",
+    "period": "Oktober 2025",
+    "market": "solar",
+    "operator": "Mittel 1 h",
+    "frequency": "Streuung · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1736,
+    "r_raw": -0.11241124174485821,
+    "r_clean": 0.10257338666748568,
+    "r_within_day": -0.0003798419619103084,
+    "r_first_second_half": [
+      0.09896506534237086,
+      0.0967417431708661
+    ],
+    "day_bootstrap_95pct": [
+      0.023731493246336204,
+      0.17484193560044384
+    ]
+  },
+  {
+    "name": "Bonn-Einzelbefund Wind+PV",
+    "period": "Oktober 2025",
+    "market": "de-berechnet-wind-pv",
+    "operator": "Mittel 1 h",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": -60,
+    "n": 1612,
+    "r_raw": -0.04176972473838733,
+    "r_clean": 0.04610981477809316,
+    "r_within_day": -0.043173959057411344,
+    "r_first_second_half": [
+      0.10707391314377603,
+      0.1306737482306489
+    ],
+    "day_bootstrap_95pct": [
+      -0.11337085765632174,
+      0.1949818474770847
+    ]
+  },
+  {
+    "name": "CE Residuallast / Streuung",
+    "period": "Juli 2026",
+    "market": "ce-residuallast",
+    "operator": "Betrag der Differenz",
+    "frequency": "Streuung · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1499,
+    "r_raw": 0.6045112941291259,
+    "r_clean": -0.04992549251517095,
+    "r_within_day": -0.015896160007091705,
+    "r_first_second_half": [
+      -0.05500516113679692,
+      -0.06005147579324306
+    ],
+    "day_bootstrap_95pct": [
+      -0.1743618091110597,
+      0.07010596912109046
+    ]
+  },
+  {
+    "name": "CE Residuallast / rampenfreie Unruhe",
+    "period": "Juli 2026",
+    "market": "ce-residuallast",
+    "operator": "Betrag der Differenz",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1499,
+    "r_raw": 0.5090562522475564,
+    "r_clean": -0.004411820851659452,
+    "r_within_day": -0.013171783859715526,
+    "r_first_second_half": [
+      -0.04677335984498704,
+      0.025024221593948025
+    ],
+    "day_bootstrap_95pct": [
+      -0.12910352300921707,
+      0.10849376394850883
+    ]
+  },
+  {
+    "name": "CE Pumpspeicher / rampenfreie Unruhe",
+    "period": "Juli 2026",
+    "market": "ce-pumpspeicher",
+    "operator": "Betrag der Differenz",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 2761,
+    "r_raw": 0.3234140219819911,
+    "r_clean": 0.09590394466317272,
+    "r_within_day": 0.11405823087814977,
+    "r_first_second_half": [
+      0.0900499756805943,
+      0.08499571335199634
+    ],
+    "day_bootstrap_95pct": [
+      0.042598841409502645,
+      0.15320490437568615
+    ]
+  },
+  {
+    "name": "CE Bilanzsaldo / mittlere Frequenz",
+    "period": "Juli 2026",
+    "market": "ce-bilanzsaldo",
+    "operator": "Wert",
+    "frequency": "Niveau · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 2749,
+    "r_raw": -0.2225396765990801,
+    "r_clean": -0.2672229561182827,
+    "r_within_day": -0.25560803924537523,
+    "r_first_second_half": [
+      -0.27630297830753786,
+      -0.24779817062297482
+    ],
+    "day_bootstrap_95pct": [
+      -0.3378961463069959,
+      -0.18734793745630826
+    ]
+  },
+  {
+    "name": "DE PV / Streuung",
+    "period": "Juli 2026",
+    "market": "solar",
+    "operator": "Mittel 1 h",
+    "frequency": "Streuung · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1680,
+    "r_raw": -0.21957513493490052,
+    "r_clean": 0.04429885725462356,
+    "r_within_day": -0.009035957370434972,
+    "r_first_second_half": [
+      0.05276586072209186,
+      0.03428690638000325
+    ],
+    "day_bootstrap_95pct": [
+      -0.0903860546549096,
+      0.17546153380042456
+    ]
+  },
+  {
+    "name": "Bonn-Einzelbefund Wind+PV",
+    "period": "Juli 2026",
+    "market": "de-berechnet-wind-pv",
+    "operator": "Mittel 1 h",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": -60,
+    "n": 1560,
+    "r_raw": -0.12203061003093174,
+    "r_clean": 0.13844344724126878,
+    "r_within_day": -0.12989750120007265,
+    "r_first_second_half": [
+      0.16798978100350867,
+      0.1256506513026469
+    ],
+    "day_bootstrap_95pct": [
+      -0.016048543894569813,
+      0.2756986359255017
+    ]
+  },
+  {
+    "name": "CE Residuallast / Streuung",
+    "period": "Oktober 2026",
+    "market": "ce-residuallast",
+    "operator": "Betrag der Differenz",
+    "frequency": "Streuung · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1629,
+    "r_raw": 0.664641910930913,
+    "r_clean": 0.5582522895634758,
+    "r_within_day": 0.4997451055494511,
+    "r_first_second_half": [
+      0.4702085785492101,
+      0.506129081796672
+    ],
+    "day_bootstrap_95pct": [
+      0.5024085634783497,
+      0.610287766021756
+    ],
+    "r_before_dst": 0.5075216184685674
+  },
+  {
+    "name": "CE Residuallast / rampenfreie Unruhe",
+    "period": "Oktober 2026",
+    "market": "ce-residuallast",
+    "operator": "Betrag der Differenz",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1629,
+    "r_raw": 0.5911860886810425,
+    "r_clean": 0.43979425701476993,
+    "r_within_day": 0.4157618094638565,
+    "r_first_second_half": [
+      0.3632762494716702,
+      0.42020339909499715
+    ],
+    "day_bootstrap_95pct": [
+      0.3758897888445587,
+      0.4993060618837192
+    ],
+    "r_before_dst": 0.4096932387181716
+  },
+  {
+    "name": "CE Pumpspeicher / rampenfreie Unruhe",
+    "period": "Oktober 2026",
+    "market": "ce-pumpspeicher",
+    "operator": "Betrag der Differenz",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 2874,
+    "r_raw": 0.47446556530520617,
+    "r_clean": 0.3005816041506348,
+    "r_within_day": 0.27381114543710144,
+    "r_first_second_half": [
+      0.29597439554320915,
+      0.28389496306969425
+    ],
+    "day_bootstrap_95pct": [
+      0.24282152572547963,
+      0.3659408119324254
+    ],
+    "r_before_dst": 0.2826570018665392
+  },
+  {
+    "name": "CE Bilanzsaldo / mittlere Frequenz",
+    "period": "Oktober 2026",
+    "market": "ce-bilanzsaldo",
+    "operator": "Wert",
+    "frequency": "Niveau · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 2816,
+    "r_raw": -0.24006634046656058,
+    "r_clean": -0.2302426356708236,
+    "r_within_day": -0.27418385202140777,
+    "r_first_second_half": [
+      -0.14048706280720052,
+      -0.2920468174447991
+    ],
+    "day_bootstrap_95pct": [
+      -0.36401436071231025,
+      -0.08158304978824897
+    ],
+    "r_before_dst": -0.14338010797149195
+  },
+  {
+    "name": "DE PV / Streuung",
+    "period": "Oktober 2026",
+    "market": "solar",
+    "operator": "Mittel 1 h",
+    "frequency": "Streuung · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 1680,
+    "r_raw": -0.029155518099913656,
+    "r_clean": 0.22111292082211184,
+    "r_within_day": -0.000934107955306885,
+    "r_first_second_half": [
+      0.2432648113517288,
+      0.1502974292784132
+    ],
+    "day_bootstrap_95pct": [
+      0.16158696439227554,
+      0.28278553021569713
+    ],
+    "r_before_dst": 0.24586409761437814
+  },
+  {
+    "name": "Bonn-Einzelbefund Wind+PV",
+    "period": "Oktober 2026",
+    "market": "de-berechnet-wind-pv",
+    "operator": "Mittel 1 h",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": -60,
+    "n": 1560,
+    "r_raw": -0.034757231380994145,
+    "r_clean": 0.02920437069214019,
+    "r_within_day": 0.02911206814207575,
+    "r_first_second_half": [
+      -0.07119813623167401,
+      0.10258943716669022
+    ],
+    "day_bootstrap_95pct": [
+      -0.09887600743562333,
+      0.1653815307072715
+    ],
+    "r_before_dst": -0.03539159989303494
+  },
+  {
+    "name": "CE Residuallast / Streuung",
+    "period": "Bonn November 2026",
+    "market": "ce-residuallast",
+    "operator": "Betrag der Differenz",
+    "frequency": "Streuung · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 392,
+    "r_raw": 0.5815447900210424,
+    "r_clean": 0.5120529637468955,
+    "r_within_day": 0.4342715472974167,
+    "r_first_second_half": [
+      0.06143924173836868,
+      0.6011056661045265
+    ],
+    "day_bootstrap_95pct": [
+      0.25141201801508245,
+      0.6761144964229396
+    ]
+  },
+  {
+    "name": "CE Residuallast / rampenfreie Unruhe",
+    "period": "Bonn November 2026",
+    "market": "ce-residuallast",
+    "operator": "Betrag der Differenz",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 392,
+    "r_raw": 0.5795510413613167,
+    "r_clean": 0.45487493180954686,
+    "r_within_day": 0.4108579893698565,
+    "r_first_second_half": [
+      0.05154617084866456,
+      0.563587765081269
+    ],
+    "day_bootstrap_95pct": [
+      0.13268793693091321,
+      0.6182668076622342
+    ]
+  },
+  {
+    "name": "CE Pumpspeicher / rampenfreie Unruhe",
+    "period": "Bonn November 2026",
+    "market": "ce-pumpspeicher",
+    "operator": "Betrag der Differenz",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 669,
+    "r_raw": 0.16848579879486808,
+    "r_clean": 0.08391233166762063,
+    "r_within_day": 0.16328304415717215,
+    "r_first_second_half": [
+      -0.00014175743516546636,
+      0.35652737566249687
+    ],
+    "day_bootstrap_95pct": [
+      -0.07235062538872468,
+      0.27998816366745705
+    ]
+  },
+  {
+    "name": "CE Bilanzsaldo / mittlere Frequenz",
+    "period": "Bonn November 2026",
+    "market": "ce-bilanzsaldo",
+    "operator": "Wert",
+    "frequency": "Niveau · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 656,
+    "r_raw": -0.5135779707782349,
+    "r_clean": -0.496460881079466,
+    "r_within_day": -0.3999503137950259,
+    "r_first_second_half": [
+      -0.5638257748238104,
+      -0.041036547085051944
+    ],
+    "day_bootstrap_95pct": [
+      -0.7584614699039013,
+      0.01336797511955211
+    ]
+  },
+  {
+    "name": "DE PV / Streuung",
+    "period": "Bonn November 2026",
+    "market": "solar",
+    "operator": "Mittel 1 h",
+    "frequency": "Streuung · Mittel 1 h",
+    "market_lag_minutes": 0,
+    "n": 392,
+    "r_raw": 0.151974111098498,
+    "r_clean": 0.3704829337340958,
+    "r_within_day": 0.13837864218937287,
+    "r_first_second_half": [
+      0.24360292568489259,
+      0.14049940912600514
+    ],
+    "day_bootstrap_95pct": [
+      0.1432692845169145,
+      0.5588888261534074
+    ]
+  },
+  {
+    "name": "Bonn-Einzelbefund Wind+PV",
+    "period": "Bonn November 2026",
+    "market": "de-berechnet-wind-pv",
+    "operator": "Mittel 1 h",
+    "frequency": "Unruhe ohne Viertelstundenrampe · Mittel 1 h",
+    "market_lag_minutes": -60,
+    "n": 364,
+    "r_raw": 0.5330917704424283,
+    "r_clean": 0.620933558069644,
+    "r_within_day": 0.1294878521795195,
+    "r_first_second_half": [
+      0.4010772289145614,
+      0.16393348401065877
+    ],
+    "day_bootstrap_95pct": [
+      0.29354730472288865,
+      0.7667809276374415
+    ]
+  }
+]
