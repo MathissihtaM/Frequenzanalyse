@@ -1,3 +1,4 @@
+import { isRetiredOperator, migrateSavedEvaluation } from "./retired-operators.mjs";
 import type { SavedExplorationConfig } from "@/lib/user-data";
 import { catalogIdForZone, zoneFromCatalogId } from "@/lib/catalog-zone";
 import { DEFAULT_ZONE } from "@/lib/zone-labels";
@@ -16,6 +17,7 @@ function pipeline(value: unknown): ExplorerPipelineStep[] | null {
   for (const raw of value) {
     const step = record(raw);
     if (!step || typeof step.operatorId !== "string") return null;
+    if (isRetiredOperator(step.operatorId)) continue;
     const params: Record<string, number> = {};
     for (const [key, val] of Object.entries(record(step.params) ?? {})) {
       if (typeof val === "number" && Number.isFinite(val)) params[key] = val;
@@ -27,7 +29,7 @@ function pipeline(value: unknown): ExplorerPipelineStep[] | null {
 
 /** Validate nested data before applying it; missing older display options keep their defaults. */
 function normalizeSharedConfig(value: unknown): SavedExplorationConfig | null {
-  const config = record(value);
+  const config = record(migrateSavedEvaluation({ config: value }).config);
   if (!config || !Array.isArray(config.series) || config.series.length > EXPLORER_MAX_SERIES) return null;
   const series: ExplorerSeriesConfig[] = [];
   const names = new Set<string>();

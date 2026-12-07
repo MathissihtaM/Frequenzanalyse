@@ -670,7 +670,7 @@ export default function AddSeriesModal({
                   setEditingResultStep(resultPipeline.length);
                 }}><Icon name="plus" size={14} />{t("explorer.addOperator")}</button>
                 <div className="variable-source-pipeline">
-                  {resultPipeline.map((step,index)=><OperatorChip key={index} step={step} allowBlockSlope={index===0}
+                  {resultPipeline.map((step,index)=><OperatorChip key={index} step={step}
                     editing={editingResultStep===index} onStartEdit={()=>setEditingResultStep(index)} onCancelEdit={()=>setEditingResultStep(null)}
                     onChange={next=>setResultPipeline(resultPipeline.map((value,i)=>i===index?next:value))}
                     onRemove={()=>{setResultPipeline(resultPipeline.filter((_,i)=>i!==index));setEditingResultStep(null);}} />)}

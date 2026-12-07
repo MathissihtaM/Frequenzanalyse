@@ -37,7 +37,7 @@ Nur nach Änderungen an Quellcode oder den eingebundenen Daten neu bauen: im Ver
 
 Zusätzlich zu den eigenen Messkampagnen sind Juli 2025, Oktober 2025 und Juli 2026 als Vergleichsmonate auswählbar. Ihre Netzfrequenz stammt von Energy-Charts / Fraunhofer ISE in Freiburg. Quelle, Berechnung, Datenlücken und Grenzen der regionalen Modelle sind in [COMPARISON_DATA.md](COMPARISON_DATA.md) beschrieben.
 
-„Netzfrequenz“ zeigt für alle Messreihen Mittelwerte je 1 Minute aus den ursprünglichen Messpunkten. Der Operator für die Ausgleichsgeradensteigung bleibt bei festen 15-Minuten-Blöcken und verwendet die separat gespeicherten Steigungen aus den Rohmessungen.
+„Netzfrequenz“ zeigt für alle Messreihen Mittelwerte je 1 Minute aus den ursprünglichen Messpunkten.
 
 Neben den deutschen Reihen stehen kontinentaleuropäische Erzeugungs-, Last- und Bilanzsummen sowie daraus berechnete Anteile und Preisindizes zur Verfügung. **Türkei, Ukraine und Nordafrika sind vollständig aus dem Auswertungsgebiet ausgeschlossen.** Innerhalb dieses Gebiets bleiben die Reihen wegen weiterer Meldelücken **Teilsummen mit dokumentierter Gebietsabdeckung**. Berechnung, Grenzen und Reproduktion: [KONTINENTALEUROPA.md](KONTINENTALEUROPA.md).
 

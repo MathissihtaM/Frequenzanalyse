@@ -3,6 +3,7 @@ import { spawn } from "node:child_process";
 import { createReadStream, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { migrateSavedEvaluation } from "./lib/retired-operators.mjs";
 
 const root = resolve(fileURLToPath(new URL("./out/", import.meta.url)));
 const evaluationsFile = fileURLToPath(new URL("./saved-evaluations.json", import.meta.url));
@@ -29,7 +30,9 @@ function sendJson(response, status, value) {
 function readEvaluations() {
   const items = JSON.parse(readFileSync(evaluationsFile, "utf8"));
   if (!Array.isArray(items)) throw new Error("saved-evaluations.json muss eine Liste enthalten");
-  return items;
+  const clean = items.map(migrateSavedEvaluation);
+  if (JSON.stringify(clean) !== JSON.stringify(items)) writeFileSync(evaluationsFile, JSON.stringify(clean, null, 2) + "\n", "utf8");
+  return clean;
 }
 
 const server = createServer(async (request, response) => {
@@ -61,8 +64,8 @@ const server = createServer(async (request, response) => {
           && typeof item.name === "string" && item.name.length <= 200
           && typeof item.config === "object" && item.config !== null) {
         const index = items.findIndex((entry) => entry.id === item.id);
-        if (index >= 0) items[index] = item;
-        else items.push(item);
+        if (index >= 0) items[index] = migrateSavedEvaluation(item);
+        else items.push(migrateSavedEvaluation(item));
       } else if (action === "delete" && typeof id === "string" && /^local-[\w-]+$/.test(id)) {
         const index = items.findIndex((entry) => entry.id === id);
         if (index >= 0) items.splice(index, 1);

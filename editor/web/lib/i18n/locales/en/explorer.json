@@ -159,8 +159,6 @@
   "operatorGroupsHorizontal": "Horizontal",
   "operatorGroupsSeries": "Time series",
   "operatorGroupsScaling": "Scaling",
-  "quarterHourSlopeLabel": "Quarter-hour regression slope",
-  "quarterHourSlopeDesc": "Slope per fixed quarter-hour in source units per minute. Fits the samples within each block. For individual quarter-hour values, divides the change to the next quarter-hour value by 15. Data gaps remain empty.",
   "operatorsRollingMeanLabel": "Rolling mean",
   "operatorsRollingMeanDesc": "Average in a moving time window (lookback from each point).",
   "operatorsRollingMaxLabel": "Rolling maximum",

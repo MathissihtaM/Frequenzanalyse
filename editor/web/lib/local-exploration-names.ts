@@ -1,4 +1,5 @@
 import type { SavedExplorationConfig } from "./user-data";
+import { stripRetiredOperators } from "./retired-operators.mjs";
 
 export function withoutLocalZoneLabel(label: string) {
   return label.replace(/\s*\(de[-_]lu\)/gi, "")
@@ -10,6 +11,7 @@ export function withoutLocalZonePrefix(name: string) {
 }
 
 export function normalizeLocalExploration(config: SavedExplorationConfig): SavedExplorationConfig {
+  config = stripRetiredOperators(config);
   const names = new Map<string, string>();
   const taken = new Set(config.series.map(item => item.variableName).filter(name => withoutLocalZonePrefix(name) === name));
   const series = config.series.map(item => {

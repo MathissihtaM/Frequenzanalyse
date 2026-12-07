@@ -110,7 +110,6 @@ export default function SourceRow({
               ▸
             </span>
             <OperatorChip
-              allowBlockSlope={si === 0}
               step={step}
               disabled={disabled}
               editing={editingStepIndex === si}

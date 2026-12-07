@@ -1,5 +1,4 @@
 import { withPvDaytime } from "@/lib/pv-daytime";
-import { displayNumber } from "@/lib/explorer-number-format";
 import type { ExplorerPipelineStep, ExplorerSeriesConfig, ExplorerVariableSource } from "@/lib/explorer-types";
 import type { SavedExplorationConfig } from "@/lib/user-data";
 import type { RangePresetId } from "@/lib/time-range-filter";
@@ -40,86 +39,23 @@ function baseConfig(
   };
 }
 
-function xyTemplate(
-  id: string,
-  folder: string,
-  label: string,
-  r: number,
-  x: ExplorerSeriesConfig,
-  y: ExplorerSeriesConfig,
-  measurementRunIds?: string[],
-): DefaultExploration {
-  return {
-    id,
-    folder,
-    name: `${label} · r = ${displayNumber.format(r)}`,
-    description: `${x.displayName} und ${y.displayName}. Pearson-r für die voreingestellte Messreihe.`,
-    config: {
-      ...baseConfig([x, y], "all"),
-      measurementRunIds,
-      plotMode: "xy",
-      xyAxisX: x.variableName,
-      xyAxisY: y.variableName,
-      xyFitMode: "line",
-    },
-  };
+function comparison(id: string, name: string, folder: string, a: string, b: string, description: string, plotMode: SavedExplorationConfig["plotMode"] = "time"): DefaultExploration {
+  const entry = (catalogId: string) => ENTSOE_CATALOG.find(source => source.id === catalogId)!;
+  return { id, name, folder, description, config: {
+    ...baseConfig([
+      { variableName: "x", displayName: entry(a).label, color: "#216956", sourceFormula: "", sources: [src(a)] },
+      { variableName: "y", displayName: entry(b).label, color: "#9d593c", sourceFormula: "", sources: [src(b)] },
+    ], "all"), plotMode, xyAxisX: "x", xyAxisY: "y", xyFitMode: "line",
+  } };
 }
-
-function correlationVariable(
-  variableName: string,
-  displayName: string,
-  catalogIds: string[],
-  pipeline: ExplorerPipelineStep[],
-  sourceFormula = "",
-): ExplorerSeriesConfig {
-  return {
-    variableName, displayName, sourceFormula,
-    color: variableName === "x" ? "#216956" : "#9d593c",
-    sources: catalogIds.map(id => ({ ...src(id), pipeline })),
-  };
-}
-
-const difference = { operatorId: "diff", params: {} };
-const slope = { operatorId: "quarter_hour_slope", params: {} };
-const mean = { operatorId: "rolling_mean", params: { hours: 1 } };
-const frequencySlope = correlationVariable("y", "Frequenzsteigung (Stundenmittel)", ["freq"], [slope, mean]);
-const campaignNames = { mainz: "Mainz-Finthen", bonn: "Bonn" };
-const frequencyPairs = [
-  { id: "pv", name: "PV", sources: ["gen.B16"], mainz: 0.75440032, bonn: 0.58370017 },
-  { id: "wind-pv", name: "Wind + PV", sources: ["gen.B16", "gen.B19", "gen.B18"], mainz: 0.70127422, bonn: 0.53242334 },
-  { id: "biomasse", name: "Biomasse", sources: ["biomasse"], mainz: -.66652370, bonn: -.68037474 },
-  { id: "gas", name: "Erdgas", sources: ["erdgas"], mainz: -.55278219, bonn: -.39159198 },
-  { id: "preis", name: "Day-Ahead-Preis", sources: ["mkt.da"], mainz: -.41828328, bonn: -.37286998 },
-  { id: "residuallast", name: "Residuallast", sources: ["load.actual", "gen.B16", "gen.B19", "gen.B18"], formula: "a - b - c - d", mainz: -0.63438429, bonn: -0.28238382 },
-];
-
-const frequencyTemplates = (["mainz", "bonn"] as const).flatMap(run =>
-  frequencyPairs.map(pair => xyTemplate(
-    `korrelation-${pair.id}-${run}`,
-    `Markt und Frequenz / ${campaignNames[run]}`,
-    `Δ ${pair.name} und Frequenzsteigung`,
-    pair[run],
-    correlationVariable("x", `Δ ${pair.name}`, pair.sources, [difference], pair.formula),
-    frequencySlope,
-    [run],
-  )),
-);
-
-const gradients = [
-  { id: "gesamt", label: "Alle Messreihen", r: 0.061355029, runs: undefined },
-  { id: "mainz", label: "Mainz-Finthen", r: 0.07017162, runs: ["mainz"] },
-  { id: "bonn", label: "Bonn", r: 0.059211238, runs: ["bonn"] },
-].map(({ id, label, r, runs }) => xyTemplate(
-  `korrelation-last-pv-${id}`, "Last und PV", `Lastgradient und PV-Gradient · ${label}`, r,
-  correlationVariable("x", "Lastgradient", ["load.actual"], [slope]),
-  correlationVariable("y", "PV-Gradient", ["gen.B16"], [slope]),
-  runs,
-));
 
 /** Eingebaute Analytics-Vorlagen (`/analytics?preset=<id>`). */
 const templateDefinitions: readonly DefaultExploration[] = [
-  ...frequencyTemplates,
-  ...gradients,
+  comparison("pv-frequenz", "PV-Erzeugung und Netzfrequenz", "Markt und Frequenz", "gen.B16", "freq", "PV-Erzeugung und Frequenz im Zeitverlauf. Beide Quellen täglich auf 06–20 Uhr begrenzt."),
+  comparison("nrv-frequenz", "NRV-Saldo und Netzfrequenz", "Markt und Frequenz", "nrv-op", "freq", "Betrieblicher deutscher NRV-Saldo neben der Netzfrequenz; keine Differenzierung oder zusätzliche Glättung."),
+  comparison("pv-frequenz-tagesprofil", "Tagesprofil · PV und Netzfrequenz", "Tagesprofile", "gen.B16", "freq", "Mittlere Tagesprofile beider Quellen während 06–20 Uhr. Unterschiedliche Einheiten auf getrennten Achsen.", "diurnal"),
+  comparison("pv-deutschland-ce", "PV · Deutschland und Verbundnetz", "Deutschland und Verbundnetz", "gen.B16", "ce-solar", "Deutsche PV-Erzeugung und kontinentaleuropäische Meldesumme; unterschiedliche Gebietsabdeckung beachten."),
+  comparison("last-deutschland-ce", "Last · Deutschland und Verbundnetz", "Deutschland und Verbundnetz", "load.actual", "ce-last", "Deutsche Last und Summe der verfügbaren Verbundnetzgebiete im selben Zeitraum."),
   {
     id: "messung-residuallast",
     name: "Frequenz und Residuallast",
@@ -259,6 +195,7 @@ const templateDefinitions: readonly DefaultExploration[] = [
 
 export const DEFAULT_EXPLORATIONS = templateDefinitions.map(template => ({
   ...template,
+  folder: template.folder ?? "Grundlagen",
   config: withPvDaytime(template.config),
 }));
 

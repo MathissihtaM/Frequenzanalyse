@@ -109,6 +109,7 @@ import { useStatisticsSourceCatalog } from "@/lib/use-statistics-source-catalog"
 import { seriesUseSelectableSources } from "@/lib/statistics-source-catalog";
 import { DEFAULT_ZONE as zone } from "@/lib/zone-labels";
 import { normalizeLocalExploration, withoutLocalZoneLabel } from "@/lib/local-exploration-names";
+import { migrateSavedEvaluation } from "@/lib/retired-operators.mjs";
 import { localizedDefaultExploration } from "@/lib/i18n/explorer-localize";
 import { getCatalogDisplayLabel } from "@/lib/i18n/catalog-labels";
 import {
@@ -543,10 +544,9 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
             first.zone || zoneFromCatalogId(first.catalogId),
           );
           if (!entry) return null;
-          let resultUnit = first.pipeline[0]?.operatorId === "quarter_hour_slope" ? entry.unit+"/min" : entry.unit;
+          let resultUnit = entry.unit;
           for (const step of s.resultPipeline ?? []) {
             if (step.operatorId === "normalize" || step.operatorId === "zscore") resultUnit = "1";
-            if (step.operatorId === "quarter_hour_slope") resultUnit += "/min";
           }
           return {
             entry: {...entry, unit: resultUnit},
@@ -987,7 +987,8 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
 
   const applyExplorationConfig = useCallback(
     (savedConfig: SavedExplorationConfig, name: string, loaded: { id: string; name: string } | null) => {
-      const config = normalizeLocalExploration(savedConfig);
+      const migrated = migrateSavedEvaluation({ name, config: savedConfig });
+      const config = normalizeLocalExploration(migrated.config);
       setSeries(config.series);
       setChartType(config.chartType);
       setPlotMode(
@@ -1022,7 +1023,7 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
       );
       setRunIds(selectedMeasurementRuns(config.measurementRunIds));
       setLoadedExp(loaded);
-      setExplorationName(withoutLocalZoneLabel(name));
+      setExplorationName(withoutLocalZoneLabel(migrated.name));
       setError(null);
       setConfigError(null);
       setHiddenSeriesNames(new Set(config.hiddenSeriesNames ?? []));
@@ -1596,7 +1597,7 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
               {runIds.some(id => id.startsWith("vergleich-")) && (
                 <p className="mt-2 text-xs text-[var(--fg-muted)]">
                   Vergleichsmonate: Netzfrequenz von Energy-Charts / Fraunhofer ISE in Freiburg (1 s),
-                  als 1-Minuten-Mittelwerte. Der Steigungsoperator verwendet weiterhin feste Viertelstunden.
+                  als 1-Minuten-Mittelwerte.
                   Spannung, THD und Harmonische liegen dort nicht vor.
                   Regionale Modelle für Mainz und Bonn sind keine Messungen am Freiburger Frequenzmessort.
                 </p>

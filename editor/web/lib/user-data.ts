@@ -1,3 +1,4 @@
+import { isRetiredOperator, migrateSavedEvaluation } from "./retired-operators.mjs";
 import {
   collection,
   deleteDoc,
@@ -252,6 +253,7 @@ function normalizePipelineStep(x: unknown): ExplorerPipelineStep | null {
   if (!x || typeof x !== "object") return null;
   const o = x as Record<string, unknown>;
   if (typeof o.operatorId !== "string") return null;
+  if (isRetiredOperator(o.operatorId)) return null;
   const params: Record<string, number> = {};
   if (o.params && typeof o.params === "object") {
     for (const [k, v] of Object.entries(o.params as Record<string, unknown>)) {
@@ -327,6 +329,7 @@ function normalizeExplorerSeriesConfig(
 }
 
 function normalizeExploration(id: string, data: Record<string, unknown>): SavedExploration {
+  data = migrateSavedEvaluation(data);
   const cfg = (data.config ?? {}) as Partial<SavedExplorationConfig> & {
     selectedIds?: unknown;
     pipelines?: unknown;

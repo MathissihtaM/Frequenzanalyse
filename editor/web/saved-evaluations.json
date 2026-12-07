@@ -1,8 +1,8 @@
 [
   {
     "id": "local-beispiel-pv-mainz",
-    "name": "Beispiel · Δ PV und Frequenzsteigung (Mainz) · r = 0,75440",
-    "folder": "Beispiele/Markt und Frequenz",
+    "name": "Beispiel · PV-Änderung und Netzfrequenz (Mainz)",
+    "folder": "Beispiele",
     "config": {
       "series": [
         {
@@ -33,7 +33,7 @@
         },
         {
           "variableName": "y",
-          "displayName": "Frequenzsteigung (Stundenmittel)",
+          "displayName": "Netzfrequenz (Stundenmittel)",
           "sourceFormula": "",
           "color": "#9d593c",
           "sources": [
@@ -41,10 +41,6 @@
               "catalogId": "freq",
               "zone": "DE_LU",
               "pipeline": [
-                {
-                  "operatorId": "quarter_hour_slope",
-                  "params": {}
-                },
                 {
                   "operatorId": "rolling_mean",
                   "params": {

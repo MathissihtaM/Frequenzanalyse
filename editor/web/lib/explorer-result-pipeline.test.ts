@@ -14,10 +14,6 @@ test('result operations never span distinct campaigns',()=>{
  const points=[{t:0,mw:1},{t:60000,mw:3},{t:86400000,mw:100},{t:86460000,mw:103}];
  assert.deepEqual(applyResultPipeline(points,[{operatorId:'diff',params:{}}],[{start:0,end:120000},{start:86400000,end:86520000}]).map(p=>p.mw),[null,2,null,3]);
 });
-test('computed result slopes cannot reuse original raw frequency slope caches',()=>{
- const points=[{t:0,mw:2,slope15PerMinute:999},{t:900000,mw:32,slope15PerMinute:999}];
- assert.equal(applyResultPipeline(points,[{operatorId:'quarter_hour_slope',params:{}}],[{start:0,end:1800000}])[0]!.mw,2);
-});
 test('result pipeline survives saving and decoding the complete configuration',()=>{
  const config=structuredClone(defaultExplorationsForZone('DE_LU')[0]!.config);
  config.series[0]!.resultPipeline=[{operatorId:'abs',params:{}},{operatorId:'rolling_mean',params:{hours:1}}];

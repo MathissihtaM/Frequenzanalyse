@@ -15,7 +15,6 @@ import type { TranslationKey } from "@/lib/i18n/messages.generated";
 const SHORT_LABELS: Record<string, string> = {
   [RECURRING_TIME_FILTER]: "Zeitfenster",
   abs: "|x|",
-  quarter_hour_slope: "Steigung 15 min",
   rolling_mean: "Ø",
   rolling_max: "max",
   rolling_min: "min",

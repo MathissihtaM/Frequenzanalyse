@@ -21,7 +21,6 @@ import { useTranslations } from "@/lib/i18n/locale-context";
 
 type Props = {
   step: ExplorerPipelineStep;
-  allowBlockSlope: boolean;
   disabled?: boolean;
   editing?: boolean;
   onStartEdit: () => void;
@@ -50,7 +49,6 @@ function computePanelPosition(anchor: DOMRect, panelWidth: number, panelHeight: 
 }
 
 export default function OperatorChip({
-  allowBlockSlope,
   step,
   disabled,
   editing,
@@ -138,7 +136,6 @@ export default function OperatorChip({
             <p className="text-[10px] font-medium text-[var(--fg-muted)]">{t(group.labelKey)}</p>
             <ul className="mt-1 flex flex-col gap-0.5 border-l border-[var(--border-default)] pl-2.5">
               {group.operatorIds.map((operatorId) => {
-                if (operatorId === "quarter_hour_slope" && !allowBlockSlope) return null;
                 const op = getOperatorById(operatorId);
                 if (!op) return null;
                 const locOp = localizeOperatorDef(op, t);

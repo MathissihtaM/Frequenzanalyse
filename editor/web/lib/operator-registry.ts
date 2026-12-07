@@ -235,47 +235,6 @@ const zscore: SeriesOperatorDef = {
   },
 };
 
-export const BLOCK_SLOPE = "quarter_hour_slope";
-const quarterHourSlope: SeriesOperatorDef = {
-  id: BLOCK_SLOPE,
-  params: [],
-  apply: points => {
-    const blocks = new Map<number, SeriesPoint[]>();
-    const byTime = new Map(points.map(point => [point.t, point]));
-    for (const point of points) {
-      if (!Number.isFinite(point.t)) continue;
-      const start = Math.floor(point.t / 900000) * 900000;
-      const block = blocks.get(start);
-      if (block) block.push(point);
-      else blocks.set(start, [point]);
-    }
-    return [...blocks].sort(([a], [b]) => a - b).map(([t, block]) => {
-      const cached = block.find(p => p.t === t && Number.isFinite(p.slope15PerMinute));
-      if (cached) return { t, mw: cached.slope15PerMinute! };
-
-      let n = 0, meanTime = 0, meanValue = 0, variance = 0, covariance = 0;
-      for (const p of block) {
-        if (p.mw === null || !Number.isFinite(p.mw)) continue;
-        const minute = (p.t - t) / 60000;
-        const dt = minute - meanTime;
-        n++;
-        meanTime += dt / n;
-        meanValue += (p.mw - meanValue) / n;
-        variance += dt * (minute - meanTime);
-        covariance += dt * (p.mw - meanValue);
-      }
-      if (variance > 0) return { t, mw: covariance / variance };
-      const start = byTime.get(t)?.mw;
-      const end = byTime.get(t + 900000)?.mw;
-      // Quarter-hour aggregates have one sample per block. Use the adjacent
-      // boundary value to estimate the ramp, preserving gaps in the source.
-      const ramp = start != null && end != null && Number.isFinite(start) && Number.isFinite(end)
-        ? (end - start) / 15 : null;
-      return { t, mw: ramp };
-    });
-  },
-};
-
 export const RECURRING_TIME_FILTER = "recurring_time_filter";
 export const weekdays = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"];
 const minutePerDay = 1440;
@@ -335,7 +294,6 @@ const ALL: readonly SeriesOperatorDef[] = [
     })),
   },
   rollingMean,
-  quarterHourSlope,
   rollingMax,
   rollingMin,
   thresholdFilter,
@@ -372,8 +330,7 @@ export function runOperatorPipeline(
   steps: { operatorId: string; params: Record<string, number> }[],
 ): SeriesPoint[] {
   let cur = points;
-  for (const [index,s] of steps.entries()) {
-    if (s.operatorId === BLOCK_SLOPE && index !== 0) return points.map(p => ({ t: p.t, mw: null }));
+  for (const s of steps) {
     const op = getOperatorById(s.operatorId);
     if (!op) continue;
     cur = op.apply(cur, s.params);

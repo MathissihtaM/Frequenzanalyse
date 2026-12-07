@@ -159,8 +159,6 @@
   "operatorGroupsHorizontal": "Horizontale",
   "operatorGroupsSeries": "Zeitreihe",
   "operatorGroupsScaling": "Skalierung",
-  "quarterHourSlopeLabel": "Steigung je Viertelstunde",
-  "quarterHourSlopeDesc": "Steigung pro fester Viertelstunde in Quelleneinheiten pro Minute. Regression der Messpunkte im Block. Bei einzelnen Viertelstundenwerten wird die Änderung zum nächsten Viertelstundenwert durch 15 geteilt. Datenlücken bleiben leer.",
   "operatorsRollingMeanLabel": "Gleitender Durchschnitt",
   "operatorsRollingMeanDesc": "Durchschnittswert in einem beweglichen Zeitfenster (Rückblick ab jedem Punkt).",
   "operatorsRollingMaxLabel": "Gleitendes Maximum",

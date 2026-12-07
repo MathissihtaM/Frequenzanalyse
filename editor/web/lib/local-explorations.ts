@@ -1,4 +1,5 @@
 import { withPvDaytime } from "./pv-daytime";
+import { containsRetiredOperator, migrateSavedEvaluation, stripRetiredOperators } from "./retired-operators.mjs";
 import type { SavedExploration, SavedExplorationConfig } from "./user-data";
 
 export type LocalExploration = SavedExploration & { folder?: string; pvDaytimeReviewed?: boolean };
@@ -31,6 +32,12 @@ async function syncRepository() {
   if (!response.ok) throw new Error("Die Projekt-Auswertungen konnten nicht geladen werden.");
   const remote = await response.json() as LocalExploration[];
   if (!Array.isArray(remote)) throw new Error("Ungültige Projekt-Auswertungen");
+  for (let index = 0; index < remote.length; index++) {
+    if (containsRetiredOperator(remote[index])) {
+      remote[index] = migrateSavedEvaluation(remote[index]!);
+      await updateRepository({ action: "save", item: remote[index] });
+    }
+  }
   const byId = new Map(remote.map(item => [item.id, item]));
   if (!localStorage.getItem(syncKey)) {
     for (const item of localItems()) {
@@ -58,11 +65,14 @@ export function waitForLocalExplorations() {
 export function loadLocalExploration(id: string): LocalExploration | null {
   const raw = localStorage.getItem(prefix + id);
   if (!raw) return null;
-  const saved = JSON.parse(raw) as LocalExploration;
+  const original = JSON.parse(raw) as LocalExploration;
+  const saved = migrateSavedEvaluation(original);
+  if (saved !== original) localStorage.setItem(prefix + id, JSON.stringify(saved));
   return saved.pvDaytimeReviewed ? saved : { ...saved, config: withPvDaytime(saved.config) };
 }
 
 export async function saveLocalExploration(name: string, config: SavedExplorationConfig, existingId?: string, folder = "") {
+  config = stripRetiredOperators(config);
   await ensureSynced();
   const id = existingId?.startsWith("local-") ? existingId : "local-" + crypto.randomUUID();
   const saved = { id, name, config, pvDaytimeReviewed: true, folder: folder.split("/").map(part => part.trim()).filter(Boolean).join("/"), savedAt: new Date().toISOString() };

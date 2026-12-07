@@ -7,7 +7,6 @@ type TranslateFn = (key: TranslationKey, params?: Record<string, string | number
 
 const OPERATOR_LABEL_KEYS: Record<string, TranslationKey> = {
   abs: "explorer.absoluteValueLabel",
-  quarter_hour_slope: "explorer.quarterHourSlopeLabel",
   rolling_mean: "explorer.operatorsRollingMeanLabel",
   rolling_max: "explorer.operatorsRollingMaxLabel",
   rolling_min: "explorer.operatorsRollingMinLabel",
@@ -24,7 +23,6 @@ const OPERATOR_LABEL_KEYS: Record<string, TranslationKey> = {
 
 const OPERATOR_DESC_KEYS: Record<string, TranslationKey> = {
   abs: "explorer.absoluteValueDesc",
-  quarter_hour_slope: "explorer.quarterHourSlopeDesc",
   rolling_mean: "explorer.operatorsRollingMeanDesc",
   rolling_max: "explorer.operatorsRollingMaxDesc",
   rolling_min: "explorer.operatorsRollingMinDesc",
@@ -88,7 +86,7 @@ export const OPERATOR_PICKER_GROUP_KEYS: { labelKey: TranslationKey; operatorIds
   },
   {
     labelKey: "explorer.operatorGroupsSeries",
-    operatorIds: ["quarter_hour_slope", "diff", RECURRING_TIME_FILTER],
+    operatorIds: ["diff", RECURRING_TIME_FILTER],
   },
   {
     labelKey: "explorer.operatorGroupsScaling",
