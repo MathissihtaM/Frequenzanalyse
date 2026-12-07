@@ -1,0 +1,92 @@
+{
+  "inputs_sha256": {
+    "last": "b68c887c219f9786fa53ce9fc91ac5f555e1be4d8828bacbd317e71d1fb9dd8d",
+    "solar": "91794478e9932d6a5c6d57a7bf9cc0616d2ef3baa21e5f2a6e6a7189497107c9",
+    "onshore": "810aadc0b1c21b15cebff781df266c7052972fe49e7ff00c059e42b64bb9d029",
+    "offshore": "f0c73c85179786e48963d14a730e4f6087b5905e68a3792c183669536ff46529",
+    "preis": "47e1785edb6b37de48990438797d3e28711e7426e98402889540fbdf578e8895",
+    "erdgas": "6f1e70ad58073abcc8c7d36ddcd5659355de06a033db32e8305f85a3ddad5e9a",
+    "kohle": "72abebd7bfb9d374f6f112215fe28035ccb575c87cd86b6e1d824aa596dfb5d9",
+    "biomasse": "438ab9f42bb76eaa6762459390337d5f7c761f180350f40749b2b662b79b22e4",
+    "pumpspeicher": "df743033d5412c6bf04c18ee9f40eb6f65ff98410f24664352510556d43cf0b5",
+    "gas-kohle-biogas": "bce0f98d1ae167c1887bdb0efdb1d305968bc1708af16f413e54cfc0e907a9d4",
+    "synchron-anteil": "f21df7ca51cfd5fdee243beeaaf75140d312bf6a61ea61340f3da183e4f573c2",
+    "thermisch-anteil": "d4e0d39ca0fe75d5ad14cff7be25e71e3ee733dd153869bf1c1716faf3df2e54",
+    "umrichter-anteil": "864d6642367ba2fed2ebd3bc0caa423be26b1bc0064eb4944e1dc18f0069bb04",
+    "rebap": "b28cd811408d8a2295e92d7b6c817dd979e0395084ba03781a2cc02aed60ad7f",
+    "rebap-over": "d122ab6110e949b639133c97edd6d4ba8554a57f9edbeb6bdad99268862c5d83",
+    "nrv-op": "b0551be1fe501a2f668779d410267db52a5b9801f27b42da9f76dd60e53f40e8",
+    "nrv-qs": "62d5794d79b0c4fbdc5325d1730d852a79f3b0a8eecde5a143a7fc8c525246cc",
+    "ce-abfall": "4eb79166df88eb4ff8800af13929384656ae928b0afc0b7f60cb162920986848",
+    "ce-aep-ueberdeckung": "8099492b865b22770dd289b78fd4ce28d65f12579afb874b52b939f314d77b9a",
+    "ce-aep-unterdeckung": "eccb980890763e3f5bef5ffd2c0431da800b4b1ce30ca9688bc2bc0d32a1a851",
+    "ce-bilanzsaldo": "6be3f43a2f5e5d20a7e736fab08c024965b1298e821d71c50f867454ff76e80a",
+    "ce-biomasse": "c21e6b1b4c14644c1a8ba9f933183af1d301e658f7ebc8f1399b59d0b4546d53",
+    "ce-braunkohle": "2459688141e7c6e02a19e381575bd22618503e5f96e3311715bc351ae0f4bdd8",
+    "ce-erdgas": "a13d437968485779362fa85760c297f6cfc0285d38ea07ae13d1f38b0506a9a7",
+    "ce-erzeugung": "800d9c22c97b973895f34f845462d1b5f522f233046527bc3f80593ba97fef4a",
+    "ce-geothermie": "f245011e44a3308bdd60a2d3cd196c02783c36ebbc822ac06ea692cc13903a9d",
+    "ce-kernenergie": "946db7e22e3b0c8a4149b5771edbca38bb7bb4982fe0b6ac7cdc527ec30d0809",
+    "ce-kohle": "3b84edd5f290a5be2e31bef95145931d59ce7dc19bdce7005f3c374dcba1a2c2",
+    "ce-kohlegas": "34641923cc16ce26c2e1c9c77efb9a1693d507ce50eae53b398ec03e571df45b",
+    "ce-last": "7cbd44d5a351a20bf9c0acccf98c863831ec0ca1325b47ebeec6d9234c61e513",
+    "ce-laufwasser": "31f95f32b6fca14cd1997024a99c8e654dc3d84a888bad3f23c70c82782072f1",
+    "ce-oel": "438b347532da4f78980f7e8605b7a6b9e869465a1a2e4b9ea2fdf9e14b7bcffd",
+    "ce-oelschiefer": "c627b05eb8d44f4a3305dc6d9729fc00a853ed6d5052881bf1e92db6687a9249",
+    "ce-offshore": "79703f0c17c7bd866aec7fdcac6e692b2674a77fb8815ed0e7f8e967cfed7717",
+    "ce-onshore": "8a530d4c2a42f2738974213a99b71e52af39cc7be9a04487344b9c1ca0cccfd0",
+    "ce-preis": "799a569f50d6a68cb31837ca0e9e8436a050340e4698703bcb9aeb570bb5a0bf",
+    "ce-pumpspeicher": "4730ba2be9297a0552f13b9c434cf4b058f951e55806fefcd30a24f4522223c3",
+    "ce-residuallast": "48f5bc9b51492e925f047581e824c473a766b40b3dc53f3c9ead656a8be7897d",
+    "ce-solar": "6acdb9e503217ea102a57eeca9b1fd0d1873cf369479e4dd89c8138f56462690",
+    "ce-speicher-b25": "742008d79d5342edf4df18cf6e3bdd56a858c2b36fea9d37036e83aa057c2d58",
+    "ce-speicherwasser": "7a220b353cc09c8f92a75f271086ab5471c281359b76de6a9038b36403c69484",
+    "ce-steinkohle": "c4fbd6aded2016fac5b9fe3e1c37b23a500d77611ecd8961d3e86dd80a097198",
+    "ce-synchron-anteil": "880d0cfbbf677d46c06cd97489c9c3c52f6cb41e1f67a52cdd422df5e54e741b",
+    "ce-thermisch-anteil": "260bbb4e056ddb6ae972f25057abe29faaa29a3b735b73a5a18f20bf26fde91d",
+    "ce-torf": "299125441ec9a9c923c8c43186a3e50d287be642a6f6df1fd374856afcf9c400",
+    "ce-umrichter-anteil": "647d454e755f17b21bd19bd547fd3a4ff703470fa9cd40dbcf22451417bcb0f5",
+    "ce-wind": "c532d6f8743705aa8136fd2297c9da78dd9b84ed93ecc59baefcde8e67450985",
+    "ce-wind-pv": "9fcaedef107be7bdb105dc887df8eb1937b6ad54745790a6cead3df065ea9afe",
+    "ce-wind-pv-lastanteil": "51887432b45aec0a7eca8d4d9e9ba6614bc700f8251e0688d3f61a78bf3322cd",
+    "freq": "8ba6456ed53e833801f7add58c85ad54b8a7ff021023aea633f8a8dee03cee20"
+  },
+  "periods": [
+    [
+      "Juli 2025",
+      "2025-06-30T22:00Z",
+      "2025-07-31T22:00Z"
+    ],
+    [
+      "Oktober 2025",
+      "2025-09-30T22:00Z",
+      "2025-10-31T23:00Z"
+    ],
+    [
+      "Juli 2026",
+      "2026-06-30T22:00Z",
+      "2026-07-31T22:00Z"
+    ],
+    [
+      "Oktober 2026",
+      "2026-09-30T22:00Z",
+      "2026-10-30T22:00Z"
+    ],
+    [
+      "Bonn November 2026",
+      "2026-11-08T23:00Z",
+      "2026-11-15T23:00Z"
+    ]
+  ],
+  "frequency_slopes_used": false,
+  "frequency_differences_used": false,
+  "region_exclusions": [
+    "Turkey",
+    "Ukraine",
+    "North Africa"
+  ],
+  "minute_means_required_per_quarter": 15,
+  "bootstrap_replicates": 1000,
+  "timezone": "Europe/Berlin",
+  "min_pairs": 200
+}

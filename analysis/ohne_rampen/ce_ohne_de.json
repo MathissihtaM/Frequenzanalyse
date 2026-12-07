@@ -1,0 +1,115 @@
+{
+  "note": "Identical samples; differences of interval means against frequency levels. Daily profiles removed separately each month. CE without DE uses exactly the German A86 component, not operational NRV.",
+  "input_sha256": {
+    "analysis\\ohne_rampen\\de_bilanzsaldo_input.json": "68121fd4316db12f1cd02feb5e1c03668dd424eb204c539e515f36cd5315a438",
+    "editor\\web\\public\\lokal\\ce-bilanzsaldo.json": "6be3f43a2f5e5d20a7e736fab08c024965b1298e821d71c50f867454ff76e80a",
+    "editor\\web\\public\\lokal\\freq.json": "8ba6456ed53e833801f7add58c85ad54b8a7ff021023aea633f8a8dee03cee20"
+  },
+  "rows": [
+    {
+      "period": "Juli 2025",
+      "balance": "CE inklusive DE",
+      "n": 2244,
+      "r_clean": -0.2735366488010703,
+      "r_clean_no_hour_ramp": -0.2279014592442457
+    },
+    {
+      "period": "Juli 2025",
+      "balance": "Deutschland A86",
+      "n": 2244,
+      "r_clean": -0.19029867956210636,
+      "r_clean_no_hour_ramp": -0.19044909771322097
+    },
+    {
+      "period": "Juli 2025",
+      "balance": "CE ohne Deutschland",
+      "n": 2244,
+      "r_clean": -0.20842620443670326,
+      "r_clean_no_hour_ramp": -0.15616861392375325
+    },
+    {
+      "period": "Oktober 2025",
+      "balance": "CE inklusive DE",
+      "n": 1507,
+      "r_clean": -0.2734727885551335,
+      "r_clean_no_hour_ramp": -0.20233404721827974
+    },
+    {
+      "period": "Oktober 2025",
+      "balance": "Deutschland A86",
+      "n": 1507,
+      "r_clean": -0.21427165339934212,
+      "r_clean_no_hour_ramp": -0.21253722024850963
+    },
+    {
+      "period": "Oktober 2025",
+      "balance": "CE ohne Deutschland",
+      "n": 1507,
+      "r_clean": -0.2099831076074791,
+      "r_clean_no_hour_ramp": -0.12443134489883176
+    },
+    {
+      "period": "Juli 2026",
+      "balance": "CE inklusive DE",
+      "n": 2744,
+      "r_clean": -0.2471318671175892,
+      "r_clean_no_hour_ramp": -0.22603120708993923
+    },
+    {
+      "period": "Juli 2026",
+      "balance": "Deutschland A86",
+      "n": 2744,
+      "r_clean": -0.20781426385873442,
+      "r_clean_no_hour_ramp": -0.19972874551586792
+    },
+    {
+      "period": "Juli 2026",
+      "balance": "CE ohne Deutschland",
+      "n": 2744,
+      "r_clean": -0.17145684205459188,
+      "r_clean_no_hour_ramp": -0.15072378468905095
+    },
+    {
+      "period": "Oktober 2026",
+      "balance": "CE inklusive DE",
+      "n": 2810,
+      "r_clean": -0.23163547114862396,
+      "r_clean_no_hour_ramp": -0.22126435272237852
+    },
+    {
+      "period": "Oktober 2026",
+      "balance": "Deutschland A86",
+      "n": 2810,
+      "r_clean": -0.20490219619260508,
+      "r_clean_no_hour_ramp": -0.21092833578125258
+    },
+    {
+      "period": "Oktober 2026",
+      "balance": "CE ohne Deutschland",
+      "n": 2810,
+      "r_clean": -0.14903927402121853,
+      "r_clean_no_hour_ramp": -0.1329859475723551
+    },
+    {
+      "period": "Bonn November 2026",
+      "balance": "CE inklusive DE",
+      "n": 656,
+      "r_clean": -0.18513572225634453,
+      "r_clean_no_hour_ramp": -0.14888147933591908
+    },
+    {
+      "period": "Bonn November 2026",
+      "balance": "Deutschland A86",
+      "n": 656,
+      "r_clean": -0.1689536404602829,
+      "r_clean_no_hour_ramp": -0.24768714133004238
+    },
+    {
+      "period": "Bonn November 2026",
+      "balance": "CE ohne Deutschland",
+      "n": 656,
+      "r_clean": -0.12230107586747663,
+      "r_clean_no_hour_ramp": -0.03164183774489501
+    }
+  ]
+}

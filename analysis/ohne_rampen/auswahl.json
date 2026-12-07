@@ -1,0 +1,1286 @@
+[
+  {
+    "pair": [
+      "nrv-op",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "region": "DE",
+    "score": 0.1867212682462321,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "DE",
+        "key": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2967,
+        "days": 31,
+        "r_raw": -0.15571507055000458,
+        "r_no_hour_pattern": -0.14423580625733262,
+        "r_within_day": -0.21122652439353926,
+        "r_clean": -0.19667105945422356,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.23220118675424545,
+          -0.1645891165004869
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "DE",
+        "key": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2971,
+        "days": 31,
+        "r_raw": -0.16923798555845415,
+        "r_no_hour_pattern": -0.16611592278186366,
+        "r_within_day": -0.21008312257570427,
+        "r_clean": -0.1867212682462321,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.22906510362930688,
+          -0.1463424427139577
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "DE",
+        "key": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2850,
+        "days": 31,
+        "r_raw": -0.1527239881864798,
+        "r_no_hour_pattern": -0.15826336226316254,
+        "r_within_day": -0.22012097271292766,
+        "r_clean": -0.20955164443144708,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.24992108364834417,
+          -0.17327842287494483
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "DE",
+        "key": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2879,
+        "days": 30,
+        "r_raw": -0.17781125308309054,
+        "r_no_hour_pattern": -0.19038842883740512,
+        "r_within_day": -0.23697805016550394,
+        "r_clean": -0.20348254289804057,
+        "r_before_dst": -0.19249099777258527,
+        "day_bootstrap_95pct": [
+          -0.23485187026451865,
+          -0.17511682518420052
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "DE",
+        "key": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 671,
+        "days": 7,
+        "r_raw": -0.179020032220283,
+        "r_no_hour_pattern": -0.177647570003529,
+        "r_within_day": -0.21160192070604542,
+        "r_clean": -0.1650191095635834,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.23953769533204528,
+          -0.10624330792282612
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "nrv-qs",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "region": "DE",
+    "score": 0.18435541296245175,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "DE",
+        "key": "nrv-qs",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2975,
+        "days": 31,
+        "r_raw": -0.15459935664674446,
+        "r_no_hour_pattern": -0.141429624886631,
+        "r_within_day": -0.20951909897615484,
+        "r_clean": -0.1951368253492735,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2302491164835524,
+          -0.16320667467950747
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "DE",
+        "key": "nrv-qs",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2979,
+        "days": 31,
+        "r_raw": -0.16911716923815523,
+        "r_no_hour_pattern": -0.16324547223036723,
+        "r_within_day": -0.2068766551498689,
+        "r_clean": -0.18435541296245175,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2277607222709549,
+          -0.14248138124427578
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "DE",
+        "key": "nrv-qs",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2850,
+        "days": 31,
+        "r_raw": -0.15496354392488337,
+        "r_no_hour_pattern": -0.15748976343067422,
+        "r_within_day": -0.219901247484538,
+        "r_clean": -0.20928076784603591,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.24953685433098335,
+          -0.17314234813593962
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "DE",
+        "key": "nrv-qs",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2879,
+        "days": 30,
+        "r_raw": -0.18303852791101619,
+        "r_no_hour_pattern": -0.18942940901091315,
+        "r_within_day": -0.23456470415394856,
+        "r_clean": -0.20142718024737474,
+        "r_before_dst": -0.1924067077276002,
+        "day_bootstrap_95pct": [
+          -0.23467219530999667,
+          -0.16974122154199314
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "DE",
+        "key": "nrv-qs",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 575,
+        "days": 6,
+        "r_raw": -0.18997913102130917,
+        "r_no_hour_pattern": -0.1901711185190014,
+        "r_within_day": -0.22955804235821772,
+        "r_clean": -0.17651712367239983,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2644225172447542,
+          -0.10357003892560514
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "nrv-op",
+      "Differenz",
+      "Niveau ohne Stundenrampe"
+    ],
+    "region": "DE",
+    "score": 0.18175534063853155,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "DE",
+        "key": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2967,
+        "days": 31,
+        "r_raw": -0.12859039898517147,
+        "r_no_hour_pattern": -0.12748537447162975,
+        "r_within_day": -0.18176721700188206,
+        "r_clean": -0.18175534063853155,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.21972240935973505,
+          -0.1453124555974492
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "DE",
+        "key": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2971,
+        "days": 31,
+        "r_raw": -0.1397159571996839,
+        "r_no_hour_pattern": -0.14677584936925386,
+        "r_within_day": -0.195645680446382,
+        "r_clean": -0.19562995801635447,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.232884514755123,
+          -0.1561309061804469
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "DE",
+        "key": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2763,
+        "days": 31,
+        "r_raw": -0.13665640280118066,
+        "r_no_hour_pattern": -0.13854731790399633,
+        "r_within_day": -0.19935760980562656,
+        "r_clean": -0.19930110270430232,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.23952878436445116,
+          -0.15915158432395937
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "DE",
+        "key": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2879,
+        "days": 30,
+        "r_raw": -0.18395235262127427,
+        "r_no_hour_pattern": -0.1894183172822459,
+        "r_within_day": -0.21774941386918642,
+        "r_clean": -0.21772513323870923,
+        "r_before_dst": -0.19675161149372983,
+        "day_bootstrap_95pct": [
+          -0.25680753049260535,
+          -0.18048311002787593
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "DE",
+        "key": "nrv-op",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 671,
+        "days": 7,
+        "r_raw": -0.19989883466506816,
+        "r_no_hour_pattern": -0.22728109759993928,
+        "r_within_day": -0.24402636949735415,
+        "r_clean": -0.24393338900769015,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.3436248659960719,
+          -0.1271835709217324
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "nrv-qs",
+      "Differenz",
+      "Niveau ohne Stundenrampe"
+    ],
+    "region": "DE",
+    "score": 0.17951054712063363,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "DE",
+        "key": "nrv-qs",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2975,
+        "days": 31,
+        "r_raw": -0.12442464385288098,
+        "r_no_hour_pattern": -0.12260323919462293,
+        "r_within_day": -0.1795217169542887,
+        "r_clean": -0.17951054712063363,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.21769098390946934,
+          -0.14286143474338428
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "DE",
+        "key": "nrv-qs",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2979,
+        "days": 31,
+        "r_raw": -0.13957134899481513,
+        "r_no_hour_pattern": -0.1444308718808519,
+        "r_within_day": -0.1952614927130976,
+        "r_clean": -0.19524203512083343,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.23258156438261585,
+          -0.15746206700556226
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "DE",
+        "key": "nrv-qs",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2763,
+        "days": 31,
+        "r_raw": -0.13673862952834342,
+        "r_no_hour_pattern": -0.13697384566713774,
+        "r_within_day": -0.19946390230594593,
+        "r_clean": -0.19940691409301461,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.23829629765535285,
+          -0.15901528689029032
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "DE",
+        "key": "nrv-qs",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2879,
+        "days": 30,
+        "r_raw": -0.17852857082264986,
+        "r_no_hour_pattern": -0.17953620158922715,
+        "r_within_day": -0.2099860966585055,
+        "r_clean": -0.209961775817518,
+        "r_before_dst": -0.192979908597539,
+        "day_bootstrap_95pct": [
+          -0.24847047502977043,
+          -0.17267915279420024
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "DE",
+        "key": "nrv-qs",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 575,
+        "days": 6,
+        "r_raw": -0.21743098748941841,
+        "r_no_hour_pattern": -0.249305890952421,
+        "r_within_day": -0.26040142180559545,
+        "r_clean": -0.2602686829267833,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.3425719032329232,
+          -0.1344932247390553
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "pumpspeicher",
+      "Betrag der Differenz",
+      "Frequenzspannweite"
+    ],
+    "region": "DE",
+    "score": 0.09793546720500693,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "DE",
+        "key": "pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Frequenzspannweite",
+        "pv_06_20": false,
+        "n": 2975,
+        "days": 31,
+        "r_raw": 0.2970708378818749,
+        "r_no_hour_pattern": 0.2812267697849379,
+        "r_within_day": 0.10915627597278524,
+        "r_clean": 0.1144210281313225,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.07402955681170205,
+          0.15836601836481948
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "DE",
+        "key": "pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Frequenzspannweite",
+        "pv_06_20": false,
+        "n": 2979,
+        "days": 31,
+        "r_raw": 0.27501149266703717,
+        "r_no_hour_pattern": 0.27550052070424097,
+        "r_within_day": 0.10368692550974452,
+        "r_clean": 0.09793546720500693,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.04122700432865955,
+          0.15433749832752608
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "DE",
+        "key": "pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Frequenzspannweite",
+        "pv_06_20": false,
+        "n": 2850,
+        "days": 31,
+        "r_raw": 0.26260192119272047,
+        "r_no_hour_pattern": 0.265051591967479,
+        "r_within_day": 0.14621300211139232,
+        "r_clean": 0.13776451962778596,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.09286171496213991,
+          0.18159420370965687
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "DE",
+        "key": "pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Frequenzspannweite",
+        "pv_06_20": false,
+        "n": 2879,
+        "days": 30,
+        "r_raw": 0.3747580846721786,
+        "r_no_hour_pattern": 0.3871540345250317,
+        "r_within_day": 0.23185717819897814,
+        "r_clean": 0.24092509868341727,
+        "r_before_dst": 0.21752083589296592,
+        "day_bootstrap_95pct": [
+          0.19407051365537553,
+          0.2852726903318865
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "DE",
+        "key": "pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Frequenzspannweite",
+        "pv_06_20": false,
+        "n": 671,
+        "days": 7,
+        "r_raw": 0.12663796400992033,
+        "r_no_hour_pattern": 0.12295327921635547,
+        "r_within_day": 0.07164131494236002,
+        "r_clean": 0.06404253133305231,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.05684641694197025,
+          0.18852773908136475
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "pumpspeicher",
+      "Betrag der Differenz",
+      "Unruhe ohne Viertelstundenrampe"
+    ],
+    "region": "DE",
+    "score": 0.09416392399853454,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "DE",
+        "key": "pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "pv_06_20": false,
+        "n": 2975,
+        "days": 31,
+        "r_raw": 0.24415528009719983,
+        "r_no_hour_pattern": 0.23397472656964807,
+        "r_within_day": 0.12271743554107153,
+        "r_clean": 0.12755574126188443,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.07988413247585381,
+          0.17541599098910746
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "DE",
+        "key": "pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "pv_06_20": false,
+        "n": 2979,
+        "days": 31,
+        "r_raw": 0.22462860329045634,
+        "r_no_hour_pattern": 0.22301516104979338,
+        "r_within_day": 0.10001706294430908,
+        "r_clean": 0.09416392399853454,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.048594164604617796,
+          0.14052966670321032
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "DE",
+        "key": "pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "pv_06_20": false,
+        "n": 2850,
+        "days": 31,
+        "r_raw": 0.21924187698193656,
+        "r_no_hour_pattern": 0.22135378146628837,
+        "r_within_day": 0.12841728630200042,
+        "r_clean": 0.12780768793067487,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.06779317603991018,
+          0.18252538646602032
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "DE",
+        "key": "pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "pv_06_20": false,
+        "n": 2879,
+        "days": 30,
+        "r_raw": 0.3093074587652043,
+        "r_no_hour_pattern": 0.32418287798642526,
+        "r_within_day": 0.19881066727994423,
+        "r_clean": 0.20231358003578898,
+        "r_before_dst": 0.19975244677315615,
+        "day_bootstrap_95pct": [
+          0.17185467139702543,
+          0.23286260762679978
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "DE",
+        "key": "pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "pv_06_20": false,
+        "n": 671,
+        "days": 7,
+        "r_raw": 0.04166277666511172,
+        "r_no_hour_pattern": 0.03522742344346843,
+        "r_within_day": 0.00010040184882307067,
+        "r_clean": -0.015440554012132306,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.10157353792947116,
+          0.08355033088471059
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanzsaldo",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "region": "CE",
+    "score": 0.23163547114862393,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "key": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2244,
+        "days": 31,
+        "r_raw": -0.5888555546935482,
+        "r_no_hour_pattern": -0.5854388736176169,
+        "r_within_day": -0.2920510132988688,
+        "r_clean": -0.2735366488010704,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.3039516186903552,
+          -0.24495156538025625
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "key": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 1507,
+        "days": 31,
+        "r_raw": -0.411514519266365,
+        "r_no_hour_pattern": -0.39007044940159097,
+        "r_within_day": -0.3033149918141654,
+        "r_clean": -0.27347278855513346,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.31545383579519604,
+          -0.22900465606348783
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "key": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2831,
+        "days": 31,
+        "r_raw": -0.2959985781116369,
+        "r_no_hour_pattern": -0.29579006456081797,
+        "r_within_day": -0.2588258847572407,
+        "r_clean": -0.24716375955669118,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2872399472159222,
+          -0.20744861531744319
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "key": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2810,
+        "days": 30,
+        "r_raw": -0.2717786311217148,
+        "r_no_hour_pattern": -0.27372267793303984,
+        "r_within_day": -0.269684238979476,
+        "r_clean": -0.23163547114862393,
+        "r_before_dst": -0.21218906830756984,
+        "day_bootstrap_95pct": [
+          -0.264945456651231,
+          -0.19780413202769603
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "key": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.20501257442615098,
+        "r_no_hour_pattern": -0.21084036226906308,
+        "r_within_day": -0.24872157691916336,
+        "r_clean": -0.1851357222563445,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.288570545090472,
+          -0.11050152508570303
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-bilanzsaldo",
+      "Differenz",
+      "Niveau ohne Stundenrampe"
+    ],
+    "region": "CE",
+    "score": 0.2023340472182797,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "key": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2244,
+        "days": 31,
+        "r_raw": -0.2365523982354729,
+        "r_no_hour_pattern": -0.22909310208735872,
+        "r_within_day": -0.22793868727281466,
+        "r_clean": -0.22790145924424565,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2649576510745367,
+          -0.1927793048167784
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "key": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 1507,
+        "days": 31,
+        "r_raw": -0.09603282794794651,
+        "r_no_hour_pattern": -0.09728587611758013,
+        "r_within_day": -0.20566909800082114,
+        "r_clean": -0.2023340472182797,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2675803127245381,
+          -0.13460638317972845
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "key": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2744,
+        "days": 31,
+        "r_raw": -0.10402289970968093,
+        "r_no_hour_pattern": -0.11083299949296456,
+        "r_within_day": -0.22610976567342003,
+        "r_clean": -0.22603120708993926,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2682551154659958,
+          -0.18272556144667138
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "key": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2810,
+        "days": 30,
+        "r_raw": -0.10105837888681311,
+        "r_no_hour_pattern": -0.11818917421904554,
+        "r_within_day": -0.22135172868339217,
+        "r_clean": -0.2212643527223785,
+        "r_before_dst": -0.1998761320633015,
+        "day_bootstrap_95pct": [
+          -0.2565605952907357,
+          -0.18341306995476295
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "key": "ce-bilanzsaldo",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 656,
+        "days": 7,
+        "r_raw": -0.13145393683457815,
+        "r_no_hour_pattern": -0.15014845456322634,
+        "r_within_day": -0.1488674849979233,
+        "r_clean": -0.1488814793359191,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.21924924958400246,
+          -0.0681331322737265
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-aep-ueberdeckung",
+      "Differenz",
+      "Frequenzniveau"
+    ],
+    "region": "CE",
+    "score": 0.16418710161479974,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "key": "ce-aep-ueberdeckung",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2035,
+        "days": 28,
+        "r_raw": -0.4447210137688711,
+        "r_no_hour_pattern": -0.4427900096613139,
+        "r_within_day": -0.2365674429038324,
+        "r_clean": -0.22397862717578915,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.27733375929848636,
+          -0.18682045394062052
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "key": "ce-aep-ueberdeckung",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 1551,
+        "days": 30,
+        "r_raw": -0.31504281195047507,
+        "r_no_hour_pattern": -0.3045758197338289,
+        "r_within_day": -0.2537898952674255,
+        "r_clean": -0.23837791940796751,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.29180083933970813,
+          -0.19059046433233567
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "key": "ce-aep-ueberdeckung",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2840,
+        "days": 31,
+        "r_raw": -0.3081150320872873,
+        "r_no_hour_pattern": -0.30361297001947,
+        "r_within_day": -0.21562317161232608,
+        "r_clean": -0.20726465266089075,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.29454161155836106,
+          -0.14618694442952862
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "key": "ce-aep-ueberdeckung",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 2733,
+        "days": 29,
+        "r_raw": -0.24398625297910667,
+        "r_no_hour_pattern": -0.23090505788225094,
+        "r_within_day": -0.1897745922283229,
+        "r_clean": -0.16418710161479974,
+        "r_before_dst": -0.14420801073684683,
+        "day_bootstrap_95pct": [
+          -0.2943168981807071,
+          -0.10589077111968107
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "key": "ce-aep-ueberdeckung",
+        "operator": "Differenz",
+        "frequency": "Frequenzniveau",
+        "pv_06_20": false,
+        "n": 658,
+        "days": 7,
+        "r_raw": -0.2929891363078444,
+        "r_no_hour_pattern": -0.2804571370773653,
+        "r_within_day": -0.2826141583121779,
+        "r_clean": -0.21606761503837565,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.3014898545334422,
+          -0.1377414099501591
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-aep-ueberdeckung",
+      "Differenz",
+      "Niveau ohne Stundenrampe"
+    ],
+    "region": "CE",
+    "score": 0.1553879249119692,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "key": "ce-aep-ueberdeckung",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2035,
+        "days": 28,
+        "r_raw": -0.19260925519249095,
+        "r_no_hour_pattern": -0.1944102744722664,
+        "r_within_day": -0.16743248945995814,
+        "r_clean": -0.16744374860019037,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2272472002168782,
+          -0.11639717672059317
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "key": "ce-aep-ueberdeckung",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 1551,
+        "days": 30,
+        "r_raw": -0.1284222893771792,
+        "r_no_hour_pattern": -0.12646093234794611,
+        "r_within_day": -0.17653706692317658,
+        "r_clean": -0.17581547079975607,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2288163787978883,
+          -0.1223542341967538
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "key": "ce-aep-ueberdeckung",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2753,
+        "days": 31,
+        "r_raw": -0.13826560447147854,
+        "r_no_hour_pattern": -0.14197977593664227,
+        "r_within_day": -0.1618613083150567,
+        "r_clean": -0.16182905032464398,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2514676704057937,
+          -0.08972257823351332
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "key": "ce-aep-ueberdeckung",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2733,
+        "days": 29,
+        "r_raw": -0.12147928490126726,
+        "r_no_hour_pattern": -0.12178891104475345,
+        "r_within_day": -0.15541366550164365,
+        "r_clean": -0.1553879249119692,
+        "r_before_dst": -0.13591229909271704,
+        "day_bootstrap_95pct": [
+          -0.2833876501085827,
+          -0.0975158687903225
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "key": "ce-aep-ueberdeckung",
+        "operator": "Differenz",
+        "frequency": "Niveau ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 658,
+        "days": 7,
+        "r_raw": -0.20491156864840102,
+        "r_no_hour_pattern": -0.2303862068589491,
+        "r_within_day": -0.2560172679908042,
+        "r_clean": -0.2558827067290392,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.3555199655815564,
+          -0.15930835945267527
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-pumpspeicher",
+      "Betrag der Differenz",
+      "Unruhe ohne Stundenrampe"
+    ],
+    "region": "CE",
+    "score": 0.14717631416297183,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "key": "ce-pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2975,
+        "days": 31,
+        "r_raw": 0.40284019087098827,
+        "r_no_hour_pattern": 0.3571879994524248,
+        "r_within_day": 0.1623960651427116,
+        "r_clean": 0.16841749468216227,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.09834641790483604,
+          0.23239320503604885
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "key": "ce-pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2965,
+        "days": 31,
+        "r_raw": 0.38043875806458,
+        "r_no_hour_pattern": 0.35874463433234594,
+        "r_within_day": 0.14079874098123882,
+        "r_clean": 0.14717631416297183,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.09464342717486691,
+          0.19915757779594556
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "key": "ce-pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2761,
+        "days": 31,
+        "r_raw": 0.33207947896190954,
+        "r_no_hour_pattern": 0.32931165273441443,
+        "r_within_day": 0.16803054777065207,
+        "r_clean": 0.14902090143447827,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.10077332213426883,
+          0.19563501558519233
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "key": "ce-pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 2876,
+        "days": 30,
+        "r_raw": 0.44952974095441783,
+        "r_no_hour_pattern": 0.4419540075757696,
+        "r_within_day": 0.2471222281184192,
+        "r_clean": 0.27273805756103775,
+        "r_before_dst": 0.28364512219268456,
+        "day_bootstrap_95pct": [
+          0.22193429916691387,
+          0.3212667435457828
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "key": "ce-pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Stundenrampe",
+        "pv_06_20": false,
+        "n": 671,
+        "days": 7,
+        "r_raw": 0.24362910100279317,
+        "r_no_hour_pattern": 0.21270314529924506,
+        "r_within_day": 0.11087943393933648,
+        "r_clean": 0.10592854234188916,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.04952156017595098,
+          0.24405828771216634
+        ]
+      }
+    ]
+  },
+  {
+    "pair": [
+      "ce-pumpspeicher",
+      "Betrag der Differenz",
+      "Unruhe ohne Viertelstundenrampe"
+    ],
+    "region": "CE",
+    "score": 0.12434895113718503,
+    "same_sign": true,
+    "periods": [
+      {
+        "period": "Juli 2025",
+        "region": "CE",
+        "key": "ce-pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "pv_06_20": false,
+        "n": 2975,
+        "days": 31,
+        "r_raw": 0.28557982245725255,
+        "r_no_hour_pattern": 0.24542582861030252,
+        "r_within_day": 0.12581828404623516,
+        "r_clean": 0.1289590506705956,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.07179426898647,
+          0.18003195422878854
+        ]
+      },
+      {
+        "period": "Oktober 2025",
+        "region": "CE",
+        "key": "ce-pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "pv_06_20": false,
+        "n": 2965,
+        "days": 31,
+        "r_raw": 0.327780953482094,
+        "r_no_hour_pattern": 0.2945755669984472,
+        "r_within_day": 0.12854545529878106,
+        "r_clean": 0.12434895113718503,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.07355404141248932,
+          0.17670124694711037
+        ]
+      },
+      {
+        "period": "Juli 2026",
+        "region": "CE",
+        "key": "ce-pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "pv_06_20": false,
+        "n": 2848,
+        "days": 31,
+        "r_raw": 0.2704651348453832,
+        "r_no_hour_pattern": 0.2616690510896116,
+        "r_within_day": 0.13831854166786128,
+        "r_clean": 0.12601220239564687,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.08067974049633471,
+          0.17381065971776793
+        ]
+      },
+      {
+        "period": "Oktober 2026",
+        "region": "CE",
+        "key": "ce-pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "pv_06_20": false,
+        "n": 2876,
+        "days": 30,
+        "r_raw": 0.38007552023247965,
+        "r_no_hour_pattern": 0.3649046448919874,
+        "r_within_day": 0.20114386889181501,
+        "r_clean": 0.2195076782683428,
+        "r_before_dst": 0.22187953677408354,
+        "day_bootstrap_95pct": [
+          0.17453195890215112,
+          0.2635166858720976
+        ]
+      },
+      {
+        "period": "Bonn November 2026",
+        "region": "CE",
+        "key": "ce-pumpspeicher",
+        "operator": "Betrag der Differenz",
+        "frequency": "Unruhe ohne Viertelstundenrampe",
+        "pv_06_20": false,
+        "n": 671,
+        "days": 7,
+        "r_raw": 0.137637874730781,
+        "r_no_hour_pattern": 0.08945785308293076,
+        "r_within_day": 0.06202365560044632,
+        "r_clean": 0.02606374356805011,
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.09096725489698855,
+          0.14058370171175208
+        ]
+      }
+    ]
+  }
+]
