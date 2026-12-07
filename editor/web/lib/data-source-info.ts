@@ -7,6 +7,7 @@ import "@/lib/i18n/ns/sourceDescriptions";
  */
 
 import { ENTSOE_CATALOG } from "./entsoe-catalog";
+import continentalInfo from "./kontinentaleuropa-info.json";
 import {
   entsoeStatPageDescription,
   lookupEntsoeSeriesMeta,
@@ -748,6 +749,7 @@ export function getCatalogEntryInfo(
   zone: string = DEFAULT_ZONE,
 ): DataSourceInfo | undefined {
   const de =
+    (continentalInfo as Record<string, DataSourceInfo>)[blobPath] ??
     CATALOG_ENTRY_OVERRIDES[blobPath] ??
     _catalogByBlob.get(blobPath) ??
     resolveCatalogInfoByPattern(blobPath);

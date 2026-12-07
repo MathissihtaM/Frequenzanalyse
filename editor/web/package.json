@@ -11,6 +11,7 @@
     "build:local": "next build --webpack",
     "serve:local": "node local-server.mjs",
     "check:data": "node check-local-data.mjs",
+    "check:continental": "node --test continental-data.test.mjs",
     "build:grid": "node scripts/build-grid-production.mjs",
     "start": "next start",
     "lint": "eslint",

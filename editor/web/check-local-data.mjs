@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const base = new URL("./", import.meta.url);
 const dataDir = new URL("./public/lokal/", base);
-const catalogs = ["zusatz-markt.json", "zusatz-region.json", "zusatz-messort.json"];
+const catalogs = ["zusatz-markt.json", "zusatz-region.json", "zusatz-messort.json", "zusatz-kontinentaleuropa.json"];
 const names = new Set([
   "freq", "abweichung", "spannung", "thd", "preis", "last", "solar", "offshore", "onshore",
   ...Array.from({ length: 51 }, (_, n) => `h${n}`),

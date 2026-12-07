@@ -10,6 +10,7 @@ import { ENTSOE_CATALOG_SUPPLEMENT } from "./entsoe-catalog.generated";
 import extraMarket from "./zusatz-markt.json";
 import siteSources from "./zusatz-messort.json";
 import extraRegion from "./zusatz-region.json";
+import continentalSources from "./zusatz-kontinentaleuropa.json";
 import { DEFAULT_ZONE } from "./zone-labels";
 
 type CatalogEntryDraft = Omit<CatalogEntry, "zone">;
@@ -593,7 +594,7 @@ export const ENTSOE_CATALOG: readonly CatalogEntry[] = Object.freeze([
     "category": "erzeugung",
     "group": "Strommarkt"
   }
-, ...extraMarket, ...extraRegion, ...siteSources
+, ...extraMarket, ...extraRegion, ...siteSources, ...continentalSources
 ] as CatalogEntry[]);
 
 export { catalogForZone, getCatalogByIdForZone, isDeLuOnlyBlobPath } from "./catalog-zone";
