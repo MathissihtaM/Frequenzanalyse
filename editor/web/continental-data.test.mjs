@@ -21,7 +21,7 @@ test("CE sources are selectable, nonempty, finite and explicitly partial", () =>
       assert.ok(Number.isFinite(value), `${entry.id}: ${t}`);
       assert.equal(Date.parse(t) % 900000, 0, `${entry.id}: quarter-hour alignment`);
     }
-    for (const country of ["GB", "IE_SEM", "FI", "DK_2", "IT_SARD", "NO_1", "SE_1"]) {
+    for (const country of ["GB", "IE_SEM", "FI", "DK_2", "IT_SARD", "NO_1", "SE_1", "TR", "UA", "MA", "DZ", "TN"]) {
       assert.ok(!doc.aggregation.contributors.includes(country), `${entry.id}: wrong synchronous area`);
     }
   }
@@ -43,6 +43,11 @@ test("price indices and balance have distinct semantics and verified German sign
   assert.ok(balance.aggregation.contributors.includes("DE_LU"));
   assert.equal(balance.aggregation.germanControlAreas.length,4);
   const audit=read("../../continental-coverage-report.json");
+  for (const country of ["TR", "UA", "MA", "DZ", "TN"]) {
+    assert.ok(!audit.scope.includes(country));
+    assert.ok(audit.scopeExclusions[country]);
+    assert.ok(!series.get("ce-last").aggregation.excludedEuropeanAreas.includes(country));
+  }
   assert.equal(audit.germanBalanceValidationAgainstOperationalNRV.length,5);
   for (const month of audit.germanBalanceValidationAgainstOperationalNRV) {
     assert.ok(month.n>500);

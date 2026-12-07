@@ -17,7 +17,8 @@ CACHE=ROOT/'.comparison-cache/continental'; CACHE.mkdir(parents=True,exist_ok=Tr
 LOCAL=ROOT/'editor/web/public/lokal'
 TZ=ZoneInfo('Europe/Berlin')
 # Non-overlapping bidding areas: Germany/Luxembourg once; Italy without Sardinia.
-ZONES='AL AT BA BE BG CH CZ DE_LU DK_1 EE ES FR GR HR HU IT_CALA IT_CNOR IT_CSUD IT_NORD IT_SICI IT_SUD LT LV MD ME MK NL PL PT RO RS SI SK TR UA XK'.split()
+ZONES='AL AT BA BE BG CH CZ DE_LU DK_1 EE ES FR GR HR HU IT_CALA IT_CNOR IT_CSUD IT_NORD IT_SICI IT_SUD LT LV MD ME MK NL PL PT RO RS SI SK XK'.split()
+SCOPE_EXCLUSIONS={'TR':'Türkei','UA':'Ukraine','MA':'Marokko','DZ':'Algerien','TN':'Tunesien'}
 MONTHS=[(2025,7),(2025,10),(2026,7),(2026,10),(2026,11)]
 GERMAN_CONTROLS=['DE_50HZ','DE_AMPRION','DE_TENNET','DE_TRANSNET']
 PSRS=[f'B{i:02}' for i in range(1,21)]
@@ -166,6 +167,7 @@ def reparse(errors_only=False):
         match=re.fullmatch(r'(.+)-(\d{4})-(\d{2})-(generation|load|price|imbalance|balancing_price)\.xml.gz',path.name)
         if not match:continue
         zone,y,m,kind=match.groups();lo,hi=bounds(int(y),int(m));target=path.with_name(path.name.replace('.xml.gz','.json.gz'))
+        if zone not in ZONES and zone not in GERMAN_CONTROLS:continue
         previous=json.loads(gzip.decompress(target.read_bytes())) if target.exists() else {}
         if errors_only and not any('Conflicting' in n or 'Unsupported' in n or 'Unexpected' in n for n in previous.get('notes',[])):continue
         try:result=parse(gzip.decompress(path.read_bytes()),kind,lo,hi)

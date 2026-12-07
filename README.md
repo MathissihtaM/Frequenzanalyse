@@ -39,7 +39,7 @@ Zusätzlich zu den eigenen Messkampagnen sind Juli 2025, Oktober 2025 und Juli 2
 
 „Netzfrequenz“ zeigt für alle Messreihen Mittelwerte je 1 Minute aus den ursprünglichen Messpunkten. Der Operator für die Ausgleichsgeradensteigung bleibt bei festen 15-Minuten-Blöcken und verwendet die separat gespeicherten Steigungen aus den Rohmessungen.
 
-Neben den deutschen Reihen stehen kontinentaleuropäische Erzeugungs-, Last- und Bilanzsummen sowie daraus berechnete Anteile und Preisindizes zur Verfügung. Sie sind wegen fehlender Meldungen **Teilsummen mit dokumentierter Gebietsabdeckung**, keine vollständige Bilanz des gesamten physisch synchronen Netzes. Berechnung, Grenzen und Reproduktion: [KONTINENTALEUROPA.md](KONTINENTALEUROPA.md).
+Neben den deutschen Reihen stehen kontinentaleuropäische Erzeugungs-, Last- und Bilanzsummen sowie daraus berechnete Anteile und Preisindizes zur Verfügung. **Türkei, Ukraine und Nordafrika sind vollständig aus dem Auswertungsgebiet ausgeschlossen.** Innerhalb dieses Gebiets bleiben die Reihen wegen weiterer Meldelücken **Teilsummen mit dokumentierter Gebietsabdeckung**. Berechnung, Grenzen und Reproduktion: [KONTINENTALEUROPA.md](KONTINENTALEUROPA.md).
 
 - `editor/web/public/lokal/*.json`: **alle von der GUI verwendeten lokalen Datenreihen**, darunter Messwerte, Harmonische, deutsche und kontinentaleuropäische Marktdaten, NRV, Ausgleichsenergiepreise und regionale Näherungen für Bonn und Mainz. `npm run check:data` prüft, ob die im Quellenkatalog genannten Dateien vorhanden und lesbar sind, und zeigt Anzahl und Speicherbedarf.
 - `editor/web/lib/zusatz-*.json` und `editor/web/lib/entsoe-catalog.ts`: Quellenkatalog und Anzeigenamen.

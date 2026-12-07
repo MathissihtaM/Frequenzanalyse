@@ -4,10 +4,9 @@ import argparse, csv, gzip, json, math, re, urllib.request, xml.etree.ElementTre
 from functools import lru_cache
 from datetime import datetime
 from pathlib import Path
-from kontinentaleuropa_abrufen import ROOT,CACHE,LOCAL,ZONES,MONTHS,GERMAN_CONTROLS,bounds,iso,dump
+from kontinentaleuropa_abrufen import ROOT,CACHE,LOCAL,ZONES,MONTHS,GERMAN_CONTROLS,SCOPE_EXCLUSIONS,bounds,iso,dump
 
 GROUP='Kontinentaleuropa · Meldedaten (Teilsumme)'
-NON_REPORTING=['Marokko','Algerien','Tunesien']
 RESOLUTION_NOTE=' Originale Meldungen sind teilweise 30- oder 60-minütig; auf dem 15-Minuten-Raster bleiben Intervallmittel konstant. Für Gradienten sind dadurch entstehende Rasterstufen zu beachten.'
 CATALOG=[];AUDIT={};DOCS={}
 @lru_cache(maxsize=None)
@@ -44,10 +43,11 @@ def euro(values,currencies):
     return out
 def publish(key,label,unit,data,meta,description):
     if not data:return
+    description='Auswertungsgebiet: Kontinentaleuropa ohne Türkei, Ukraine und Nordafrika. '+description
     title=f'CE · {label}'
     document=dict(title=title,unit=unit,data=dict(sorted(data.items())),aggregation=meta,description=description,
         source='ENTSO-E Transparency Platform',sourceUrl='https://transparency.entsoe.eu/',geographicCompleteness='partial',
-        missingNonENTSOERegions=NON_REPORTING,warning='Teilsumme gemeldeter Gebiete, keine vollständige Summe des gesamten physisch synchronen Netzes.')
+        excludedRegions=SCOPE_EXCLUSIONS,warning='Teilsumme gemeldeter Gebiete innerhalb des festgelegten Auswertungsgebiets; verbleibende Meldelücken sind ausgewiesen.')
     dump(LOCAL/f'{key}.json',document)
     CATALOG.append(dict(id=key,label=title,shortLabel=title.replace(' · ',' '),unit=unit,zone='DE_LU',category='markt',group=GROUP,blobPath=f'lokal/{key}.json'))
     DOCS[key]=document
@@ -88,7 +88,7 @@ def build():
     if not core:raise RuntimeError('No common reporting footprint across all five months')
     meta=metadata(core)
     demand=combine([load[z] for z in core]);total=combine([gen[z] for z in core])
-    desc='Summe der gemeldeten Gebiete mit festem Gebietsumfang über alle fünf Monate. Fehlende Zeitpunkte erzeugen Lücken. Nordafrika und ausgeschlossene europäische Gebiete fehlen; siehe Gebietsbericht.'
+    desc='Summe der gemeldeten Gebiete mit festem Gebietsumfang über alle fünf Monate. Fehlende Zeitpunkte erzeugen Lücken. Nicht meldende Gebiete innerhalb des Auswertungsgebiets sind im Gebietsbericht ausgewiesen.'
     publish('ce-last','Last · alle meldenden Gebiete','MW',combine([load[z] for z in load_z]),metadata(load_z),desc)
     publish('ce-last-erzeugungsgebiete','Last · gleiche Gebiete wie Erzeugungsmix','MW',demand,meta,desc+' Diese Lastbasis wird für die abgeleiteten Anteile und die Residuallast verwendet.')
     publish('ce-erzeugung','Erzeugung · stabil gemeldeter Mix','MW',total,dict(**meta,includedPSRTypes=stable_types),desc+' Je Gebiet fester Satz von Erzeugungsarten mit mindestens 95 % Zeitabdeckung in jedem Monat. Selten gemeldete Typen bleiben unberücksichtigt; dies ist keine vollständige Bruttoerzeugung.')
@@ -154,7 +154,7 @@ def build():
     eligible=[z for z in ZONES if z in bz]
     publish('ce-bilanzsaldo','Bilanzsaldo · gemeldete Gebiete','MW',combine([balances[z] for z in eligible]),metadata(eligible,dict(sign='Deficit positive; surplus negative',documentType='A86',businessType='A19',germanControlAreas=GERMAN_CONTROLS,luxembourgSeparateImbalanceIncluded=False)),
         'Summe national veröffentlichter Total Imbalance Volumes (Open-loop Area Control Error), kein vollständiger CE-NRV. MWh je Originalintervall werden in mittlere MW umgerechnet; positive Werte zeigen Unterdeckung. Deutschland wird aus den vier ÜNB-Gebieten einmal zusammengesetzt; ein gesonderter Luxemburger Saldo fehlt. Gebietsabdeckung und Definition unterscheiden sich vom betrieblichen deutschen NRV.')
-    full_audit=dict(scope=ZONES,commonPowerFootprint=core,nonENTSOEMissing=NON_REPORTING,load=load_audit,generation=gen_audit,series=AUDIT,germanBalanceValidationAgainstOperationalNRV=validation,
+    full_audit=dict(scope=ZONES,scopeExclusions=SCOPE_EXCLUSIONS,commonPowerFootprint=core,load=load_audit,generation=gen_audit,series=AUDIT,germanBalanceValidationAgainstOperationalNRV=validation,
         unsupported={'biogas':'ENTSO-E B01 fasst Biomasse einschließlich Biogas zusammen; deutscher Jahresanteil wird nicht auf Europa übertragen.',
             'batteries':'Keine harmonisierte vollständige Batteriezeitreihe. Pumpspeicher werden separat geführt und nicht als Batterien oder reine Umrichter behandelt.',
             'local_generation':'Die Regionalmodelle Mainz/Bonn sind lokale Größen und werden nicht auf Kontinentaleuropa hochskaliert.',
@@ -173,11 +173,11 @@ def build():
 def write_report(audit):
     text='''# Kontinentaleuropäische Marktdaten
 
-Die Quellen stehen neben den unveränderten deutschen Daten in Analytics unter **Kontinentaleuropa · Meldedaten (Teilsumme)**. Es handelt sich ausdrücklich nicht um eine vollständige physische Bilanz des gesamten synchronen Netzes.
+Die Quellen stehen neben den unveränderten deutschen Daten in Analytics unter **Kontinentaleuropa · Meldedaten (Teilsumme)**. Das festgelegte Auswertungsgebiet schließt Türkei, Ukraine und Nordafrika vollständig aus. Verbleibende Meldelücken beziehen sich ausschließlich auf das so eingegrenzte Gebiet.
 
 ## Räumlicher Umfang
 
-Die Gebietsmenge enthält die europäischen synchron verbundenen Gebiete einschließlich DK1, Türkei, Ukraine/Moldau und der seit Februar 2025 synchronisierten baltischen Staaten. Deutschland/Luxemburg wird einmal gezählt. Italien wird aus den Zonen ohne Sardinien zusammengesetzt. Nordische Synchrongebiete, DK2, Großbritannien und Irland werden ausgeschlossen. Marokko, Algerien und Tunesien sind technisch synchron gekoppelt, aber hier mangels harmonisierter ENTSO-E-Daten nicht enthalten. Temporäre Netzauftrennungen werden nicht dynamisch nachgebildet. Nationale Meldegrenzen können vom physischen Netz abweichen.
+Die Gebietsmenge enthält die europäischen synchron verbundenen Gebiete einschließlich DK1, Moldau und der seit Februar 2025 synchronisierten baltischen Staaten. Türkei, Ukraine und Nordafrika (einschließlich Marokko, Algerien und Tunesien) gehören auf Nutzerwunsch nicht zum Auswertungsgebiet und werden auch künftig nicht abgerufen. Sie werden nicht als fehlende Meldungen gezählt. Moldau bleibt enthalten. Deutschland/Luxemburg wird einmal gezählt. Italien wird aus den Zonen ohne Sardinien zusammengesetzt. Nordische Synchrongebiete, DK2, Großbritannien und Irland werden ausgeschlossen. Temporäre Netzauftrennungen werden nicht dynamisch nachgebildet. Nationale Meldegrenzen können vom physischen Netz abweichen.
 
 Quellen zur Abgrenzung: [ENTSO-E, CE-Gebiete und Ukraine/Moldau](https://www.entsoe.eu/news/2022/03/16/continental-europe-successful-synchronisation-with-ukraine-and-moldova-power-systems/), [Baltische Synchronisierung](https://www.entsoe.eu/news/2025/02/09/entso-e-confirms-successful-synchronization-of-the-continental-european-electricity-system-with-the-systems-of-the-baltic-countries/), [IEA, synchron angeschlossene Maghreb-Gebiete](https://iea.blob.core.windows.net/assets/44b98b46-8ae4-4fcf-bdcc-f66447e0ca13/Interconnection.pdf), [Terna, Gleichstromverbindung Sardinien/Korsika/Festland](https://www.terna.it/en/projects/projects-common-interest/sardinia-corsica-mainland-italy-electrical-interconnection).
 
