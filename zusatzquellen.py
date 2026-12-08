@@ -58,6 +58,11 @@ def market():
         ("rebap","market/prices/rebap","reBAP · Unterdeckung","€/MWh"),("rebap-over","market/prices/rebap_over","reBAP · Überdeckung","€/MWh"),
         ("nrv-qs","grid/nrv_saldo_quality_assured","NRV-Saldo · qualitätsgesichert","MW"),("nrv-op","grid/nrv_saldo_operational","NRV-Saldo · betrieblich","MW")]:
         publish(key,label,series(path),unit,"Regelenergie",source=path)
+    # Native minute export is imported separately; retain it when rebuilding this catalog.
+    if (LOCAL/"nrv-minute.json").exists():
+        CATALOG.append(dict(id="grid.nrvMin",label="NRV-Saldo · minütlich (betrieblich)",
+            shortLabel="NRV-Saldo · minütlich",unit="MW",zone="DE_LU",category="markt",
+            group="Regelenergie",blobPath="lokal/nrv-minute.json"))
 
 def plants():
     index=request("https://firebasestorage.googleapis.com/v0/b/entsomonitor.firebasestorage.app/o/data%2Fgeneration%2Fper_plant%2F_index%2F_index.json?alt=media")["data"]

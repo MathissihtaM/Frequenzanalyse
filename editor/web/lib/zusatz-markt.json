@@ -100,6 +100,16 @@
     "blobPath": "lokal/rebap-over.json"
   },
   {
+    "id": "grid.nrvMin",
+    "label": "NRV-Saldo · minütlich (betrieblich)",
+    "shortLabel": "NRV-Saldo · minütlich",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie",
+    "blobPath": "lokal/nrv-minute.json"
+  },
+  {
     "id": "nrv-qs",
     "label": "NRV-Saldo · qualitätsgesichert",
     "shortLabel": "NRV-Saldo · qualitätsgesichert",

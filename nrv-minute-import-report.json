@@ -1,0 +1,132 @@
+{
+  "sourceUrl": "https://www.netztransparenz.de/de-de/regelenergie/nrv-und-rz-saldo/nrv-saldo-minute",
+  "productId": 55,
+  "resolutionSeconds": 60,
+  "windows": [
+    [
+      "2025-06-30T22:00:00+00:00",
+      "2025-07-31T22:00:00+00:00"
+    ],
+    [
+      "2025-09-30T22:00:00+00:00",
+      "2025-10-31T23:00:00+00:00"
+    ],
+    [
+      "2026-06-30T22:00:00+00:00",
+      "2026-07-31T22:00:00+00:00"
+    ],
+    [
+      "2026-09-15T17:00:00+00:00",
+      "2026-09-16T10:00:00+00:00"
+    ],
+    [
+      "2026-09-30T22:00:00+00:00",
+      "2026-10-30T22:00:00+00:00"
+    ],
+    [
+      "2026-11-05T08:43:00+00:00",
+      "2026-11-05T12:43:00+00:00"
+    ],
+    [
+      "2026-11-05T15:00:00+00:00",
+      "2026-11-06T07:00:00+00:00"
+    ],
+    [
+      "2026-11-08T23:00:00+00:00",
+      "2026-11-15T23:00:00+00:00"
+    ]
+  ],
+  "monthly": [
+    {
+      "month": "2025-06",
+      "rows_in_measurement_windows": 0,
+      "available": 0,
+      "missing": 0,
+      "status_counts": {},
+      "raw_sha256": "2bfca06c5f5373789ed6992d8e0fed7e1707d920f2e6b238fad145e4e631a964"
+    },
+    {
+      "month": "2025-07",
+      "rows_in_measurement_windows": 0,
+      "available": 0,
+      "missing": 0,
+      "status_counts": {},
+      "raw_sha256": "2bfca06c5f5373789ed6992d8e0fed7e1707d920f2e6b238fad145e4e631a964"
+    },
+    {
+      "month": "2025-09",
+      "rows_in_measurement_windows": 0,
+      "available": 0,
+      "missing": 0,
+      "status_counts": {},
+      "raw_sha256": "2bfca06c5f5373789ed6992d8e0fed7e1707d920f2e6b238fad145e4e631a964"
+    },
+    {
+      "month": "2025-10",
+      "rows_in_measurement_windows": 0,
+      "available": 0,
+      "missing": 0,
+      "status_counts": {},
+      "raw_sha256": "2bfca06c5f5373789ed6992d8e0fed7e1707d920f2e6b238fad145e4e631a964"
+    },
+    {
+      "month": "2026-06",
+      "rows_in_measurement_windows": 0,
+      "available": 0,
+      "missing": 0,
+      "status_counts": {},
+      "raw_sha256": "efbf7c9c08107a665eb7c3c59b72ff9b9df434e293aee3293801dac76549330b"
+    },
+    {
+      "month": "2026-07",
+      "rows_in_measurement_windows": 44640,
+      "available": 15698,
+      "missing": 28942,
+      "status_counts": {
+        "0": 44257,
+        "1": 314,
+        "2": 63,
+        "4": 6
+      },
+      "raw_sha256": "f4758577fc735305c769600ab041d8ba041d7836b6762a69faba77ae4977c1b0"
+    },
+    {
+      "month": "2026-09",
+      "rows_in_measurement_windows": 1020,
+      "available": 313,
+      "missing": 707,
+      "status_counts": {
+        "0": 1015,
+        "1": 5
+      },
+      "raw_sha256": "d35adad4f39c631cbe9576fe9291989d43ed53d78a7fbe7ad46c30a26dfd9ada"
+    },
+    {
+      "month": "2026-10",
+      "rows_in_measurement_windows": 43200,
+      "available": 13837,
+      "missing": 29363,
+      "status_counts": {
+        "0": 42393,
+        "1": 791,
+        "2": 13,
+        "4": 3
+      },
+      "raw_sha256": "32d88521d2b668df684959f6eb5c4dbf77d28c1c799580e10b2b11af8d212973"
+    },
+    {
+      "month": "2026-11",
+      "rows_in_measurement_windows": 11280,
+      "available": 3218,
+      "missing": 8062,
+      "status_counts": {
+        "0": 11229,
+        "1": 38,
+        "2": 10,
+        "N.A.": 3
+      },
+      "raw_sha256": "58728ddea39e2ab1245c04d001c74f4f7599d226a2d969fc5798909656b14f01"
+    }
+  ],
+  "total_available": 33066
+}

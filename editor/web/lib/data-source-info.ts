@@ -391,6 +391,11 @@ export const STATISTICS_PAGE_INFO: Record<string, DataSourceInfo> = {
 
 /** Explizite Blob-Einträge (Vorrang vor Mustern). */
 const CATALOG_ENTRY_OVERRIDES: Record<string, DataSourceInfo> = {
+  "lokal/nrv-minute.json": {
+    source: "Netztransparenz · deutsche Übertragungsnetzbetreiber",
+    sourceUrl: "https://www.netztransparenz.de/de-de/regelenergie/nrv-und-rz-saldo/nrv-saldo-minute",
+    description: "Betrieblicher NRV-Saldo in MW mit nativer Auflösung von einer Minute. Offizielle historische Netztransparenz-Exporte für die Messzeiträume; fehlende Minuten bleiben Lücken. Keine Interpolation und kein Ersatz durch Viertelstundenwerte. Für ältere Vergleichsmonate können Daten vollständig fehlen.",
+  },
   "market/intraday_continuous.json": info(
     "Derzeit keine verifizierte Intraday-Datenquelle verfügbar.",
     "Keine verifizierte Quelle",
