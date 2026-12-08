@@ -1,0 +1,686 @@
+{
+  "Mainz": [
+    {
+      "site": "Mainz",
+      "market": "BE:load",
+      "market_op": "Minimum 1h",
+      "network": "thd",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": 0.2842020043176475,
+      "r_clock": 0.577547063311136,
+      "r_clean": 0.3640978709456305,
+      "r_halves": [
+        0.44662649559873435,
+        0.27318575307395093
+      ],
+      "r_before_dst": 0.38748000828310947
+    },
+    {
+      "site": "Mainz",
+      "market": "flow:Netherlands",
+      "market_op": "Minimum 1h",
+      "network": "h5",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": -0.3093203716387225,
+      "r_clock": -0.28285587991007294,
+      "r_clean": -0.3143124349036728,
+      "r_halves": [
+        -0.3273188034932929,
+        -0.25754925074171325
+      ],
+      "r_before_dst": -0.27248381924389664
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:Gas+Kohle+Biomasse",
+      "market_op": "Minimum 1h",
+      "network": "h3",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": -0.3258258196873474,
+      "r_clock": -0.183913490117674,
+      "r_clean": -0.2701039165242117,
+      "r_halves": [
+        -0.012653295310385143,
+        -0.20604656187599632
+      ],
+      "r_before_dst": -0.2706174956656462
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:gen:B04",
+      "market_op": "Minimum 1h",
+      "network": "h3",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": -0.3222028960435591,
+      "r_clock": -0.18383994082549082,
+      "r_clean": -0.26934789892763944,
+      "r_halves": [
+        -0.011175272671885247,
+        -0.20579889656295325
+      ],
+      "r_before_dst": -0.26996292729296856
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:gen:B04",
+      "market_op": "Mittel 1h",
+      "network": "h5",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": 0.12899494908172032,
+      "r_clock": 0.07387469622680944,
+      "r_clean": 0.2561190986725597,
+      "r_halves": [
+        0.20550758594635282,
+        0.09876662938540529
+      ],
+      "r_before_dst": 0.25265678923850315
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:Gas+Kohle+Biomasse",
+      "market_op": "Mittel 1h",
+      "network": "h5",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": 0.12696608508252522,
+      "r_clock": 0.07084696932530653,
+      "r_clean": 0.255310764200012,
+      "r_halves": [
+        0.20438375504092027,
+        0.09851614469821535
+      ],
+      "r_before_dst": 0.2514123668447039
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:Gas+Kohle+Biomasse/Last",
+      "market_op": "Mittel 1h",
+      "network": "h5",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": 0.15397164876016123,
+      "r_clock": 0.10716043286351544,
+      "r_clean": 0.2535676443372672,
+      "r_halves": [
+        0.19054140193413044,
+        0.11799929761948764
+      ],
+      "r_before_dst": 0.2619542863452658
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:gen:B10",
+      "market_op": "Minimum 1h",
+      "network": "h3",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 1025,
+      "r_raw": -0.28309044105154885,
+      "r_clock": -0.17381488794034267,
+      "r_clean": -0.23968795490480754,
+      "r_halves": [
+        -0.10577508291528687,
+        -0.1479675254717938
+      ],
+      "r_before_dst": -0.2289330488825698
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:Gas+Kohle+Biomasse/Last",
+      "market_op": "Minimum 1h",
+      "network": "h3",
+      "network_op": "Wert",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": -0.21871182366111133,
+      "r_clock": -0.14438201479187338,
+      "r_clean": -0.2355463764810813,
+      "r_halves": [
+        -0.02379667549825526,
+        -0.15474797234472248
+      ],
+      "r_before_dst": -0.2701466186470261
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:gen:B06",
+      "market_op": "Minimum 1h",
+      "network": "thd",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": 0.2552745481093206,
+      "r_clock": 0.3580200295548412,
+      "r_clean": 0.21865787281812718,
+      "r_halves": [
+        0.32083189965125675,
+        0.23560558489760436
+      ],
+      "r_before_dst": 0.24181929230711635
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:Synchron-Näherung/Last",
+      "market_op": "Wert",
+      "network": "thd",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 1196,
+      "r_raw": -0.3250849477833523,
+      "r_clock": -0.28389409878401506,
+      "r_clean": -0.21380891636317118,
+      "r_halves": [
+        -0.30019725571467987,
+        -0.11924321886720946
+      ],
+      "r_before_dst": -0.24261957230737388
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:price",
+      "market_op": "Minimum 1h",
+      "network": "h3",
+      "network_op": "Wert",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": -0.31879225477106543,
+      "r_clock": -0.10541224115549355,
+      "r_clean": -0.21165715675642247,
+      "r_halves": [
+        -0.02940130596590735,
+        -0.07182859744615482
+      ],
+      "r_before_dst": -0.1752396692438795
+    },
+    {
+      "site": "Mainz",
+      "market": "flow:France",
+      "market_op": "Mittel 1h",
+      "network": "h5",
+      "network_op": "Wert",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": 0.2517318069219803,
+      "r_clock": 0.2260469111354187,
+      "r_clean": 0.20725392853061333,
+      "r_halves": [
+        0.17497806993113454,
+        0.2220790578091613
+      ],
+      "r_before_dst": 0.16892950182669203
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:load",
+      "market_op": "Minimum 1h",
+      "network": "h7",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": 0.1568059015482701,
+      "r_clock": -0.2548420918137165,
+      "r_clean": -0.20477501668960038,
+      "r_halves": [
+        -0.2858304900624116,
+        -0.1676985658482156
+      ],
+      "r_before_dst": -0.23271070509685185
+    },
+    {
+      "site": "Mainz",
+      "market": "flow:Netherlands",
+      "market_op": "Betrag",
+      "network": "thd",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": 0.24898729387496282,
+      "r_clock": 0.2250132003607573,
+      "r_clean": 0.20286173801294222,
+      "r_halves": [
+        0.22643170577478428,
+        0.11642067480915153
+      ],
+      "r_before_dst": 0.14940395800154987
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:gen:B01",
+      "market_op": "Wert",
+      "network": "h7",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": -0.15921910130916017,
+      "r_clock": -0.2837467053708514,
+      "r_clean": -0.19672312505848727,
+      "r_halves": [
+        -0.20853421035219372,
+        -0.21788232756366624
+      ],
+      "r_before_dst": -0.17460350331148544
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:Wind+PV",
+      "market_op": "Minimum 1h",
+      "network": "h5",
+      "network_op": "Mittel 1h",
+      "pv_06_20": true,
+      "n": 1437,
+      "r_raw": -0.1877919536045661,
+      "r_clock": -0.16404878881114385,
+      "r_clean": -0.19605267990752356,
+      "r_halves": [
+        -0.27606198501916157,
+        0.03702537095777141
+      ],
+      "r_before_dst": -0.23787065741622607
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:PV/Last",
+      "market_op": "Mittel 1h",
+      "network": "h7",
+      "network_op": "Mittel 1h",
+      "pv_06_20": true,
+      "n": 1680,
+      "r_raw": 0.10107575607375056,
+      "r_clock": 0.3019471911505027,
+      "r_clean": 0.1958006770529161,
+      "r_halves": [
+        0.10173246489824074,
+        0.049459551813607366
+      ],
+      "r_before_dst": 0.21755743426126922
+    },
+    {
+      "site": "Mainz",
+      "market": "flow:total",
+      "market_op": "Mittel 1h",
+      "network": "h5",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 2877,
+      "r_raw": -0.12366269516290224,
+      "r_clock": -0.11884406107227437,
+      "r_clean": -0.18959607452556387,
+      "r_halves": [
+        -0.32645383801940164,
+        -0.07080796015161998
+      ],
+      "r_before_dst": -0.1732321046399744
+    },
+    {
+      "site": "Mainz",
+      "market": "BE:Synchron-Näherung/Last",
+      "market_op": "Minimum 1h",
+      "network": "h3",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 1025,
+      "r_raw": -0.2688270117673159,
+      "r_clock": -0.25706271993569857,
+      "r_clean": -0.18338109955067866,
+      "r_halves": [
+        0.16476133283962796,
+        -0.26544328438245673
+      ],
+      "r_before_dst": -0.13839082177584108
+    }
+  ],
+  "Bonn": [
+    {
+      "site": "Bonn",
+      "market": "BE:gen:B06",
+      "market_op": "Wert",
+      "network": "spannung",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.45133452496286297,
+      "r_clock": 0.42007171701791474,
+      "r_clean": 0.588453755539575,
+      "r_halves": [
+        -0.1916491003077648,
+        0.5855476647528509
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:balancing_price_A04",
+      "market_op": "Minimum 1h",
+      "network": "h11",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.7217082422309387,
+      "r_clock": 0.7538957128848134,
+      "r_clean": 0.5860417654863184,
+      "r_halves": [
+        0.3587455166627528,
+        0.31896214840372183
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:balancing_price_A05",
+      "market_op": "Minimum 1h",
+      "network": "h11",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.7217082422309387,
+      "r_clock": 0.7538957128848134,
+      "r_clean": 0.5860417654863184,
+      "r_halves": [
+        0.3587455166627528,
+        0.31896214840372183
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:price",
+      "market_op": "Mittel 1h",
+      "network": "thd",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.5563143413415153,
+      "r_clock": 0.40770623491903935,
+      "r_clean": 0.5513491789483175,
+      "r_halves": [
+        0.31495070043985074,
+        -0.19893212384106715
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:price",
+      "market_op": "Mittel 1h",
+      "network": "h11",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.7391174220814547,
+      "r_clock": 0.7139414598937437,
+      "r_clean": 0.5483245403469156,
+      "r_halves": [
+        0.20282269212289045,
+        0.20905357760823295
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:Gas+Kohle+Biomasse/Last",
+      "market_op": "Wert",
+      "network": "h5",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": -0.7051344501088472,
+      "r_clock": -0.8065678168387098,
+      "r_clean": -0.5407221953345404,
+      "r_halves": [
+        0.006913898117862952,
+        -0.6509631802712147
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:balancing_price_A04",
+      "market_op": "Minimum 1h",
+      "network": "thd",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.5885236046980296,
+      "r_clock": 0.5453827068607895,
+      "r_clean": 0.5384324052007632,
+      "r_halves": [
+        0.4108317065443142,
+        0.009213319168856975
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:balancing_price_A05",
+      "market_op": "Minimum 1h",
+      "network": "thd",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.5885236046980296,
+      "r_clock": 0.5453827068607895,
+      "r_clean": 0.5384324052007632,
+      "r_halves": [
+        0.4108317065443142,
+        0.009213319168856975
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:gen:B10",
+      "market_op": "Minimum 1h",
+      "network": "h13",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 218,
+      "r_raw": 0.35757083078362095,
+      "r_clock": -0.08239782965620725,
+      "r_clean": -0.516193437466035,
+      "r_halves": [
+        -0.23277308009029946,
+        -0.4670349988694337
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:gen:B11",
+      "market_op": "Mittel 1h",
+      "network": "h19",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": -0.12345282991331868,
+      "r_clock": -0.4515399272436735,
+      "r_clean": -0.4973676672405022,
+      "r_halves": [
+        -0.1250578938352141,
+        -0.6902959712871221
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "flow:France",
+      "market_op": "Betrag",
+      "network": "thd",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.4638763189481638,
+      "r_clock": 0.5395890721446789,
+      "r_clean": 0.48723399268105316,
+      "r_halves": [
+        0.6432913067273323,
+        0.3555905010935364
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:Wind",
+      "market_op": "Wert",
+      "network": "h5",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 629,
+      "r_raw": 0.6515083594216806,
+      "r_clock": 0.7277349820896256,
+      "r_clean": 0.4782567358509853,
+      "r_halves": [
+        0.41647220495358933,
+        0.6244588192319475
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:Synchron-Näherung/Last",
+      "market_op": "Mittel 1h",
+      "network": "spannung",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 218,
+      "r_raw": 0.4754637142887342,
+      "r_clock": 0.6040252997708769,
+      "r_clean": -0.46808977788826617,
+      "r_halves": [
+        -0.01167227977161371,
+        0.33562516379709184
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:Wind",
+      "market_op": "Wert",
+      "network": "h13",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 629,
+      "r_raw": -0.29766568533368515,
+      "r_clock": -0.5012851518978622,
+      "r_clean": -0.4658837518620789,
+      "r_halves": [
+        -0.6472718055693159,
+        -0.5094338063002075
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "flow:France",
+      "market_op": "Wert",
+      "network": "h7",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.1976471459665821,
+      "r_clock": 0.11320788412258402,
+      "r_clean": 0.4559464796147273,
+      "r_halves": [
+        0.6296558741275605,
+        0.17141182529815496
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:gen:B19",
+      "market_op": "Mittel 1h",
+      "network": "h5",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.738114737706652,
+      "r_clock": 0.7879733223624292,
+      "r_clean": 0.4544402519461345,
+      "r_halves": [
+        0.3181717953160652,
+        0.6460268854012862
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:gen:B18",
+      "market_op": "Wert",
+      "network": "h13",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 629,
+      "r_raw": -0.22605200960918306,
+      "r_clock": -0.3823185930463799,
+      "r_clean": -0.4515073905712937,
+      "r_halves": [
+        -0.6232371180300268,
+        -0.49445553355545585
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:gen:B11",
+      "market_op": "Wert",
+      "network": "h17",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": -0.24009736249717706,
+      "r_clock": -0.24883373316885002,
+      "r_clean": -0.4482083043579382,
+      "r_halves": [
+        -0.15480834678458255,
+        -0.6647342530824647
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "BE:gen:B18",
+      "market_op": "Wert",
+      "network": "h5",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 629,
+      "r_raw": 0.4791436132631791,
+      "r_clock": 0.5673228420650684,
+      "r_clean": 0.4426517216637811,
+      "r_halves": [
+        0.4049339185782143,
+        0.5667141909191543
+      ],
+      "r_before_dst": null
+    },
+    {
+      "site": "Bonn",
+      "market": "flow:France",
+      "market_op": "Mittel 1h",
+      "network": "h13",
+      "network_op": "Mittel 1h",
+      "pv_06_20": false,
+      "n": 669,
+      "r_raw": 0.1456456670304043,
+      "r_clock": 0.017588221890016097,
+      "r_clean": 0.4416648413231349,
+      "r_halves": [
+        0.4193828235546636,
+        0.032388778748827465
+      ],
+      "r_before_dst": null
+    }
+  ]
+}

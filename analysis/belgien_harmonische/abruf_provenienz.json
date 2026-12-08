@@ -1,0 +1,40 @@
+{
+  "source": "Elia Open Data",
+  "requests": [
+    {
+      "period": "mainz",
+      "dataset": "ods026",
+      "file": "mainz_grenzen.json.gz",
+      "url": "https://opendata.elia.be/api/explore/v2.1/catalog/datasets/ods026/exports/json?where=datetime+%3E%3D+date%272026-09-30T22%3A00%3A00Z%27+and+datetime+%3C+date%272026-10-30T22%3A00%3A00Z%27&select=datetime%2Cresolutioncode%2Ccontrolarea%2Cphysicalflowatborder&order_by=datetime&timezone=UTC",
+      "records": 14400,
+      "sha256": "8ee426cee0a802be1b97aa4e2c04d8c7c6b27ea22b8e1ac7388b1503521b8240"
+    },
+    {
+      "period": "mainz",
+      "dataset": "ods124",
+      "file": "mainz_alegro_betrag.json.gz",
+      "url": "https://opendata.elia.be/api/explore/v2.1/catalog/datasets/ods124/exports/json?where=datetime+%3E%3D+date%272026-09-30T22%3A00%3A00Z%27+and+datetime+%3C+date%272026-10-30T22%3A00%3A00Z%27+and+assetname+%3D+%27LIXHE-ALEGRO+380.115%27&select=datetime%2Cresolutioncode%2Cassetname%2Cphysicalflow&order_by=datetime&timezone=UTC",
+      "records": 2877,
+      "sha256": "60e05a6070840f232452794aa42cdfc405ef04fb38932b01e41887f1c07119b9"
+    },
+    {
+      "period": "bonn",
+      "dataset": "ods026",
+      "file": "bonn_grenzen.json.gz",
+      "url": "https://opendata.elia.be/api/explore/v2.1/catalog/datasets/ods026/exports/json?where=datetime+%3E%3D+date%272026-11-08T23%3A00%3A00Z%27+and+datetime+%3C+date%272026-11-15T23%3A00%3A00Z%27&select=datetime%2Cresolutioncode%2Ccontrolarea%2Cphysicalflowatborder&order_by=datetime&timezone=UTC",
+      "records": 3360,
+      "sha256": "a7a3037a3381fcb1e5daf480444ce15279c44bde8d620adc5ad8a765350f440b"
+    },
+    {
+      "period": "bonn",
+      "dataset": "ods124",
+      "file": "bonn_alegro_betrag.json.gz",
+      "url": "https://opendata.elia.be/api/explore/v2.1/catalog/datasets/ods124/exports/json?where=datetime+%3E%3D+date%272026-11-08T23%3A00%3A00Z%27+and+datetime+%3C+date%272026-11-15T23%3A00%3A00Z%27+and+assetname+%3D+%27LIXHE-ALEGRO+380.115%27&select=datetime%2Cresolutioncode%2Cassetname%2Cphysicalflow&order_by=datetime&timezone=UTC",
+      "records": 670,
+      "sha256": "7136611e0603da2a5964e5584083c2c4c3135bddbb37941c8a5a7151c5df647a"
+    }
+  ],
+  "direction": "ods026 positive = Belgian export; negate Germany border for positive DE to BE. Luxembourg is a separately reported border.",
+  "official_description": "https://opendata.elia.be/explore/dataset/ods026/",
+  "validation": "ods124 ALEGrO magnitude is used as a supplementary consistency check, not as the signed primary series."
+}

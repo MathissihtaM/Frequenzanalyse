@@ -1,0 +1,885 @@
+[
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [],
+    "n": 2880,
+    "r_time_control_same_sample": 0.158146085833922,
+    "r_partial": 0.158146085833922
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": 0.15822898439346744,
+    "r_partial": 0.142475599218778
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": 0.15822898439346744,
+    "r_partial": 0.13617658236618746
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 2877,
+    "r_time_control_same_sample": -0.16106345210961154,
+    "r_partial": -0.16106345210961154
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": -0.16106345210961154,
+    "r_partial": -0.14490733393047406
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": -0.16106345210961154,
+    "r_partial": -0.1377295008560052
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [],
+    "n": 2880,
+    "r_time_control_same_sample": 0.004613516761171834,
+    "r_partial": 0.004613516761171834
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": 0.004525837113872686,
+    "r_partial": -0.002026786379969286
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": 0.004525837113872686,
+    "r_partial": -0.004294582587892311
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 2877,
+    "r_time_control_same_sample": 0.004127687168959015,
+    "r_partial": 0.004127687168959015
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": 0.004127687168959015,
+    "r_partial": 0.011295169984096241
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": 0.004127687168959015,
+    "r_partial": 0.013913789716824124
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [],
+    "n": 2880,
+    "r_time_control_same_sample": -0.055254310694390296,
+    "r_partial": -0.055254310694390296
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": -0.055330111160406065,
+    "r_partial": -0.0404815089374038
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": -0.055330111160406065,
+    "r_partial": -0.04129257978313196
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 2877,
+    "r_time_control_same_sample": 0.0412790234476122,
+    "r_partial": 0.0412790234476122
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": 0.0412790234476122,
+    "r_partial": 0.02498285691228282
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": 0.0412790234476122,
+    "r_partial": 0.02471573325000588
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [],
+    "n": 2880,
+    "r_time_control_same_sample": -0.045618147373243864,
+    "r_partial": -0.045618147373243864
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": -0.04586836446842926,
+    "r_partial": -0.04738141153205276
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": -0.04586836446842926,
+    "r_partial": -0.04759171394819713
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 2877,
+    "r_time_control_same_sample": 0.03407090572367487,
+    "r_partial": 0.03407090572367487
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": 0.03407090572367487,
+    "r_partial": 0.0353550851698816
+  },
+  {
+    "site": "Mainz",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 2877,
+    "r_time_control_same_sample": 0.03407090572367487,
+    "r_partial": 0.03525260708879384
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [],
+    "n": 672,
+    "r_time_control_same_sample": 0.08158573379179278,
+    "r_partial": 0.08158573379179278
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": 0.08058566976741681,
+    "r_partial": -0.0059736160278384175
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": 0.08058566976741681,
+    "r_partial": -0.01596355456451236
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 669,
+    "r_time_control_same_sample": 0.0880002603411418,
+    "r_partial": 0.0880002603411418
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": 0.0880002603411418,
+    "r_partial": 0.0060103105351432306
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": 0.0880002603411418,
+    "r_partial": -0.003979652373686096
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [],
+    "n": 672,
+    "r_time_control_same_sample": 0.04538317376821935,
+    "r_partial": 0.04538317376821935
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": 0.04637257375774193,
+    "r_partial": 0.09145512807764289
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": 0.04637257375774193,
+    "r_partial": 0.08389730539950994
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 669,
+    "r_time_control_same_sample": 0.04736969478882791,
+    "r_partial": 0.04736969478882791
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": 0.04736969478882791,
+    "r_partial": 0.09261739663119437
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h5",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": 0.04736969478882791,
+    "r_partial": 0.08491825603768664
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [],
+    "n": 672,
+    "r_time_control_same_sample": -0.07842716576118385,
+    "r_partial": -0.07842716576118385
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.08761996950667389,
+    "r_partial": -0.13161362202654528
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.08761996950667389,
+    "r_partial": -0.11412038666350446
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 669,
+    "r_time_control_same_sample": -0.08350676383466135,
+    "r_partial": -0.08350676383466135
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.08350676383466135,
+    "r_partial": -0.12562489241901215
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.08350676383466135,
+    "r_partial": -0.10257256149321381
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [],
+    "n": 672,
+    "r_time_control_same_sample": -0.03803385654843177,
+    "r_partial": -0.03803385654843177
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.03335129237742612,
+    "r_partial": -0.029930075025741704
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.03335129237742612,
+    "r_partial": -0.012691473651523011
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 669,
+    "r_time_control_same_sample": -0.00802589208041476,
+    "r_partial": -0.00802589208041476
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.00802589208041476,
+    "r_partial": -0.00043171485121152567
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h7",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.00802589208041476,
+    "r_partial": 0.022673714334039103
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Betrag",
+    "controls": [],
+    "n": 672,
+    "r_time_control_same_sample": -0.08129693558755541,
+    "r_partial": -0.08129693558755541
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.08651911765900278,
+    "r_partial": -0.13328777872231923
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.08651911765900278,
+    "r_partial": -0.07617294911290891
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 669,
+    "r_time_control_same_sample": -0.10859909491416263,
+    "r_partial": -0.10859909491416263
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.10859909491416263,
+    "r_partial": -0.15642009421179068
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.10859909491416263,
+    "r_partial": -0.09797585672947799
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h11",
+    "network_op": "Betrag",
+    "controls": [],
+    "n": 672,
+    "r_time_control_same_sample": -0.025433600825490326,
+    "r_partial": -0.025433600825490326
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h11",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.022555681069468803,
+    "r_partial": -0.006822486063721073
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h11",
+    "network_op": "Betrag",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.022555681069468803,
+    "r_partial": 0.05457802988553122
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 669,
+    "r_time_control_same_sample": -0.013122730505098705,
+    "r_partial": -0.013122730505098705
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.013122730505098705,
+    "r_partial": 0.006246419993338962
+  },
+  {
+    "site": "Bonn",
+    "market": "flow:Germany",
+    "market_op": "Betrag",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "BE Ausgleichsenergiepreis"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": -0.013122730505098705,
+    "r_partial": 0.07438144983742066
+  },
+  {
+    "site": "Bonn",
+    "market": "BE:balancing_price_A04",
+    "market_op": "Minimum 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "controls": [],
+    "n": 669,
+    "r_time_control_same_sample": 0.5860417654863184,
+    "r_partial": 0.5860417654863184
+  },
+  {
+    "site": "Bonn",
+    "market": "BE:balancing_price_A04",
+    "market_op": "Minimum 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": 0.5860417654863184,
+    "r_partial": 0.42204054633026383
+  },
+  {
+    "site": "Bonn",
+    "market": "BE:balancing_price_A04",
+    "market_op": "Minimum 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "controls": [
+      "DE Last",
+      "BE Last",
+      "Spannung Mittel 1h",
+      "DE→BE signiert",
+      "DE→BE Betrag"
+    ],
+    "n": 669,
+    "r_time_control_same_sample": 0.5860417654863184,
+    "r_partial": 0.4133691949666945
+  }
+]

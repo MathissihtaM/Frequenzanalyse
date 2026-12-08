@@ -1,0 +1,42 @@
+{
+  "Mainz": {
+    "expected_quarters": 2880,
+    "available_by_border": {
+      "Luxembourg": 2880,
+      "Germany": 2880,
+      "Netherlands": 2880,
+      "France": 2880,
+      "UnitedKingdom": 2880
+    },
+    "positive_direction": "DE to BE",
+    "min_MW": -1008.83,
+    "max_MW": 1002.164,
+    "import_to_BE_quarters": 1797,
+    "export_from_BE_quarters": 1083,
+    "alegro_magnitude_comparison": {
+      "n": 2877,
+      "r": 0.9998125562595915,
+      "mean_abs_difference_MW": 4.427329464082031
+    }
+  },
+  "Bonn": {
+    "expected_quarters": 672,
+    "available_by_border": {
+      "Netherlands": 672,
+      "France": 672,
+      "UnitedKingdom": 672,
+      "Luxembourg": 672,
+      "Germany": 672
+    },
+    "positive_direction": "DE to BE",
+    "min_MW": -1011.66,
+    "max_MW": 993.03,
+    "import_to_BE_quarters": 299,
+    "export_from_BE_quarters": 373,
+    "alegro_magnitude_comparison": {
+      "n": 670,
+      "r": 0.9999973601832215,
+      "mean_abs_difference_MW": 1.655871262285075
+    }
+  }
+}

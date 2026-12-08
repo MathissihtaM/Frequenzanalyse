@@ -1,0 +1,183 @@
+{
+  "visibility": "domain",
+  "fields": [
+    {
+      "name": "datetime",
+      "description": "Time at which the interval starts.",
+      "annotations": {
+        "timeserie_precision": "minute"
+      },
+      "label": "Datetime",
+      "type": "datetime",
+      "label_en": "Datetime",
+      "label_fr": "Datetime",
+      "label_nl": "Datetime",
+      "description_en": "Time at which the interval starts.",
+      "description_fr": "Time at which the interval starts.",
+      "description_nl": "Time at which the interval starts."
+    },
+    {
+      "name": "resolutioncode",
+      "description": "Length of the time interval expressed in compliance with ISO 8601.",
+      "annotations": {
+        "facet": true,
+        "facetsort": "alphanum"
+      },
+      "label": "Resolution code",
+      "type": "text",
+      "label_en": "Resolution code",
+      "label_fr": "Resolution code",
+      "label_nl": "Resolution code",
+      "description_en": "Length of the time interval expressed in compliance with ISO 8601.",
+      "description_fr": "Length of the time interval expressed in compliance with ISO 8601.",
+      "description_nl": "Length of the time interval expressed in compliance with ISO 8601."
+    },
+    {
+      "name": "controlarea",
+      "description": "The Name of the Control area.",
+      "annotations": {
+        "facet": true,
+        "facetsort": "alphanum"
+      },
+      "label": "Control area",
+      "type": "text",
+      "label_en": "Control area",
+      "label_fr": "Control area",
+      "label_nl": "Control area",
+      "description_en": "The Name of the Control area.",
+      "description_fr": "The Name of the Control area.",
+      "description_nl": "The Name of the Control area."
+    },
+    {
+      "name": "physicalflowatborder",
+      "description": "Physical flows between bidding zones per market time unit. When the figure is positive, Belgium is exporting energy. When it is negative, energy is being imported.",
+      "annotations": {
+        "unit": "MW"
+      },
+      "label": "Physical Flow Value",
+      "type": "double",
+      "label_en": "Physical Flow Value",
+      "label_fr": "Physical Flow Value",
+      "label_nl": "Physical Flow Value",
+      "description_en": "Physical flows between bidding zones per market time unit. When the figure is positive, Belgium is exporting energy. When it is negative, energy is being imported.",
+      "description_fr": "Physical flows between bidding zones per market time unit. When the figure is positive, Belgium is exporting energy. When it is negative, energy is being imported.",
+      "description_nl": "Physical flows between bidding zones per market time unit. When the figure is positive, Belgium is exporting energy. When it is negative, energy is being imported."
+    }
+  ],
+  "dataset_id": "ods160",
+  "dataset_uid": "da_wyz77x",
+  "has_records": true,
+  "features": [
+    "timeserie",
+    "analyze",
+    "custom_view"
+  ],
+  "attachments": [],
+  "alternative_exports": [],
+  "data_visible": true,
+  "metas": {
+    "default": {
+      "title": "Physical flow - by border (Near real-time)",
+      "title_en": "Physical flow - by border (Near real-time)",
+      "title_fr": "Physical flow - by border (Near real-time)",
+      "title_nl": "Physical flow - by border (Near real-time)",
+      "description": "The physical energy flows on the interconnections between the Belgian bidding zone and the neighbouring bidding zones. A positive figure means export from Belgium, while negative figure means import into Belgium.<div style=\"background: rgb(255, 246, 224);border-color: rgb(255, 228, 153);color: rgb(102, 75, 0);border-style: solid;border-radius: 8px;border-width: 1px;padding: 10px;margin-bottom: 20px;max-width: 980px\">\n<svg class=\"octicon minor-icon\" height=\"16\" style=\"margin-right: 5px;fill: currentColor\" viewbox=\"0 0 16 16\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z\"></path></svg>\n<p>Real-time physical flows are based on operational measurements. Because of the normal accuracy limits of measuring equipment, a small non-zero flow may be shown on a border even when the interconnector is out of service (e.g. during maintenance). These values are replaced by validated metering data after a few days.</p></div>",
+      "description_en": "The physical energy flows on the interconnections between the Belgian bidding zone and the neighbouring bidding zones. A positive figure means export from Belgium, while negative figure means import into Belgium.<div style=\"background: rgb(255, 246, 224);border-color: rgb(255, 228, 153);color: rgb(102, 75, 0);border-style: solid;border-radius: 8px;border-width: 1px;padding: 10px;margin-bottom: 20px;max-width: 980px\">\n<svg class=\"octicon minor-icon\" height=\"16\" style=\"margin-right: 5px;fill: currentColor\" viewbox=\"0 0 16 16\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z\"></path></svg>\n<p>Real-time physical flows are based on operational measurements. Because of the normal accuracy limits of measuring equipment, a small non-zero flow may be shown on a border even when the interconnector is out of service (e.g. during maintenance). These values are replaced by validated metering data after a few days.</p></div>",
+      "description_fr": "The physical energy flows on the interconnections between the Belgian bidding zone and the neighbouring bidding zones. A positive figure means export from Belgium, while negative figure means import into Belgium.<div style=\"background: rgb(255, 246, 224);border-color: rgb(255, 228, 153);color: rgb(102, 75, 0);border-style: solid;border-radius: 8px;border-width: 1px;padding: 10px;margin-bottom: 20px;max-width: 980px\">\n<svg class=\"octicon minor-icon\" height=\"16\" style=\"margin-right: 5px;fill: currentColor\" viewbox=\"0 0 16 16\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z\"></path></svg>\n<p>Real-time physical flows are based on operational measurements. Because of the normal accuracy limits of measuring equipment, a small non-zero flow may be shown on a border even when the interconnector is out of service (e.g. during maintenance). These values are replaced by validated metering data after a few days.</p></div>",
+      "description_nl": "The physical energy flows on the interconnections between the Belgian bidding zone and the neighbouring bidding zones. A positive figure means export from Belgium, while negative figure means import into Belgium.<div style=\"background: rgb(255, 246, 224);border-color: rgb(255, 228, 153);color: rgb(102, 75, 0);border-style: solid;border-radius: 8px;border-width: 1px;padding: 10px;margin-bottom: 20px;max-width: 980px\">\n<svg class=\"octicon minor-icon\" height=\"16\" style=\"margin-right: 5px;fill: currentColor\" viewbox=\"0 0 16 16\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z\"></path></svg>\n<p>Real-time physical flows are based on operational measurements. Because of the normal accuracy limits of measuring equipment, a small non-zero flow may be shown on a border even when the interconnector is out of service (e.g. during maintenance). These values are replaced by validated metering data after a few days.</p></div>",
+      "theme": [
+        "Transmission"
+      ],
+      "theme_en": [
+        "Transmission"
+      ],
+      "theme_fr": [
+        "Transmission"
+      ],
+      "theme_nl": [
+        "Transmissie"
+      ],
+      "keyword": [
+        "Exchanges",
+        "Flows",
+        "EU Reg. No 534/2013"
+      ],
+      "keyword_en": [
+        "Exchanges",
+        "Flows",
+        "EU Reg. No 534/2013"
+      ],
+      "keyword_fr": [
+        "Exchanges",
+        "Flows",
+        "EU Reg. No 534/2013"
+      ],
+      "keyword_nl": [
+        "Exchanges",
+        "Flows",
+        "EU Reg. No 534/2013"
+      ],
+      "license": "Elia Open Data Licence",
+      "license_en": "Elia Open Data Licence",
+      "license_fr": "Licence Open Data d'Elia",
+      "license_nl": "Open Data Licentie van Elia",
+      "license_url": "/pages/licence",
+      "license_url_en": "/pages/licence",
+      "license_url_fr": "/pages/licence",
+      "license_url_nl": "/pages/licence",
+      "language": "en",
+      "modified": "2025-06-26T03:14:38+00:00",
+      "publisher": "Customers, Market and System",
+      "publisher_en": "Customers, Market and System",
+      "publisher_fr": "Customers, Market and System",
+      "publisher_nl": "Customers, Market and System",
+      "references": null,
+      "attributions": [
+        "Elia Transmission Belgium SA"
+      ],
+      "update_frequency": null,
+      "bbox": null,
+      "data_processed": "2026-12-08T09:00:44.787000+00:00",
+      "federated": true,
+      "geographic_reference": null,
+      "geographic_reference_auto": false,
+      "geometry_types": null,
+      "metadata_languages": [
+        "en"
+      ],
+      "metadata_processed": "2026-12-08T09:00:47.441000+00:00",
+      "modified_updates_on_data_change": false,
+      "modified_updates_on_metadata_change": false,
+      "parent_domain": "elia",
+      "records_count": 200,
+      "shared_catalog": null,
+      "source_dataset": null,
+      "source_domain": null,
+      "source_domain_address": null,
+      "source_domain_title": null,
+      "territory": null,
+      "timezone": "Europe/Brussels"
+    },
+    "dcat": {
+      "created": null,
+      "issued": null,
+      "creator": null,
+      "creator_uri": null,
+      "contributor": null,
+      "contact_name": null,
+      "contact_email": null,
+      "accrualperiodicity": "Quarter Hour",
+      "spatial": null,
+      "temporal": null,
+      "granularity": "15 minutes",
+      "dataquality": null,
+      "publisher_type": null,
+      "publisher_uri": null,
+      "conforms_to": null,
+      "temporal_coverage_start": null,
+      "temporal_coverage_end": null,
+      "accessRights": null,
+      "relation": null
+    }
+  }
+}

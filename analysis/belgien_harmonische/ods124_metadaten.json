@@ -1,0 +1,312 @@
+{
+  "visibility": "domain",
+  "fields": [
+    {
+      "name": "datetime",
+      "description": "Time at which the interval starts.(displayed in local time, but in UTC in downloads and the API)",
+      "annotations": {
+        "timeserie_precision": "minute"
+      },
+      "label": "Datetime",
+      "type": "datetime",
+      "label_en": "Datetime",
+      "label_fr": "Datetime",
+      "label_nl": "Datetime",
+      "description_en": "Time at which the interval starts.(displayed in local time, but in UTC in downloads and the API)",
+      "description_fr": "Time at which the interval starts.(displayed in local time, but in UTC in downloads and the API)",
+      "description_nl": "Time at which the interval starts.(displayed in local time, but in UTC in downloads and the API)"
+    },
+    {
+      "name": "resolutioncode",
+      "description": "Resolution refers to the duration or length/duration of a Market Time Unit (MTU) used for organizing market activities.It determines with what granularity time is divided within capacity calculation, capacity allocation & cross-border scheduling.",
+      "label": "Resolution code",
+      "type": "text",
+      "annotations": {},
+      "label_en": "Resolution code",
+      "label_fr": "Resolution code",
+      "label_nl": "Resolution code",
+      "description_en": "Resolution refers to the duration or length/duration of a Market Time Unit (MTU) used for organizing market activities.It determines with what granularity time is divided within capacity calculation, capacity allocation & cross-border scheduling.",
+      "description_fr": "Resolution refers to the duration or length/duration of a Market Time Unit (MTU) used for organizing market activities.It determines with what granularity time is divided within capacity calculation, capacity allocation & cross-border scheduling.",
+      "description_nl": "Resolution refers to the duration or length/duration of a Market Time Unit (MTU) used for organizing market activities.It determines with what granularity time is divided within capacity calculation, capacity allocation & cross-border scheduling."
+    },
+    {
+      "name": "assetid",
+      "label": "Asset Elia ID",
+      "type": "text",
+      "annotations": {},
+      "label_en": "Asset Elia ID",
+      "label_fr": "Asset Elia ID",
+      "label_nl": "Asset Elia ID",
+      "description_en": null,
+      "description": null,
+      "description_fr": null,
+      "description_nl": null
+    },
+    {
+      "name": "assetname",
+      "description": "The Line Name is the concatenation of the starting substation, the ending substation and the line ID.",
+      "label": "Asset name",
+      "type": "text",
+      "annotations": {},
+      "label_en": "Asset name",
+      "label_fr": "Asset name",
+      "label_nl": "Asset name",
+      "description_en": "The Line Name is the concatenation of the starting substation, the ending substation and the line ID.",
+      "description_fr": "The Line Name is the concatenation of the starting substation, the ending substation and the line ID.",
+      "description_nl": "The Line Name is the concatenation of the starting substation, the ending substation and the line ID."
+    },
+    {
+      "name": "assettype",
+      "description": "Type of the asset. For example : AC link",
+      "label": "Asset type",
+      "type": "text",
+      "annotations": {},
+      "label_en": "Asset type",
+      "label_fr": "Asset type",
+      "label_nl": "Asset type",
+      "description_en": "Type of the asset. For example : AC link",
+      "description_fr": "Type of the asset. For example : AC link",
+      "description_nl": "Type of the asset. For example : AC link"
+    },
+    {
+      "name": "basevoltage",
+      "description": "The voltage level of the circuit expressed in kV. Together with the elec number, the circuit voltage level composes the circuit number. For example, the circuit number 70.125 includes the voltage level 70.",
+      "annotations": {
+        "unit": "kV"
+      },
+      "label": "Base Voltage",
+      "type": "double",
+      "label_en": "Base Voltage",
+      "label_fr": "Base Voltage",
+      "label_nl": "Base Voltage",
+      "description_en": "The voltage level of the circuit expressed in kV. Together with the elec number, the circuit voltage level composes the circuit number. For example, the circuit number 70.125 includes the voltage level 70.",
+      "description_fr": "The voltage level of the circuit expressed in kV. Together with the elec number, the circuit voltage level composes the circuit number. For example, the circuit number 70.125 includes the voltage level 70.",
+      "description_nl": "The voltage level of the circuit expressed in kV. Together with the elec number, the circuit voltage level composes the circuit number. For example, the circuit number 70.125 includes the voltage level 70."
+    },
+    {
+      "name": "acdc",
+      "description": "Indicates whether the line is an AC or DC type.",
+      "label": "AC/DC",
+      "type": "text",
+      "annotations": {},
+      "label_en": "AC/DC",
+      "label_fr": "AC/DC",
+      "label_nl": "AC/DC",
+      "description_en": "Indicates whether the line is an AC or DC type.",
+      "description_fr": "Indicates whether the line is an AC or DC type.",
+      "description_nl": "Indicates whether the line is an AC or DC type."
+    },
+    {
+      "name": "physicalflow",
+      "description": "The average measured physical flow on the line per 15 min. This is also known as the line loading.",
+      "annotations": {
+        "unit": "MW"
+      },
+      "label": "Physical Flow",
+      "type": "double",
+      "label_en": "Physical Flow",
+      "label_fr": "Physical Flow",
+      "label_nl": "Physical Flow",
+      "description_en": "The average measured physical flow on the line per 15 min. This is also known as the line loading.",
+      "description_fr": "The average measured physical flow on the line per 15 min. This is also known as the line loading.",
+      "description_nl": "The average measured physical flow on the line per 15 min. This is also known as the line loading."
+    },
+    {
+      "name": "loading",
+      "description": "Calculation of the measured physical flow divided by the line limit (i.e. the maximal physical flow on the line, this limit can vary in time due to several factors). The value is in %.",
+      "annotations": {
+        "unit": "%"
+      },
+      "label": "Loading",
+      "type": "double",
+      "label_en": "Loading",
+      "label_fr": "Loading",
+      "label_nl": "Loading",
+      "description_en": "Calculation of the measured physical flow divided by the line limit (i.e. the maximal physical flow on the line, this limit can vary in time due to several factors). The value is in %.",
+      "description_fr": "Calculation of the measured physical flow divided by the line limit (i.e. the maximal physical flow on the line, this limit can vary in time due to several factors). The value is in %.",
+      "description_nl": "Calculation of the measured physical flow divided by the line limit (i.e. the maximal physical flow on the line, this limit can vary in time due to several factors). The value is in %."
+    },
+    {
+      "name": "assetgeographiclocation",
+      "description": "The geolocalisation coordinates of an asset. For example: 85866.2020 (XLB72), 199513.1970 (YLB72).",
+      "label": "Asset geographic location",
+      "type": "geo_shape",
+      "annotations": {},
+      "label_en": "Asset geographic location",
+      "label_fr": "Asset geographic location",
+      "label_nl": "Asset geographic location",
+      "description_en": "The geolocalisation coordinates of an asset. For example: 85866.2020 (XLB72), 199513.1970 (YLB72).",
+      "description_fr": "The geolocalisation coordinates of an asset. For example: 85866.2020 (XLB72), 199513.1970 (YLB72).",
+      "description_nl": "The geolocalisation coordinates of an asset. For example: 85866.2020 (XLB72), 199513.1970 (YLB72)."
+    },
+    {
+      "name": "geo_point_2d",
+      "label": "geo_point_2d",
+      "type": "geo_point_2d",
+      "annotations": {},
+      "label_en": "geo_point_2d",
+      "label_fr": "geo_point_2d",
+      "label_nl": "geo_point_2d",
+      "description_en": null,
+      "description": null,
+      "description_fr": null,
+      "description_nl": null
+    }
+  ],
+  "dataset_id": "ods124",
+  "dataset_uid": "da_mz5ktl",
+  "has_records": true,
+  "features": [
+    "analyze",
+    "timeserie",
+    "geo",
+    "custom_view"
+  ],
+  "attachments": [],
+  "alternative_exports": [
+    {
+      "id": "historical_data_2023_zip",
+      "title": "Historical Data 2023.zip",
+      "description": "This ZIP file contains the full dataset for Physical flows on the Belgian high-voltage grid (ODS124) from the Elia Open Data platform for the year 2023.\nThe data includes all available records for the specified period, as originally published on the platform, and is provided in a consolidated format for ease of use and analysis.\nPlease note that the content reflects the data available at the time of extraction and may be subject to updates or corrections on the Open Data platform.",
+      "mimetype": "application/zip",
+      "url": "https://opendata.elia.be/api/explore/v2.1/catalog/datasets/ods124/alternative_exports/historical_data_2023_zip"
+    },
+    {
+      "id": "historical_data_2024_zip",
+      "title": "Historical Data 2024.zip",
+      "description": "This ZIP file contains the full dataset for Physical flows on the Belgian high-voltage grid (ODS124) from the Elia Open Data platform for the year 2024.\nThe data includes all available records for the specified period, as originally published on the platform, and is provided in a consolidated format for ease of use and analysis.\nPlease note that the content reflects the data available at the time of extraction and may be subject to updates or corrections on the Open Data platform.",
+      "mimetype": "application/zip",
+      "url": "https://opendata.elia.be/api/explore/v2.1/catalog/datasets/ods124/alternative_exports/historical_data_2024_zip"
+    }
+  ],
+  "data_visible": true,
+  "metas": {
+    "default": {
+      "title": "Physical flows on the Belgian high-voltage grid",
+      "title_en": "Physical flows on the Belgian high-voltage grid",
+      "title_fr": "Physical flows on the Belgian high-voltage grid",
+      "title_nl": "Physical flows on the Belgian high-voltage grid",
+      "description": "Physical flows on the Belgian 380-kV lines and on the interconnections with the neighboring countries. The physical flow indicates how heavily the line is loaded relative to the maximum possible line loading. The value is provided in MW for each quarter hour.",
+      "description_en": "Physical flows on the Belgian 380-kV lines and on the interconnections with the neighboring countries. The physical flow indicates how heavily the line is loaded relative to the maximum possible line loading. The value is provided in MW for each quarter hour.",
+      "description_fr": "Physical flows on the Belgian 380-kV lines and on the interconnections with the neighboring countries. The physical flow indicates how heavily the line is loaded relative to the maximum possible line loading. The value is provided in MW for each quarter hour.",
+      "description_nl": "Physical flows on the Belgian 380-kV lines and on the interconnections with the neighboring countries. The physical flow indicates how heavily the line is loaded relative to the maximum possible line loading. The value is provided in MW for each quarter hour.",
+      "theme": [
+        "Transmission"
+      ],
+      "theme_en": [
+        "Transmission"
+      ],
+      "theme_fr": [
+        "Transmission"
+      ],
+      "theme_nl": [
+        "Transmissie"
+      ],
+      "keyword": [
+        "Flows"
+      ],
+      "keyword_en": [
+        "Flows"
+      ],
+      "keyword_fr": [
+        "Flows"
+      ],
+      "keyword_nl": [
+        "Flows"
+      ],
+      "license": "Elia Open Data Licence",
+      "license_en": "Elia Open Data Licence",
+      "license_fr": "Licence Open Data d'Elia",
+      "license_nl": "Open Data Licentie van Elia",
+      "license_url": "/pages/licence",
+      "license_url_en": "/pages/licence",
+      "license_url_fr": "/pages/licence",
+      "license_url_nl": "/pages/licence",
+      "language": "en",
+      "modified": "2026-06-06T03:51:05+00:00",
+      "publisher": "Customers, Market and System",
+      "publisher_en": "Customers, Market and System",
+      "publisher_fr": "Customers, Market and System",
+      "publisher_nl": "Customers, Market and System",
+      "references": null,
+      "attributions": [
+        "Elia Transmission Belgium SA"
+      ],
+      "update_frequency": null,
+      "bbox": {
+        "type": "Feature",
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                6.449999967589974,
+                51.415999992750585
+              ],
+              [
+                1.3599999994039536,
+                51.415999992750585
+              ],
+              [
+                1.3599999994039536,
+                49.566775797866285
+              ],
+              [
+                6.449999967589974,
+                49.566775797866285
+              ],
+              [
+                6.449999967589974,
+                51.415999992750585
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {}
+      },
+      "data_processed": "2026-12-08T06:17:53.023000+00:00",
+      "federated": true,
+      "geographic_reference": null,
+      "geographic_reference_auto": false,
+      "geometry_types": [
+        "LineString"
+      ],
+      "metadata_languages": [
+        "en"
+      ],
+      "metadata_processed": "2026-12-08T06:17:54.955000+00:00",
+      "modified_updates_on_data_change": false,
+      "modified_updates_on_metadata_change": false,
+      "parent_domain": "elia",
+      "records_count": 3574848,
+      "shared_catalog": null,
+      "source_dataset": null,
+      "source_domain": null,
+      "source_domain_address": null,
+      "source_domain_title": null,
+      "territory": null,
+      "timezone": "Europe/Brussels"
+    },
+    "dcat": {
+      "created": null,
+      "issued": null,
+      "creator": null,
+      "creator_uri": null,
+      "contributor": null,
+      "contact_name": null,
+      "contact_email": null,
+      "accrualperiodicity": "Daily",
+      "spatial": null,
+      "temporal": null,
+      "granularity": "15 minutes",
+      "dataquality": null,
+      "publisher_type": null,
+      "publisher_uri": null,
+      "conforms_to": null,
+      "temporal_coverage_start": null,
+      "temporal_coverage_end": null,
+      "accessRights": null,
+      "relation": null
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "comparisons": 9984,
+  "source_hashes_unchanged": true,
+  "independent_ols_checks": 4,
+  "primary_flow_cases_with_day_bootstrap": 22,
+  "no_market_market_pairs": true,
+  "flow_direction": "Positive DE to BE, Luxembourg separate",
+  "pv_both_sides_06_20": true
+}
