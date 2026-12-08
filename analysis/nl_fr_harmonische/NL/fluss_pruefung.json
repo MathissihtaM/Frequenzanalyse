@@ -1,0 +1,32 @@
+{
+  "Mainz": {
+    "expected_quarters": 2880,
+    "available_by_border": {
+      "Germany": 2880,
+      "BE": 2880,
+      "GB": 2880,
+      "DK_1": 2880,
+      "NO_2": 2880
+    },
+    "positive_direction": "DE to NL",
+    "min_MW": -4191.90995,
+    "max_MW": 3777.38007,
+    "import_to_NL_quarters": 1227,
+    "export_from_NL_quarters": 1653
+  },
+  "Bonn": {
+    "expected_quarters": 672,
+    "available_by_border": {
+      "Germany": 672,
+      "BE": 672,
+      "GB": 672,
+      "DK_1": 672,
+      "NO_2": 672
+    },
+    "positive_direction": "DE to NL",
+    "min_MW": -5340.13326,
+    "max_MW": 5209.42335,
+    "import_to_NL_quarters": 300,
+    "export_from_NL_quarters": 372
+  }
+}

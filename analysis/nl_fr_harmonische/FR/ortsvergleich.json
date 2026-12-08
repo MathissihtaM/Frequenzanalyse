@@ -1,0 +1,464 @@
+[
+  {
+    "network": "h5",
+    "flow_operator": "Wert",
+    "sites": [
+      {
+        "site": "Mainz",
+        "market": "flow:Germany",
+        "market_op": "Wert",
+        "network": "h5",
+        "network_op": "Betrag",
+        "pv_06_20": false,
+        "n": 2880,
+        "r_raw": 0.31653412529267677,
+        "r_clock": 0.3127821474477751,
+        "r_clean": 0.34909612910569804,
+        "r_halves": [
+          0.3691950175801788,
+          0.238126336411609
+        ],
+        "r_before_dst": 0.33372931935207795,
+        "day_bootstrap_95pct": [
+          0.14838704356506954,
+          0.48707914988559575
+        ],
+        "leave_day_out_range": [
+          0.30185473599390705,
+          0.37384190546976287
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 673,
+            "r_clean": 0.4479827919493529
+          },
+          "FR to DE": {
+            "n": 2207,
+            "r_clean": 0.188033690002981
+          }
+        }
+      },
+      {
+        "site": "Bonn",
+        "market": "flow:Germany",
+        "market_op": "Wert",
+        "network": "h5",
+        "network_op": "Betrag",
+        "pv_06_20": false,
+        "n": 672,
+        "r_raw": 0.27506958056647346,
+        "r_clock": 0.25872252791019174,
+        "r_clean": -0.0226387801885956,
+        "r_halves": [
+          0.18411354597721696,
+          -0.33376618499389216
+        ],
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.4094472776427498,
+          0.585971268390488
+        ],
+        "leave_day_out_range": [
+          -0.15378334740191543,
+          0.20571779923771846
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 184,
+            "r_clean": -0.6747016311452624
+          },
+          "FR to DE": {
+            "n": 488,
+            "r_clean": 0.2606607216582673
+          }
+        }
+      }
+    ],
+    "note": "Difference between noncontemporaneous campaigns; site and month cannot be separated."
+  },
+  {
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "sites": [
+      {
+        "site": "Mainz",
+        "market": "flow:Germany",
+        "market_op": "Betrag",
+        "network": "h5",
+        "network_op": "Betrag",
+        "pv_06_20": false,
+        "n": 2880,
+        "r_raw": -0.2114969488733249,
+        "r_clock": -0.20672205006908473,
+        "r_clean": -0.06528635949129465,
+        "r_halves": [
+          0.0055229932705764175,
+          -0.09319446648233878
+        ],
+        "r_before_dst": -0.03280397153687561,
+        "day_bootstrap_95pct": [
+          -0.18733800456689437,
+          0.05423679220804657
+        ],
+        "leave_day_out_range": [
+          -0.0963855934281319,
+          -0.03995005950594829
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 673,
+            "r_clean": 0.4479827919493529
+          },
+          "FR to DE": {
+            "n": 2207,
+            "r_clean": -0.188033690002981
+          }
+        }
+      },
+      {
+        "site": "Bonn",
+        "market": "flow:Germany",
+        "market_op": "Betrag",
+        "network": "h5",
+        "network_op": "Betrag",
+        "pv_06_20": false,
+        "n": 672,
+        "r_raw": -0.46310514912771183,
+        "r_clock": -0.44998151414335547,
+        "r_clean": -0.24637775399323508,
+        "r_halves": [
+          -0.18411354597721696,
+          -0.17609285914565165
+        ],
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.4947021448081527,
+          -0.03977112681060123
+        ],
+        "leave_day_out_range": [
+          -0.2932794477977004,
+          -0.20098229373481002
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 184,
+            "r_clean": -0.6747016311452624
+          },
+          "FR to DE": {
+            "n": 488,
+            "r_clean": -0.2606607216582673
+          }
+        }
+      }
+    ],
+    "note": "Difference between noncontemporaneous campaigns; site and month cannot be separated."
+  },
+  {
+    "network": "h7",
+    "flow_operator": "Wert",
+    "sites": [
+      {
+        "site": "Mainz",
+        "market": "flow:Germany",
+        "market_op": "Wert",
+        "network": "h7",
+        "network_op": "Betrag",
+        "pv_06_20": false,
+        "n": 2880,
+        "r_raw": -0.03652819986840695,
+        "r_clock": -0.04539616085021396,
+        "r_clean": -0.05192597099776649,
+        "r_halves": [
+          -0.001566286403919589,
+          -0.045699702604329026
+        ],
+        "r_before_dst": -0.032714513489084975,
+        "day_bootstrap_95pct": [
+          -0.16635032548242026,
+          0.06035388915517249
+        ],
+        "leave_day_out_range": [
+          -0.07546146175039349,
+          -0.02748960031575975
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 673,
+            "r_clean": -0.026718795301671178
+          },
+          "FR to DE": {
+            "n": 2207,
+            "r_clean": -0.005835164430488813
+          }
+        }
+      },
+      {
+        "site": "Bonn",
+        "market": "flow:Germany",
+        "market_op": "Wert",
+        "network": "h7",
+        "network_op": "Betrag",
+        "pv_06_20": false,
+        "n": 672,
+        "r_raw": -0.4854671436338638,
+        "r_clock": -0.657321208466037,
+        "r_clean": -0.28845308659826757,
+        "r_halves": [
+          -0.4600761622340093,
+          -0.3329866301474941
+        ],
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.5382066621555747,
+          -0.07985213276670425
+        ],
+        "leave_day_out_range": [
+          -0.39640342504196985,
+          -0.22826138676570518
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 184,
+            "r_clean": -0.13012992774776916
+          },
+          "FR to DE": {
+            "n": 488,
+            "r_clean": -0.4086075462168674
+          }
+        }
+      }
+    ],
+    "note": "Difference between noncontemporaneous campaigns; site and month cannot be separated."
+  },
+  {
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "sites": [
+      {
+        "site": "Mainz",
+        "market": "flow:Germany",
+        "market_op": "Betrag",
+        "network": "h7",
+        "network_op": "Betrag",
+        "pv_06_20": false,
+        "n": 2880,
+        "r_raw": -0.06733207749531486,
+        "r_clock": -0.059052857138901405,
+        "r_clean": -0.010828149611158251,
+        "r_halves": [
+          -0.07336578044371425,
+          -0.0019762604845037094
+        ],
+        "r_before_dst": -0.05522508370925051,
+        "day_bootstrap_95pct": [
+          -0.14851455199765667,
+          0.13289806422082018
+        ],
+        "leave_day_out_range": [
+          -0.04888583086308778,
+          0.04431609959591558
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 673,
+            "r_clean": -0.026718795301671178
+          },
+          "FR to DE": {
+            "n": 2207,
+            "r_clean": 0.005835164430488813
+          }
+        }
+      },
+      {
+        "site": "Bonn",
+        "market": "flow:Germany",
+        "market_op": "Betrag",
+        "network": "h7",
+        "network_op": "Betrag",
+        "pv_06_20": false,
+        "n": 672,
+        "r_raw": 0.4939674876252784,
+        "r_clock": 0.619110130221086,
+        "r_clean": 0.22234067673025507,
+        "r_halves": [
+          0.4600761622340093,
+          0.07316115307902568
+        ],
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          0.023924234914895943,
+          0.4843847277681012
+        ],
+        "leave_day_out_range": [
+          0.12192932268393539,
+          0.30199865767446943
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 184,
+            "r_clean": -0.13012992774776916
+          },
+          "FR to DE": {
+            "n": 488,
+            "r_clean": 0.4086075462168674
+          }
+        }
+      }
+    ],
+    "note": "Difference between noncontemporaneous campaigns; site and month cannot be separated."
+  },
+  {
+    "network": "thd",
+    "flow_operator": "Wert",
+    "sites": [
+      {
+        "site": "Mainz",
+        "market": "flow:Germany",
+        "market_op": "Wert",
+        "network": "thd",
+        "network_op": "Wert",
+        "pv_06_20": false,
+        "n": 2880,
+        "r_raw": 0.22013856632209636,
+        "r_clock": 0.21689407767099989,
+        "r_clean": 0.21597529732213558,
+        "r_halves": [
+          0.2187602705061298,
+          0.14183503280375684
+        ],
+        "r_before_dst": 0.19900834704287448,
+        "day_bootstrap_95pct": [
+          0.029076038123699573,
+          0.3801103358743987
+        ],
+        "leave_day_out_range": [
+          0.17243797558845256,
+          0.25471962831115436
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 673,
+            "r_clean": 0.30564903401802274
+          },
+          "FR to DE": {
+            "n": 2207,
+            "r_clean": 0.12411195551254826
+          }
+        }
+      },
+      {
+        "site": "Bonn",
+        "market": "flow:Germany",
+        "market_op": "Wert",
+        "network": "thd",
+        "network_op": "Wert",
+        "pv_06_20": false,
+        "n": 672,
+        "r_raw": -0.4225817725418165,
+        "r_clock": -0.4440817641045737,
+        "r_clean": -0.08743731075301427,
+        "r_halves": [
+          -0.16138513535613,
+          -0.3733915443541962
+        ],
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.2856223649172572,
+          0.10688297115656208
+        ],
+        "leave_day_out_range": [
+          -0.1602959478292256,
+          -0.03183297100956606
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 184,
+            "r_clean": -0.10604165127838003
+          },
+          "FR to DE": {
+            "n": 488,
+            "r_clean": -0.08004813912906589
+          }
+        }
+      }
+    ],
+    "note": "Difference between noncontemporaneous campaigns; site and month cannot be separated."
+  },
+  {
+    "network": "thd",
+    "flow_operator": "Betrag",
+    "sites": [
+      {
+        "site": "Mainz",
+        "market": "flow:Germany",
+        "market_op": "Betrag",
+        "network": "thd",
+        "network_op": "Wert",
+        "pv_06_20": false,
+        "n": 2880,
+        "r_raw": -0.1841063537950862,
+        "r_clock": -0.1908021293516517,
+        "r_clean": -0.05524755295111195,
+        "r_halves": [
+          0.005492454547261218,
+          -0.0691345911859913
+        ],
+        "r_before_dst": -0.04034592638024717,
+        "day_bootstrap_95pct": [
+          -0.15646194973038152,
+          0.04946376315794215
+        ],
+        "leave_day_out_range": [
+          -0.07719319032157874,
+          -0.03258205776514115
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 673,
+            "r_clean": 0.30564903401802274
+          },
+          "FR to DE": {
+            "n": 2207,
+            "r_clean": -0.12411195551254826
+          }
+        }
+      },
+      {
+        "site": "Bonn",
+        "market": "flow:Germany",
+        "market_op": "Betrag",
+        "network": "thd",
+        "network_op": "Wert",
+        "pv_06_20": false,
+        "n": 672,
+        "r_raw": 0.3256198058308587,
+        "r_clock": 0.3264258791273706,
+        "r_clean": 0.08022638720851986,
+        "r_halves": [
+          0.16138513535613,
+          0.09915941399157542
+        ],
+        "r_before_dst": null,
+        "day_bootstrap_95pct": [
+          -0.13785342135070128,
+          0.3756853834076878
+        ],
+        "leave_day_out_range": [
+          -0.01865189288141811,
+          0.18410455130340603
+        ],
+        "by_flow_direction": {
+          "DE to FR": {
+            "n": 184,
+            "r_clean": -0.10604165127838003
+          },
+          "FR to DE": {
+            "n": 488,
+            "r_clean": 0.08004813912906589
+          }
+        }
+      }
+    ],
+    "note": "Difference between noncontemporaneous campaigns; site and month cannot be separated."
+  }
+]

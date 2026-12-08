@@ -1,0 +1,402 @@
+[
+  {
+    "site": "Mainz",
+    "network": "h5",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": -60,
+    "n": 2876,
+    "r_clean": 0.3710867747685466
+  },
+  {
+    "site": "Mainz",
+    "network": "h5",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": -15,
+    "n": 2879,
+    "r_clean": 0.3591366285946198
+  },
+  {
+    "site": "Mainz",
+    "network": "h5",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 0,
+    "n": 2880,
+    "r_clean": 0.34909612910569804
+  },
+  {
+    "site": "Mainz",
+    "network": "h5",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 15,
+    "n": 2879,
+    "r_clean": 0.33581737325866634
+  },
+  {
+    "site": "Mainz",
+    "network": "h5",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 60,
+    "n": 2876,
+    "r_clean": 0.30376741278956476
+  },
+  {
+    "site": "Mainz",
+    "network": "h7",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": -60,
+    "n": 2876,
+    "r_clean": -0.09402485563054665
+  },
+  {
+    "site": "Mainz",
+    "network": "h7",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": -15,
+    "n": 2879,
+    "r_clean": -0.061788431823660485
+  },
+  {
+    "site": "Mainz",
+    "network": "h7",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 0,
+    "n": 2880,
+    "r_clean": -0.05192597099776649
+  },
+  {
+    "site": "Mainz",
+    "network": "h7",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 15,
+    "n": 2879,
+    "r_clean": -0.043159149755068425
+  },
+  {
+    "site": "Mainz",
+    "network": "h7",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 60,
+    "n": 2876,
+    "r_clean": 0.0012144939070021954
+  },
+  {
+    "site": "Mainz",
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": -60,
+    "n": 2876,
+    "r_clean": -0.09325471253725665
+  },
+  {
+    "site": "Mainz",
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": -15,
+    "n": 2879,
+    "r_clean": -0.07278736827844969
+  },
+  {
+    "site": "Mainz",
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 0,
+    "n": 2880,
+    "r_clean": -0.06528635949129465
+  },
+  {
+    "site": "Mainz",
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 15,
+    "n": 2879,
+    "r_clean": -0.0559236762925965
+  },
+  {
+    "site": "Mainz",
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 60,
+    "n": 2876,
+    "r_clean": -0.05655830271658068
+  },
+  {
+    "site": "Mainz",
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": -60,
+    "n": 2876,
+    "r_clean": -0.03413972168141866
+  },
+  {
+    "site": "Mainz",
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": -15,
+    "n": 2879,
+    "r_clean": -0.016960785914125663
+  },
+  {
+    "site": "Mainz",
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 0,
+    "n": 2880,
+    "r_clean": -0.010828149611158251
+  },
+  {
+    "site": "Mainz",
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 15,
+    "n": 2879,
+    "r_clean": -0.008589044237522832
+  },
+  {
+    "site": "Mainz",
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 60,
+    "n": 2876,
+    "r_clean": -0.013377295620850866
+  },
+  {
+    "site": "Bonn",
+    "network": "h5",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": -60,
+    "n": 668,
+    "r_clean": -0.04484734562442516
+  },
+  {
+    "site": "Bonn",
+    "network": "h5",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": -15,
+    "n": 671,
+    "r_clean": -0.02981625802887373
+  },
+  {
+    "site": "Bonn",
+    "network": "h5",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 0,
+    "n": 672,
+    "r_clean": -0.0226387801885956
+  },
+  {
+    "site": "Bonn",
+    "network": "h5",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 15,
+    "n": 671,
+    "r_clean": -0.008563676454689898
+  },
+  {
+    "site": "Bonn",
+    "network": "h5",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 60,
+    "n": 668,
+    "r_clean": 0.008240909068423088
+  },
+  {
+    "site": "Bonn",
+    "network": "h7",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": -60,
+    "n": 668,
+    "r_clean": -0.25305386243136474
+  },
+  {
+    "site": "Bonn",
+    "network": "h7",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": -15,
+    "n": 671,
+    "r_clean": -0.28645008236239505
+  },
+  {
+    "site": "Bonn",
+    "network": "h7",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 0,
+    "n": 672,
+    "r_clean": -0.28845308659826757
+  },
+  {
+    "site": "Bonn",
+    "network": "h7",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 15,
+    "n": 671,
+    "r_clean": -0.28204767343559983
+  },
+  {
+    "site": "Bonn",
+    "network": "h7",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 60,
+    "n": 668,
+    "r_clean": -0.27891016449124995
+  },
+  {
+    "site": "Bonn",
+    "network": "h11",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": -60,
+    "n": 668,
+    "r_clean": 0.0626038156816173
+  },
+  {
+    "site": "Bonn",
+    "network": "h11",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": -15,
+    "n": 671,
+    "r_clean": 0.04214011744918556
+  },
+  {
+    "site": "Bonn",
+    "network": "h11",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 0,
+    "n": 672,
+    "r_clean": 0.031220029767679573
+  },
+  {
+    "site": "Bonn",
+    "network": "h11",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 15,
+    "n": 671,
+    "r_clean": 0.02771810781251048
+  },
+  {
+    "site": "Bonn",
+    "network": "h11",
+    "flow_operator": "Wert",
+    "flow_lag_minutes": 60,
+    "n": 668,
+    "r_clean": 0.005022175288769722
+  },
+  {
+    "site": "Bonn",
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": -60,
+    "n": 668,
+    "r_clean": -0.1708124695995796
+  },
+  {
+    "site": "Bonn",
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": -15,
+    "n": 671,
+    "r_clean": -0.22958822904084075
+  },
+  {
+    "site": "Bonn",
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 0,
+    "n": 672,
+    "r_clean": -0.24637775399323508
+  },
+  {
+    "site": "Bonn",
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 15,
+    "n": 671,
+    "r_clean": -0.2585924413436999
+  },
+  {
+    "site": "Bonn",
+    "network": "h5",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 60,
+    "n": 668,
+    "r_clean": -0.29901848750384413
+  },
+  {
+    "site": "Bonn",
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": -60,
+    "n": 668,
+    "r_clean": 0.2552226225310243
+  },
+  {
+    "site": "Bonn",
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": -15,
+    "n": 671,
+    "r_clean": 0.2371930879352982
+  },
+  {
+    "site": "Bonn",
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 0,
+    "n": 672,
+    "r_clean": 0.22234067673025507
+  },
+  {
+    "site": "Bonn",
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 15,
+    "n": 671,
+    "r_clean": 0.2006580506972336
+  },
+  {
+    "site": "Bonn",
+    "network": "h7",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 60,
+    "n": 668,
+    "r_clean": 0.12850041799872036
+  },
+  {
+    "site": "Bonn",
+    "network": "h11",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": -60,
+    "n": 668,
+    "r_clean": 0.15792421663930056
+  },
+  {
+    "site": "Bonn",
+    "network": "h11",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": -15,
+    "n": 671,
+    "r_clean": 0.13281320583505743
+  },
+  {
+    "site": "Bonn",
+    "network": "h11",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 0,
+    "n": 672,
+    "r_clean": 0.12720894502197125
+  },
+  {
+    "site": "Bonn",
+    "network": "h11",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 15,
+    "n": 671,
+    "r_clean": 0.11768653365911037
+  },
+  {
+    "site": "Bonn",
+    "network": "h11",
+    "flow_operator": "Betrag",
+    "flow_lag_minutes": 60,
+    "n": 668,
+    "r_clean": 0.09456530356144865
+  }
+]

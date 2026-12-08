@@ -1,0 +1,22 @@
+{
+  "countries": {
+    "NL": {
+      "comparisons": 8856,
+      "independent_ols": 4,
+      "primary_flow_cases": 22
+    },
+    "FR": {
+      "comparisons": 10128,
+      "independent_ols": 4,
+      "primary_flow_cases": 22
+    }
+  },
+  "H11_comparisons": 163,
+  "input_fingerprints_checked": 115,
+  "source_files_unchanged": true,
+  "independent_OLS_agrees": true,
+  "physical_flow_direction_reconstruction_agrees": true,
+  "pure_Germany_domain_available_without_DE_LU_fallback": true,
+  "no_market_market_pairs": true,
+  "method_template_sha256": "ce09ad99b43a71a74a19f5fed41987511731b6ba137c437b6b556cc2d1e80ab5"
+}

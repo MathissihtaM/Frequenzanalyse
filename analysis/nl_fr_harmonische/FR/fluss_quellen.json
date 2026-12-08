@@ -1,0 +1,138 @@
+{
+  "borders": [
+    {
+      "period": "mainz",
+      "border": "DE",
+      "n": 2880,
+      "from_publication": "DE",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        900
+      ],
+      "notes": []
+    },
+    {
+      "period": "mainz",
+      "border": "BE",
+      "n": 2880,
+      "from_publication": "BE",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        900
+      ],
+      "notes": []
+    },
+    {
+      "period": "mainz",
+      "border": "CH",
+      "n": 2880,
+      "from_publication": "CH",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        3600
+      ],
+      "notes": []
+    },
+    {
+      "period": "mainz",
+      "border": "ES",
+      "n": 2880,
+      "from_publication": "ES",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        900
+      ],
+      "notes": []
+    },
+    {
+      "period": "mainz",
+      "border": "IT_NORD",
+      "n": 2880,
+      "from_publication": "IT_NORD",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        900
+      ],
+      "notes": []
+    },
+    {
+      "period": "mainz",
+      "border": "GB",
+      "n": 2844,
+      "from_publication": "GB",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        3600
+      ],
+      "notes": []
+    },
+    {
+      "period": "bonn",
+      "border": "DE",
+      "n": 672,
+      "from_publication": "DE",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        900
+      ],
+      "notes": []
+    },
+    {
+      "period": "bonn",
+      "border": "BE",
+      "n": 672,
+      "from_publication": "BE",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        900
+      ],
+      "notes": []
+    },
+    {
+      "period": "bonn",
+      "border": "CH",
+      "n": 672,
+      "from_publication": "CH",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        3600
+      ],
+      "notes": []
+    },
+    {
+      "period": "bonn",
+      "border": "ES",
+      "n": 672,
+      "from_publication": "ES",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        900
+      ],
+      "notes": []
+    },
+    {
+      "period": "bonn",
+      "border": "IT_NORD",
+      "n": 672,
+      "from_publication": "IT_NORD",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        900
+      ],
+      "notes": []
+    },
+    {
+      "period": "bonn",
+      "border": "GB",
+      "n": 672,
+      "from_publication": "GB",
+      "to_publication": "FR",
+      "native_resolution_seconds": [
+        3600
+      ],
+      "notes": []
+    }
+  ],
+  "sign": "Exports from focus country positive in normalized border rows; analysis reverses to DE->focus positive.",
+  "method": "A11 directions requested separately, strictly paired; 30/60-minute declared interval means repeated only within their validity, never across missing intervals."
+}

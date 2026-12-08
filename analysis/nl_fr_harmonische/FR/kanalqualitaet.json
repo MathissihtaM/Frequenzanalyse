@@ -1,0 +1,850 @@
+[
+  {
+    "site": "Mainz",
+    "key": "h0",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h1",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 1.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h2",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h3",
+    "n": 2880,
+    "distinct": 592,
+    "nonzero_fraction": 0.5930555555555556,
+    "eligible": true
+  },
+  {
+    "site": "Mainz",
+    "key": "h4",
+    "n": 2880,
+    "distinct": 2,
+    "nonzero_fraction": 0.0006944444444444445,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h5",
+    "n": 2880,
+    "distinct": 1175,
+    "nonzero_fraction": 1.0,
+    "eligible": true
+  },
+  {
+    "site": "Mainz",
+    "key": "h6",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h7",
+    "n": 2880,
+    "distinct": 717,
+    "nonzero_fraction": 1.0,
+    "eligible": true
+  },
+  {
+    "site": "Mainz",
+    "key": "h8",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h9",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h10",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h11",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h12",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h13",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h14",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h15",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h16",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h17",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h18",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h19",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h20",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h21",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h22",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h23",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h24",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h25",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h26",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h27",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h28",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h29",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h30",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h31",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h32",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h33",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h34",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h35",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h36",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h37",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h38",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h39",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h40",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h41",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h42",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h43",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h44",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h45",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h46",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h47",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h48",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h49",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "h50",
+    "n": 2880,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Mainz",
+    "key": "thd",
+    "n": 2880,
+    "distinct": 1140,
+    "nonzero_fraction": 1.0,
+    "eligible": true
+  },
+  {
+    "site": "Mainz",
+    "key": "spannung",
+    "n": 2880,
+    "distinct": 2866,
+    "nonzero_fraction": 1.0,
+    "eligible": true
+  },
+  {
+    "site": "Bonn",
+    "key": "h0",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h1",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 1.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h2",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h3",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h4",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h5",
+    "n": 672,
+    "distinct": 506,
+    "nonzero_fraction": 0.9538690476190477,
+    "eligible": true
+  },
+  {
+    "site": "Bonn",
+    "key": "h6",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h7",
+    "n": 672,
+    "distinct": 570,
+    "nonzero_fraction": 0.9241071428571429,
+    "eligible": true
+  },
+  {
+    "site": "Bonn",
+    "key": "h8",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h9",
+    "n": 672,
+    "distinct": 17,
+    "nonzero_fraction": 0.026785714285714284,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h10",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h11",
+    "n": 672,
+    "distinct": 550,
+    "nonzero_fraction": 0.9211309523809523,
+    "eligible": true
+  },
+  {
+    "site": "Bonn",
+    "key": "h12",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h13",
+    "n": 672,
+    "distinct": 598,
+    "nonzero_fraction": 0.9747023809523809,
+    "eligible": true
+  },
+  {
+    "site": "Bonn",
+    "key": "h14",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h15",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h16",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h17",
+    "n": 672,
+    "distinct": 176,
+    "nonzero_fraction": 0.43898809523809523,
+    "eligible": true
+  },
+  {
+    "site": "Bonn",
+    "key": "h18",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h19",
+    "n": 672,
+    "distinct": 152,
+    "nonzero_fraction": 0.3244047619047619,
+    "eligible": true
+  },
+  {
+    "site": "Bonn",
+    "key": "h20",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h21",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h22",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h23",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h24",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h25",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h26",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h27",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h28",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h29",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h30",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h31",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h32",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h33",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h34",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h35",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h36",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h37",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h38",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h39",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h40",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h41",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h42",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h43",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h44",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h45",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h46",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h47",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h48",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h49",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "h50",
+    "n": 672,
+    "distinct": 1,
+    "nonzero_fraction": 0.0,
+    "eligible": false
+  },
+  {
+    "site": "Bonn",
+    "key": "thd",
+    "n": 672,
+    "distinct": 615,
+    "nonzero_fraction": 1.0,
+    "eligible": true
+  },
+  {
+    "site": "Bonn",
+    "key": "spannung",
+    "n": 672,
+    "distinct": 672,
+    "nonzero_fraction": 1.0,
+    "eligible": true
+  }
+]

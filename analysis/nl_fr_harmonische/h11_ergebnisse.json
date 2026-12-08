@@ -1,0 +1,3276 @@
+[
+  {
+    "country": "BE",
+    "market": "BE:gen:B01",
+    "label": "BE · Biomasse",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.30106627514969503,
+    "r_clock": 0.35366115786253094,
+    "r_clean": 0.0779448506949649,
+    "r_halves": [
+      -0.19037628486747485,
+      0.2752565426476754
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B01",
+    "label": "BE · Biomasse",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.3166238592989804,
+    "r_clock": 0.3708958594142604,
+    "r_clean": 0.11216942348879534,
+    "r_halves": [
+      -0.2546802420009061,
+      0.3757812380599268
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B01",
+    "label": "BE · Biomasse",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.3084816373432274,
+    "r_clock": 0.3718670117313607,
+    "r_clean": 0.1046650448016127,
+    "r_halves": [
+      -0.24449781375472915,
+      0.2583271226911865
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.1046650448016127,
+    "r_partial_prices_load_voltage": -0.11469625577205225,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B01",
+    "label": "BE · Biomasse",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.0042836566825317,
+    "r_clock": -0.03551066991401106,
+    "r_clean": -0.035646064185107934,
+    "r_halves": [
+      -0.08072042109309874,
+      -0.026793294873957277
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B04",
+    "label": "BE · Gas",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.5425105067633672,
+    "r_clock": 0.618751512722948,
+    "r_clean": 0.10206843338372715,
+    "r_halves": [
+      0.18197173946548023,
+      0.32455327686956126
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B04",
+    "label": "BE · Gas",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.5750613070667181,
+    "r_clock": 0.6462838827616318,
+    "r_clean": 0.11452439172124199,
+    "r_halves": [
+      0.21051745060992327,
+      0.4025442383092569
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B04",
+    "label": "BE · Gas",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.5594920034783387,
+    "r_clock": 0.647239385546055,
+    "r_clean": 0.12079273167057954,
+    "r_halves": [
+      0.2365731838309238,
+      0.38075213054614027
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.12079273167057954,
+    "r_partial_prices_load_voltage": -0.007899377903347696,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B04",
+    "label": "BE · Gas",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.0406596773099133,
+    "r_clock": -0.03181330720251799,
+    "r_clean": -0.03367941145190823,
+    "r_halves": [
+      -0.08732505766066792,
+      0.033049940630795464
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B06",
+    "label": "BE · Öl",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.4251252307427827,
+    "r_clock": 0.41086801116306243,
+    "r_clean": 0.2628367724246285,
+    "r_halves": [
+      -0.11516248213647523,
+      0.3179337098397763
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B06",
+    "label": "BE · Öl",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.454955701168791,
+    "r_clock": 0.43567876873710704,
+    "r_clean": 0.3380477105481636,
+    "r_halves": [
+      -0.14273852440110046,
+      0.42167447044319856
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B06",
+    "label": "BE · Öl",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.4368317203355607,
+    "r_clock": 0.43215787168611774,
+    "r_clean": 0.29570947314851637,
+    "r_halves": [
+      -0.1258349779021707,
+      0.33352747109117314
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.29570947314851637,
+    "r_partial_prices_load_voltage": -0.028509327210757485,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B06",
+    "label": "BE · Öl",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.01825762587833091,
+    "r_clock": -0.04840610193243847,
+    "r_clean": -0.04840683997358114,
+    "r_halves": [
+      -0.0731998376580555,
+      -0.056944659169784896
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B10",
+    "label": "BE · Pumpspeicher",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 248,
+    "pv_06_20": false,
+    "r_raw": 0.22580558777941231,
+    "r_clock": -0.0006700658517390088,
+    "r_clean": -0.1660465245023734,
+    "r_halves": [
+      -0.31039438625462323,
+      -0.6879896222088331
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B10",
+    "label": "BE · Pumpspeicher",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 248,
+    "pv_06_20": false,
+    "r_raw": 0.2548337287409174,
+    "r_clock": -0.014717362818609267,
+    "r_clean": -0.2517925634922668,
+    "r_halves": [
+      -0.32670801928424714,
+      -0.7335075943837268
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B10",
+    "label": "BE · Pumpspeicher",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 218,
+    "pv_06_20": false,
+    "r_raw": 0.21184994551766678,
+    "r_clock": -0.03405325478569238,
+    "r_clean": -0.29177894250023106,
+    "r_halves": [
+      -0.47935709972869445,
+      -0.745385964330277
+    ],
+    "n_partial": 218,
+    "r_same_sample_before_price_load_voltage": -0.29177894250023106,
+    "r_partial_prices_load_voltage": -0.2776504800722453,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B10",
+    "label": "BE · Pumpspeicher",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 238,
+    "pv_06_20": false,
+    "r_raw": 0.05405080897086176,
+    "r_clock": 0.034115858890303136,
+    "r_clean": 0.03292997855133537,
+    "r_halves": [
+      -0.12456670315356701,
+      -0.09999528774794736
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B11",
+    "label": "BE · Laufwasser",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.24299278748125247,
+    "r_clock": 0.07206547227551528,
+    "r_clean": 0.07064664134057559,
+    "r_halves": [
+      -0.09470295484214315,
+      0.27602891550051384
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B11",
+    "label": "BE · Laufwasser",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.2232338918596918,
+    "r_clock": 0.07671416204540929,
+    "r_clean": 0.08042260534172364,
+    "r_halves": [
+      -0.1302081326906753,
+      0.29641045733188576
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B11",
+    "label": "BE · Laufwasser",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.24985568304347958,
+    "r_clock": 0.07685275540050107,
+    "r_clean": 0.08014146203856483,
+    "r_halves": [
+      -0.1337497359941149,
+      0.33316276261825234
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.08014146203856483,
+    "r_partial_prices_load_voltage": -0.07954367015498703,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B11",
+    "label": "BE · Laufwasser",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.0660794420510028,
+    "r_clock": 0.005900909419883653,
+    "r_clean": 0.005645892009206884,
+    "r_halves": [
+      0.05714436129207036,
+      -0.016282034123300895
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B14",
+    "label": "BE · Kernenergie",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.08201891563394491,
+    "r_clock": -0.15873815158555835,
+    "r_clean": 0.11595154167629086,
+    "r_halves": [
+      0.1540454148822454,
+      -0.055053581159371846
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B14",
+    "label": "BE · Kernenergie",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.10022891971167071,
+    "r_clock": -0.17883654350732328,
+    "r_clean": 0.09596381160944269,
+    "r_halves": [
+      0.15374289340010272,
+      -0.03094267424048676
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B14",
+    "label": "BE · Kernenergie",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.08437128344639769,
+    "r_clock": -0.16740887774744004,
+    "r_clean": 0.1416763907552367,
+    "r_halves": [
+      0.19273132111349298,
+      -0.06022627414539099
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.1416763907552367,
+    "r_partial_prices_load_voltage": 0.18393962872235148,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B14",
+    "label": "BE · Kernenergie",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.08882153730020528,
+    "r_clock": 0.08591488876846369,
+    "r_clean": 0.0869811632125924,
+    "r_halves": [
+      0.09469249517824782,
+      0.09671713478254937
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B16",
+    "label": "BE · PV",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.18194573340098735,
+    "r_clock": -0.11309263082772082,
+    "r_clean": -0.04901009807043122,
+    "r_halves": [
+      0.08784325718467047,
+      -0.17604833148783122
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B16",
+    "label": "BE · PV",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.1896710151509339,
+    "r_clock": -0.1139840037767599,
+    "r_clean": -0.0568820504658268,
+    "r_halves": [
+      0.12432195852026802,
+      -0.22817410723090448
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B16",
+    "label": "BE · PV",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.1703744704264517,
+    "r_clock": -0.12095197295580612,
+    "r_clean": -0.0748330213452247,
+    "r_halves": [
+      0.07250799811346259,
+      -0.22354659218574258
+    ],
+    "n_partial": 392,
+    "r_same_sample_before_price_load_voltage": -0.0748330213452247,
+    "r_partial_prices_load_voltage": -0.12535930434693468,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B16",
+    "label": "BE · PV",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": 0.05205918721971653,
+    "r_clock": -0.0064446103340295375,
+    "r_clean": -0.006450339166849503,
+    "r_halves": [
+      -0.014507093055795952,
+      -0.01574838060854322
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B17",
+    "label": "BE · Abfall",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.07983745898467562,
+    "r_clock": -0.2227727355017792,
+    "r_clean": -0.29597596795359854,
+    "r_halves": [
+      -0.2879981425335627,
+      -0.27490830395356725
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B17",
+    "label": "BE · Abfall",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.07824220711914233,
+    "r_clock": -0.22801909329057352,
+    "r_clean": -0.3056189789084146,
+    "r_halves": [
+      -0.3329978381575428,
+      -0.3337886076771119
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B17",
+    "label": "BE · Abfall",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.08519363028425087,
+    "r_clock": -0.23713649848133084,
+    "r_clean": -0.326763257913991,
+    "r_halves": [
+      -0.35588083962644956,
+      -0.30787907618923566
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.326763257913991,
+    "r_partial_prices_load_voltage": -0.17052137937621645,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B17",
+    "label": "BE · Abfall",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": -0.02066800172718116,
+    "r_clock": -0.02033424558072049,
+    "r_clean": -0.019783474325151908,
+    "r_halves": [
+      0.004315881371300303,
+      -0.12068515993401331
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B18",
+    "label": "BE · Offshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 632,
+    "pv_06_20": false,
+    "r_raw": -0.133930568025537,
+    "r_clock": -0.31790342874045296,
+    "r_clean": -0.19368317359458476,
+    "r_halves": [
+      -0.3529928246445006,
+      -0.25490413415486135
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B18",
+    "label": "BE · Offshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 629,
+    "pv_06_20": false,
+    "r_raw": -0.13503707656265293,
+    "r_clock": -0.33429664557675876,
+    "r_clean": -0.21602366510012802,
+    "r_halves": [
+      -0.4316399042460994,
+      -0.33197213036250167
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B18",
+    "label": "BE · Offshore-Wind",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 620,
+    "pv_06_20": false,
+    "r_raw": -0.1406721101115934,
+    "r_clock": -0.3263102222233424,
+    "r_clean": -0.21307975198248194,
+    "r_halves": [
+      -0.4566566217905634,
+      -0.30953754578707154
+    ],
+    "n_partial": 620,
+    "r_same_sample_before_price_load_voltage": -0.21307975198248194,
+    "r_partial_prices_load_voltage": -0.08438878973358294,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B18",
+    "label": "BE · Offshore-Wind",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 628,
+    "pv_06_20": false,
+    "r_raw": 0.003732469184177992,
+    "r_clock": -0.042162909450468876,
+    "r_clean": -0.04304001551734578,
+    "r_halves": [
+      -0.08855047805428573,
+      0.021034947043260272
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B19",
+    "label": "BE · Onshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.2647140490755392,
+    "r_clock": -0.46743883882409204,
+    "r_clean": -0.20684721785450302,
+    "r_halves": [
+      -0.2844620282378664,
+      -0.17761785598711605
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B19",
+    "label": "BE · Onshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.265531172480265,
+    "r_clock": -0.49362570100342423,
+    "r_clean": -0.24473914643042038,
+    "r_halves": [
+      -0.36601730138888583,
+      -0.24231070553653292
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B19",
+    "label": "BE · Onshore-Wind",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.2726601961022111,
+    "r_clock": -0.48726320909456494,
+    "r_clean": -0.23809230989561708,
+    "r_halves": [
+      -0.3634188820938815,
+      -0.21861412485473292
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.23809230989561708,
+    "r_partial_prices_load_voltage": -0.06542492825164184,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B19",
+    "label": "BE · Onshore-Wind",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.009255600537345181,
+    "r_clock": -0.03684234164457296,
+    "r_clean": -0.036097441323367216,
+    "r_halves": [
+      0.019937439412494047,
+      -0.07660955504033498
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B20",
+    "label": "BE · Sonstige",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.20565403127680484,
+    "r_clock": -0.19144538584904766,
+    "r_clean": -0.05907517715260542,
+    "r_halves": [
+      0.47601414934513225,
+      -0.01833183702811687
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B20",
+    "label": "BE · Sonstige",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.21528246625836522,
+    "r_clock": -0.20299340307297953,
+    "r_clean": -0.06877308230046804,
+    "r_halves": [
+      0.568193141274375,
+      -0.03512476936147589
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B20",
+    "label": "BE · Sonstige",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.21161754753589798,
+    "r_clock": -0.20056025890127824,
+    "r_clean": -0.058539080434002806,
+    "r_halves": [
+      0.5682422408369,
+      -0.023919379393915224
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.058539080434002806,
+    "r_partial_prices_load_voltage": 0.1970320112184421,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B20",
+    "label": "BE · Sonstige",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.010871454716522734,
+    "r_clock": 0.0118051868233508,
+    "r_clean": 0.011807768189630148,
+    "r_halves": [
+      -0.01757417962213266,
+      0.05537473211667446
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B25",
+    "label": "BE · Speicher B25",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.4461656312061757,
+    "r_clock": 0.10324795301067008,
+    "r_clean": 0.11340920917749325,
+    "r_halves": [
+      -0.11638529493189004,
+      0.14735305117459402
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B25",
+    "label": "BE · Speicher B25",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.4671634087805977,
+    "r_clock": 0.08296903042132438,
+    "r_clean": 0.0820582585390645,
+    "r_halves": [
+      -0.12706397193913074,
+      0.17367266321601804
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B25",
+    "label": "BE · Speicher B25",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.47338924722805603,
+    "r_clock": 0.1109129339809709,
+    "r_clean": 0.12326524472710543,
+    "r_halves": [
+      -0.11787642109164442,
+      0.19200193424277806
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.12326524472710543,
+    "r_partial_prices_load_voltage": -0.1672368626526353,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B25",
+    "label": "BE · Speicher B25",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.02481409839897147,
+    "r_clock": 0.0058439340733255985,
+    "r_clean": 0.005825126315157507,
+    "r_halves": [
+      -0.0930067359921454,
+      -0.09341436467425933
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:price",
+    "label": "BE · Day-Ahead-Preis",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.7160896805640992,
+    "r_clock": 0.6824468944950816,
+    "r_clean": 0.4964354242817687,
+    "r_halves": [
+      0.15513805572874795,
+      0.16493743183436102
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:price",
+    "label": "BE · Day-Ahead-Preis",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.7521522143357239,
+    "r_clock": 0.7120916173040017,
+    "r_clean": 0.5425735002267971,
+    "r_halves": [
+      0.2165286952124575,
+      0.2256346137287478
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:price",
+    "label": "BE · Day-Ahead-Preis",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.7391174220814544,
+    "r_clock": 0.7139414598937437,
+    "r_clean": 0.5483245403469154,
+    "r_halves": [
+      0.2028226921228903,
+      0.20905357760823295
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:price",
+    "label": "BE · Day-Ahead-Preis",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.07516562401031603,
+    "r_clock": 0.01238822251523857,
+    "r_clean": 0.01219762792071984,
+    "r_halves": [
+      -0.061046363920156374,
+      0.04992738879202283
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:balancing_price_A04",
+    "label": "BE · Ausgleichsenergie Überschuss",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.6372884927497954,
+    "r_clock": 0.6535307283946977,
+    "r_clean": 0.43769692004333993,
+    "r_halves": [
+      0.20199991333100034,
+      0.2517636417626132
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:balancing_price_A04",
+    "label": "BE · Ausgleichsenergie Überschuss",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.6545669778664431,
+    "r_clock": 0.6774295535143261,
+    "r_clean": 0.46724232353031725,
+    "r_halves": [
+      0.2436446355877541,
+      0.32072759489412744
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:balancing_price_A04",
+    "label": "BE · Ausgleichsenergie Überschuss",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.6919315863555265,
+    "r_clock": 0.7214580622785066,
+    "r_clean": 0.5445532186882072,
+    "r_halves": [
+      0.2989427101762332,
+      0.36502766403533554
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:balancing_price_A04",
+    "label": "BE · Ausgleichsenergie Überschuss",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.00418909473323839,
+    "r_clock": -0.007522599828073581,
+    "r_clean": -0.0075552928620446535,
+    "r_halves": [
+      -0.06686171414822543,
+      0.011735347528825268
+    ]
+  },
+  {
+    "country": "BE",
+    "market": "BE:balancing_price_A04",
+    "label": "BE · Ausgleichsenergie Überschuss",
+    "market_op": "Minimum 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.7217082422309387,
+    "r_clock": 0.7538957128848136,
+    "r_clean": 0.5860417654863179,
+    "r_halves": [
+      0.35874551666275295,
+      0.3189621484037217
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B01",
+    "label": "NL · Biomasse",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.435397450915764,
+    "r_clock": 0.6065127454393816,
+    "r_clean": 0.05694704090099772,
+    "r_halves": [
+      -0.05284602571263371,
+      0.24579957298331806
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B01",
+    "label": "NL · Biomasse",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.4402861110151426,
+    "r_clock": 0.6252316233936173,
+    "r_clean": 0.0009915934663453855,
+    "r_halves": [
+      -0.11435519810850779,
+      0.1626065943669568
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B01",
+    "label": "NL · Biomasse",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.45086847082948744,
+    "r_clock": 0.6329931656849984,
+    "r_clean": 0.03386927357538949,
+    "r_halves": [
+      -0.08344252134150718,
+      0.2614864123579704
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.03386927357538949,
+    "r_partial_prices_load_voltage": -0.006321128847303162,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B01",
+    "label": "NL · Biomasse",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.017150111015679065,
+    "r_clock": 0.02245690799752669,
+    "r_clean": 0.022317381979343513,
+    "r_halves": [
+      -0.06562510338905304,
+      0.12096665486621135
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B04",
+    "label": "NL · Gas",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.3807977137134967,
+    "r_clock": 0.5354039837354166,
+    "r_clean": -0.12748542727356907,
+    "r_halves": [
+      -0.006758961261255644,
+      0.32981647599893277
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B04",
+    "label": "NL · Gas",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.4057281691772929,
+    "r_clock": 0.558452696259334,
+    "r_clean": -0.14158603146855625,
+    "r_halves": [
+      0.002143022657570491,
+      0.38919338531313935
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B04",
+    "label": "NL · Gas",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.395732704893524,
+    "r_clock": 0.5619405772684358,
+    "r_clean": -0.1312062254047285,
+    "r_halves": [
+      0.0008034490076552664,
+      0.3862387283438768
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.1312062254047285,
+    "r_partial_prices_load_voltage": -0.08495040112995603,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B04",
+    "label": "NL · Gas",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.013134708683259265,
+    "r_clock": -0.03398922093008295,
+    "r_clean": -0.03643077057344853,
+    "r_halves": [
+      -0.005000605739622994,
+      0.07059542924010963
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B05",
+    "label": "NL · Steinkohle",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.028450839444966958,
+    "r_clock": 0.13820884042167017,
+    "r_clean": 0.2452275586587585,
+    "r_halves": [
+      0.3964845611506275,
+      0.10774931759629224
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B05",
+    "label": "NL · Steinkohle",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.04874027780122872,
+    "r_clock": 0.15637479944621988,
+    "r_clean": 0.2917627706203059,
+    "r_halves": [
+      0.48457940265162897,
+      0.09989059920895224
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B05",
+    "label": "NL · Steinkohle",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.03189270267875587,
+    "r_clock": 0.1475115546864708,
+    "r_clean": 0.28837999808096965,
+    "r_halves": [
+      0.4991937571155644,
+      0.12426760001055394
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.28837999808096965,
+    "r_partial_prices_load_voltage": 0.08424037546609917,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B05",
+    "label": "NL · Steinkohle",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.0039425412027102435,
+    "r_clock": -0.013724152570005085,
+    "r_clean": -0.013691186287276096,
+    "r_halves": [
+      -0.005735798772729448,
+      0.035329682806893525
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B14",
+    "label": "NL · Kernenergie",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.08988962987353312,
+    "r_clock": -0.1524386370782378,
+    "r_clean": -0.057221695817948906,
+    "r_halves": [
+      -0.019196494997568012,
+      0.06835903046050627
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B14",
+    "label": "NL · Kernenergie",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.1185303295042036,
+    "r_clock": -0.17126705261453587,
+    "r_clean": -0.07691564787579087,
+    "r_halves": [
+      -0.03416215666158501,
+      0.011538053331444633
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B14",
+    "label": "NL · Kernenergie",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.11192798115008501,
+    "r_clock": -0.1888431330692871,
+    "r_clean": -0.07684634096444043,
+    "r_halves": [
+      -0.015783740032547965,
+      0.032809848811825984
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.07684634096444043,
+    "r_partial_prices_load_voltage": 0.017930123790425277,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B14",
+    "label": "NL · Kernenergie",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.02041447323896629,
+    "r_clock": -7.03581224101946e-05,
+    "r_clean": -4.591171030018335e-05,
+    "r_halves": [
+      -0.05302511576333232,
+      0.13822964633432927
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B16",
+    "label": "NL · PV",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.1803836510726526,
+    "r_clock": -0.07722878610997883,
+    "r_clean": 0.08266574779127787,
+    "r_halves": [
+      0.10825350391850588,
+      -0.29576397314789893
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B16",
+    "label": "NL · PV",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.1840592166804859,
+    "r_clock": -0.08046569163014915,
+    "r_clean": 0.07781646026641238,
+    "r_halves": [
+      0.11696801692952359,
+      -0.4302145499165367
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B16",
+    "label": "NL · PV",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.16356895006438935,
+    "r_clock": -0.0827439313387022,
+    "r_clean": 0.084135415107142,
+    "r_halves": [
+      0.08128366231823296,
+      -0.37104284852218805
+    ],
+    "n_partial": 392,
+    "r_same_sample_before_price_load_voltage": 0.084135415107142,
+    "r_partial_prices_load_voltage": 0.18412237823508082,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B16",
+    "label": "NL · PV",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.08062517153813978,
+    "r_clock": -0.06709130419340009,
+    "r_clean": -0.06715094393040132,
+    "r_halves": [
+      -0.013751172230862007,
+      -0.11869701141595992
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B17",
+    "label": "NL · Abfall",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.11746075723900778,
+    "r_clock": -0.012489431937829285,
+    "r_clean": -0.14394088569014116,
+    "r_halves": [
+      -0.05518443242490433,
+      -0.06265070417019598
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B17",
+    "label": "NL · Abfall",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.1328534399295927,
+    "r_clock": -0.027387018177540332,
+    "r_clean": -0.16599626951552274,
+    "r_halves": [
+      -0.06779836210862285,
+      -0.09063560009380948
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B17",
+    "label": "NL · Abfall",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.1181407868558051,
+    "r_clock": -0.014155675939527533,
+    "r_clean": -0.15447611132058142,
+    "r_halves": [
+      -0.05922070984587024,
+      -0.09154915441753923
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.15447611132058142,
+    "r_partial_prices_load_voltage": -0.022604214318555284,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B17",
+    "label": "NL · Abfall",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.028455596564318245,
+    "r_clock": 0.011844032305491145,
+    "r_clean": 0.012112771724902808,
+    "r_halves": [
+      0.006578984173971761,
+      0.14424526364964227
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B18",
+    "label": "NL · Offshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.21630607229167523,
+    "r_clock": -0.432187436811972,
+    "r_clean": -0.18221353452848182,
+    "r_halves": [
+      -0.3317118265825961,
+      -0.14929664244600666
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B18",
+    "label": "NL · Offshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.2231492104154576,
+    "r_clock": -0.4535342630526992,
+    "r_clean": -0.2041896861055915,
+    "r_halves": [
+      -0.4156128421218686,
+      -0.193813673952939
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B18",
+    "label": "NL · Offshore-Wind",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.22299149468628768,
+    "r_clock": -0.45137901725645957,
+    "r_clean": -0.20404998633243718,
+    "r_halves": [
+      -0.4210437524175743,
+      -0.19300211411683635
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.20404998633243718,
+    "r_partial_prices_load_voltage": -0.0938728260080145,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B18",
+    "label": "NL · Offshore-Wind",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": -0.025774904426917464,
+    "r_clock": -0.022945758703337208,
+    "r_clean": -0.021736246356175576,
+    "r_halves": [
+      -0.07878511312833728,
+      0.010518222879360677
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B19",
+    "label": "NL · Onshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.2883401619968932,
+    "r_clock": -0.45986013060278075,
+    "r_clean": -0.1075668532205655,
+    "r_halves": [
+      -0.2059426472928993,
+      0.026968672873583274
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B19",
+    "label": "NL · Onshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.2939867700039755,
+    "r_clock": -0.4811700173163466,
+    "r_clean": -0.11617685470950079,
+    "r_halves": [
+      -0.27213339954273996,
+      0.025255367051676466
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B19",
+    "label": "NL · Onshore-Wind",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.29721952422102316,
+    "r_clock": -0.4832832928320554,
+    "r_clean": -0.12550876441112652,
+    "r_halves": [
+      -0.271419997169544,
+      0.006532527797281727
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.12550876441112652,
+    "r_partial_prices_load_voltage": -0.010187302239353702,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B19",
+    "label": "NL · Onshore-Wind",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.05732115263276424,
+    "r_clock": 0.02940026446208146,
+    "r_clean": 0.030697306868700147,
+    "r_halves": [
+      -0.03936445675389787,
+      0.10893321105078173
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B20",
+    "label": "NL · Sonstige",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.03618286476156751,
+    "r_clock": -0.008287382483312388,
+    "r_clean": -0.11738380681001265,
+    "r_halves": [
+      -0.1021474741424079,
+      -0.15634262055406273
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B20",
+    "label": "NL · Sonstige",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.0581221774330312,
+    "r_clock": -0.028344987378199262,
+    "r_clean": -0.15114548706502817,
+    "r_halves": [
+      -0.14760612730346812,
+      -0.17706051190605945
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B20",
+    "label": "NL · Sonstige",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.03791066508856964,
+    "r_clock": -0.01061130827390239,
+    "r_clean": -0.13709017794996273,
+    "r_halves": [
+      -0.12749979211396378,
+      -0.19042975867876163
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.13709017794996273,
+    "r_partial_prices_load_voltage": -0.09117329606521486,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B20",
+    "label": "NL · Sonstige",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.03322195587362191,
+    "r_clock": 0.01221466442922195,
+    "r_clean": 0.012407346290243369,
+    "r_halves": [
+      0.00909390013265715,
+      0.04620428620109991
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:price",
+    "label": "NL · Day-Ahead-Preis",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.7283442297090391,
+    "r_clock": 0.6851685281161298,
+    "r_clean": 0.4963694389684135,
+    "r_halves": [
+      0.20357542841595125,
+      0.11696236996326846
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:price",
+    "label": "NL · Day-Ahead-Preis",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.7651354928067338,
+    "r_clock": 0.7172650130459605,
+    "r_clean": 0.5494252736924681,
+    "r_halves": [
+      0.2752834802525842,
+      0.19295275869199935
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:price",
+    "label": "NL · Day-Ahead-Preis",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.7507869899256499,
+    "r_clock": 0.7160119241953667,
+    "r_clean": 0.5446448026325985,
+    "r_halves": [
+      0.24782310303372018,
+      0.16956095313770952
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:price",
+    "label": "NL · Day-Ahead-Preis",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.08642517443800303,
+    "r_clock": 0.013740232925565008,
+    "r_clean": 0.013541782769603732,
+    "r_halves": [
+      -0.0044992736249230255,
+      -0.048981825498685586
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:balancing_price_A04",
+    "label": "NL · Ausgleichsenergie Überschuss",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.6321379669663151,
+    "r_clock": 0.649728605937215,
+    "r_clean": 0.39611861342388216,
+    "r_halves": [
+      0.4136363796749343,
+      -0.06286112124464482
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:balancing_price_A04",
+    "label": "NL · Ausgleichsenergie Überschuss",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.671011506859186,
+    "r_clock": 0.6898845739229079,
+    "r_clean": 0.45422457701022645,
+    "r_halves": [
+      0.4485459075421446,
+      0.08114101995025405
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:balancing_price_A04",
+    "label": "NL · Ausgleichsenergie Überschuss",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.7636179220135058,
+    "r_clock": 0.7986903856960753,
+    "r_clean": 0.5845132205674118,
+    "r_halves": [
+      0.5738654389254472,
+      -0.029398902621094677
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:balancing_price_A04",
+    "label": "NL · Ausgleichsenergie Überschuss",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.05247408512662449,
+    "r_clock": 0.04248289456824804,
+    "r_clean": 0.04242953419106722,
+    "r_halves": [
+      0.11648013991173986,
+      -0.08929065775630156
+    ]
+  },
+  {
+    "country": "NL",
+    "market": "NL:balancing_price_A04",
+    "label": "NL · Ausgleichsenergie Überschuss",
+    "market_op": "Minimum 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.6681497291089714,
+    "r_clock": 0.7189109680817445,
+    "r_clean": 0.47339367616512795,
+    "r_halves": [
+      0.5151710947444786,
+      -0.06384890076805683
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B01",
+    "label": "FR · Biomasse",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.21530149839828716,
+    "r_clock": -0.33046125829120704,
+    "r_clean": -0.09590501557447637,
+    "r_halves": [
+      -0.04700979908864213,
+      -0.13366547611912152
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B01",
+    "label": "FR · Biomasse",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.24286754906299968,
+    "r_clock": -0.3611028499309151,
+    "r_clean": -0.1332123805680554,
+    "r_halves": [
+      -0.11009238020901373,
+      -0.20614960682417197
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B01",
+    "label": "FR · Biomasse",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.2473809808255679,
+    "r_clock": -0.3738394932584056,
+    "r_clean": -0.12558586167672192,
+    "r_halves": [
+      -0.10289785418099999,
+      -0.16153768262252358
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.12558586167672192,
+    "r_partial_prices_load_voltage": 0.04082534110158112,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B01",
+    "label": "FR · Biomasse",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.05208576277380283,
+    "r_clock": 0.0349167892878092,
+    "r_clean": 0.03495993610565624,
+    "r_halves": [
+      0.05671612516550917,
+      0.02305546853222442
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B04",
+    "label": "FR · Gas",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.5019569487088674,
+    "r_clock": 0.5387008480952453,
+    "r_clean": -0.11712693345672102,
+    "r_halves": [
+      -0.15174506890385023,
+      0.2812707112979066
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B04",
+    "label": "FR · Gas",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.5353492295784696,
+    "r_clock": 0.5620652742404111,
+    "r_clean": -0.12946249952841168,
+    "r_halves": [
+      -0.13066764081131832,
+      0.3503134243746413
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B04",
+    "label": "FR · Gas",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.5181311955477502,
+    "r_clock": 0.5642076951801608,
+    "r_clean": -0.12635995423102986,
+    "r_halves": [
+      -0.17167403538941017,
+      0.32349806721691665
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.12635995423102986,
+    "r_partial_prices_load_voltage": -0.08412950242699689,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B04",
+    "label": "FR · Gas",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.03730725692606247,
+    "r_clock": -0.04982118261124165,
+    "r_clean": -0.0520910081927359,
+    "r_halves": [
+      -0.045495166704954744,
+      0.02228077331924368
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B06",
+    "label": "FR · Öl",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.27112122124990334,
+    "r_clock": 0.23623267421423566,
+    "r_clean": 0.1266318341391484,
+    "r_halves": [
+      -0.05150516105511869,
+      0.030883278322936965
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B06",
+    "label": "FR · Öl",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.28274847832107003,
+    "r_clock": 0.245764743528158,
+    "r_clean": 0.1312943760952661,
+    "r_halves": [
+      -0.05884250714810554,
+      8.513967470564494e-05
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B06",
+    "label": "FR · Öl",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.2815780118513644,
+    "r_clock": 0.2492564237736881,
+    "r_clean": 0.1350794374735105,
+    "r_halves": [
+      -0.05493952881691985,
+      0.05109126416428197
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.1350794374735105,
+    "r_partial_prices_load_voltage": 0.018913710959284406,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B06",
+    "label": "FR · Öl",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.03604129784457934,
+    "r_clock": 0.02250446559717727,
+    "r_clean": 0.022504831226086375,
+    "r_halves": [
+      0.005848975018554602,
+      -0.07084489720444999
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B10",
+    "label": "FR · Pumpspeicher",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.5856489437277054,
+    "r_clock": 0.4843755169350513,
+    "r_clean": 0.32645962645955545,
+    "r_halves": [
+      0.03163675634057082,
+      -0.08851522575750224
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B10",
+    "label": "FR · Pumpspeicher",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.6380984841480246,
+    "r_clock": 0.5129865815644226,
+    "r_clean": 0.3687248585863487,
+    "r_halves": [
+      0.018542704102058206,
+      -0.07000886298415963
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B10",
+    "label": "FR · Pumpspeicher",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.6087279618482048,
+    "r_clock": 0.5117726852361469,
+    "r_clean": 0.35706808178407046,
+    "r_halves": [
+      0.017137661497661022,
+      -0.08349405883888363
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.35706808178407046,
+    "r_partial_prices_load_voltage": 0.27620188182859196,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B10",
+    "label": "FR · Pumpspeicher",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.0644348979423916,
+    "r_clock": 0.062150154623234324,
+    "r_clean": 0.062155427395966405,
+    "r_halves": [
+      0.13829711832812666,
+      -0.044738792260353946
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B11",
+    "label": "FR · Laufwasser",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.2722937177646867,
+    "r_clock": -0.054200538786942025,
+    "r_clean": 0.3175612054356819,
+    "r_halves": [
+      -0.220166652643446,
+      0.08834939896242348
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B11",
+    "label": "FR · Laufwasser",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.3138106472525357,
+    "r_clock": -0.05705568911227709,
+    "r_clean": 0.3397846777632326,
+    "r_halves": [
+      -0.26721452922319433,
+      0.10385599841010777
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B11",
+    "label": "FR · Laufwasser",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.27399729121429,
+    "r_clock": -0.05893988484649405,
+    "r_clean": 0.3526908055309547,
+    "r_halves": [
+      -0.2642400626000809,
+      0.12582299164378177
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.3526908055309547,
+    "r_partial_prices_load_voltage": 0.00034035377239282575,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B11",
+    "label": "FR · Laufwasser",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.12101675884562325,
+    "r_clock": 0.043940661335105866,
+    "r_clean": 0.043562014729209605,
+    "r_halves": [
+      0.12032519284414964,
+      0.06194355338472863
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B12",
+    "label": "FR · Speicherwasser",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.6539138112771946,
+    "r_clock": 0.6102866057588118,
+    "r_clean": 0.4316066775118362,
+    "r_halves": [
+      -0.004248450051907565,
+      -0.06909736401644233
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B12",
+    "label": "FR · Speicherwasser",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.7044870665334833,
+    "r_clock": 0.6508914735052678,
+    "r_clean": 0.5060763858487178,
+    "r_halves": [
+      0.023369069590380622,
+      -0.0387302026370276
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B12",
+    "label": "FR · Speicherwasser",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.6727339352224261,
+    "r_clock": 0.6382024447799486,
+    "r_clean": 0.47723874082396944,
+    "r_halves": [
+      0.011524819391514061,
+      -0.05701995260629424
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.47723874082396944,
+    "r_partial_prices_load_voltage": 0.22615498467368292,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B12",
+    "label": "FR · Speicherwasser",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.08676318667824238,
+    "r_clock": 0.0345557848826116,
+    "r_clean": 0.03444289202451711,
+    "r_halves": [
+      0.0465594140638256,
+      -0.05097149340716695
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B14",
+    "label": "FR · Kernenergie",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.35185410850138443,
+    "r_clock": -0.4953921385693748,
+    "r_clean": 0.3146404493682894,
+    "r_halves": [
+      0.32089000202963563,
+      0.19967530252522003
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B14",
+    "label": "FR · Kernenergie",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.3636998101370663,
+    "r_clock": -0.514224215217478,
+    "r_clean": 0.37185373704282,
+    "r_halves": [
+      0.4112428169374653,
+      0.19536377482407186
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B14",
+    "label": "FR · Kernenergie",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.36852293147110293,
+    "r_clock": -0.5196643992129293,
+    "r_clean": 0.35921033198742597,
+    "r_halves": [
+      0.37853437180575383,
+      0.2629710791424824
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.35921033198742597,
+    "r_partial_prices_load_voltage": 0.1566926754662309,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B14",
+    "label": "FR · Kernenergie",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.024384049878426343,
+    "r_clock": 0.024120976302242615,
+    "r_clean": 0.02405436461856621,
+    "r_halves": [
+      0.02493402037434982,
+      -0.011262552878358085
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B16",
+    "label": "FR · PV",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.15261558418285284,
+    "r_clock": -0.10496446757361864,
+    "r_clean": 0.1936039208030672,
+    "r_halves": [
+      0.07107851123280302,
+      0.049302725056550846
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B16",
+    "label": "FR · PV",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.16593240778905674,
+    "r_clock": -0.1189871075890923,
+    "r_clean": 0.18487105528630735,
+    "r_halves": [
+      0.11085741479028176,
+      0.015032833866852962
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B16",
+    "label": "FR · PV",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.12863553764024718,
+    "r_clock": -0.11357789403487506,
+    "r_clean": 0.20548697093647447,
+    "r_halves": [
+      0.15226035825380016,
+      0.07743883149123794
+    ],
+    "n_partial": 392,
+    "r_same_sample_before_price_load_voltage": 0.20548697093647447,
+    "r_partial_prices_load_voltage": 0.2054654213560097,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B16",
+    "label": "FR · PV",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 392,
+    "pv_06_20": true,
+    "r_raw": -0.04526740687117928,
+    "r_clock": 0.024768401816015678,
+    "r_clean": 0.02475918018014898,
+    "r_halves": [
+      -0.005231961853155922,
+      0.0038204032671148237
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B17",
+    "label": "FR · Abfall",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.24061527107072803,
+    "r_clock": -0.2299164432559404,
+    "r_clean": -0.05707676165796541,
+    "r_halves": [
+      0.42470247944350414,
+      0.24770619404774144
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B17",
+    "label": "FR · Abfall",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.24018256282202952,
+    "r_clock": -0.2474200823513858,
+    "r_clean": -0.07649621447880701,
+    "r_halves": [
+      0.4623319942707757,
+      0.26200766338561
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B17",
+    "label": "FR · Abfall",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.2505480204857129,
+    "r_clock": -0.24785801682663317,
+    "r_clean": -0.07377408366278433,
+    "r_halves": [
+      0.5226986345123483,
+      0.2772801145308741
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.07377408366278433,
+    "r_partial_prices_load_voltage": 0.2467761851543689,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B17",
+    "label": "FR · Abfall",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": -0.02317973286401053,
+    "r_clock": 0.01965102665179401,
+    "r_clean": 0.019513615529748327,
+    "r_halves": [
+      -0.026430553764268276,
+      0.017743267400817837
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B18",
+    "label": "FR · Offshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.2081682066738938,
+    "r_clock": -0.3527514418705873,
+    "r_clean": 0.08360061873083,
+    "r_halves": [
+      -0.2648575637303376,
+      0.03303317104751585
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B18",
+    "label": "FR · Offshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.21128103808372378,
+    "r_clock": -0.3640329264932047,
+    "r_clean": 0.09571274303758917,
+    "r_halves": [
+      -0.3459191709485599,
+      0.03544794711551728
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B18",
+    "label": "FR · Offshore-Wind",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.21491637873213498,
+    "r_clock": -0.3700322248355973,
+    "r_clean": 0.07822201170391772,
+    "r_halves": [
+      -0.3088996218750384,
+      -0.0029054347344749506
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.07822201170391772,
+    "r_partial_prices_load_voltage": 0.11879356507586725,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B18",
+    "label": "FR · Offshore-Wind",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.0015771331154671299,
+    "r_clock": 0.003275815383356274,
+    "r_clean": 0.0038488816384277813,
+    "r_halves": [
+      -0.006861511025190521,
+      0.0215127873867931
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B19",
+    "label": "FR · Onshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": -0.2859506166692212,
+    "r_clock": -0.5103217036069543,
+    "r_clean": -0.17559914889851164,
+    "r_halves": [
+      -0.31822190105581644,
+      -0.04087123297632648
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B19",
+    "label": "FR · Onshore-Wind",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.2874109459008948,
+    "r_clock": -0.5332856005631033,
+    "r_clean": -0.19663136029321462,
+    "r_halves": [
+      -0.4174143836577721,
+      -0.07758403481150239
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B19",
+    "label": "FR · Onshore-Wind",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.2938780030685144,
+    "r_clock": -0.5349976543993479,
+    "r_clean": -0.2050813685071816,
+    "r_halves": [
+      -0.4052045393005907,
+      -0.08753958988620977
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.2050813685071816,
+    "r_partial_prices_load_voltage": -0.04987107811109038,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B19",
+    "label": "FR · Onshore-Wind",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.02910950276768277,
+    "r_clock": -0.00490561383215109,
+    "r_clean": -0.003105014108141329,
+    "r_halves": [
+      -0.0011434201305894971,
+      0.030250832777984852
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B25",
+    "label": "FR · Speicher B25",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.26487933205081127,
+    "r_clock": 0.08090456723726085,
+    "r_clean": 0.0684461974534629,
+    "r_halves": [
+      0.03626339521537803,
+      -0.0133368330910287
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B25",
+    "label": "FR · Speicher B25",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.29364925459497904,
+    "r_clock": 0.08405334808321543,
+    "r_clean": 0.07251884163288044,
+    "r_halves": [
+      0.05248518727827434,
+      -0.046484210003402616
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B25",
+    "label": "FR · Speicher B25",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.30698029895927875,
+    "r_clock": 0.09918203833491278,
+    "r_clean": 0.08428124393841274,
+    "r_halves": [
+      0.04963019482664152,
+      -0.06273974209504225
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.08428124393841274,
+    "r_partial_prices_load_voltage": 0.11005012993341397,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B25",
+    "label": "FR · Speicher B25",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.02121992557381158,
+    "r_clock": 0.02308841637384935,
+    "r_clean": 0.02308863811647999,
+    "r_halves": [
+      0.07296709644865891,
+      0.05105868930944051
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B05",
+    "label": "FR · Steinkohle",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 272,
+    "pv_06_20": false,
+    "r_raw": 0.6372643863066866,
+    "r_clock": 0.07531764974423254,
+    "r_clean": 0.20054574509315246,
+    "r_halves": [
+      0.20054574509315246,
+      null
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B05",
+    "label": "FR · Steinkohle",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 272,
+    "pv_06_20": false,
+    "r_raw": 0.6653201751482423,
+    "r_clock": 0.10769587825670658,
+    "r_clean": 0.2610633727414858,
+    "r_halves": [
+      0.2610633727414858,
+      null
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B05",
+    "label": "FR · Steinkohle",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 269,
+    "pv_06_20": false,
+    "r_raw": 0.6703880989250032,
+    "r_clock": 0.09243004063886448,
+    "r_clean": 0.24944819534441212,
+    "r_halves": [
+      0.24944819534441212,
+      null
+    ],
+    "n_partial": 269,
+    "r_same_sample_before_price_load_voltage": 0.24944819534441212,
+    "r_partial_prices_load_voltage": 0.3340198155447927,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B05",
+    "label": "FR · Steinkohle",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 271,
+    "pv_06_20": false,
+    "r_raw": 0.09114585699547165,
+    "r_clock": -0.024205163782483646,
+    "r_clean": -0.024411899829659193,
+    "r_halves": [
+      -0.024411899829659193,
+      null
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:price",
+    "label": "FR · Day-Ahead-Preis",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.59978947891479,
+    "r_clock": 0.590626427843482,
+    "r_clean": 0.39422213633611164,
+    "r_halves": [
+      -0.06590354135933883,
+      0.3044963926453095
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:price",
+    "label": "FR · Day-Ahead-Preis",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.6326158360289729,
+    "r_clock": 0.6091967789994907,
+    "r_clean": 0.40655474028258165,
+    "r_halves": [
+      -0.06508704767109191,
+      0.3097882425041559
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:price",
+    "label": "FR · Day-Ahead-Preis",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.6187899505219716,
+    "r_clock": 0.6179992009582762,
+    "r_clean": 0.43315248437423615,
+    "r_halves": [
+      -0.07703461764785681,
+      0.3389781781611512
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:price",
+    "label": "FR · Day-Ahead-Preis",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.07279731036037639,
+    "r_clock": 0.0194173787393205,
+    "r_clean": 0.019258876314539448,
+    "r_halves": [
+      9.657920723379768e-06,
+      0.11306430338537955
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:balancing_price_A04",
+    "label": "FR · Ausgleichsenergie Überschuss",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Wert",
+    "site": "Bonn",
+    "n": 672,
+    "pv_06_20": false,
+    "r_raw": 0.27973655058653507,
+    "r_clock": 0.3228436687774863,
+    "r_clean": 0.02305333853843012,
+    "r_halves": [
+      -0.07313792182007674,
+      -0.011131299565473587
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:balancing_price_A04",
+    "label": "FR · Ausgleichsenergie Überschuss",
+    "market_op": "Wert",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.3111883906214256,
+    "r_clock": 0.3544162638463942,
+    "r_clean": 0.056303471166038656,
+    "r_halves": [
+      -0.030303397420598854,
+      -0.03286116672036964
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:balancing_price_A04",
+    "label": "FR · Ausgleichsenergie Überschuss",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.31259491654775484,
+    "r_clock": 0.3674601495049463,
+    "r_clean": 0.032012635305243835,
+    "r_halves": [
+      -0.10017286760045056,
+      -0.02825436468038947
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:balancing_price_A04",
+    "label": "FR · Ausgleichsenergie Überschuss",
+    "market_op": "Differenz",
+    "network": "h11",
+    "network_op": "Differenz",
+    "site": "Bonn",
+    "n": 671,
+    "pv_06_20": false,
+    "r_raw": 0.04585642119265505,
+    "r_clock": 0.03863461471333009,
+    "r_clean": 0.038624292577969545,
+    "r_halves": [
+      0.06811576588454946,
+      0.15828920491274412
+    ]
+  },
+  {
+    "country": "FR",
+    "market": "FR:balancing_price_A04",
+    "label": "FR · Ausgleichsenergie Überschuss",
+    "market_op": "Minimum 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.20843135008259855,
+    "r_clock": 0.2808191192005263,
+    "r_clean": -0.0059374332909183924,
+    "r_halves": [
+      -0.12310727300895637,
+      -0.036093441363568415
+    ]
+  }
+]

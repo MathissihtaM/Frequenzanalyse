@@ -1,0 +1,260 @@
+{
+  "rows": [
+    {
+      "site": "Mainz",
+      "country": "BE",
+      "network": "h5",
+      "n": 2880,
+      "r_clock_day": 0.158146085833922,
+      "r_partial_other_borders_load_voltage": 0.043592274990785954,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "NL signed flow",
+        "NL absolute flow",
+        "FR signed flow",
+        "FR absolute flow"
+      ]
+    },
+    {
+      "site": "Mainz",
+      "country": "NL",
+      "network": "h5",
+      "n": 2880,
+      "r_clock_day": 0.22727252842887713,
+      "r_partial_other_borders_load_voltage": 0.03223526242564085,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "BE signed flow",
+        "BE absolute flow",
+        "FR signed flow",
+        "FR absolute flow"
+      ]
+    },
+    {
+      "site": "Mainz",
+      "country": "FR",
+      "network": "h5",
+      "n": 2880,
+      "r_clock_day": 0.34909612910569837,
+      "r_partial_other_borders_load_voltage": 0.24791229772150453,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "BE signed flow",
+        "BE absolute flow",
+        "NL signed flow",
+        "NL absolute flow"
+      ]
+    },
+    {
+      "site": "Mainz",
+      "country": "BE",
+      "network": "h7",
+      "n": 2880,
+      "r_clock_day": -0.05525431069439029,
+      "r_partial_other_borders_load_voltage": -0.025511577296451274,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "NL signed flow",
+        "NL absolute flow",
+        "FR signed flow",
+        "FR absolute flow"
+      ]
+    },
+    {
+      "site": "Mainz",
+      "country": "NL",
+      "network": "h7",
+      "n": 2880,
+      "r_clock_day": -0.07774589768939366,
+      "r_partial_other_borders_load_voltage": -0.04554420736565781,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "BE signed flow",
+        "BE absolute flow",
+        "FR signed flow",
+        "FR absolute flow"
+      ]
+    },
+    {
+      "site": "Mainz",
+      "country": "FR",
+      "network": "h7",
+      "n": 2880,
+      "r_clock_day": -0.05192597099776653,
+      "r_partial_other_borders_load_voltage": 0.005359543405127184,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "BE signed flow",
+        "BE absolute flow",
+        "NL signed flow",
+        "NL absolute flow"
+      ]
+    },
+    {
+      "site": "Bonn",
+      "country": "BE",
+      "network": "h5",
+      "n": 672,
+      "r_clock_day": 0.08158573379179278,
+      "r_partial_other_borders_load_voltage": -0.04706978567827753,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "NL signed flow",
+        "NL absolute flow",
+        "FR signed flow",
+        "FR absolute flow"
+      ]
+    },
+    {
+      "site": "Bonn",
+      "country": "NL",
+      "network": "h5",
+      "n": 672,
+      "r_clock_day": 0.02703943261590025,
+      "r_partial_other_borders_load_voltage": 0.09049982023422946,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "BE signed flow",
+        "BE absolute flow",
+        "FR signed flow",
+        "FR absolute flow"
+      ]
+    },
+    {
+      "site": "Bonn",
+      "country": "FR",
+      "network": "h5",
+      "n": 672,
+      "r_clock_day": -0.022638780188595505,
+      "r_partial_other_borders_load_voltage": 0.018269925006554177,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "BE signed flow",
+        "BE absolute flow",
+        "NL signed flow",
+        "NL absolute flow"
+      ]
+    },
+    {
+      "site": "Bonn",
+      "country": "BE",
+      "network": "h7",
+      "n": 672,
+      "r_clock_day": -0.07842716576118382,
+      "r_partial_other_borders_load_voltage": 0.008585850950566853,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "NL signed flow",
+        "NL absolute flow",
+        "FR signed flow",
+        "FR absolute flow"
+      ]
+    },
+    {
+      "site": "Bonn",
+      "country": "NL",
+      "network": "h7",
+      "n": 672,
+      "r_clock_day": 0.11408813734430392,
+      "r_partial_other_borders_load_voltage": 0.22907554071712738,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "BE signed flow",
+        "BE absolute flow",
+        "FR signed flow",
+        "FR absolute flow"
+      ]
+    },
+    {
+      "site": "Bonn",
+      "country": "FR",
+      "network": "h7",
+      "n": 672,
+      "r_clock_day": -0.28845308659826757,
+      "r_partial_other_borders_load_voltage": -0.410098873264083,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "BE signed flow",
+        "BE absolute flow",
+        "NL signed flow",
+        "NL absolute flow"
+      ]
+    },
+    {
+      "site": "Bonn",
+      "country": "BE",
+      "network": "h11",
+      "n": 672,
+      "r_clock_day": -0.0812969355875554,
+      "r_partial_other_borders_load_voltage": -0.04150282531872066,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "NL signed flow",
+        "NL absolute flow",
+        "FR signed flow",
+        "FR absolute flow"
+      ]
+    },
+    {
+      "site": "Bonn",
+      "country": "NL",
+      "network": "h11",
+      "n": 672,
+      "r_clock_day": 0.24128871392724385,
+      "r_partial_other_borders_load_voltage": 0.18249827413479136,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "BE signed flow",
+        "BE absolute flow",
+        "FR signed flow",
+        "FR absolute flow"
+      ]
+    },
+    {
+      "site": "Bonn",
+      "country": "FR",
+      "network": "h11",
+      "n": 672,
+      "r_clock_day": 0.03122002976767958,
+      "r_partial_other_borders_load_voltage": -0.056699547519984114,
+      "controls": [
+        "DE load",
+        "country load",
+        "local voltage",
+        "BE signed flow",
+        "BE absolute flow",
+        "NL signed flow",
+        "NL absolute flow"
+      ]
+    }
+  ],
+  "note": "Descriptive partial correlations on identical paired observations, after clock/date effects. Conditioning on coupled flows can remove common genuine pathways; no causal identification."
+}

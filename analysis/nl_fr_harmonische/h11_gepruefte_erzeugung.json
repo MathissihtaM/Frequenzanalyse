@@ -1,0 +1,167 @@
+[
+  {
+    "country": "BE",
+    "market": "BE:gen:B17",
+    "label": "BE · Abfall",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.08519363028425087,
+    "r_clock": -0.23713649848133084,
+    "r_clean": -0.326763257913991,
+    "r_halves": [
+      -0.35588083962644956,
+      -0.30787907618923566
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.326763257913991,
+    "r_partial_prices_load_voltage": -0.17052137937621645,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ],
+    "day_bootstrap_95pct": [
+      -0.46865956729840497,
+      -0.11877048214284858
+    ],
+    "independent_ols_agrees": true
+  },
+  {
+    "country": "BE",
+    "market": "BE:gen:B19",
+    "label": "BE · Onshore-Wind",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.2726601961022111,
+    "r_clock": -0.48726320909456494,
+    "r_clean": -0.23809230989561708,
+    "r_halves": [
+      -0.3634188820938815,
+      -0.21861412485473292
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": -0.23809230989561708,
+    "r_partial_prices_load_voltage": -0.06542492825164184,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ],
+    "day_bootstrap_95pct": [
+      -0.5670314848987958,
+      0.127528818044829
+    ],
+    "independent_ols_agrees": true
+  },
+  {
+    "country": "NL",
+    "market": "NL:gen:B05",
+    "label": "NL · Steinkohle",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.03189270267875587,
+    "r_clock": 0.1475115546864708,
+    "r_clean": 0.28837999808096965,
+    "r_halves": [
+      0.4991937571155644,
+      0.12426760001055394
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.28837999808096965,
+    "r_partial_prices_load_voltage": 0.08424037546609917,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ],
+    "day_bootstrap_95pct": [
+      0.01738931720206013,
+      0.5100268456211529
+    ],
+    "independent_ols_agrees": true
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B12",
+    "label": "FR · Speicherwasser",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": 0.6727339352224261,
+    "r_clock": 0.6382024447799486,
+    "r_clean": 0.47723874082396944,
+    "r_halves": [
+      0.011524819391514061,
+      -0.05701995260629424
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.47723874082396944,
+    "r_partial_prices_load_voltage": 0.22615498467368292,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ],
+    "day_bootstrap_95pct": [
+      0.1813444381379956,
+      0.6619281335622991
+    ],
+    "independent_ols_agrees": true
+  },
+  {
+    "country": "FR",
+    "market": "FR:gen:B14",
+    "label": "FR · Kernenergie",
+    "market_op": "Mittel 1h",
+    "network": "h11",
+    "network_op": "Mittel 1h",
+    "site": "Bonn",
+    "n": 669,
+    "pv_06_20": false,
+    "r_raw": -0.36852293147110293,
+    "r_clock": -0.5196643992129293,
+    "r_clean": 0.35921033198742597,
+    "r_halves": [
+      0.37853437180575383,
+      0.2629710791424824
+    ],
+    "n_partial": 669,
+    "r_same_sample_before_price_load_voltage": 0.35921033198742597,
+    "r_partial_prices_load_voltage": 0.1566926754662309,
+    "partial_controls": [
+      "country_DA",
+      "country_AEP",
+      "country_load",
+      "DE_load",
+      "local_voltage"
+    ],
+    "day_bootstrap_95pct": [
+      0.08954479034861287,
+      0.506814286012349
+    ],
+    "independent_ols_agrees": true
+  }
+]

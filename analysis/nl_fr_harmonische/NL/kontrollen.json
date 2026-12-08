@@ -1,0 +1,473 @@
+{
+  "input_fingerprints_match": true,
+  "primary_flow_independent_ols": [
+    {
+      "site": "Mainz",
+      "network": "h5",
+      "n": 2880,
+      "r_independent_ols": 0.22727252842887719,
+      "r_saved": 0.22727252842887707
+    },
+    {
+      "site": "Mainz",
+      "network": "h7",
+      "n": 2880,
+      "r_independent_ols": -0.07774589768939366,
+      "r_saved": -0.07774589768939362
+    },
+    {
+      "site": "Bonn",
+      "network": "h5",
+      "n": 672,
+      "r_independent_ols": 0.027039432615900277,
+      "r_saved": 0.027039432615900267
+    },
+    {
+      "site": "Bonn",
+      "network": "h7",
+      "n": 672,
+      "r_independent_ols": 0.11408813734430384,
+      "r_saved": 0.1140881373443039
+    }
+  ],
+  "focused_market_checks": [
+    {
+      "site": "Mainz",
+      "market": "NL:gen:B04",
+      "market_op": "Wert",
+      "network": "h5",
+      "network_op": "Betrag",
+      "n": 2880,
+      "r_clean": -0.2932732766757329,
+      "day_bootstrap_95pct": [
+        -0.4619788935183914,
+        -0.06747934657280935
+      ]
+    },
+    {
+      "site": "Mainz",
+      "market": "NL:Gas+Kohle+Biomasse/Last",
+      "market_op": "Mittel 1h",
+      "network": "h5",
+      "network_op": "Betrag",
+      "n": 2877,
+      "r_clean": -0.20227616105161977,
+      "day_bootstrap_95pct": [
+        -0.38525857095289007,
+        0.006673043599720544
+      ]
+    },
+    {
+      "site": "Mainz",
+      "market": "NL:PV/Last",
+      "market_op": "Wert",
+      "network": "h7",
+      "network_op": "Betrag",
+      "n": 1680,
+      "r_clean": -0.10404787184137752,
+      "day_bootstrap_95pct": [
+        -0.24292159974996444,
+        0.025923393704671716
+      ]
+    },
+    {
+      "site": "Bonn",
+      "market": "NL:gen:B04",
+      "market_op": "Wert",
+      "network": "h5",
+      "network_op": "Betrag",
+      "n": 672,
+      "r_clean": -0.5220040280579202,
+      "day_bootstrap_95pct": [
+        -0.7523666664673146,
+        -0.015146160024907235
+      ]
+    },
+    {
+      "site": "Bonn",
+      "market": "NL:Gas+Kohle+Biomasse/Last",
+      "market_op": "Mittel 1h",
+      "network": "h5",
+      "network_op": "Betrag",
+      "n": 669,
+      "r_clean": -0.3437689539026373,
+      "day_bootstrap_95pct": [
+        -0.6834557477511521,
+        0.19778128871616257
+      ]
+    },
+    {
+      "site": "Bonn",
+      "market": "NL:PV/Last",
+      "market_op": "Wert",
+      "network": "h7",
+      "network_op": "Betrag",
+      "n": 392,
+      "r_clean": -0.3431270386200399,
+      "day_bootstrap_95pct": [
+        -0.4944907653326106,
+        -0.008481425207355599
+      ]
+    },
+    {
+      "site": "Bonn",
+      "market": "NL:price",
+      "market_op": "Mittel 1h",
+      "network": "h11",
+      "network_op": "Mittel 1h",
+      "n": 669,
+      "r_clean": 0.5446448026325985,
+      "day_bootstrap_95pct": [
+        0.18776559804815418,
+        0.7512729451937064
+      ]
+    }
+  ],
+  "mainz_separate_seven_day_blocks": [
+    {
+      "network": "h5",
+      "flow_operator": "Wert",
+      "block": 1,
+      "local_days": [
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07"
+      ],
+      "n": 672,
+      "r_raw": 0.13943026369775277,
+      "r_clean": 0.14029813583046483
+    },
+    {
+      "network": "h5",
+      "flow_operator": "Wert",
+      "block": 2,
+      "local_days": [
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14"
+      ],
+      "n": 672,
+      "r_raw": 0.188793827785369,
+      "r_clean": 0.37123696320642435
+    },
+    {
+      "network": "h5",
+      "flow_operator": "Wert",
+      "block": 3,
+      "local_days": [
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21"
+      ],
+      "n": 672,
+      "r_raw": -0.2850247624893881,
+      "r_clean": 0.1248738305118863
+    },
+    {
+      "network": "h5",
+      "flow_operator": "Wert",
+      "block": 4,
+      "local_days": [
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28"
+      ],
+      "n": 676,
+      "r_raw": 0.20736526894990054,
+      "r_clean": -0.014701650037001026
+    },
+    {
+      "network": "h5",
+      "flow_operator": "Betrag",
+      "block": 1,
+      "local_days": [
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07"
+      ],
+      "n": 672,
+      "r_raw": -0.13304233210013997,
+      "r_clean": -0.20228417592642822
+    },
+    {
+      "network": "h5",
+      "flow_operator": "Betrag",
+      "block": 2,
+      "local_days": [
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14"
+      ],
+      "n": 672,
+      "r_raw": 0.04872531798098046,
+      "r_clean": 0.16255271671910934
+    },
+    {
+      "network": "h5",
+      "flow_operator": "Betrag",
+      "block": 3,
+      "local_days": [
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21"
+      ],
+      "n": 672,
+      "r_raw": -0.18337227614555923,
+      "r_clean": -0.164422217686236
+    },
+    {
+      "network": "h5",
+      "flow_operator": "Betrag",
+      "block": 4,
+      "local_days": [
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28"
+      ],
+      "n": 676,
+      "r_raw": 0.017902238618106272,
+      "r_clean": 0.00819742394735117
+    },
+    {
+      "network": "h7",
+      "flow_operator": "Wert",
+      "block": 1,
+      "local_days": [
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07"
+      ],
+      "n": 672,
+      "r_raw": -0.15695442517377856,
+      "r_clean": -0.3280757947910795
+    },
+    {
+      "network": "h7",
+      "flow_operator": "Wert",
+      "block": 2,
+      "local_days": [
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14"
+      ],
+      "n": 672,
+      "r_raw": -0.2565051904007578,
+      "r_clean": 0.013387710993214667
+    },
+    {
+      "network": "h7",
+      "flow_operator": "Wert",
+      "block": 3,
+      "local_days": [
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21"
+      ],
+      "n": 672,
+      "r_raw": 0.07607051941358653,
+      "r_clean": 0.05540966499322513
+    },
+    {
+      "network": "h7",
+      "flow_operator": "Wert",
+      "block": 4,
+      "local_days": [
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28"
+      ],
+      "n": 676,
+      "r_raw": -0.10102111964095191,
+      "r_clean": -0.10005495849267936
+    },
+    {
+      "network": "h7",
+      "flow_operator": "Betrag",
+      "block": 1,
+      "local_days": [
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07"
+      ],
+      "n": 672,
+      "r_raw": 0.029234588784915163,
+      "r_clean": 0.05672570158498843
+    },
+    {
+      "network": "h7",
+      "flow_operator": "Betrag",
+      "block": 2,
+      "local_days": [
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14"
+      ],
+      "n": 672,
+      "r_raw": -0.1446752804125863,
+      "r_clean": -0.11914984631204183
+    },
+    {
+      "network": "h7",
+      "flow_operator": "Betrag",
+      "block": 3,
+      "local_days": [
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21"
+      ],
+      "n": 672,
+      "r_raw": 0.10160887093762609,
+      "r_clean": 0.1981968374791052
+    },
+    {
+      "network": "h7",
+      "flow_operator": "Betrag",
+      "block": 4,
+      "local_days": [
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28"
+      ],
+      "n": 676,
+      "r_raw": 0.10861371623337203,
+      "r_clean": 0.1832608332407885
+    }
+  ],
+  "daily_mean_diagnostics": [
+    {
+      "site": "Mainz",
+      "network": "h5",
+      "flow_operator": "Wert",
+      "calendar_days": 30,
+      "r_daily_means": 0.026915388273331252
+    },
+    {
+      "site": "Mainz",
+      "network": "h5",
+      "flow_operator": "Betrag",
+      "calendar_days": 30,
+      "r_daily_means": -0.11290602331523775
+    },
+    {
+      "site": "Mainz",
+      "network": "h7",
+      "flow_operator": "Wert",
+      "calendar_days": 30,
+      "r_daily_means": -0.005136058622830818
+    },
+    {
+      "site": "Mainz",
+      "network": "h7",
+      "flow_operator": "Betrag",
+      "calendar_days": 30,
+      "r_daily_means": 0.19789519194108646
+    },
+    {
+      "site": "Bonn",
+      "network": "h5",
+      "flow_operator": "Wert",
+      "calendar_days": 7,
+      "r_daily_means": 0.7956225971436113
+    },
+    {
+      "site": "Bonn",
+      "network": "h5",
+      "flow_operator": "Betrag",
+      "calendar_days": 7,
+      "r_daily_means": 0.29237460306545054
+    },
+    {
+      "site": "Bonn",
+      "network": "h7",
+      "flow_operator": "Wert",
+      "calendar_days": 7,
+      "r_daily_means": -0.9418232580197481
+    },
+    {
+      "site": "Bonn",
+      "network": "h7",
+      "flow_operator": "Betrag",
+      "calendar_days": 7,
+      "r_daily_means": 0.014848610158981685
+    },
+    {
+      "site": "Bonn",
+      "network": "h11",
+      "flow_operator": "Wert",
+      "calendar_days": 7,
+      "r_daily_means": -0.8689335193075195
+    },
+    {
+      "site": "Bonn",
+      "network": "h11",
+      "flow_operator": "Betrag",
+      "calendar_days": 7,
+      "r_daily_means": -0.2918629703009758
+    }
+  ],
+  "note": "Daily-mean correlations use only 7/30 dates. Week blocks and day bootstrap are descriptive, not location/season identification or multiplicity correction."
+}

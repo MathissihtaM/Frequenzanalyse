@@ -1,0 +1,30 @@
+[
+  {
+    "country": "NL",
+    "site": "mainz",
+    "n": 2880,
+    "r_entsoe_vs_elia_border": 0.9999575579693895,
+    "mean_abs_difference_MW": 1.7551645843749997
+  },
+  {
+    "country": "NL",
+    "site": "bonn",
+    "n": 672,
+    "r_entsoe_vs_elia_border": 0.9998772284781017,
+    "mean_abs_difference_MW": 8.447946428571427
+  },
+  {
+    "country": "FR",
+    "site": "mainz",
+    "n": 2880,
+    "r_entsoe_vs_elia_border": 0.99999982095312,
+    "mean_abs_difference_MW": 0.04239306041666694
+  },
+  {
+    "country": "FR",
+    "site": "bonn",
+    "n": 672,
+    "r_entsoe_vs_elia_border": 1.0,
+    "mean_abs_difference_MW": 0.0
+  }
+]

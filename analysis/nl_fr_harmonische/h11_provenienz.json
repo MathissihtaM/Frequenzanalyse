@@ -1,0 +1,12 @@
+{
+  "inputs_sha256": {
+    "analysis\\breite_suche\\harmonische\\marktdaten.json.gz": "fa44a04b43be07214c66e31397efec8f635c063ce7a3d77d5fcdf982f4ea1518",
+    "editor\\web\\public\\lokal\\h11.json": "b960aafb953a169514c25f02f6082ae96ca345e62c079bcc566c58d488ac9ea1",
+    "editor\\web\\public\\lokal\\spannung.json": "d8f3c125ff64a76d077bc1e0865ef95b3d76e08e9971a18131336012d7d7803f"
+  },
+  "comparisons": 163,
+  "site": "Bonn only: H11 is constant zero in Mainz; no geographic H11 comparison possible.",
+  "controls": "Quarter-hour local daily profile and individual dates removed from BOTH signals. Conditional correlations also remove country DA/AEP, country/DE load, local voltage, without a causal claim.",
+  "windows": "Exactly one fixed 1h window, four complete quarters. PV both outputs 06-20 local.",
+  "bootstrap": "500 whole-date resamples, clock/date effects refit. Selection not corrected; Bonn only 7 days."
+}
