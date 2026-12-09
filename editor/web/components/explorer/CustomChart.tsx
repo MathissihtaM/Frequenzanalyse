@@ -476,6 +476,7 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
   const [xyzAxisZ, setXYZAxisZ] = useState("");
   const [xyzFitMode, setXYZFitMode] = useState<ExplorerXYZFitMode>("plane");
   const [diurnalShowMedian, setDiurnalShowMedian] = useState(false);
+  const [diurnalShowPoints, setDiurnalShowPoints] = useState(false);
   const [diurnalCentralPercents, setDiurnalCentralPercents] = useState<number[]>([]);
   const [diurnalPeriod, setDiurnalPeriod] = useState<DiurnalPeriod>("day");
   const [rawById, setRawById] = useState<Record<string, SeriesPoint[]>>({});
@@ -1008,6 +1009,7 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
       setXYZAxisZ(config.xyzAxisZ ?? "");
       setXYZFitMode(config.xyzFitMode ?? "plane");
       setDiurnalShowMedian(config.diurnalShowMedian ?? false);
+      setDiurnalShowPoints(config.diurnalShowPoints ?? false);
       setDiurnalPeriod(
         config.diurnalPeriod === "week" || config.diurnalPeriod === "month"
           ? config.diurnalPeriod
@@ -1155,6 +1157,7 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
       xyzAxisZ,
       xyzFitMode,
       diurnalShowMedian,
+      diurnalShowPoints,
       diurnalPeriod,
       diurnalCentralPercents,
     }),
@@ -1172,6 +1175,7 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
       xyzAxisZ,
       xyzFitMode,
       diurnalShowMedian,
+      diurnalShowPoints,
       diurnalPeriod,
       diurnalCentralPercents,
     ],
@@ -1638,6 +1642,15 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
                     onChange={(id) => setDiurnalPeriod(id as DiurnalPeriod)}
                   />
                 </div>
+                <div className="explorer-control-field">
+                  <span className="explorer-field-label">Punkte</span>
+                  <label className="flex min-h-9 items-center gap-2 text-sm text-neutral-700">
+                    <input type="checkbox" checked={diurnalShowPoints}
+                      onChange={(event) => setDiurnalShowPoints(event.target.checked)}
+                      className="accent-[#216956]" />
+                    Punkte anzeigen
+                  </label>
+                </div>
               </>
             ) : null}
 
@@ -1857,6 +1870,8 @@ export default function CustomChart({ onOpenEvaluations }: { onOpenEvaluations: 
             <PlotlyFigure onExportPng={() => void exportFigure("png")} formatTime={chartTimeTickFormatter} plotRef={plotRef} spec={{
               mode:plotMode,period:diurnalPeriod,type:chartType,rows:timeSeriesPlotData,domain:timeSeriesXDomain,
               median:plotMode==="diurnal"&&diurnalShowMedian,bands:plotMode==="diurnal"?diurnalCentralPercents:[],
+              showPoints:plotMode==="diurnal"&&diurnalShowPoints,
+              sampleRows:plotMode==="diurnal"&&diurnalShowPoints?filteredChartData:undefined,
               series:visibleKeys.map(key=>({key,label:chartSeriesMeta[key]?.label??key,color:chartSeriesMeta[key]?.color??"#216956",unit:yAxisLayout.axes.find(axis=>axis.id===axisIdForKey(key))?.unit??""}))
             }}/>
             {legendItems.length > 0 ? (

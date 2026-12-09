@@ -81,6 +81,21 @@ export function formatDiurnalAxisTick(ms: number, period: DiurnalPeriod): string
 
 export type DiurnalRow = { t: number; [k: string]: number | null | undefined };
 
+/** Keep every finite source value, folding only its X coordinate onto the profile. */
+export function buildDiurnalSamples(
+  rows: readonly DiurnalRow[],
+  key: string,
+  period: DiurnalPeriod = "day",
+): { t: number; sourceTime: number; value: number }[] {
+  const anchor = diurnalAxisAnchorMs(period);
+  return rows.flatMap(row => {
+    const value = row[key];
+    return Number.isFinite(row.t) && typeof value === "number" && Number.isFinite(value)
+      ? [{ t: anchor + diurnalBucketSeconds(row.t, period) * 1000, sourceTime: row.t, value }]
+      : [];
+  });
+}
+
 type Bucket = { sums: Record<string, number>; counts: Record<string, number> };
 type ValueBucket = Record<string, number[]>;
 

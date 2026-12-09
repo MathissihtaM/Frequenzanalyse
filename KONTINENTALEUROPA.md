@@ -74,3 +74,48 @@ Die zusätzliche Lastreihe „alle meldenden Gebiete“ nutzt darüber hinaus al
 `python kontinentaleuropa_aufbereiten.py --download-fx` lädt die EZB-Kurse und erstellt lokale Reihen, Katalog und Bericht. Ohne Flag erfolgt die Aufbereitung vollständig aus dem Cache. GUI und Server benötigen danach weder Python noch API-Zugang.
 
 Alle von der GUI verwendeten Summen liegen unter `editor/web/public/lokal/ce-*.json`. Quelleninformationen sind in `editor/web/lib/kontinentaleuropa-info.json` hinterlegt, Gebietsabdeckung und Abrufhinweise in `continental-coverage-report.json`. Rohantworten liegen ausschließlich im ignorierten `.comparison-cache/continental/`.
+
+## September-Driftfenster
+
+15.09.2026 19:00 bis 16.09.2026 12:00 MESZ, jeweils fünf Stunden vor/nach dem Drift 00–07 Uhr. Die UTC-Grenzen stehen in `driftzeitraum.json`. Türkei, Ukraine und Nordafrika sind ausgeschlossen.
+
+Die Reihen verwenden hier denselben festen Kreis meldender Gebiete und dieselben Erzeugungsarten wie in den fünf Referenzmonaten. Fehlende Meldungen erzeugen Lücken; der Gebietsumfang wird nicht von Viertelstunde zu Viertelstunde verändert. Originalauflösungen, einzelne fehlende Zeitpunkte und API-Abrufhinweise stehen in `drift-europa-report.json` sowie unter `analysisWindows` im allgemeinen Gebietsbericht.
+
+| Metrik | Viertelstunden im Driftfenster |
+|---|---:|
+| CE · Last · alle meldenden Gebiete | 66 / 68 |
+| CE · Last · gleiche Gebiete wie Erzeugungsmix | 66 / 68 |
+| CE · Erzeugung · stabil gemeldeter Mix | 62 / 68 |
+| CE · Biomasse einschließlich Biogas · gemeldet | 62 / 68 |
+| CE · Braunkohle · gemeldet | 68 / 68 |
+| CE · Kohlegas · gemeldet | 68 / 68 |
+| CE · Erdgas · gemeldet | 62 / 68 |
+| CE · Steinkohle · gemeldet | 68 / 68 |
+| CE · Öl · gemeldet | 68 / 68 |
+| CE · Ölschiefer · gemeldet | 68 / 68 |
+| CE · Torf · gemeldet | 68 / 68 |
+| CE · Geothermie · gemeldet | 68 / 68 |
+| CE · Pumpspeicher · Erzeugung · gemeldet | 62 / 68 |
+| CE · Laufwasser · gemeldet | 62 / 68 |
+| CE · Speicherwasser · gemeldet | 68 / 68 |
+| CE · Kernenergie · gemeldet | 68 / 68 |
+| CE · PV · gemeldet | 62 / 68 |
+| CE · Abfall · gemeldet | 62 / 68 |
+| CE · Wind auf See · gemeldet | 68 / 68 |
+| CE · Wind an Land · gemeldet | 62 / 68 |
+| CE · Energiespeicher B25 · gemeldet | 62 / 68 |
+| CE · Kohle · gemeldet | 68 / 68 |
+| CE · Wind gesamt · gemeldet | 62 / 68 |
+| CE · Wind und PV · gemeldet | 62 / 68 |
+| CE · Residuallast · Meldedaten | 62 / 68 |
+| CE · Wind und PV / Last · Meldedaten | 62 / 68 |
+| CE · Gas, Kohle und Biomasse / Last · Meldedaten | 62 / 68 |
+| CE · Synchronmaschinen / Last · Näherung | 62 / 68 |
+| CE · Wind und PV / Last · Umrichter-Näherung | 62 / 68 |
+| CE · Lastbasis Erzeugungsmix · meldende Gebiete | 68 / 68 |
+| CE · Day-Ahead · lastgewichteter Preisindex | 66 / 68 |
+| CE · Ausgleichsenergie · Preisindex Überschuss | 68 / 68 |
+| CE · Ausgleichsenergie · Preisindex Defizit | 68 / 68 |
+| CE · Bilanzsaldo · gemeldete Gebiete | 68 / 68 |
+
+Reproduktion: `python drift_europa.py --download --workers 4` lädt ausschließlich dieses Fenster und ergänzt alle vorhandenen CE-Metriken. Ohne `--download` werden die getrennt gespeicherten Rohantworten aus `.comparison-cache/continental/vergleich-drift-2026-09-16/` verwendet. Nach einem regulären Monatsneuaufbau wird dieses Fenster automatisch wieder ergänzt, sobald sein Importbericht vorhanden ist. Anschließend den lokalen GUI-Build aktualisieren.

@@ -1,6 +1,7 @@
 "use client";
 import { displayNumber, plotNumberFormat } from "@/lib/explorer-number-format";
 import { plotlySeriesRows, type PlotRow } from "@/lib/plotly-series-rows";
+import { buildDiurnalSamples, type DiurnalPeriod } from "@/lib/explorer-diurnal";
 import {useEffect, useRef, useState, type RefObject} from "react";
 import type * as Plotly from "plotly.js";
 
@@ -11,6 +12,8 @@ type Range = [number,number];
 type Spec = {
   mode:string; type?:string; rows?:PlotRow[]; domain?:Range;
   series?:Series[]; median?:boolean; bands?:number[]; period?:string;
+  showPoints?:boolean;
+  sampleRows?:PlotRow[];
   points?:Point[]; labels?:string[]; fits?:{x:number;y:number}[][]; curve?:boolean;
   grid?:{xGrid:number[];yGrid:number[];zGrid:number[][]};
   ranges?:{xDomain:Range;yDomain:Range;zDomain?:Range};
@@ -100,7 +103,7 @@ function figure(spec:Spec, formatTime:(t:number)=>string) {
   const series=spec.series??[],units=[...new Set(series.map(s=>s.unit))];
   const profile=spec.mode==="diurnal";
   const domain=spec.domain;
-  layout.hovermode="x unified";layout.barmode="group";
+  layout.hovermode=profile&&spec.showPoints?"closest":"x unified";layout.barmode="group";
   layout.xaxis={...axis,type:profile?"linear":"date",
     range:domain?.map(t=>profile?t:new Date(t).toISOString()),
     showticklabels:true,ticks:"outside",
@@ -130,11 +133,19 @@ function figure(spec:Spec, formatTime:(t:number)=>string) {
       const band={type:"scatter",mode:"lines",x,yaxis,hoverinfo:"skip",showlegend:false,line:{width:0}} as Trace;
       traces.push({...band,y:values(s.key+"_ci"+pct+"_lo")},{...band,y:values(s.key+"_ci"+pct+"_hi"),fill:"tonexty",fillcolor:s.color+"22"});
     }
+    if(profile&&spec.showPoints){
+      const samples=buildDiurnalSamples(spec.sampleRows??[],s.key,(spec.period??"day") as DiurnalPeriod);
+      traces.push({type:"scattergl",mode:"markers",x:samples.map(p=>p.t),y:samples.map(p=>p.value),yaxis,
+        name:s.label+" · Einzelwerte",showlegend:false,marker:{color:s.color,size:3,opacity:.2},
+        text:samples.map(p=>stamp(p.sourceTime)),
+        hovertemplate:"%{text}<br>"+s.label+": %{y:"+plotNumberFormat+"} "+s.unit+"<extra></extra>"});
+    }
     const bar=spec.type==="bar";
-    traces.push({type:bar?"bar":"scatter",mode:"lines",x,y:values(s.key),yaxis,name:s.label,line,marker:{color:s.color},
+    const mode="lines";
+    traces.push({type:bar?"bar":"scatter",mode,x,y:values(s.key),yaxis,name:s.label,line,marker:{color:s.color,size:4},
       text:times,hovertemplate:"%{text}<br>"+s.label+": %{y:"+plotNumberFormat+"} "+s.unit+"<extra></extra>",
       ...(spec.type==="area"?{fill:"tozeroy"}:spec.type==="stack"?{stackgroup:"stack"+index}:{})});
-    if(spec.median)traces.push({type:"scatter",mode:"lines",x,y:values(s.key+"_median"),yaxis,name:s.label+" · Median",line:{...line,dash:"dash"}});
+    if(spec.median)traces.push({type:"scatter",mode,x,y:values(s.key+"_median"),yaxis,name:s.label+" · Median",line:{...line,dash:"dash"},marker:{color:s.color,size:4}});
   }
   return {traces,layout};
 }

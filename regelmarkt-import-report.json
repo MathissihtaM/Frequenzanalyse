@@ -1,0 +1,2731 @@
+{
+  "files": [
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2025-07-01_2025-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2025-07-01_2025-07-31.xlsx.zip",
+      "bytes": 4268,
+      "sha256": "079704d7f13b53c16da6aff41fb133ca1d76f464b62b17af99f98f729d8252b0",
+      "rows": 50,
+      "rowsInWindows": 50
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx.zip",
+      "bytes": 3075581,
+      "sha256": "a268787a172c5369329f19ec8f263ae6e75b0ec78b2f26b7e48540a0f9b36e05",
+      "rows": 200487,
+      "rowsInWindows": 200487
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2025-07-01_2025-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2025-07-01_2025-07-31.xlsx.zip",
+      "bytes": 1457834,
+      "sha256": "6b48e0c2a186644b20fbc456746a7d2f2429df725546fc6571993f9a51f43560",
+      "rows": 57268,
+      "rowsInWindows": 57268
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx.zip",
+      "bytes": 684745,
+      "sha256": "1fb0beb149242ad338a1364e19e2842ca3fd0ad2c4387015aeb392772bb0b446",
+      "rows": 42975,
+      "rowsInWindows": 42975
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2025-10-01_2025-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2025-10-01_2025-10-31.xlsx.zip",
+      "bytes": 4292,
+      "sha256": "128b841c8d322359e995adfb74b4f13ba0fa3f57ec28caf8adc906102e0a4984",
+      "rows": 50,
+      "rowsInWindows": 50
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx.zip",
+      "bytes": 3841030,
+      "sha256": "da2d18a956e43749560891f96dcc07970146f02a2894f25610fe5dd06615906d",
+      "rows": 230465,
+      "rowsInWindows": 230465
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2025-10-01_2025-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2025-10-01_2025-10-31.xlsx.zip",
+      "bytes": 1495586,
+      "sha256": "8c139c86d54b067c48b821c9c7e030a0fc1ace1e9258b216193960909f34ad39",
+      "rows": 59718,
+      "rowsInWindows": 59718
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx.zip",
+      "bytes": 698556,
+      "sha256": "cbb2f3b78aa636e6b1ce9758dd43f148a4e227fa359579cbd0c9c110ec7b7c17",
+      "rows": 42370,
+      "rowsInWindows": 42370
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2026-07-01_2026-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2026-07-01_2026-07-31.xlsx.zip",
+      "bytes": 4778,
+      "sha256": "6c9683606f01fb202f49f1c6b3ecea71dd571b9172500cff7bdeb8db81d8bf85",
+      "rows": 61,
+      "rowsInWindows": 61
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2026-07-01_2026-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2026-07-01_2026-07-31.xlsx.zip",
+      "bytes": 3309178,
+      "sha256": "73d9f802313cb09c95c2dc7c56199aa46f312321c77fc524a8b138f3b0e94e54",
+      "rows": 216162,
+      "rowsInWindows": 216162
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2026-07-01_2026-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2026-07-01_2026-07-31.xlsx.zip",
+      "bytes": 1539564,
+      "sha256": "1f98ea7045e00b5e2304fa4df3070fca36045f60fabcfd0381e5d09458e9f946",
+      "rows": 59689,
+      "rowsInWindows": 59689
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2026-07-01_2026-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2026-07-01_2026-07-31.xlsx.zip",
+      "bytes": 636377,
+      "sha256": "2592596cb7ae697ca4a52dc437cfc022b26bbacd37789657c8fde1b14e75b0a3",
+      "rows": 42844,
+      "rowsInWindows": 42844
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2026-09-01_2026-09-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2026-09-01_2026-09-30.xlsx.zip",
+      "bytes": 6916,
+      "sha256": "8961f7cc2418374c61496bcdc20e790b81ba70650d40a6d0c6f06a1b10612b9c",
+      "rows": 168,
+      "rowsInWindows": 12
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2026-09-01_2026-09-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2026-09-01_2026-09-30.xlsx.zip",
+      "bytes": 3258478,
+      "sha256": "f5432f9702898d7fc491d4051e1654f240cc56719dc62e15e2de0f01cf1ac1cb",
+      "rows": 213396,
+      "rowsInWindows": 5779
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2026-09-01_2026-09-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2026-09-01_2026-09-30.xlsx.zip",
+      "bytes": 1542593,
+      "sha256": "b8022cdeb8724deb0b0cab5245518f811e237ff504980b56661b7d869f73048d",
+      "rows": 58831,
+      "rowsInWindows": 1686
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2026-09-01_2026-09-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2026-09-01_2026-09-30.xlsx.zip",
+      "bytes": 648405,
+      "sha256": "fc2522785ba720256989cee9305dd24995ed933f83f714b61f48e369fdf0b53a",
+      "rows": 43569,
+      "rowsInWindows": 1194
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2026-10-01_2026-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2026-10-01_2026-10-31.xlsx.zip",
+      "bytes": 6902,
+      "sha256": "634b1fee6365eaa32a2b4d282a5e952aca170da8b73701a27f3812eb0f98ce61",
+      "rows": 169,
+      "rowsInWindows": 164
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx.zip",
+      "bytes": 3342266,
+      "sha256": "28b47ecbf9091fe6a77b6f6356295482ee5648eda0bcc81ee208315dd746211a",
+      "rows": 229261,
+      "rowsInWindows": 222750
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2026-10-01_2026-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2026-10-01_2026-10-31.xlsx.zip",
+      "bytes": 1528439,
+      "sha256": "6d5b371087f1d5cc9e7c06fbfb4732873ba1278241e0b18c8e1d976a4ba7e07a",
+      "rows": 59432,
+      "rowsInWindows": 57550
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx.zip",
+      "bytes": 637435,
+      "sha256": "c1213af0cd634eae28b4fc37c6aba27e03960633200395c9e13c3fb8f5d2fff2",
+      "rows": 45296,
+      "rowsInWindows": 43846
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2026-11-01_2026-11-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_ABLA_2026-11-01_2026-11-30.xlsx.zip",
+      "bytes": 6912,
+      "sha256": "16e9c23f8cd0c59d13a3a33adaeb67b561c509c7a043b6f762d29bc478ecdbbe",
+      "rows": 176,
+      "rowsInWindows": 54
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx.zip",
+      "bytes": 2769906,
+      "sha256": "a6a4d4a2d11e100abb3cdd0085eefeaebca3a135ec76f48c34807b83c0d9d9be",
+      "rows": 210530,
+      "rowsInWindows": 59140
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2026-11-01_2026-11-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_FCR_2026-11-01_2026-11-30.xlsx.zip",
+      "bytes": 1416191,
+      "sha256": "094214439c3b7135a4896bf974a49e2f2414a51c76b9d461653b17339c67b1be",
+      "rows": 55101,
+      "rowsInWindows": 14535
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_CAPACITY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx.zip",
+      "bytes": 586831,
+      "sha256": "c7d5a5549149af7cbf4b992c47e56e32605edf7fdc254a02b8be784d3919f713",
+      "rows": 46725,
+      "rowsInWindows": 12458
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2025-07-01_2025-07-31.xlsx",
+      "bytes": 4898,
+      "sha256": "6a2b55674af70ca44453ae25cdfbc6e3fabd5aaac79e1ee96a75565a8bf0a724",
+      "rows": 31,
+      "rowsInWindows": 31
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 31031,
+      "sha256": "ce85e7bf79a5b04a0ff0570bb758fec17730b8caa3741a734abfa51b347c16e1",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 29307,
+      "sha256": "0f9d1efcb633493cc76d165fe7889aef9038679e056526a0515c9db4090be8a4",
+      "rows": 186,
+      "rowsInWindows": 186
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 26210,
+      "sha256": "2d3f5e250928e1bb6e04dd417f0841dc2b983b25f458bd2b2f22a76bc3ec8d0b",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "LIST_OF_TENDERS_ENERGY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_ENERGY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 220219,
+      "sha256": "ec6c79d9dac573203def1f3521ea3ab2d0919a151050a2606c1576c8e7431588",
+      "rows": 5952,
+      "rowsInWindows": 5952
+    },
+    {
+      "file": "LIST_OF_TENDERS_ENERGY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_ENERGY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 217436,
+      "sha256": "39fa588035663e5b1282d3acf172c173c4f5bbfbb268cede18fbb54f1eb96196",
+      "rows": 5952,
+      "rowsInWindows": 5952
+    },
+    {
+      "file": "MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 25292,
+      "sha256": "f58271844488b94ff29f56286b19c86dd2a6eba880f576178de4fb1840e5ccf9",
+      "rows": 744,
+      "rowsInWindows": 744
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx.zip",
+      "bytes": 63506534,
+      "sha256": "c35c2ba2eef9cfbc4d74706d729472af9b4319f99346fe5f4924f9f2107e77ff",
+      "rows": 3547043,
+      "rowsInWindows": 3547043
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx.zip",
+      "bytes": 19592900,
+      "sha256": "862e3f4267a39d8309ede5c4e1a43b121216d91745415f4f76568206f77179f5",
+      "rows": 930697,
+      "rowsInWindows": 930697
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2025-07-01_2025-07-31.xlsx",
+      "bytes": 4455,
+      "sha256": "4d21ec48fb02cfc0ef2f742ed81590b632bbcbfbc5d20e58df4b46f7d98683b8",
+      "rows": 31,
+      "rowsInWindows": 31
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 31883,
+      "sha256": "dea3453271b5e05f138c0acedf5f1b3e88a53cefbba46650538fb5d1458a007b",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 26841,
+      "sha256": "fde87eadffa676d1ff47da594008bc914545bb54fd4e74a908e31d26c2f82b41",
+      "rows": 186,
+      "rowsInWindows": 0
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 22876,
+      "sha256": "55f5f1aa84df7dc9d1262a7de76c50e02365d9342cb6ccbf297f20b64bec9333",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "RESULT_OVERVIEW_ENERGY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_ENERGY_MARKET_aFRR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 244738,
+      "sha256": "3925fd28f788256ca8b1d6666d8082547608fa5e0b9b8cf981b9f1812e15ada2",
+      "rows": 5952,
+      "rowsInWindows": 5952
+    },
+    {
+      "file": "RESULT_OVERVIEW_ENERGY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_ENERGY_MARKET_mFRR_2025-07-01_2025-07-31.xlsx",
+      "bytes": 223708,
+      "sha256": "25a4acdb14ce4fa01be34935024619810f2b40ab91a744fbe7e6c7869c15575d",
+      "rows": 5952,
+      "rowsInWindows": 5952
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2025-10-01_2025-10-31.xlsx",
+      "bytes": 4893,
+      "sha256": "fc84eaf7335610448a1a988d6cdd207864401a62a7c3abaa83b4d0722aa24938",
+      "rows": 31,
+      "rowsInWindows": 31
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 31289,
+      "sha256": "7753ca3b1b2f51e8ba394bab7608743f6a4ffe5fa8c1aa6743c851db9ed285ea",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 30344,
+      "sha256": "552102aa5ae08bc38940a2e0f3e419727976f5e2755291f07d2a857a473fd401",
+      "rows": 198,
+      "rowsInWindows": 198
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 26193,
+      "sha256": "dd5c8eae543b7c1b2724b608d84f567e8525e681fca62c9405a1f2074733e625",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "LIST_OF_TENDERS_ENERGY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_ENERGY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 220282,
+      "sha256": "f6c8aa2d4453e6abb4593e57d1803b321d4fb0d372a37ce09485ba449dcc8103",
+      "rows": 5960,
+      "rowsInWindows": 5960
+    },
+    {
+      "file": "LIST_OF_TENDERS_ENERGY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_ENERGY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 217336,
+      "sha256": "fe33dadc032fa397a7b3f141b26803bc035e438f76888369ac2dbe2469d50de2",
+      "rows": 5960,
+      "rowsInWindows": 5960
+    },
+    {
+      "file": "MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 70451,
+      "sha256": "4119e5f401ff9e15393be41aa90c762b93f2fe1f317c658667c802ba93c0da91",
+      "rows": 2232,
+      "rowsInWindows": 2232
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx.zip",
+      "bytes": 60652103,
+      "sha256": "92e5c7f62e3f343ad749650f30858daea045d51e876ec1e42307fe4f3e3afe51",
+      "rows": 3339088,
+      "rowsInWindows": 3339088
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx.zip",
+      "bytes": 20011413,
+      "sha256": "8d6977afbe48d54b283aec6b33ebc048cd253dfbd1774f9f0cc845efd6464b68",
+      "rows": 955866,
+      "rowsInWindows": 955866
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2025-10-01_2025-10-31.xlsx",
+      "bytes": 4463,
+      "sha256": "0f7b2b5da8794a39490bad6d4945f14c9de7756d5ac2121f7fcce9e31f7262e8",
+      "rows": 31,
+      "rowsInWindows": 31
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 44639,
+      "sha256": "632a156a89c3b8c594c72477e52b8cf01eea88633664c178a58b3c52c5a69d0e",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 28154,
+      "sha256": "6219a895bd4d8879182cc35571ce782bec4cd173edc2a98cddb606fb8a2efffb",
+      "rows": 198,
+      "rowsInWindows": 0
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 21508,
+      "sha256": "bf03e0252c7a9a8e1d332de2b35167f2a53052ee38fe522a0e9b88d87b05e4e8",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "RESULT_OVERVIEW_ENERGY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_ENERGY_MARKET_aFRR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 246127,
+      "sha256": "051948f8067dd744ad9753a522a12b36c16477b30ee7e3046cc0a3550de91e22",
+      "rows": 5960,
+      "rowsInWindows": 5960
+    },
+    {
+      "file": "RESULT_OVERVIEW_ENERGY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_ENERGY_MARKET_mFRR_2025-10-01_2025-10-31.xlsx",
+      "bytes": 224824,
+      "sha256": "e380e4c0044682fe78116259cc10ddbbf163047d4bd2cdf674448d9bc1e188a4",
+      "rows": 5960,
+      "rowsInWindows": 5960
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2026-07-01_2026-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2026-07-01_2026-07-31.xlsx",
+      "bytes": 4973,
+      "sha256": "fbec26af08344423242df98cac7f45b6f5fd52537c4aa6bb3fdf493542fa7494",
+      "rows": 31,
+      "rowsInWindows": 31
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2026-07-01_2026-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2026-07-01_2026-07-31.xlsx",
+      "bytes": 31322,
+      "sha256": "e407bda90150cf99af939e054bbc3b8acaebc7b989d7eb954b7f07541d081638",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2026-07-01_2026-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2026-07-01_2026-07-31.xlsx",
+      "bytes": 29438,
+      "sha256": "8a56838501af3dbced2e994fa253426dd2246950f1b57e6d13d458307f751756",
+      "rows": 186,
+      "rowsInWindows": 186
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2026-07-01_2026-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2026-07-01_2026-07-31.xlsx",
+      "bytes": 26267,
+      "sha256": "2d9d477355b747286f3d236cf83a0bc234b130c39697f61642575b886dde9a47",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2026-07-01_2026-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2026-07-01_2026-07-31.xlsx",
+      "bytes": 69047,
+      "sha256": "18a898e327f0eb9725ee1623ce1bb57f6ab7a1b8b2c319829af06dd8b6442928",
+      "rows": 2184,
+      "rowsInWindows": 2184
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2026-07-01_2026-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2026-07-01_2026-07-31.xlsx.zip",
+      "bytes": 62744602,
+      "sha256": "aec5f3d396898946a22dcbc155a6dbfb88806df46cbca9fa0f655a556952545e",
+      "rows": 3404097,
+      "rowsInWindows": 3404097
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2026-07-01_2026-07-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2026-07-01_2026-07-31.xlsx.zip",
+      "bytes": 18610971,
+      "sha256": "d8a99d64c030794b43d49d0f1a4691301f01437968ad30578df2f8beb88c1627",
+      "rows": 1037258,
+      "rowsInWindows": 1037258
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2026-07-01_2026-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2026-07-01_2026-07-31.xlsx",
+      "bytes": 4525,
+      "sha256": "f38b8c0371084e7fc1199ef80c98e6a741b76239fc5d099c897015d568f17f95",
+      "rows": 31,
+      "rowsInWindows": 31
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2026-07-01_2026-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2026-07-01_2026-07-31.xlsx",
+      "bytes": 43402,
+      "sha256": "abeeab7c48a07d4ee0aefb133cf1239f937bbe602c6cb5ab02eef9ae569f7f5f",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2026-07-01_2026-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2026-07-01_2026-07-31.xlsx",
+      "bytes": 27435,
+      "sha256": "0f05a65b0125bcb18faee386e65f7a81960803d6e1c5f7cf802e295ceef73aa6",
+      "rows": 186,
+      "rowsInWindows": 0
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2026-07-01_2026-07-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2026-07-01_2026-07-31.xlsx",
+      "bytes": 21127,
+      "sha256": "cd8c8d311bc78d317bf154600ad4c34f4e3f1765062eab362611322526f2b657",
+      "rows": 372,
+      "rowsInWindows": 372
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2026-09-01_2026-09-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2026-09-01_2026-09-30.xlsx",
+      "bytes": 4940,
+      "sha256": "419d8646c648e15d800c979379b295ea9f20142d835f8cf69037ff8f5217b2b1",
+      "rows": 30,
+      "rowsInWindows": 2
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2026-09-01_2026-09-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2026-09-01_2026-09-30.xlsx",
+      "bytes": 30418,
+      "sha256": "8a7e1ce471cccd14c91012d125f28c9e4ac6fcf25220b48d0317e593e8e11001",
+      "rows": 360,
+      "rowsInWindows": 10
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2026-09-01_2026-09-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2026-09-01_2026-09-30.xlsx",
+      "bytes": 28556,
+      "sha256": "700475afef28cfaf01d01876653e3cd80e449d68f46b2ed0fe7c73534461712b",
+      "rows": 180,
+      "rowsInWindows": 5
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2026-09-01_2026-09-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2026-09-01_2026-09-30.xlsx",
+      "bytes": 25565,
+      "sha256": "264a1ef3112b6a6fcbf25e3ffb1bfd2aa7fcc2fcd7e582a58fc80086080dbc34",
+      "rows": 360,
+      "rowsInWindows": 10
+    },
+    {
+      "file": "MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2026-09-01_2026-09-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2026-09-01_2026-09-30.xlsx",
+      "bytes": 68362,
+      "sha256": "1b79d2f13c28ce10e110f1eb8e02f1abbc48333258178c988549f780bdf8d8f8",
+      "rows": 2160,
+      "rowsInWindows": 60
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2026-09-01_2026-09-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2026-09-01_2026-09-30.xlsx.zip",
+      "bytes": 61548145,
+      "sha256": "12fe7f8033d7cc7e7b0f50ee85264ea67486176802bbe5bed9de28165571f6d5",
+      "rows": 3256665,
+      "rowsInWindows": 79125
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2026-09-01_2026-09-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2026-09-01_2026-09-30.xlsx.zip",
+      "bytes": 17621200,
+      "sha256": "0a51a27301b3fbd356ea5a94ef4b8bb949dff7da9985658782882b88e8bce8f2",
+      "rows": 1017275,
+      "rowsInWindows": 22891
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2026-09-01_2026-09-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2026-09-01_2026-09-30.xlsx",
+      "bytes": 4505,
+      "sha256": "43ea8bb8aea2fb0e33649ed2165db31bdea55586707cc92311b674ca6effc7a7",
+      "rows": 30,
+      "rowsInWindows": 2
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2026-09-01_2026-09-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2026-09-01_2026-09-30.xlsx",
+      "bytes": 42224,
+      "sha256": "801013fe89cd5b8985012740ca3e161f3d922b1c01433db137573f260b7bebce",
+      "rows": 360,
+      "rowsInWindows": 10
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2026-09-01_2026-09-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2026-09-01_2026-09-30.xlsx",
+      "bytes": 26359,
+      "sha256": "c43f50e3817d930836cee1fcb4d29c8bbe3cd73dbd3545d74ae4c31830e0fd61",
+      "rows": 180,
+      "rowsInWindows": 0
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2026-09-01_2026-09-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2026-09-01_2026-09-30.xlsx",
+      "bytes": 20686,
+      "sha256": "25a447d017d5d00c94229bcde07369f962ea9d714944e6cbdff207d0c0930763",
+      "rows": 360,
+      "rowsInWindows": 10
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2026-10-01_2026-10-31.xlsx",
+      "bytes": 4984,
+      "sha256": "2db2c5b6d51d9088db46c3e1d2e39d53d0f5f7ce402b7d4e813ab1b83218fdae",
+      "rows": 31,
+      "rowsInWindows": 30
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 31262,
+      "sha256": "aec8870f8d418cb36c74ef954926135fc2212c622279f82d7a0b25beed82068b",
+      "rows": 372,
+      "rowsInWindows": 360
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 29340,
+      "sha256": "e06d8eadec71523dc774f6fe16c4204fabd22a52072bbbe1b8eb1e345362920e",
+      "rows": 186,
+      "rowsInWindows": 180
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 26269,
+      "sha256": "c44b7c57b0e0b4ecf47819fa91975228d6e8a4a2fd68678525ec95398de0a080",
+      "rows": 372,
+      "rowsInWindows": 360
+    },
+    {
+      "file": "LIST_OF_TENDERS_ENERGY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_ENERGY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 220102,
+      "sha256": "a421cf4cc8bcc1037afcde33844f8db636be52dad4b113d35aa3b0c64392f5ec",
+      "rows": 5960,
+      "rowsInWindows": 5760
+    },
+    {
+      "file": "LIST_OF_TENDERS_ENERGY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_ENERGY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 217108,
+      "sha256": "acc72e737a6f59cd6f27bfb78cc0b13e6da5f4027d8568be081f8a01f17eaec3",
+      "rows": 5960,
+      "rowsInWindows": 5760
+    },
+    {
+      "file": "MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 69029,
+      "sha256": "9dcc43d13972ae0bb5bb2c966bdb2c2bce8786ba8ef47b27e3c7802a136564aa",
+      "rows": 2184,
+      "rowsInWindows": 2112
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx.zip",
+      "bytes": 66988171,
+      "sha256": "448e5e92a33db60d5b8e39871598019216ad804899dc420051610d40cc699ebe",
+      "rows": 3562351,
+      "rowsInWindows": 3433629
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx.zip",
+      "bytes": 19384361,
+      "sha256": "cd7ef7107b197ba71585fdeb653bc1e5da9734a1ae64eb171e97deb216446685",
+      "rows": 1121447,
+      "rowsInWindows": 1079944
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2026-10-01_2026-10-31.xlsx",
+      "bytes": 4536,
+      "sha256": "a027b4d93e8fe9612e57ef02d66829d838ba6cedc821849fe96d1fbb6e1f4850",
+      "rows": 31,
+      "rowsInWindows": 30
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 43064,
+      "sha256": "0988070bad62343ac973d2d111678efcdb694fae81a482466dca272463b1f266",
+      "rows": 372,
+      "rowsInWindows": 360
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 26862,
+      "sha256": "533c296378e138cdcedd8f3c5f8735e7e04282cafa76cc2f3a2367a000afe940",
+      "rows": 186,
+      "rowsInWindows": 0
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 21158,
+      "sha256": "55c95c0705e446536b58fc999a1b20db8d6d932d708abc87ae22c542f76e320f",
+      "rows": 372,
+      "rowsInWindows": 360
+    },
+    {
+      "file": "RESULT_OVERVIEW_ENERGY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_ENERGY_MARKET_aFRR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 246306,
+      "sha256": "407b1af57438bd02d633a50b33e916d15d981e8d4c69d69d562ca0ebf108dc77",
+      "rows": 5960,
+      "rowsInWindows": 5760
+    },
+    {
+      "file": "RESULT_OVERVIEW_ENERGY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_ENERGY_MARKET_mFRR_2026-10-01_2026-10-31.xlsx",
+      "bytes": 222375,
+      "sha256": "06b60aa1cc91cf5231f34138847236802065bdb9b627744b95863b3e185ddfd3",
+      "rows": 5960,
+      "rowsInWindows": 5760
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_ABLA_2026-11-01_2026-11-30.xlsx",
+      "bytes": 4959,
+      "sha256": "dc5491194dba351efb27298cb5733ba15fd2ba90845fc1af95c4e66f28a70295",
+      "rows": 30,
+      "rowsInWindows": 9
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 30480,
+      "sha256": "293a7bd53b345f2c2fbf1364c2dd6c98dde17a8843963e54d67b0fa3270958b5",
+      "rows": 360,
+      "rowsInWindows": 96
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_FCR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 28506,
+      "sha256": "29ba5e660b2e3d96f3ebcd8ec349e1e25520eb6ed94c038139b2a3528987c8d8",
+      "rows": 180,
+      "rowsInWindows": 48
+    },
+    {
+      "file": "LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_CAPACITY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 25413,
+      "sha256": "9da44965b4ef3cc80a44fa1d69527f29223d930003d83b03b61bc88a3f441792",
+      "rows": 360,
+      "rowsInWindows": 96
+    },
+    {
+      "file": "LIST_OF_TENDERS_ENERGY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_ENERGY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 212619,
+      "sha256": "5bec16df8f103731105c90587d9a3a57dfeace5f2c39373a4bbe5d2d809807ea",
+      "rows": 5760,
+      "rowsInWindows": 1504
+    },
+    {
+      "file": "LIST_OF_TENDERS_ENERGY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/LIST_OF_TENDERS_ENERGY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 209771,
+      "sha256": "41c99f7d3fcd38f645ccaa5ddb791f3de74ba1e7156c45bc729774914d040870",
+      "rows": 5760,
+      "rowsInWindows": 1504
+    },
+    {
+      "file": "MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/MAXIMUM_EXCHANGE_LIMIT_CAPACITY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 68394,
+      "sha256": "9940da08e7fe0188feceb035b4130c40b952fa6d5f68bab4fb49706045b8cc16",
+      "rows": 2160,
+      "rowsInWindows": 576
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx.zip",
+      "bytes": 66304456,
+      "sha256": "0536056d895099b1e70d262dc1c650648ffaf6fd9c4fa3eadfb036db1f27db2a",
+      "rows": 3580937,
+      "rowsInWindows": 978696
+    },
+    {
+      "file": "RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx.zip",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_LIST_ANONYM_ENERGY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx.zip",
+      "bytes": 20038394,
+      "sha256": "1f827fda12bda29d9e80d3c48c60a55febdaa331b4fee7a223c73414928705a0",
+      "rows": 1176651,
+      "rowsInWindows": 302891
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_ABLA_2026-11-01_2026-11-30.xlsx",
+      "bytes": 4507,
+      "sha256": "d4988cf6b8cad0be5fcf325de38e73d8d0ed28aa69586e3b2a2fabd2400dea06",
+      "rows": 30,
+      "rowsInWindows": 9
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 41127,
+      "sha256": "9abe883ee91d185fa6761b9ec458229769dfe6ac0c3e2ca83bfe547e0bb5a9a8",
+      "rows": 360,
+      "rowsInWindows": 96
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_FCR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 26113,
+      "sha256": "178d00c3296e5e9fec7cd69308710fef512ac72fda3ef46d59da1435b2def4e0",
+      "rows": 180,
+      "rowsInWindows": 0
+    },
+    {
+      "file": "RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_CAPACITY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 20299,
+      "sha256": "587752775e9d1d5f566683e9d0768ee6156a63147cdb2a39abd744fb0bf52957",
+      "rows": 360,
+      "rowsInWindows": 96
+    },
+    {
+      "file": "RESULT_OVERVIEW_ENERGY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_ENERGY_MARKET_aFRR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 238098,
+      "sha256": "5ea474e4cae9b716ed3b1a2eb13aeaea4e69ec2d6f603a95ce453f7c5644c626",
+      "rows": 5760,
+      "rowsInWindows": 1504
+    },
+    {
+      "file": "RESULT_OVERVIEW_ENERGY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/tenders/files/RESULT_OVERVIEW_ENERGY_MARKET_mFRR_2026-11-01_2026-11-30.xlsx",
+      "bytes": 213675,
+      "sha256": "0d8585d75d82a2fa9d801040005a266c7d1b4cb7c773971d13472d48e047af8d",
+      "rows": 5760,
+      "rowsInWindows": 1504
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-01.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-01&productType=aFRR",
+      "bytes": 63756,
+      "sha256": "2d898f77edddcc5d9d990a5e724f402d7633bb4acb9f966939f809443f2ddb78",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-01.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-01&productType=mFRR",
+      "bytes": 63216,
+      "sha256": "41ee2bfb6bcbd54953f7ab509726dcbb37b1216677112d5b2bcd5402086d30ba",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-02.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-02&productType=aFRR",
+      "bytes": 63756,
+      "sha256": "3c99aede843350438eeed8ab8e965cb9dba72e4391a33be9b142e62b13785c59",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-02.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-02&productType=mFRR",
+      "bytes": 63225,
+      "sha256": "b0f8cec06912a0dfd828031610cd43e7e67a1330d8add01fc9fbe9e823e58499",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-03.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-03&productType=aFRR",
+      "bytes": 63764,
+      "sha256": "91a19ac6eb51117d8d978e861e8188ff4905eb9fb1cb37bff55b19b00e362417",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-03.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-03&productType=mFRR",
+      "bytes": 63360,
+      "sha256": "724b1b8a983b49b09fc6dacc1a016a34f525e2c2fe7e52fb013c7ee3af430c10",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-04.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-04&productType=aFRR",
+      "bytes": 63686,
+      "sha256": "3aeab2aa1d2ec4547954e83f9aaa88cad97fe792a9627b45e38b93e37b64abae",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-04.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-04&productType=mFRR",
+      "bytes": 63165,
+      "sha256": "ec101d84b8c2e117b6539e118bfccb74e85f26f86812ed80b02fcd58bbc7651f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-05.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-05&productType=aFRR",
+      "bytes": 63635,
+      "sha256": "318558770f6f14664985f7f12a3fb5b7b8a2813311384904ece2d638efbb05c3",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-05.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-05&productType=mFRR",
+      "bytes": 63215,
+      "sha256": "ae397672cdb678bbfa483a5ead3d4d06c85e64fdd566ca3574307ce71357eddd",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-06.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-06&productType=aFRR",
+      "bytes": 63672,
+      "sha256": "2a46c7394cdafc9d90df293fa3b9e6f3d5c6f5ac79c87f93f4e8fd9b570edb07",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-06.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-06&productType=mFRR",
+      "bytes": 63168,
+      "sha256": "8046d97ceb9d0767819dff34bad544db6ddd660f9f37d53bdf8f8fead291488c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-07.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-07&productType=aFRR",
+      "bytes": 63692,
+      "sha256": "7c791d8ef0979f6e018cb5ca2ae4e1fcf06c24a03eda385a2e162f39cc81bdeb",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-07.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-07&productType=mFRR",
+      "bytes": 63183,
+      "sha256": "29ed20069e8860343fb726500f02d3f9ccc490efe56c2b0daed595bbb44f170a",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-08.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-08&productType=aFRR",
+      "bytes": 63687,
+      "sha256": "e5fe49c348b678e557caf1b0a6fb657fb88edf862cf7a9393ce5e1857e2cf59f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-08.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-08&productType=mFRR",
+      "bytes": 63311,
+      "sha256": "e0f13ffdda6fe1efeee20c0a3149c7ac3d16d5fea7f28f3b40fd00a8f2b2e4e5",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-09.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-09&productType=aFRR",
+      "bytes": 63676,
+      "sha256": "dbc54997ac11b3096dc6c234a15c226db32fce2e82a78864158737c6a41df675",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-09.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-09&productType=mFRR",
+      "bytes": 63222,
+      "sha256": "502b65f5c4663365c05e10756364583cd043df7e23ba749636401a27f15d1f80",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-10.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-10&productType=aFRR",
+      "bytes": 63719,
+      "sha256": "0bdb3fa054e893ec3153c93297f9dbc701925c686eb5e87287290d0f7f154a8d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-10.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-10&productType=mFRR",
+      "bytes": 63295,
+      "sha256": "0234cb0f110445ed129ea2da7ab057a2dadabdfafd8dad58f074d75a8764b6bc",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-11.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-11&productType=aFRR",
+      "bytes": 63766,
+      "sha256": "a4965999354f541b8a59a545b01e3e1fa3e75093d04ed9c370d73bb9fa89afed",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-11.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-11&productType=mFRR",
+      "bytes": 63134,
+      "sha256": "c197feefe0816578515cc1bef1b2c3f89caa99f7de16f9c2a412f302d6b69cfc",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-12.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-12&productType=aFRR",
+      "bytes": 63727,
+      "sha256": "ee8d1387aab9f38a7efc4499be3cc642c6291f47970c8a717e7e9fa68432d081",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-12.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-12&productType=mFRR",
+      "bytes": 63345,
+      "sha256": "90447008d6c18714f880adb418e03776555f8932bb9a5d5e6b991589df3d6118",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-13.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-13&productType=aFRR",
+      "bytes": 63710,
+      "sha256": "067af938f69e091acba848eb2c554da0e0d2fb274bf840fecf19806cd1030ef6",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-13.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-13&productType=mFRR",
+      "bytes": 63452,
+      "sha256": "23e9adac0442e51634c1d2871ecbeb43e267836aa778bef781d260aabfa936c2",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-14.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-14&productType=aFRR",
+      "bytes": 63783,
+      "sha256": "b1aeb88ede525afd94ebf9f1ee01889d600bc84c52733247031ce82e679c9ca5",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-14.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-14&productType=mFRR",
+      "bytes": 63386,
+      "sha256": "5af63d09f27d226c93c7e202ecb54754225e35f7f0132b0515251623667893bb",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-15&productType=aFRR",
+      "bytes": 63734,
+      "sha256": "b4637eed70b7daa5300130ba0b416f46a6897e867062caf04aa3e9f05e0e9e1d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-15&productType=mFRR",
+      "bytes": 63035,
+      "sha256": "71a4de7e3137f36096e25a2698368868cf00f38ca49458c15769c472339e308a",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-16.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-16&productType=aFRR",
+      "bytes": 63669,
+      "sha256": "82bc577919428f163032df7065d75656e1bfb7ad93fa6c9f33af376ff2113d31",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-16.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-16&productType=mFRR",
+      "bytes": 63148,
+      "sha256": "ade885569bc9c54554587fbd64ef27b96c916ac84e8eca35ed28caeea018b6bf",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-17.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-17&productType=aFRR",
+      "bytes": 63674,
+      "sha256": "da3db5b2d67b80122ea9661d5f401f86c808c3ba58aed17fa1ae15a3fbe6ef5c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-17.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-17&productType=mFRR",
+      "bytes": 63195,
+      "sha256": "7532999832299c8aebe6cecfdbbd7e876ec10dffbf426729ef5669ded24e06d1",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-18.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-18&productType=aFRR",
+      "bytes": 63705,
+      "sha256": "8e479cbd2508850dff8711dba69d9dcf88e70fa9350f7243253006da6fdb6067",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-18.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-18&productType=mFRR",
+      "bytes": 63094,
+      "sha256": "9bf8ed88c0042d4963c0adbc1a69b9abd45c825ec30096357ff234ba59ed9514",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-19.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-19&productType=aFRR",
+      "bytes": 63726,
+      "sha256": "c5b411b64c0b1ee6f0271e96949fd8a372b188bcb7199b88f80ad9cf732c2bdc",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-19.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-19&productType=mFRR",
+      "bytes": 63007,
+      "sha256": "ac956a92da68ba474204b0fec1714ea10dae45489aff7612cd9b7868456d2869",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-20.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-20&productType=aFRR",
+      "bytes": 63682,
+      "sha256": "02c20fafb9f15633261f02d2e0c17bdd355b710f9928519b2dc13674785ef785",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-20.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-20&productType=mFRR",
+      "bytes": 63093,
+      "sha256": "c26aeaaadfa08260a93d0934f8c804618eda2419726a8fb17f3b671c62289ed3",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-21.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-21&productType=aFRR",
+      "bytes": 63792,
+      "sha256": "9ae0405e6f80b0193761f170ac0ed7e754a274d89a78f6f9588b94762533c4fe",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-21.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-21&productType=mFRR",
+      "bytes": 63139,
+      "sha256": "d2171623b671ab2c93d14b7c437ad2b0f59fd6070eaa31b3ee55c6332b3075a0",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-22.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-22&productType=aFRR",
+      "bytes": 63692,
+      "sha256": "b5bad4de679204c7f997a63d7fef3903a45b5921db1b8bd92d42d35382c931f1",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-22.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-22&productType=mFRR",
+      "bytes": 63215,
+      "sha256": "78e49a545b8d38f88714e7a05d348085486368a32aaa10baef447f3b19ee0f76",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-23.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-23&productType=aFRR",
+      "bytes": 63712,
+      "sha256": "40dbef6b1615db411198b654661294e757720bb04b5ab5214f9f05d67031cdb7",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-23.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-23&productType=mFRR",
+      "bytes": 63214,
+      "sha256": "67b9930649b6858a862616284cfca40781b8b26a2542ea4cf10bf12dcf7beb5f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-24.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-24&productType=aFRR",
+      "bytes": 63723,
+      "sha256": "98379fea0dfc35480d79d6fe95c7c94d24067f4f8448f4652ce5986fb29302f6",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-24.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-24&productType=mFRR",
+      "bytes": 62977,
+      "sha256": "e56fb6e3f653414acfb0f47c311e3502ce317fbf32d6aea2c4c44d61cfc2ab05",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-25.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-25&productType=aFRR",
+      "bytes": 63745,
+      "sha256": "c91bd6141546ce7093c9769c1fc664cc0cc181ed33871648a7649adb6f328b80",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-25.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-25&productType=mFRR",
+      "bytes": 63081,
+      "sha256": "aa6e6c82f8cd2d88b03aa1e8e738352f634358a7a1383d381a47bc11bc4cb10b",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-26.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-26&productType=aFRR",
+      "bytes": 63764,
+      "sha256": "86de4e772579b87b5915c56d3c78ccab25392f189d4901450924903637f4e178",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-26.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-26&productType=mFRR",
+      "bytes": 63276,
+      "sha256": "4e4055e6357c5edfc7a7f6992303d18aa5f88fd82349ecee0c4ea14974c85c30",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-27.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-27&productType=aFRR",
+      "bytes": 63647,
+      "sha256": "daba7389bc676f4cb0bbc441567f22f49c94dd78f2f8323f8c3ad323bfa3719d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-27.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-27&productType=mFRR",
+      "bytes": 63104,
+      "sha256": "daa4a8db8029514746a2f49d924bd873229386132f13e6f565428e21b66758d4",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-28.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-28&productType=aFRR",
+      "bytes": 63583,
+      "sha256": "42cbfc18c3ba189d526e4964838f311e062ee69266e46f64c3f8f372ea3a2295",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-28.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-28&productType=mFRR",
+      "bytes": 63097,
+      "sha256": "d12a8273ff8c4bd01a6ce298b88b86e802af31b57ad8bbd9a52baaf17e5d3319",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-29.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-29&productType=aFRR",
+      "bytes": 63640,
+      "sha256": "42bdc42ae8ef4868db164560dbb9dac7ac32ff2057853e1cf045ec5a8fda969e",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-29.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-29&productType=mFRR",
+      "bytes": 63308,
+      "sha256": "eca8a5a7c07208079305662ad0f6e5d556d05b7ddf6b834acf468988b92dae7a",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-30.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-30&productType=aFRR",
+      "bytes": 63686,
+      "sha256": "e6b6d2d6a0a2f8f772868036824c3d4a78b933015d9e9e0a02e700c31b9ec2b5",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-30.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-30&productType=mFRR",
+      "bytes": 63386,
+      "sha256": "fd13bf42c2ebbc5840f721bbc45ae06e46072de1d1594f24fa532171446ae506",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-07-31.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-31&productType=aFRR",
+      "bytes": 63683,
+      "sha256": "d1061a62fd90daabc44b4fa677941af76d6643485deaac3659a9fc31c4a67b1c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-07-31.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-07-31&productType=mFRR",
+      "bytes": 63290,
+      "sha256": "d2790e5ea67737ef1ad41a76cb91cffdea51448d7e38ac1da829adb7944a4a65",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-01.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-01&productType=aFRR",
+      "bytes": 63717,
+      "sha256": "a89575a824ad9a5c525411110451a2de078ee5618d0a922ff09fc5ea45d697c6",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-01.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-01&productType=mFRR",
+      "bytes": 63242,
+      "sha256": "cbe3a8209b19c813a86b8a0aa4419ab8afbdcccfa9d1188438cb2f9b81e3b4eb",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-02.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-02&productType=aFRR",
+      "bytes": 63684,
+      "sha256": "71a9ea5d58833c78b3a56f7f9ff9938b7e727d1784666e31f80d5761bef287bf",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-02.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-02&productType=mFRR",
+      "bytes": 63005,
+      "sha256": "00541aa52a4f467804dbf6230cf93b5ef360e012b0c7b92f70cefc6427199c49",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-03.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-03&productType=aFRR",
+      "bytes": 63645,
+      "sha256": "e0460de5727d22c3320868f6cb1ff3a016c2c3f1a266bc2ec3e7fdf95ea18fa5",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-03.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-03&productType=mFRR",
+      "bytes": 63324,
+      "sha256": "11cc80f2575705c4673bc3df489ef87948e0dcee022d9ee655ccabb7799b85e7",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-04.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-04&productType=aFRR",
+      "bytes": 63592,
+      "sha256": "66fcc5855da65a72a91090edee20612d9773e9ce24644d851d3914cdb4257e16",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-04.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-04&productType=mFRR",
+      "bytes": 62862,
+      "sha256": "1ef0e3c67f1f4df882474fa6560034d57a754c5a87253e8753b144b0e96d1695",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-05.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-05&productType=aFRR",
+      "bytes": 63627,
+      "sha256": "aa42895ac74c03a387f78646a20a2d11ee9fe66b8eae1e83f2de11f7c33da911",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-05.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-05&productType=mFRR",
+      "bytes": 62977,
+      "sha256": "a94b1b756312fe5787fd4b1dfc9479449df367178996e2f990f244b05f13f736",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-06.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-06&productType=aFRR",
+      "bytes": 63797,
+      "sha256": "0026b96b070e1b2b78df712b37595461e37f62491f576f3eec83c7ff9245021c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-06.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-06&productType=mFRR",
+      "bytes": 63135,
+      "sha256": "52c3f90e998ccb413e2e3b7211eab4beedbd6b4f03d612ed26e29e44560af701",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-07.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-07&productType=aFRR",
+      "bytes": 63810,
+      "sha256": "47af936ce027e0edbca817d9e328b74978e365b7f484ff5694480b781af21a8d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-07.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-07&productType=mFRR",
+      "bytes": 63063,
+      "sha256": "8d215d8cc1848a5eab533fbec26675a0adef09cfc54b45efb38523528b82f8be",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-08.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-08&productType=aFRR",
+      "bytes": 63781,
+      "sha256": "829466af01110d0c834829c2f4d977287c096a2200df72ed0ddd7034e87bef34",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-08.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-08&productType=mFRR",
+      "bytes": 63180,
+      "sha256": "41046c5f8c36618a29c650c115f1dc1a45c814b7864902c78d6d045091908a89",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-09.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-09&productType=aFRR",
+      "bytes": 63700,
+      "sha256": "6395d8392444a2f801024495cc95b960f44dbba0c67ec0a5874359413435e7f8",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-09.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-09&productType=mFRR",
+      "bytes": 63116,
+      "sha256": "ae1aa71ed83b4f0dcd84e6f61d1e6a1b525144ca6c1440d0aab2faad0e7d5293",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-10.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-10&productType=aFRR",
+      "bytes": 63813,
+      "sha256": "e835ae3b16ea5dcaa939adde5f170e9d529ecd73a0973934d8d03e557d855ff9",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-10.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-10&productType=mFRR",
+      "bytes": 63217,
+      "sha256": "91e3a0862fb3588f4bc2e5edc8516a696e1758bac320afc2f6f86e1a26917fe4",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-11.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-11&productType=aFRR",
+      "bytes": 63740,
+      "sha256": "b831fba6d3eb663a635a85124666ee383bb8ffad3044deeec5c59b39ab4cd8aa",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-11.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-11&productType=mFRR",
+      "bytes": 62996,
+      "sha256": "9aba0e8dba67e26307a86506e1aa190df91d9a1548950a6808d55ea576c60e61",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-12.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-12&productType=aFRR",
+      "bytes": 63762,
+      "sha256": "03cec8557d57fdc4c1d2c81f1b60bba50ae189d44a86d9627cd8879f397c1c79",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-12.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-12&productType=mFRR",
+      "bytes": 63245,
+      "sha256": "fa5771004e1638a0578f04de37c74eb024ee68a509fb4cbd67f20135123e4467",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-13.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-13&productType=aFRR",
+      "bytes": 63866,
+      "sha256": "8ad1d546b4d0867cc60aad021a64d798010dd67550708d027def8ff1ed810ef8",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-13.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-13&productType=mFRR",
+      "bytes": 63101,
+      "sha256": "b9582c8d0b5810bd250239c8a75e643a791d2c28531328c3388418ba63f024c1",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-14.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-14&productType=aFRR",
+      "bytes": 63828,
+      "sha256": "7827b4b65f5d7bd80ad5664294b1ae0d1034644fee7a557e30caf5219d25e4c5",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-14.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-14&productType=mFRR",
+      "bytes": 63104,
+      "sha256": "e66d2732604d5fcd16ff14d4982754c5a19b47c82224b767efe7ac637480273c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-15&productType=aFRR",
+      "bytes": 63815,
+      "sha256": "0e3e969f356697ac17d49f37a226d67b3a0542201c4b8ba69fc4f8dfe5152234",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-15&productType=mFRR",
+      "bytes": 63164,
+      "sha256": "79ba4738af8abb4389bbc5495ad1b583f724c64ce1b61b09e686048a927a5855",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-16.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-16&productType=aFRR",
+      "bytes": 63800,
+      "sha256": "2c07ef58c78f6ef9347e7bcd0cb55242478aa7da318bf9071542d72ac5a175c7",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-16.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-16&productType=mFRR",
+      "bytes": 63211,
+      "sha256": "debc8e3ae58427d6a30e60d7a5905ee0e9d3b88eb08e0e98d7c6daa23dc66d90",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-17.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-17&productType=aFRR",
+      "bytes": 63785,
+      "sha256": "0c8c972ef291dc2c7e97671091ba085e4158f3b3fa23070dab10dbe94fbc4422",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-17.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-17&productType=mFRR",
+      "bytes": 63115,
+      "sha256": "60f335fb59a97a18fdc8bb37c3bb03419853de90e603e5caf8e60ac54e073dcc",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-18.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-18&productType=aFRR",
+      "bytes": 63669,
+      "sha256": "e29b14374247c7b91211047135f4b4c7895d3c716451828ea3b51e0a1c4bfef5",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-18.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-18&productType=mFRR",
+      "bytes": 63252,
+      "sha256": "6b9c00c74fbafdfb2450eefec13de7f4670283aecb8dc5347ad2f8d25a57c623",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-19.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-19&productType=aFRR",
+      "bytes": 63680,
+      "sha256": "80f5d3167008cbdb4a395f5049ed035384626c4a6155d3cfef7363f3b0d844a4",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-19.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-19&productType=mFRR",
+      "bytes": 63301,
+      "sha256": "6a29487a0017862ba3b52ee2386c5e1e0285df0fb94af5ae97687c0ea2cdb0e0",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-20.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-20&productType=aFRR",
+      "bytes": 63733,
+      "sha256": "1f0befc5738baf60961c76124abdb7eeb547587f04f6c2c332cf9e94b17b5b2b",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-20.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-20&productType=mFRR",
+      "bytes": 63297,
+      "sha256": "a12df9eab0fce320b0091344efe0222ef4bbb61efde918cd9dc5e2ac9e6ce825",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-21.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-21&productType=aFRR",
+      "bytes": 63709,
+      "sha256": "99ec63c530eb146be494d73f8075103a205d804ca78594cac17cde414ea3ce54",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-21.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-21&productType=mFRR",
+      "bytes": 63069,
+      "sha256": "e67ed0427602ac93a904b1348a5dd5270058f7b678e28079d1d844bbf35c9024",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-22.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-22&productType=aFRR",
+      "bytes": 63763,
+      "sha256": "dcf76234d96c91992cb28e0228fdd466af4367ab9de3f2bd9cedd4848f7bda48",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-22.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-22&productType=mFRR",
+      "bytes": 63098,
+      "sha256": "94667890302d080a0c30fc767864e2f1b63d34b36c8c8a10c6e86b895eb73806",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-23.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-23&productType=aFRR",
+      "bytes": 63632,
+      "sha256": "1e348c1c4037296ffe47fadf2130647fac5c76d083119698be36ffe52c958970",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-23.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-23&productType=mFRR",
+      "bytes": 63120,
+      "sha256": "194f1dbaa4065fbf31c73b258952307454a8def33c3d53e7e71b5b8e7536fab9",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-24.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-24&productType=aFRR",
+      "bytes": 63520,
+      "sha256": "0561854b1a21c84ed2e5879d7cbd41608db2218cbfc90b9291db28d0f659dbee",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-24.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-24&productType=mFRR",
+      "bytes": 63148,
+      "sha256": "7345a6207d938ad2b4ccba1da686918b262656253ec50741479f8d8cf4730372",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-25.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-25&productType=aFRR",
+      "bytes": 63583,
+      "sha256": "6e67fcefccdb1c328c4ca273de4b19fd151c33a05b3ad460e3edfb00d3ae1b8a",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-25.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-25&productType=mFRR",
+      "bytes": 63211,
+      "sha256": "73092c02d930caea14b6767fe33092426caa739ccd95b60c9c3765e6538172af",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-26.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-26&productType=aFRR",
+      "bytes": 66205,
+      "sha256": "1ed0d981e0769677c32031fbd35e7ce5910f083a90c72f56ea793c5c62cba30f",
+      "rows": 200
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-26.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-26&productType=mFRR",
+      "bytes": 65953,
+      "sha256": "d16854effca8a07729a7f45a170c140099b72eef0725c33e67b09ff94cb08e86",
+      "rows": 200
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-27.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-27&productType=aFRR",
+      "bytes": 63622,
+      "sha256": "cddea6b0595468e6b16c8880f1bcda541c589ad7aa620650a11b862bc808fa57",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-27.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-27&productType=mFRR",
+      "bytes": 63056,
+      "sha256": "89db094f2f3615ae460315ea54a64934f836b7fed281034fa5dd39b07d4b4955",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-28.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-28&productType=aFRR",
+      "bytes": 63573,
+      "sha256": "5580719181d2184453cbe10f82ef52b2dcaead952e1793535415f6b5d199a3c6",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-28.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-28&productType=mFRR",
+      "bytes": 63160,
+      "sha256": "26de2724097392800252b615ccfa49b6702e1063ce74dfe862148d3bcb8bde91",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-29.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-29&productType=aFRR",
+      "bytes": 63687,
+      "sha256": "b40b0b4779cfdbedf9e0efdfb199ddf0a394d954681e5d1727826bdcf94edf2f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-29.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-29&productType=mFRR",
+      "bytes": 63056,
+      "sha256": "10530e325aaf7c0cadb3928b170f4a90cf7702b55f315a7c4ef3982f06f634ab",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-30.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-30&productType=aFRR",
+      "bytes": 63644,
+      "sha256": "424c8ef0fcfa2a00aff43684f6f71f52b80bddff8776a6f7d58fc378033e4edd",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-30.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-30&productType=mFRR",
+      "bytes": 63165,
+      "sha256": "8c15b082d54e4d4beaadc9334a02db926cbf448d841c5b2f73fed26894e5bef3",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2025-10-31.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-31&productType=aFRR",
+      "bytes": 63755,
+      "sha256": "a6e79352c1abf62a4be81dbb7c879c7f98b739008e1f5565e6528ef4b254493d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2025-10-31.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2025-10-31&productType=mFRR",
+      "bytes": 63122,
+      "sha256": "fc0da84c7f81645b4e89e644c53f4849b86abb6db1ea339adfcdecf48e65b15c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-01.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-01&productType=aFRR",
+      "bytes": 63763,
+      "sha256": "6eb54e7636fed3e1dbc096d2245bc84dbd0452c0c27bd2081e3553c7638a342c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-01.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-01&productType=mFRR",
+      "bytes": 63199,
+      "sha256": "f6454b4a2c9d26852c13c181cc4234449bebe5f96b84580e98e7413d99b1d3c1",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-02.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-02&productType=aFRR",
+      "bytes": 63716,
+      "sha256": "5794e6df3e9ff1030ce8730960015f058cdf4ea0e1dd0b2c9d64a6bf041331d7",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-02.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-02&productType=mFRR",
+      "bytes": 63294,
+      "sha256": "72f60efd0c846cc37e6eb4111aa3a77239c16eb4a73f0f0aeb537f72a57308f1",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-03.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-03&productType=aFRR",
+      "bytes": 63731,
+      "sha256": "0dfccb57e26401b0dc0624a1759573d81867f2b8c0a2a667772e886826cb61bb",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-03.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-03&productType=mFRR",
+      "bytes": 63267,
+      "sha256": "8f49dece82dc0aa045ed187c46c71f45b81dc3e7bd676d6693421c5c989bbca4",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-04.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-04&productType=aFRR",
+      "bytes": 63630,
+      "sha256": "16fa8468fe1dc4035e49b5f505ba01fd0f06f4d58ec19c292fe7f17d8e3a46cf",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-04.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-04&productType=mFRR",
+      "bytes": 63180,
+      "sha256": "32c589cfb4a2f3263029a1ce18dcee23a41e20ea8880575a16c681be0a6aa6b2",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-05.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-05&productType=aFRR",
+      "bytes": 63651,
+      "sha256": "9b5642937a4ddc1b56fd3d24f044728cd29536c80c0e4f5188d6415fda6c0819",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-05.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-05&productType=mFRR",
+      "bytes": 63205,
+      "sha256": "ee32aeffa959755ca40cb1434b989c0e15b5e8233225d750cd91306de190b22d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-06.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-06&productType=aFRR",
+      "bytes": 63680,
+      "sha256": "c3eb5d1cfae3f9da9667ad9fba2d21173d9af1ada9d5c0c0c16cd623e118d105",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-06.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-06&productType=mFRR",
+      "bytes": 63119,
+      "sha256": "3a84e25d166112af5555786bf5118573091413f46da174077a4d85c387773c7d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-07.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-07&productType=aFRR",
+      "bytes": 63720,
+      "sha256": "d69d83e0f697fa8a909b3b3b6f98d67db3d6407458e7de2d2a9914ebfc1bde31",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-07.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-07&productType=mFRR",
+      "bytes": 63134,
+      "sha256": "628ff204a1b9f03c2e05d4bccc8d61f25ba1554b9d6984f8b7a331f6bc882743",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-08.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-08&productType=aFRR",
+      "bytes": 63805,
+      "sha256": "5c91c096ba5f97242136dd71de3d747dfa7a214ad3e2e079572f90652771ee36",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-08.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-08&productType=mFRR",
+      "bytes": 63110,
+      "sha256": "707113a20075ca51d7d3e4f79cff380132c78ff09e72722a9a031205ed1b0acd",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-09.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-09&productType=aFRR",
+      "bytes": 63790,
+      "sha256": "3638e69632f481beb110cc965baf7eb4ca5f5e7083fa917650fee8f4e935e729",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-09.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-09&productType=mFRR",
+      "bytes": 63008,
+      "sha256": "d65cc7f9a3b3b22df36b9d82482a71f69a35f64b55455e6e50252d6558061b7f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-10.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-10&productType=aFRR",
+      "bytes": 63699,
+      "sha256": "0dc0b8d44badb26509b5ca6bc81f9e8f86a542d5bd23d33e20be28a4080ba832",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-10.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-10&productType=mFRR",
+      "bytes": 63140,
+      "sha256": "7dab70e08307681a68c88032c7f0fde3264e5a28072d61714eb71c2f90804b27",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-11.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-11&productType=aFRR",
+      "bytes": 63770,
+      "sha256": "53b9e8f595842c46db96a3c1abf39e8f5b873e2d56dd416f41f333aebdc71462",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-11.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-11&productType=mFRR",
+      "bytes": 63119,
+      "sha256": "7cb1c429a27bf07cb47a3156fe774111b66ba2b9fef269afc90bd3a36c39c2fc",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-12.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-12&productType=aFRR",
+      "bytes": 63719,
+      "sha256": "95b98e226d77a5876e867855b72674bcb0d7acf79391dba2d22b2ea34f92a428",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-12.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-12&productType=mFRR",
+      "bytes": 63153,
+      "sha256": "d9213ffc0df9e8e09edb78f84ade63a897875bbe8edfeca97579f9a51dd9011a",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-13.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-13&productType=aFRR",
+      "bytes": 63785,
+      "sha256": "a33b545ff0f0f0c17a590d52b450296cf9b340bc5b61870a3b258db5647bcac2",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-13.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-13&productType=mFRR",
+      "bytes": 63325,
+      "sha256": "094053867221216f3c473bb02ddb92581c3430d361dca87b80996f1761b30aa9",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-14.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-14&productType=aFRR",
+      "bytes": 63808,
+      "sha256": "90aa63ca5389161fc80a7253b27c8d85cc9395a26916096683f1b0e8149dc63f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-14.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-14&productType=mFRR",
+      "bytes": 63207,
+      "sha256": "52c0a531de18890b105d7288f85030fec8e496ddbb62696a5658ef1af07d6dd6",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-15&productType=aFRR",
+      "bytes": 63694,
+      "sha256": "ea2b63de827979530b7714a9d6ab182ffcbbd8f1abd1e15df8ac5be93f3da674",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-15&productType=mFRR",
+      "bytes": 63213,
+      "sha256": "4e78b204fcecf2223c40913aec05017711ea71495d4d8241d28b9f6c35975242",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-16.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-16&productType=aFRR",
+      "bytes": 63630,
+      "sha256": "d3ff86a1f31d7a61ea84bc05eed0f0836972a9ea20ea53d8f848d24d45000ebd",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-16.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-16&productType=mFRR",
+      "bytes": 63303,
+      "sha256": "eba18be6e9cbb3f8fd98d5dbbff53a28adcad4ff965b4360de63c0a4d7b3739b",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-17.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-17&productType=aFRR",
+      "bytes": 63788,
+      "sha256": "e5be2add21716703f31990ee46d2d71ca43d35ebf15c1bf2ad8b1319f29d1f53",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-17.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-17&productType=mFRR",
+      "bytes": 63071,
+      "sha256": "ed796dcde9dc57a8777354d3e64cd1e7b0caef2775d04caa7441c8315182219d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-18.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-18&productType=aFRR",
+      "bytes": 63713,
+      "sha256": "9ae13f876c67005c5c7cf14d183d11ba5f14b5cd362812f6a17e024f579cd03e",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-18.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-18&productType=mFRR",
+      "bytes": 63115,
+      "sha256": "7f8a1fd7b64b1a88532993b1eb50f15292d66e94e1ac73f91df25802bff9dac3",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-19.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-19&productType=aFRR",
+      "bytes": 63650,
+      "sha256": "65d87250524c3fcda16dddae8c798dded403109af84236f2a72f7c54830823c0",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-19.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-19&productType=mFRR",
+      "bytes": 63085,
+      "sha256": "aece5e71811a191e45f858e7ca2bb2a94839bebacbe33c7bcdf5f9394915061b",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-20.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-20&productType=aFRR",
+      "bytes": 63722,
+      "sha256": "6638527cc288d02ff24bb1fe80a43ba38d44741d1c2b037ca33b2038dbf8992e",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-20.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-20&productType=mFRR",
+      "bytes": 63026,
+      "sha256": "9f478d315aa8230e447e98de07bdd34582499de75ce63da4fd4f4fdb38de56ec",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-21.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-21&productType=aFRR",
+      "bytes": 63714,
+      "sha256": "b33c07607950ef9053a1ae9502ffb6d096246de7e1931edab80160b62bac3045",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-21.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-21&productType=mFRR",
+      "bytes": 63016,
+      "sha256": "9f028794df0f25dc5929abcc87b1ed38f25571cc9a43c0c731d522576628b152",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-22.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-22&productType=aFRR",
+      "bytes": 63739,
+      "sha256": "36481bbcf5b8f559457826d5b4e5374abc040b1d656e02fc63a64d55d3762a4d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-22.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-22&productType=mFRR",
+      "bytes": 63064,
+      "sha256": "dd1ca9e3eb597ab6d8be8be8712f00c94529d84763c4afda43c95f0fe692b374",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-23.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-23&productType=aFRR",
+      "bytes": 63810,
+      "sha256": "98719d315dd388581a77023670c44384c5db0a170014d3337b58f36b7e997d94",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-23.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-23&productType=mFRR",
+      "bytes": 63012,
+      "sha256": "3b894870c30c7941bcb99d8b727cfee8df0e4629c14e160a60db992cb7917949",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-24.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-24&productType=aFRR",
+      "bytes": 63805,
+      "sha256": "6bd6a87454cc4c52e3186c9edd828a291810f6a736fcffbd4327af342ab17e29",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-24.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-24&productType=mFRR",
+      "bytes": 63091,
+      "sha256": "ff6ede54a5b5308153aa2e591d8b8ee31e1c7aa2f16b24945ed079317ee6de8e",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-25.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-25&productType=aFRR",
+      "bytes": 63758,
+      "sha256": "1ee519ef7871c598eb453c5f9405e3f8cad41997653040d9203ccfb4c177cce9",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-25.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-25&productType=mFRR",
+      "bytes": 63056,
+      "sha256": "e1f634f4eb6418d79af1002cf60a94c1962d17eccec50767c1c1663ab6c3ae36",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-26.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-26&productType=aFRR",
+      "bytes": 63671,
+      "sha256": "1174d32bb1b88083a6b5d58f59f31fea13f734f68fbe20e8b3ee2fcee6947cfb",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-26.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-26&productType=mFRR",
+      "bytes": 63108,
+      "sha256": "224a92a54af25fa31ba17b76d0c6de5fcc8a649c2b12432554ba4b3d775bdae1",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-27.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-27&productType=aFRR",
+      "bytes": 63766,
+      "sha256": "2b4698e8ff9d84cf4e0f9932c02354d8b72fdefb8eed88c6b167b71720f6e326",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-27.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-27&productType=mFRR",
+      "bytes": 63087,
+      "sha256": "e813d2f54122dbb3c6a762858ade68b4f705e04dbc1bff194cf8e6d35157d00b",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-28.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-28&productType=aFRR",
+      "bytes": 63735,
+      "sha256": "c777fc3603142fd6719ab04fb4dc3c5c2e08b38bb0b2f829d19720b99375b840",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-28.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-28&productType=mFRR",
+      "bytes": 63098,
+      "sha256": "4789b16d384ea14c4b9f243cc17f7fc0d490c24bfaf640f2bcae042cfd6653d3",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-29.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-29&productType=aFRR",
+      "bytes": 63774,
+      "sha256": "3c07ef84f32d5784db63fc7251b849eb20d3ec270e19382f29c85f68cec41ef6",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-29.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-29&productType=mFRR",
+      "bytes": 63111,
+      "sha256": "13dd6a942d8bbf20c9aa9db69e833f66a4a975d96d679fba30d5b4746b90979c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-30.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-30&productType=aFRR",
+      "bytes": 63824,
+      "sha256": "0fcc573c3672a5d6f52dcfdca90b96903fce2b5ec00cc8daa39ffc82fe945d17",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-30.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-30&productType=mFRR",
+      "bytes": 63199,
+      "sha256": "2cef0fbeae9d69089c95cfcbe2138957addb5f6f5a0af5c77539a1829acd577f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-07-31.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-31&productType=aFRR",
+      "bytes": 63803,
+      "sha256": "77a7eea801c3cf5d6dfd3d5544b35ad43186378ce9fce6413a093ba4ea9a3fb0",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-07-31.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-07-31&productType=mFRR",
+      "bytes": 63003,
+      "sha256": "5cd4a1b771f9736e9f57345be8efe423eac70677d0bdf426ef625d25b6e04e3d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-09-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-09-15&productType=aFRR",
+      "bytes": 63610,
+      "sha256": "f06e68e08718e4502c82fcf5a2f652f8ae126e2e86ac2ef01342110aca1751a4",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-09-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-09-15&productType=mFRR",
+      "bytes": 63054,
+      "sha256": "1c926129a1699d2bbaf98605231cf4a8d688fb5249a5404d039184e23c25be9d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-09-16.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-09-16&productType=aFRR",
+      "bytes": 63757,
+      "sha256": "2835e3956069828e3f721b30fbaf0f273df9300938f60e030b9225b02a085d97",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-09-16.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-09-16&productType=mFRR",
+      "bytes": 62984,
+      "sha256": "517092966d345994d28b424a665dce7fca1596506674dd7b1915d86befc7e82c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-01.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-01&productType=aFRR",
+      "bytes": 63712,
+      "sha256": "402fdd76425102b40e236c789d4cc7c55266d03a8f4464a41d523fc8bdaebb66",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-01.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-01&productType=mFRR",
+      "bytes": 63072,
+      "sha256": "92aed2c804e0df15b1fee8191b4a47000fe91b7a64ed3613246198fd54aea27b",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-02.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-02&productType=aFRR",
+      "bytes": 63804,
+      "sha256": "e69849eb94ce4ab18079797f7c0cd7f7ca6b5b13e9d1e9415ee7d3a4ec4fe1e4",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-02.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-02&productType=mFRR",
+      "bytes": 62988,
+      "sha256": "a9e40300375c75279b3685fd3bfc246b514147b341cb7f529fede32db318c553",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-03.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-03&productType=aFRR",
+      "bytes": 63789,
+      "sha256": "10e7cc56d357c77f2a5a5cdb53951350dbec74bcf6e58a054ec4324a7ca495a8",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-03.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-03&productType=mFRR",
+      "bytes": 63047,
+      "sha256": "8ab47b3ad932b5943f736785b69737db2d3a6ba471fd10df5b26890f414489e4",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-04.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-04&productType=aFRR",
+      "bytes": 63910,
+      "sha256": "ca09741c64bd05b683ba7ec302a98d76927d1f631708c69a07d702a5df9f8ec5",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-04.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-04&productType=mFRR",
+      "bytes": 63016,
+      "sha256": "b88e2c695d07243b53c1cc2ee1c6dacd889472f2ac3de01820797a56b314619c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-05.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-05&productType=aFRR",
+      "bytes": 63792,
+      "sha256": "a94ca1bac36950aa399c53c5129638411059490f05567cec846932111af595cb",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-05.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-05&productType=mFRR",
+      "bytes": 63169,
+      "sha256": "6d1af9b59eff5790592fdd9dba69d0f268b79a3c5b1be62a252fc15ac9e053d1",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-06.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-06&productType=aFRR",
+      "bytes": 63703,
+      "sha256": "9e18fe55615b17571f272a87a1abd41f9c3100552db60c42837de420d7467712",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-06.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-06&productType=mFRR",
+      "bytes": 63140,
+      "sha256": "640f1ee41be524ee4a3c06b0ba3af63fec8a327f34f00ba95836206c65bede63",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-07.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-07&productType=aFRR",
+      "bytes": 63773,
+      "sha256": "91a5f0df816c42e6cf182a01e865ad68723d98426d197a00f26d17148d67279f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-07.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-07&productType=mFRR",
+      "bytes": 62994,
+      "sha256": "ae3ee9c6525d1fb637b6c219a8429d190d9dab6062f47de2c7277dbb2d4545d3",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-08.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-08&productType=aFRR",
+      "bytes": 63818,
+      "sha256": "e8fac884c2cdb749c0c5c6d3274f09afbc3cfd4a7fc057b6e57bedf0fe97a82a",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-08.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-08&productType=mFRR",
+      "bytes": 63152,
+      "sha256": "d0fe257e32283d5b2ed9b23b26685b835200bc5fdbf75d041ab80960c4099c17",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-09.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-09&productType=aFRR",
+      "bytes": 63537,
+      "sha256": "ab584ad10e060b3950422860b736c43c978e3f8ae7c8ab0ad661ab39beba50c7",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-09.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-09&productType=mFRR",
+      "bytes": 63255,
+      "sha256": "4169f14db7150a02cd1c736ea9dfeaf19d40687cbee7bb536f8b6a00db96d893",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-10.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-10&productType=aFRR",
+      "bytes": 63662,
+      "sha256": "dc1628d7d415a08171edb759c63041a631a60fefd3bb137c35ff6de5fc4dc01e",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-10.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-10&productType=mFRR",
+      "bytes": 63243,
+      "sha256": "e0a4a1a3a54ca66893c5f4a9c159050f2e006f1727ddd96ed98e4a84c1671544",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-11.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-11&productType=aFRR",
+      "bytes": 63765,
+      "sha256": "2424ac0b16c0776c783a8a2512d515e8d1dfd5f88dac305615484131fb6d7422",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-11.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-11&productType=mFRR",
+      "bytes": 63244,
+      "sha256": "abeb963b4b3a022da653c5dc77d88b4a5e3f2b360fbc74eb60385fd4d28b50c9",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-12.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-12&productType=aFRR",
+      "bytes": 63763,
+      "sha256": "38285f96bee720c7c23f740043a2774d853a2acb3c185ec8ffea461156e0074e",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-12.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-12&productType=mFRR",
+      "bytes": 63015,
+      "sha256": "23672f4fc77fefbb0594db811642e36db84f74b6c01503e904dd90e8fed23223",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-13.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-13&productType=aFRR",
+      "bytes": 63789,
+      "sha256": "f423956083c4442c5b38db49e1a4c360907a43e198631220c0ae5c8ff50a5bd9",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-13.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-13&productType=mFRR",
+      "bytes": 62930,
+      "sha256": "2e0b9bafdb65efb886a4d5afb2113052dc61a0497380be1404327c05f0190f25",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-14.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-14&productType=aFRR",
+      "bytes": 63803,
+      "sha256": "45a56f997e5cb1691dd5cd229c56244ca88421d753436980bf059cfedcd386a3",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-14.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-14&productType=mFRR",
+      "bytes": 62957,
+      "sha256": "94bd29bb1d381a5d406af8dd1c330c8e02aecdd7deceffc64c97a4aa708967b3",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-15&productType=aFRR",
+      "bytes": 63671,
+      "sha256": "4748f463e0c65639d9b0196deee78f9b72f258de10d7635486093cdebfe24a42",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-15&productType=mFRR",
+      "bytes": 63036,
+      "sha256": "aeb3fb70fb85c36796eb56a7785a4321da284d92601434f83934386037e0f5c2",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-16.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-16&productType=aFRR",
+      "bytes": 63638,
+      "sha256": "616a342da5cadd0d603aca33f90480135166692f0f652e7e090495241b9bc529",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-16.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-16&productType=mFRR",
+      "bytes": 62936,
+      "sha256": "21a1e1c5d88a37b24248a4816d7e9bd11dd1ce8b264c0c362251ead50fcfc7d3",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-17.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-17&productType=aFRR",
+      "bytes": 63854,
+      "sha256": "c26ec5028733b008aa90942b5f694ea22ffbb9c0b7463e3503fbd976ba4b7cae",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-17.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-17&productType=mFRR",
+      "bytes": 63118,
+      "sha256": "bfe79386e4c3aa812bc4e42ad40a413207cf830d8f89775b7ab0b394811bc893",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-18.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-18&productType=aFRR",
+      "bytes": 63871,
+      "sha256": "4a321a2d217ba53b296ced5b3514de3e3b199427962dedd23cd8c6cf5c9fc5d6",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-18.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-18&productType=mFRR",
+      "bytes": 63108,
+      "sha256": "d2bb32b833f6cda9b2af77c2f5e208e80e0e2207249a7871de310388b18c197e",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-19.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-19&productType=aFRR",
+      "bytes": 63832,
+      "sha256": "af69ba4616cabd20d69c981803ddf6db39137682874f5b3afe384728b455c54a",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-19.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-19&productType=mFRR",
+      "bytes": 63256,
+      "sha256": "ac2c096e2927afbed481bdb9171c726ecb1262b9a54137ab0d0496691fdf6c4f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-20.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-20&productType=aFRR",
+      "bytes": 63839,
+      "sha256": "352f33212e302c652984cbca4eb2e612300cfa595bb8442a1f14e46d5a4b0071",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-20.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-20&productType=mFRR",
+      "bytes": 63347,
+      "sha256": "2b3ce67515575451912908c4d85d1b3c3452863fed505072e0d99530eb4d7055",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-21.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-21&productType=aFRR",
+      "bytes": 63853,
+      "sha256": "4527e3ec38dec29437566df89e3467cdcc33e7e9172c6065ccd96880d898bffc",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-21.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-21&productType=mFRR",
+      "bytes": 63223,
+      "sha256": "26d1e34a3981d56cacf028f77133e67fcc7266df24de9b620065ad4039502a9a",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-22.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-22&productType=aFRR",
+      "bytes": 63762,
+      "sha256": "2bd368428c15d41e9cf05c79135908ffb4c79b483c22336c4e9feb42e4a2af5c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-22.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-22&productType=mFRR",
+      "bytes": 63048,
+      "sha256": "afb3f604c3f414e2c09b7aa053288cb60defae4d922884c96bfbd480596f51de",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-23.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-23&productType=aFRR",
+      "bytes": 63819,
+      "sha256": "0e8c7b8d2e4a6ad125f704aa21214637b3581c62c149b0aa9366418999717cdb",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-23.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-23&productType=mFRR",
+      "bytes": 63237,
+      "sha256": "00ef0c3a5663deb465a143ac1e9640f56ba7504023bc2e1244666fd9dd35a061",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-24.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-24&productType=aFRR",
+      "bytes": 63518,
+      "sha256": "5dac6a4bc80bf7d6f5daf9d2c27e690a98ee44141f9fd27f63c4bb2281396054",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-24.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-24&productType=mFRR",
+      "bytes": 63254,
+      "sha256": "337e3b20e1a5f1c24913e58ac3fb5217ee9eed3f3372736985653ba67aac43b7",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-25.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-25&productType=aFRR",
+      "bytes": 66293,
+      "sha256": "bbae686fecb7e316e879db1bda6740074c021f6a1915afd9325df3148d7e0c81",
+      "rows": 200
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-25.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-25&productType=mFRR",
+      "bytes": 65913,
+      "sha256": "ca67019a96ca00b41e766f8fdf489cf31e68a4e2faacf39d60122b225f91268d",
+      "rows": 200
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-26.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-26&productType=aFRR",
+      "bytes": 63675,
+      "sha256": "904e50dafe9ff5beac9872e8c2fec883275f14d44f6dcb88e86947f3f0d72c1f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-26.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-26&productType=mFRR",
+      "bytes": 63289,
+      "sha256": "9fb81165d32f8ddbb32af3e4a52b8c0505e3c34a8c8552a639d1ddae66d8768f",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-27.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-27&productType=aFRR",
+      "bytes": 63619,
+      "sha256": "e07a7bf510089b17e21793e2666eef6e34d2b01f80358eae2049af8b75df3284",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-27.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-27&productType=mFRR",
+      "bytes": 62988,
+      "sha256": "9fc04033cb1830be84ff01a0157158a844902f8331583c21092af0ad28ae6655",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-28.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-28&productType=aFRR",
+      "bytes": 63558,
+      "sha256": "bc92ae6e8d239c6712f87b290cc998b75dbb7bf75a22222fa0108caeb8839dfd",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-28.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-28&productType=mFRR",
+      "bytes": 62997,
+      "sha256": "d7eba0811b81e0bd4342620718d38460dc671258c0babd0bbf1339d7cd432f69",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-29.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-29&productType=aFRR",
+      "bytes": 63579,
+      "sha256": "7a428f61b1375334ca06195539572e49295d1a8c447563cb1a6e703844279ac6",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-29.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-29&productType=mFRR",
+      "bytes": 62952,
+      "sha256": "d0f3e7107509e3b2aa0cf758e6528897f2b7013956138bb9e2d57fed71cae966",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-10-30.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-30&productType=aFRR",
+      "bytes": 63604,
+      "sha256": "98f2a9ba779e9a8cabcc5fbe99b23a43bcd37b884c2eb57c6d041ea3eb6f3185",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-10-30.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-10-30&productType=mFRR",
+      "bytes": 63104,
+      "sha256": "51c2fb343927837dd414af19d0e72c32d9025f676de67b44edf53533307e8ad9",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-11-05.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-05&productType=aFRR",
+      "bytes": 63834,
+      "sha256": "89ffb52d840acf57ca0b0d5e243f5aea6e5c2f7791deea32a0e6293d21c35986",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-11-05.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-05&productType=mFRR",
+      "bytes": 62936,
+      "sha256": "33d0bee2134e0b033d77527a598d482c72ec259fa621dde3bb58813b56cfbc80",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-11-06.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-06&productType=aFRR",
+      "bytes": 63871,
+      "sha256": "3d5b4aefa39301f4421ad3bcc442017b908e50607e2fa899b41397ccbb10555b",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-11-06.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-06&productType=mFRR",
+      "bytes": 62968,
+      "sha256": "8a9dac3db8b8d2371c57e5722541e7a2199b5fad8be0730f8dd3c90f193a0944",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-11-09.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-09&productType=aFRR",
+      "bytes": 63759,
+      "sha256": "ebca50cd64f7b8c333b73980c3ff74a8d894c9de36dca466e0f0b297d2e78722",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-11-09.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-09&productType=mFRR",
+      "bytes": 62994,
+      "sha256": "32bb281d1bb5a50829a10e08ba184081e44606e6a692adea39385922aaf56ab9",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-11-10.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-10&productType=aFRR",
+      "bytes": 63867,
+      "sha256": "805da561bb5ce3db190eca823306bc089c4abc095ed264c049951813f2d0af38",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-11-10.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-10&productType=mFRR",
+      "bytes": 62928,
+      "sha256": "c54bec5b85e2100848b176e2ea0d3eb10119a5c1f1ec72005e0f50705aa9b621",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-11-11.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-11&productType=aFRR",
+      "bytes": 63797,
+      "sha256": "ca2b135b6d5579b0d59a33620ee4f2968a6c434511c19409666cfffa4958458c",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-11-11.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-11&productType=mFRR",
+      "bytes": 63035,
+      "sha256": "4fcae75884ad280fcf0c3bfb2fbb02b3da079795511fee581f83eff686077ec1",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-11-12.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-12&productType=aFRR",
+      "bytes": 63922,
+      "sha256": "82622a13b23b40e14ee2720eff364d266c511066b4835000dd6215d7c37ae3e8",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-11-12.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-12&productType=mFRR",
+      "bytes": 63096,
+      "sha256": "2b31963038c3ab2816566cd9276e47016e6bee3b9db7b3897a73e0bb664bd005",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-11-13.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-13&productType=aFRR",
+      "bytes": 63880,
+      "sha256": "fb109cc521d7c69a95d67431c8d712473a6e42c1d52c7dbe6cbeeb1a77b9567d",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-11-13.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-13&productType=mFRR",
+      "bytes": 63073,
+      "sha256": "866b78a83c3844db902b59b450db86d1e8bfc5af60abe2e3d2e68ad932251667",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-11-14.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-14&productType=aFRR",
+      "bytes": 63732,
+      "sha256": "bc8360f7f5be451b67301d5bb04eb6d15da7642c1a4fb47ac9d5aef21c9cc6b9",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-11-14.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-14&productType=mFRR",
+      "bytes": 63132,
+      "sha256": "4a415f0e4c4516f23f13848936eb3f4ed6fe9f6e31c4f7eb43505a3c99fb6ce6",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-aFRR-2026-11-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-15&productType=aFRR",
+      "bytes": 63743,
+      "sha256": "88d38d3a279d9b1a4da0ea46ea82acbfef35a347f5965e3763920757d7bdd023",
+      "rows": 192
+    },
+    {
+      "file": "energy-summary-mFRR-2026-11-15.json",
+      "url": "https://www.regelleistung.net/apps/crds/api/v2/energy-market-summaries?deliveryDate=2026-11-15&productType=mFRR",
+      "bytes": 63071,
+      "sha256": "9907fef569f9a89877d437713b6662ba1e53726c473642565e9f17e0ea751f3e",
+      "rows": 192
+    }
+  ],
+  "series": 364,
+  "values": 4071782,
+  "publishedBidGroups": 76134
+}

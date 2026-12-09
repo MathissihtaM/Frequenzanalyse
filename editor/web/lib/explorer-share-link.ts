@@ -1,5 +1,5 @@
-import { isRetiredOperator, migrateSavedEvaluation } from "./retired-operators.mjs";
 import type { SavedExplorationConfig } from "@/lib/user-data";
+import { isRetiredOperator, migrateSavedEvaluation } from "./retired-operators.mjs";
 import { catalogIdForZone, zoneFromCatalogId } from "@/lib/catalog-zone";
 import { DEFAULT_ZONE } from "@/lib/zone-labels";
 import { EXPLORER_MAX_SERIES, EXPLORER_MAX_SOURCES_PER_VARIABLE, type ExplorerPipelineStep, type ExplorerSeriesConfig } from "@/lib/explorer-types";
@@ -88,6 +88,7 @@ function normalizeSharedConfig(value: unknown): SavedExplorationConfig | null {
     xyzAxisZ: text("xyzAxisZ"),
     xyzFitMode: config.xyzFitMode === "surface" || config.xyzFitMode === "loess" ? config.xyzFitMode : "plane",
     diurnalShowMedian: config.diurnalShowMedian === true,
+    diurnalShowPoints: config.diurnalShowPoints === true,
     diurnalPeriod: config.diurnalPeriod === "week" || config.diurnalPeriod === "month" ? config.diurnalPeriod : "day",
     diurnalCentralPercents: Array.isArray(config.diurnalCentralPercents)
       ? config.diurnalCentralPercents.filter((percent): percent is number => typeof percent === "number" && Number.isFinite(percent) && percent > 0 && percent < 100)

@@ -1,0 +1,17 @@
+{
+  "id": "vergleich-drift-2026-09-16",
+  "label": "Freiburg · Frequenzdrift 16. Sep. (±5 h)",
+  "timezone": "Europe/Berlin",
+  "driftStart": "2026-09-15T22:00:00Z",
+  "driftEnd": "2026-09-16T05:00:00Z",
+  "paddingHours": 5,
+  "start": "2026-09-15T17:00:00Z",
+  "endExclusive": "2026-09-16T10:00:00Z",
+  "localStart": "2026-09-15T19:00:00+02:00",
+  "localEndExclusive": "2026-09-16T12:00:00+02:00",
+  "frequencySource": "Energy-Charts / Fraunhofer ISE, DE-Freiburg, CC BY 4.0",
+  "frequencyInput": "../Untersuchung_16_09_Frequenabweichung/data/frequency/grid_frequency_1s.json",
+  "europeanExcludedCountries": ["TR", "UA"],
+  "europeanExcludedRegion": "North Africa",
+  "note": "Zusätzliches Analysefenster für den September-Drift. Alle 34 europäischen Metriken ergänzt; Bericht drift-europa-report.json. Fehlende Werte bleiben fehlend. Keine Spannung, THD oder Harmonischen für Freiburg."
+}

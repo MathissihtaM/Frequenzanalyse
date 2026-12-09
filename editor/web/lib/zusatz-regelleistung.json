@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "rl-srl-soll-minute",
+    "label": "aFRR / SRL-Sollwert · Minutenmittel",
+    "shortLabel": "aFRR / SRL-Sollwert · Minutenmittel",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Sekundendaten als Minutenmittel",
+    "blobPath": "lokal/rl-srl-soll-minute.json"
+  },
+  {
+    "id": "rl-frequenz-minute",
+    "label": "ÜNB-Netzfrequenz · Minutenmittel",
+    "shortLabel": "ÜNB-Netzfrequenz · Minutenmittel",
+    "unit": "Hz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Sekundendaten als Minutenmittel",
+    "blobPath": "lokal/rl-frequenz-minute.json"
+  },
+  {
+    "id": "rl-20-10-rebap-unterdeckt",
+    "label": "reBAP unterdeckt · reBAP unterdeckt",
+    "shortLabel": "reBAP unterdeckt · reBAP unterdeckt",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-10-rebap-unterdeckt.json"
+  },
+  {
+    "id": "rl-20-10-rebap-ueberdeckt",
+    "label": "reBAP unterdeckt · reBAP ueberdeckt",
+    "shortLabel": "reBAP unterdeckt · reBAP ueberdeckt",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-10-rebap-ueberdeckt.json"
+  },
+  {
+    "id": "rl-20-27-aep-modul-1",
+    "label": "AEP Module · AEP Modul 1",
+    "shortLabel": "AEP Module · AEP Modul 1",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-27-aep-modul-1.json"
+  },
+  {
+    "id": "rl-20-27-aep-modul-2",
+    "label": "AEP Module · AEP Modul 2",
+    "shortLabel": "AEP Module · AEP Modul 2",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-27-aep-modul-2.json"
+  },
+  {
+    "id": "rl-20-27-aep-modul-3",
+    "label": "AEP Module · AEP Modul 3",
+    "shortLabel": "AEP Module · AEP Modul 3",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-27-aep-modul-3.json"
+  },
+  {
+    "id": "rl-20-41-aep-modul-1",
+    "label": "Finanzielle Wirkung des AEP-Moduls 1 · AEP Modul 1",
+    "shortLabel": "Finanzielle Wirkung des AEP-Moduls 1 · AEP Modul 1",
+    "unit": "EUR",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-41-aep-modul-1.json"
+  },
+  {
+    "id": "rl-20-41-aep-modul-2",
+    "label": "Finanzielle Wirkung des AEP-Moduls 1 · AEP Modul 2",
+    "shortLabel": "Finanzielle Wirkung des AEP-Moduls 1 · AEP Modul 2",
+    "unit": "EUR",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-41-aep-modul-2.json"
+  },
+  {
+    "id": "rl-20-41-aep-modul-3",
+    "label": "Finanzielle Wirkung des AEP-Moduls 1 · AEP Modul 3",
+    "shortLabel": "Finanzielle Wirkung des AEP-Moduls 1 · AEP Modul 3",
+    "unit": "EUR",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-41-aep-modul-3.json"
+  },
+  {
+    "id": "rl-20-36-aep-schaetzer",
+    "label": "AEP-Schätzer · AEP-Schätzer",
+    "shortLabel": "AEP-Schätzer · AEP-Schätzer",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-36-aep-schaetzer.json"
+  },
+  {
+    "id": "rl-30-0-id-aep-in-eur-mwh",
+    "label": "Index Ausgleichsenergiepreis · ID AEP in EUR/MWh",
+    "shortLabel": "Index Ausgleichsenergiepreis · ID AEP in EUR/MWh",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-30-0-id-aep-in-eur-mwh.json"
+  },
+  {
+    "id": "rl-20-42-voaa-positiv",
+    "label": "VoAA · VoAA (Positiv)",
+    "shortLabel": "VoAA · VoAA (Positiv)",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-42-voaa-positiv.json"
+  },
+  {
+    "id": "rl-20-42-voaa-negativ",
+    "label": "VoAA · VoAA (Negativ)",
+    "shortLabel": "VoAA · VoAA (Negativ)",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-42-voaa-negativ.json"
+  },
+  {
+    "id": "rl-20-55-deutschland",
+    "label": "minuetliches NRV-Saldo betrieblich · Deutschland",
+    "shortLabel": "minuetliches NRV-Saldo betrieblich · Deutschland",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-55-deutschland.json"
+  },
+  {
+    "id": "rl-10-0-ampel-blue",
+    "label": "NRV Saldo Ampel · Ampel · BLUE",
+    "shortLabel": "NRV Saldo Ampel · Ampel · BLUE",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-10-0-ampel-blue.json"
+  },
+  {
+    "id": "rl-10-0-ampel-green-pos",
+    "label": "NRV Saldo Ampel · Ampel · GREEN_POS",
+    "shortLabel": "NRV Saldo Ampel · Ampel · GREEN_POS",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-10-0-ampel-green-pos.json"
+  },
+  {
+    "id": "rl-10-0-ampel-green-neg",
+    "label": "NRV Saldo Ampel · Ampel · GREEN_NEG",
+    "shortLabel": "NRV Saldo Ampel · Ampel · GREEN_NEG",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-10-0-ampel-green-neg.json"
+  },
+  {
+    "id": "rl-10-0-ampel-yellow-neg",
+    "label": "NRV Saldo Ampel · Ampel · YELLOW_NEG",
+    "shortLabel": "NRV Saldo Ampel · Ampel · YELLOW_NEG",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-10-0-ampel-yellow-neg.json"
+  },
+  {
+    "id": "rl-10-0-ampel-n-a",
+    "label": "NRV Saldo Ampel · Ampel · N.A.",
+    "shortLabel": "NRV Saldo Ampel · Ampel · N.A.",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-10-0-ampel-n-a.json"
+  },
+  {
+    "id": "rl-10-0-ampel-yellow-pos",
+    "label": "NRV Saldo Ampel · Ampel · YELLOW_POS",
+    "shortLabel": "NRV Saldo Ampel · Ampel · YELLOW_POS",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-10-0-ampel-yellow-pos.json"
+  },
+  {
+    "id": "rl-10-0-ampel-red-pos",
+    "label": "NRV Saldo Ampel · Ampel · RED_POS",
+    "shortLabel": "NRV Saldo Ampel · Ampel · RED_POS",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-10-0-ampel-red-pos.json"
+  },
+  {
+    "id": "rl-10-0-ampel-red-neg",
+    "label": "NRV Saldo Ampel · Ampel · RED_NEG",
+    "shortLabel": "NRV Saldo Ampel · Ampel · RED_NEG",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-10-0-ampel-red-neg.json"
+  },
+  {
+    "id": "rl-20-5-deutschland",
+    "label": "NRV-Saldo betrieblich · Deutschland",
+    "shortLabel": "NRV-Saldo betrieblich · Deutschland",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-5-deutschland.json"
+  },
+  {
+    "id": "rl-20-5-aep-knappheitskomponente",
+    "label": "NRV-Saldo betrieblich · AEP Knappheitskomponente",
+    "shortLabel": "NRV-Saldo betrieblich · AEP Knappheitskomponente",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-5-aep-knappheitskomponente.json"
+  },
+  {
+    "id": "rl-20-5-mrl-mol-abweichung",
+    "label": "NRV-Saldo betrieblich · Mrl-Mol-Abweichung",
+    "shortLabel": "NRV-Saldo betrieblich · Mrl-Mol-Abweichung",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-5-mrl-mol-abweichung.json"
+  },
+  {
+    "id": "rl-20-5-srl-mol-abweichung",
+    "label": "NRV-Saldo betrieblich · Srl-Mol-Abweichung",
+    "shortLabel": "NRV-Saldo betrieblich · Srl-Mol-Abweichung",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-5-srl-mol-abweichung.json"
+  },
+  {
+    "id": "rl-20-6-deutschland",
+    "label": "NRV-Saldo qualitätsgesichert · Deutschland",
+    "shortLabel": "NRV-Saldo qualitätsgesichert · Deutschland",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-6-deutschland.json"
+  },
+  {
+    "id": "rl-20-30-50hertz",
+    "label": "RZ-Saldo betrieblich · 50Hertz",
+    "shortLabel": "RZ-Saldo betrieblich · 50Hertz",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-30-50hertz.json"
+  },
+  {
+    "id": "rl-20-30-amprion",
+    "label": "RZ-Saldo betrieblich · Amprion",
+    "shortLabel": "RZ-Saldo betrieblich · Amprion",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-30-amprion.json"
+  },
+  {
+    "id": "rl-20-30-tennet-tso",
+    "label": "RZ-Saldo betrieblich · TenneT TSO",
+    "shortLabel": "RZ-Saldo betrieblich · TenneT TSO",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-30-tennet-tso.json"
+  },
+  {
+    "id": "rl-20-30-transnetbw",
+    "label": "RZ-Saldo betrieblich · TransnetBW",
+    "shortLabel": "RZ-Saldo betrieblich · TransnetBW",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-30-transnetbw.json"
+  },
+  {
+    "id": "rl-20-34-50hertz",
+    "label": "RZ-Saldo qualitätsgesichert · 50Hertz",
+    "shortLabel": "RZ-Saldo qualitätsgesichert · 50Hertz",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-34-50hertz.json"
+  },
+  {
+    "id": "rl-20-34-amprion",
+    "label": "RZ-Saldo qualitätsgesichert · Amprion",
+    "shortLabel": "RZ-Saldo qualitätsgesichert · Amprion",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-34-amprion.json"
+  },
+  {
+    "id": "rl-20-34-tennet-tso",
+    "label": "RZ-Saldo qualitätsgesichert · TenneT TSO",
+    "shortLabel": "RZ-Saldo qualitätsgesichert · TenneT TSO",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-34-tennet-tso.json"
+  },
+  {
+    "id": "rl-20-34-transnetbw",
+    "label": "RZ-Saldo qualitätsgesichert · TransnetBW",
+    "shortLabel": "RZ-Saldo qualitätsgesichert · TransnetBW",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-34-transnetbw.json"
+  },
+  {
+    "id": "rl-20-7-50hertz-positiv",
+    "label": "k*Delta f betrieblich · 50Hertz (Positiv)",
+    "shortLabel": "k*Delta f betrieblich · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-7-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-7-amprion-positiv",
+    "label": "k*Delta f betrieblich · Amprion (Positiv)",
+    "shortLabel": "k*Delta f betrieblich · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-7-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-7-tennet-tso-positiv",
+    "label": "k*Delta f betrieblich · TenneT TSO (Positiv)",
+    "shortLabel": "k*Delta f betrieblich · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-7-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-7-transnetbw-positiv",
+    "label": "k*Delta f betrieblich · TransnetBW (Positiv)",
+    "shortLabel": "k*Delta f betrieblich · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-7-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-7-deutschland-positiv",
+    "label": "k*Delta f betrieblich · Deutschland (Positiv)",
+    "shortLabel": "k*Delta f betrieblich · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-7-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-7-50hertz-negativ",
+    "label": "k*Delta f betrieblich · 50Hertz (Negativ)",
+    "shortLabel": "k*Delta f betrieblich · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-7-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-7-amprion-negativ",
+    "label": "k*Delta f betrieblich · Amprion (Negativ)",
+    "shortLabel": "k*Delta f betrieblich · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-7-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-7-tennet-tso-negativ",
+    "label": "k*Delta f betrieblich · TenneT TSO (Negativ)",
+    "shortLabel": "k*Delta f betrieblich · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-7-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-7-transnetbw-negativ",
+    "label": "k*Delta f betrieblich · TransnetBW (Negativ)",
+    "shortLabel": "k*Delta f betrieblich · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-7-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-7-deutschland-negativ",
+    "label": "k*Delta f betrieblich · Deutschland (Negativ)",
+    "shortLabel": "k*Delta f betrieblich · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-7-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-8-50hertz-positiv",
+    "label": "k*Delta f qualitätsgesichert · 50Hertz (Positiv)",
+    "shortLabel": "k*Delta f qualitätsgesichert · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-8-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-8-amprion-positiv",
+    "label": "k*Delta f qualitätsgesichert · Amprion (Positiv)",
+    "shortLabel": "k*Delta f qualitätsgesichert · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-8-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-8-tennet-tso-positiv",
+    "label": "k*Delta f qualitätsgesichert · TenneT TSO (Positiv)",
+    "shortLabel": "k*Delta f qualitätsgesichert · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-8-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-8-transnetbw-positiv",
+    "label": "k*Delta f qualitätsgesichert · TransnetBW (Positiv)",
+    "shortLabel": "k*Delta f qualitätsgesichert · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-8-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-8-deutschland-positiv",
+    "label": "k*Delta f qualitätsgesichert · Deutschland (Positiv)",
+    "shortLabel": "k*Delta f qualitätsgesichert · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-8-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-8-50hertz-negativ",
+    "label": "k*Delta f qualitätsgesichert · 50Hertz (Negativ)",
+    "shortLabel": "k*Delta f qualitätsgesichert · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-8-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-8-amprion-negativ",
+    "label": "k*Delta f qualitätsgesichert · Amprion (Negativ)",
+    "shortLabel": "k*Delta f qualitätsgesichert · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-8-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-8-tennet-tso-negativ",
+    "label": "k*Delta f qualitätsgesichert · TenneT TSO (Negativ)",
+    "shortLabel": "k*Delta f qualitätsgesichert · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-8-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-8-transnetbw-negativ",
+    "label": "k*Delta f qualitätsgesichert · TransnetBW (Negativ)",
+    "shortLabel": "k*Delta f qualitätsgesichert · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-8-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-8-deutschland-negativ",
+    "label": "k*Delta f qualitätsgesichert · Deutschland (Negativ)",
+    "shortLabel": "k*Delta f qualitätsgesichert · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-8-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-2-50hertz-positiv",
+    "label": "Aktivierte aFRR betrieblich · 50Hertz (Positiv)",
+    "shortLabel": "Aktivierte aFRR betrieblich · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-2-amprion-positiv",
+    "label": "Aktivierte aFRR betrieblich · Amprion (Positiv)",
+    "shortLabel": "Aktivierte aFRR betrieblich · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-2-tennet-tso-positiv",
+    "label": "Aktivierte aFRR betrieblich · TenneT TSO (Positiv)",
+    "shortLabel": "Aktivierte aFRR betrieblich · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-2-transnetbw-positiv",
+    "label": "Aktivierte aFRR betrieblich · TransnetBW (Positiv)",
+    "shortLabel": "Aktivierte aFRR betrieblich · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-2-deutschland-positiv",
+    "label": "Aktivierte aFRR betrieblich · Deutschland (Positiv)",
+    "shortLabel": "Aktivierte aFRR betrieblich · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-2-50hertz-negativ",
+    "label": "Aktivierte aFRR betrieblich · 50Hertz (Negativ)",
+    "shortLabel": "Aktivierte aFRR betrieblich · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-2-amprion-negativ",
+    "label": "Aktivierte aFRR betrieblich · Amprion (Negativ)",
+    "shortLabel": "Aktivierte aFRR betrieblich · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-2-tennet-tso-negativ",
+    "label": "Aktivierte aFRR betrieblich · TenneT TSO (Negativ)",
+    "shortLabel": "Aktivierte aFRR betrieblich · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-2-transnetbw-negativ",
+    "label": "Aktivierte aFRR betrieblich · TransnetBW (Negativ)",
+    "shortLabel": "Aktivierte aFRR betrieblich · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-2-deutschland-negativ",
+    "label": "Aktivierte aFRR betrieblich · Deutschland (Negativ)",
+    "shortLabel": "Aktivierte aFRR betrieblich · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-2-mol-abweichung",
+    "label": "Aktivierte aFRR betrieblich · MOL-Abweichung",
+    "shortLabel": "Aktivierte aFRR betrieblich · MOL-Abweichung",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-2-mol-abweichung.json"
+  },
+  {
+    "id": "rl-20-1-50hertz-positiv",
+    "label": "Aktivierte aFRR qualitätsgesichert · 50Hertz (Positiv)",
+    "shortLabel": "Aktivierte aFRR qualitätsgesichert · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-1-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-1-amprion-positiv",
+    "label": "Aktivierte aFRR qualitätsgesichert · Amprion (Positiv)",
+    "shortLabel": "Aktivierte aFRR qualitätsgesichert · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-1-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-1-tennet-tso-positiv",
+    "label": "Aktivierte aFRR qualitätsgesichert · TenneT TSO (Positiv)",
+    "shortLabel": "Aktivierte aFRR qualitätsgesichert · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-1-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-1-transnetbw-positiv",
+    "label": "Aktivierte aFRR qualitätsgesichert · TransnetBW (Positiv)",
+    "shortLabel": "Aktivierte aFRR qualitätsgesichert · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-1-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-1-deutschland-positiv",
+    "label": "Aktivierte aFRR qualitätsgesichert · Deutschland (Positiv)",
+    "shortLabel": "Aktivierte aFRR qualitätsgesichert · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-1-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-1-50hertz-negativ",
+    "label": "Aktivierte aFRR qualitätsgesichert · 50Hertz (Negativ)",
+    "shortLabel": "Aktivierte aFRR qualitätsgesichert · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-1-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-1-amprion-negativ",
+    "label": "Aktivierte aFRR qualitätsgesichert · Amprion (Negativ)",
+    "shortLabel": "Aktivierte aFRR qualitätsgesichert · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-1-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-1-tennet-tso-negativ",
+    "label": "Aktivierte aFRR qualitätsgesichert · TenneT TSO (Negativ)",
+    "shortLabel": "Aktivierte aFRR qualitätsgesichert · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-1-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-1-transnetbw-negativ",
+    "label": "Aktivierte aFRR qualitätsgesichert · TransnetBW (Negativ)",
+    "shortLabel": "Aktivierte aFRR qualitätsgesichert · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-1-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-1-deutschland-negativ",
+    "label": "Aktivierte aFRR qualitätsgesichert · Deutschland (Negativ)",
+    "shortLabel": "Aktivierte aFRR qualitätsgesichert · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-1-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-18-50hertz-positiv",
+    "label": "Aktivierte mFRR betrieblich · 50Hertz (Positiv)",
+    "shortLabel": "Aktivierte mFRR betrieblich · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-18-amprion-positiv",
+    "label": "Aktivierte mFRR betrieblich · Amprion (Positiv)",
+    "shortLabel": "Aktivierte mFRR betrieblich · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-18-tennet-tso-positiv",
+    "label": "Aktivierte mFRR betrieblich · TenneT TSO (Positiv)",
+    "shortLabel": "Aktivierte mFRR betrieblich · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-18-transnetbw-positiv",
+    "label": "Aktivierte mFRR betrieblich · TransnetBW (Positiv)",
+    "shortLabel": "Aktivierte mFRR betrieblich · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-18-deutschland-positiv",
+    "label": "Aktivierte mFRR betrieblich · Deutschland (Positiv)",
+    "shortLabel": "Aktivierte mFRR betrieblich · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-18-50hertz-negativ",
+    "label": "Aktivierte mFRR betrieblich · 50Hertz (Negativ)",
+    "shortLabel": "Aktivierte mFRR betrieblich · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-18-amprion-negativ",
+    "label": "Aktivierte mFRR betrieblich · Amprion (Negativ)",
+    "shortLabel": "Aktivierte mFRR betrieblich · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-18-tennet-tso-negativ",
+    "label": "Aktivierte mFRR betrieblich · TenneT TSO (Negativ)",
+    "shortLabel": "Aktivierte mFRR betrieblich · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-18-transnetbw-negativ",
+    "label": "Aktivierte mFRR betrieblich · TransnetBW (Negativ)",
+    "shortLabel": "Aktivierte mFRR betrieblich · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-18-deutschland-negativ",
+    "label": "Aktivierte mFRR betrieblich · Deutschland (Negativ)",
+    "shortLabel": "Aktivierte mFRR betrieblich · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-18-mol-abweichung",
+    "label": "Aktivierte mFRR betrieblich · MOL-Abweichung",
+    "shortLabel": "Aktivierte mFRR betrieblich · MOL-Abweichung",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-18-mol-abweichung.json"
+  },
+  {
+    "id": "rl-20-17-50hertz-positiv",
+    "label": "Aktivierte mFRR qualitätsgesichert · 50Hertz (Positiv)",
+    "shortLabel": "Aktivierte mFRR qualitätsgesichert · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-17-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-17-amprion-positiv",
+    "label": "Aktivierte mFRR qualitätsgesichert · Amprion (Positiv)",
+    "shortLabel": "Aktivierte mFRR qualitätsgesichert · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-17-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-17-tennet-tso-positiv",
+    "label": "Aktivierte mFRR qualitätsgesichert · TenneT TSO (Positiv)",
+    "shortLabel": "Aktivierte mFRR qualitätsgesichert · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-17-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-17-transnetbw-positiv",
+    "label": "Aktivierte mFRR qualitätsgesichert · TransnetBW (Positiv)",
+    "shortLabel": "Aktivierte mFRR qualitätsgesichert · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-17-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-17-deutschland-positiv",
+    "label": "Aktivierte mFRR qualitätsgesichert · Deutschland (Positiv)",
+    "shortLabel": "Aktivierte mFRR qualitätsgesichert · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-17-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-17-50hertz-negativ",
+    "label": "Aktivierte mFRR qualitätsgesichert · 50Hertz (Negativ)",
+    "shortLabel": "Aktivierte mFRR qualitätsgesichert · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-17-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-17-amprion-negativ",
+    "label": "Aktivierte mFRR qualitätsgesichert · Amprion (Negativ)",
+    "shortLabel": "Aktivierte mFRR qualitätsgesichert · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-17-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-17-tennet-tso-negativ",
+    "label": "Aktivierte mFRR qualitätsgesichert · TenneT TSO (Negativ)",
+    "shortLabel": "Aktivierte mFRR qualitätsgesichert · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-17-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-17-transnetbw-negativ",
+    "label": "Aktivierte mFRR qualitätsgesichert · TransnetBW (Negativ)",
+    "shortLabel": "Aktivierte mFRR qualitätsgesichert · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-17-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-17-deutschland-negativ",
+    "label": "Aktivierte mFRR qualitätsgesichert · Deutschland (Negativ)",
+    "shortLabel": "Aktivierte mFRR qualitätsgesichert · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-17-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-4-50hertz-positiv",
+    "label": "aFRR Optimierung betrieblich · 50Hertz (Positiv)",
+    "shortLabel": "aFRR Optimierung betrieblich · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-4-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-4-amprion-positiv",
+    "label": "aFRR Optimierung betrieblich · Amprion (Positiv)",
+    "shortLabel": "aFRR Optimierung betrieblich · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-4-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-4-tennet-tso-positiv",
+    "label": "aFRR Optimierung betrieblich · TenneT TSO (Positiv)",
+    "shortLabel": "aFRR Optimierung betrieblich · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-4-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-4-transnetbw-positiv",
+    "label": "aFRR Optimierung betrieblich · TransnetBW (Positiv)",
+    "shortLabel": "aFRR Optimierung betrieblich · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-4-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-4-deutschland-positiv",
+    "label": "aFRR Optimierung betrieblich · Deutschland (Positiv)",
+    "shortLabel": "aFRR Optimierung betrieblich · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-4-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-4-50hertz-negativ",
+    "label": "aFRR Optimierung betrieblich · 50Hertz (Negativ)",
+    "shortLabel": "aFRR Optimierung betrieblich · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-4-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-4-amprion-negativ",
+    "label": "aFRR Optimierung betrieblich · Amprion (Negativ)",
+    "shortLabel": "aFRR Optimierung betrieblich · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-4-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-4-tennet-tso-negativ",
+    "label": "aFRR Optimierung betrieblich · TenneT TSO (Negativ)",
+    "shortLabel": "aFRR Optimierung betrieblich · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-4-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-4-transnetbw-negativ",
+    "label": "aFRR Optimierung betrieblich · TransnetBW (Negativ)",
+    "shortLabel": "aFRR Optimierung betrieblich · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-4-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-4-deutschland-negativ",
+    "label": "aFRR Optimierung betrieblich · Deutschland (Negativ)",
+    "shortLabel": "aFRR Optimierung betrieblich · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-4-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-3-50hertz-positiv",
+    "label": "aFRR Optimierung qualitätsgesichert · 50Hertz (Positiv)",
+    "shortLabel": "aFRR Optimierung qualitätsgesichert · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-3-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-3-amprion-positiv",
+    "label": "aFRR Optimierung qualitätsgesichert · Amprion (Positiv)",
+    "shortLabel": "aFRR Optimierung qualitätsgesichert · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-3-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-3-tennet-tso-positiv",
+    "label": "aFRR Optimierung qualitätsgesichert · TenneT TSO (Positiv)",
+    "shortLabel": "aFRR Optimierung qualitätsgesichert · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-3-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-3-transnetbw-positiv",
+    "label": "aFRR Optimierung qualitätsgesichert · TransnetBW (Positiv)",
+    "shortLabel": "aFRR Optimierung qualitätsgesichert · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-3-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-3-deutschland-positiv",
+    "label": "aFRR Optimierung qualitätsgesichert · Deutschland (Positiv)",
+    "shortLabel": "aFRR Optimierung qualitätsgesichert · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-3-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-3-50hertz-negativ",
+    "label": "aFRR Optimierung qualitätsgesichert · 50Hertz (Negativ)",
+    "shortLabel": "aFRR Optimierung qualitätsgesichert · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-3-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-3-amprion-negativ",
+    "label": "aFRR Optimierung qualitätsgesichert · Amprion (Negativ)",
+    "shortLabel": "aFRR Optimierung qualitätsgesichert · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-3-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-3-tennet-tso-negativ",
+    "label": "aFRR Optimierung qualitätsgesichert · TenneT TSO (Negativ)",
+    "shortLabel": "aFRR Optimierung qualitätsgesichert · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-3-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-3-transnetbw-negativ",
+    "label": "aFRR Optimierung qualitätsgesichert · TransnetBW (Negativ)",
+    "shortLabel": "aFRR Optimierung qualitätsgesichert · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-3-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-3-deutschland-negativ",
+    "label": "aFRR Optimierung qualitätsgesichert · Deutschland (Negativ)",
+    "shortLabel": "aFRR Optimierung qualitätsgesichert · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-3-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-20-50hertz-positiv",
+    "label": "mFRR Optimierung betrieblich · 50Hertz (Positiv)",
+    "shortLabel": "mFRR Optimierung betrieblich · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-20-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-20-amprion-positiv",
+    "label": "mFRR Optimierung betrieblich · Amprion (Positiv)",
+    "shortLabel": "mFRR Optimierung betrieblich · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-20-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-20-tennet-tso-positiv",
+    "label": "mFRR Optimierung betrieblich · TenneT TSO (Positiv)",
+    "shortLabel": "mFRR Optimierung betrieblich · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-20-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-20-transnetbw-positiv",
+    "label": "mFRR Optimierung betrieblich · TransnetBW (Positiv)",
+    "shortLabel": "mFRR Optimierung betrieblich · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-20-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-20-deutschland-positiv",
+    "label": "mFRR Optimierung betrieblich · Deutschland (Positiv)",
+    "shortLabel": "mFRR Optimierung betrieblich · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-20-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-20-50hertz-negativ",
+    "label": "mFRR Optimierung betrieblich · 50Hertz (Negativ)",
+    "shortLabel": "mFRR Optimierung betrieblich · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-20-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-20-amprion-negativ",
+    "label": "mFRR Optimierung betrieblich · Amprion (Negativ)",
+    "shortLabel": "mFRR Optimierung betrieblich · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-20-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-20-tennet-tso-negativ",
+    "label": "mFRR Optimierung betrieblich · TenneT TSO (Negativ)",
+    "shortLabel": "mFRR Optimierung betrieblich · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-20-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-20-transnetbw-negativ",
+    "label": "mFRR Optimierung betrieblich · TransnetBW (Negativ)",
+    "shortLabel": "mFRR Optimierung betrieblich · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-20-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-20-deutschland-negativ",
+    "label": "mFRR Optimierung betrieblich · Deutschland (Negativ)",
+    "shortLabel": "mFRR Optimierung betrieblich · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-20-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-19-50hertz-positiv",
+    "label": "mFRR Optimierung qualitätsgesichert · 50Hertz (Positiv)",
+    "shortLabel": "mFRR Optimierung qualitätsgesichert · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-19-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-19-amprion-positiv",
+    "label": "mFRR Optimierung qualitätsgesichert · Amprion (Positiv)",
+    "shortLabel": "mFRR Optimierung qualitätsgesichert · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-19-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-19-tennet-tso-positiv",
+    "label": "mFRR Optimierung qualitätsgesichert · TenneT TSO (Positiv)",
+    "shortLabel": "mFRR Optimierung qualitätsgesichert · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-19-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-19-transnetbw-positiv",
+    "label": "mFRR Optimierung qualitätsgesichert · TransnetBW (Positiv)",
+    "shortLabel": "mFRR Optimierung qualitätsgesichert · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-19-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-19-deutschland-positiv",
+    "label": "mFRR Optimierung qualitätsgesichert · Deutschland (Positiv)",
+    "shortLabel": "mFRR Optimierung qualitätsgesichert · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-19-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-19-50hertz-negativ",
+    "label": "mFRR Optimierung qualitätsgesichert · 50Hertz (Negativ)",
+    "shortLabel": "mFRR Optimierung qualitätsgesichert · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-19-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-19-amprion-negativ",
+    "label": "mFRR Optimierung qualitätsgesichert · Amprion (Negativ)",
+    "shortLabel": "mFRR Optimierung qualitätsgesichert · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-19-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-19-tennet-tso-negativ",
+    "label": "mFRR Optimierung qualitätsgesichert · TenneT TSO (Negativ)",
+    "shortLabel": "mFRR Optimierung qualitätsgesichert · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-19-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-19-transnetbw-negativ",
+    "label": "mFRR Optimierung qualitätsgesichert · TransnetBW (Negativ)",
+    "shortLabel": "mFRR Optimierung qualitätsgesichert · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-19-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-19-deutschland-negativ",
+    "label": "mFRR Optimierung qualitätsgesichert · Deutschland (Negativ)",
+    "shortLabel": "mFRR Optimierung qualitätsgesichert · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-19-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-54-deutschland-positiv",
+    "label": "mFRR Satisfied Demand betrieblich · Deutschland (Positiv)",
+    "shortLabel": "mFRR Satisfied Demand betrieblich · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-54-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-54-deutschland-negativ",
+    "label": "mFRR Satisfied Demand betrieblich · Deutschland (Negativ)",
+    "shortLabel": "mFRR Satisfied Demand betrieblich · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-54-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-24-50hertz-positiv",
+    "label": "Difference betrieblich · 50Hertz (Positiv)",
+    "shortLabel": "Difference betrieblich · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-24-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-24-amprion-positiv",
+    "label": "Difference betrieblich · Amprion (Positiv)",
+    "shortLabel": "Difference betrieblich · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-24-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-24-tennet-tso-positiv",
+    "label": "Difference betrieblich · TenneT TSO (Positiv)",
+    "shortLabel": "Difference betrieblich · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-24-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-24-transnetbw-positiv",
+    "label": "Difference betrieblich · TransnetBW (Positiv)",
+    "shortLabel": "Difference betrieblich · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-24-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-24-deutschland-positiv",
+    "label": "Difference betrieblich · Deutschland (Positiv)",
+    "shortLabel": "Difference betrieblich · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-24-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-24-50hertz-negativ",
+    "label": "Difference betrieblich · 50Hertz (Negativ)",
+    "shortLabel": "Difference betrieblich · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-24-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-24-amprion-negativ",
+    "label": "Difference betrieblich · Amprion (Negativ)",
+    "shortLabel": "Difference betrieblich · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-24-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-24-tennet-tso-negativ",
+    "label": "Difference betrieblich · TenneT TSO (Negativ)",
+    "shortLabel": "Difference betrieblich · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-24-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-24-transnetbw-negativ",
+    "label": "Difference betrieblich · TransnetBW (Negativ)",
+    "shortLabel": "Difference betrieblich · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-24-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-24-deutschland-negativ",
+    "label": "Difference betrieblich · Deutschland (Negativ)",
+    "shortLabel": "Difference betrieblich · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-24-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-23-50hertz-positiv",
+    "label": "Difference qualitätsgesichert · 50Hertz (Positiv)",
+    "shortLabel": "Difference qualitätsgesichert · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-23-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-23-amprion-positiv",
+    "label": "Difference qualitätsgesichert · Amprion (Positiv)",
+    "shortLabel": "Difference qualitätsgesichert · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-23-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-23-tennet-tso-positiv",
+    "label": "Difference qualitätsgesichert · TenneT TSO (Positiv)",
+    "shortLabel": "Difference qualitätsgesichert · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-23-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-23-transnetbw-positiv",
+    "label": "Difference qualitätsgesichert · TransnetBW (Positiv)",
+    "shortLabel": "Difference qualitätsgesichert · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-23-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-23-deutschland-positiv",
+    "label": "Difference qualitätsgesichert · Deutschland (Positiv)",
+    "shortLabel": "Difference qualitätsgesichert · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-23-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-23-50hertz-negativ",
+    "label": "Difference qualitätsgesichert · 50Hertz (Negativ)",
+    "shortLabel": "Difference qualitätsgesichert · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-23-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-23-amprion-negativ",
+    "label": "Difference qualitätsgesichert · Amprion (Negativ)",
+    "shortLabel": "Difference qualitätsgesichert · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-23-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-23-tennet-tso-negativ",
+    "label": "Difference qualitätsgesichert · TenneT TSO (Negativ)",
+    "shortLabel": "Difference qualitätsgesichert · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-23-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-23-transnetbw-negativ",
+    "label": "Difference qualitätsgesichert · TransnetBW (Negativ)",
+    "shortLabel": "Difference qualitätsgesichert · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-23-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-23-deutschland-negativ",
+    "label": "Difference qualitätsgesichert · Deutschland (Negativ)",
+    "shortLabel": "Difference qualitätsgesichert · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-23-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-38-deutschland-positiv",
+    "label": "Abschaltbare Lasten betrieblich · Deutschland (Positiv)",
+    "shortLabel": "Abschaltbare Lasten betrieblich · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-38-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-38-50hertz-positiv",
+    "label": "Abschaltbare Lasten betrieblich · 50Hertz (Positiv)",
+    "shortLabel": "Abschaltbare Lasten betrieblich · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-38-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-38-amprion-positiv",
+    "label": "Abschaltbare Lasten betrieblich · Amprion (Positiv)",
+    "shortLabel": "Abschaltbare Lasten betrieblich · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-38-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-38-tennet-tso-positiv",
+    "label": "Abschaltbare Lasten betrieblich · TenneT TSO (Positiv)",
+    "shortLabel": "Abschaltbare Lasten betrieblich · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-38-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-38-transnetbw-positiv",
+    "label": "Abschaltbare Lasten betrieblich · TransnetBW (Positiv)",
+    "shortLabel": "Abschaltbare Lasten betrieblich · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-38-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-37-deutschland-positiv",
+    "label": "Abschaltbare Lasten qualitätsgesichert · Deutschland (Positiv)",
+    "shortLabel": "Abschaltbare Lasten qualitätsgesichert · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-37-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-37-50hertz-positiv",
+    "label": "Abschaltbare Lasten qualitätsgesichert · 50Hertz (Positiv)",
+    "shortLabel": "Abschaltbare Lasten qualitätsgesichert · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-37-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-37-amprion-positiv",
+    "label": "Abschaltbare Lasten qualitätsgesichert · Amprion (Positiv)",
+    "shortLabel": "Abschaltbare Lasten qualitätsgesichert · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-37-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-37-tennet-tso-positiv",
+    "label": "Abschaltbare Lasten qualitätsgesichert · TenneT TSO (Positiv)",
+    "shortLabel": "Abschaltbare Lasten qualitätsgesichert · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-37-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-37-transnetbw-positiv",
+    "label": "Abschaltbare Lasten qualitätsgesichert · TransnetBW (Positiv)",
+    "shortLabel": "Abschaltbare Lasten qualitätsgesichert · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-37-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-22-50hertz-positiv",
+    "label": "Zusatzmassnahmen betrieblich · 50Hertz (Positiv)",
+    "shortLabel": "Zusatzmassnahmen betrieblich · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-22-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-22-amprion-positiv",
+    "label": "Zusatzmassnahmen betrieblich · Amprion (Positiv)",
+    "shortLabel": "Zusatzmassnahmen betrieblich · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-22-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-22-tennet-tso-positiv",
+    "label": "Zusatzmassnahmen betrieblich · TenneT TSO (Positiv)",
+    "shortLabel": "Zusatzmassnahmen betrieblich · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-22-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-22-transnetbw-positiv",
+    "label": "Zusatzmassnahmen betrieblich · TransnetBW (Positiv)",
+    "shortLabel": "Zusatzmassnahmen betrieblich · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-22-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-22-deutschland-positiv",
+    "label": "Zusatzmassnahmen betrieblich · Deutschland (Positiv)",
+    "shortLabel": "Zusatzmassnahmen betrieblich · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-22-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-22-50hertz-negativ",
+    "label": "Zusatzmassnahmen betrieblich · 50Hertz (Negativ)",
+    "shortLabel": "Zusatzmassnahmen betrieblich · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-22-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-22-amprion-negativ",
+    "label": "Zusatzmassnahmen betrieblich · Amprion (Negativ)",
+    "shortLabel": "Zusatzmassnahmen betrieblich · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-22-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-22-tennet-tso-negativ",
+    "label": "Zusatzmassnahmen betrieblich · TenneT TSO (Negativ)",
+    "shortLabel": "Zusatzmassnahmen betrieblich · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-22-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-22-transnetbw-negativ",
+    "label": "Zusatzmassnahmen betrieblich · TransnetBW (Negativ)",
+    "shortLabel": "Zusatzmassnahmen betrieblich · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-22-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-22-deutschland-negativ",
+    "label": "Zusatzmassnahmen betrieblich · Deutschland (Negativ)",
+    "shortLabel": "Zusatzmassnahmen betrieblich · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-22-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-21-50hertz-positiv",
+    "label": "Zusatzmassnahmen qualitätsgesichert · 50Hertz (Positiv)",
+    "shortLabel": "Zusatzmassnahmen qualitätsgesichert · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-21-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-21-amprion-positiv",
+    "label": "Zusatzmassnahmen qualitätsgesichert · Amprion (Positiv)",
+    "shortLabel": "Zusatzmassnahmen qualitätsgesichert · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-21-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-21-tennet-tso-positiv",
+    "label": "Zusatzmassnahmen qualitätsgesichert · TenneT TSO (Positiv)",
+    "shortLabel": "Zusatzmassnahmen qualitätsgesichert · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-21-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-21-transnetbw-positiv",
+    "label": "Zusatzmassnahmen qualitätsgesichert · TransnetBW (Positiv)",
+    "shortLabel": "Zusatzmassnahmen qualitätsgesichert · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-21-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-21-deutschland-positiv",
+    "label": "Zusatzmassnahmen qualitätsgesichert · Deutschland (Positiv)",
+    "shortLabel": "Zusatzmassnahmen qualitätsgesichert · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-21-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-21-50hertz-negativ",
+    "label": "Zusatzmassnahmen qualitätsgesichert · 50Hertz (Negativ)",
+    "shortLabel": "Zusatzmassnahmen qualitätsgesichert · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-21-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-21-amprion-negativ",
+    "label": "Zusatzmassnahmen qualitätsgesichert · Amprion (Negativ)",
+    "shortLabel": "Zusatzmassnahmen qualitätsgesichert · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-21-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-21-tennet-tso-negativ",
+    "label": "Zusatzmassnahmen qualitätsgesichert · TenneT TSO (Negativ)",
+    "shortLabel": "Zusatzmassnahmen qualitätsgesichert · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-21-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-21-transnetbw-negativ",
+    "label": "Zusatzmassnahmen qualitätsgesichert · TransnetBW (Negativ)",
+    "shortLabel": "Zusatzmassnahmen qualitätsgesichert · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-21-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-21-deutschland-negativ",
+    "label": "Zusatzmassnahmen qualitätsgesichert · Deutschland (Negativ)",
+    "shortLabel": "Zusatzmassnahmen qualitätsgesichert · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-21-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-53-50hertz-positiv",
+    "label": "Nothilfe betrieblich · 50Hertz (Positiv)",
+    "shortLabel": "Nothilfe betrieblich · 50Hertz (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-53-50hertz-positiv.json"
+  },
+  {
+    "id": "rl-20-53-amprion-positiv",
+    "label": "Nothilfe betrieblich · Amprion (Positiv)",
+    "shortLabel": "Nothilfe betrieblich · Amprion (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-53-amprion-positiv.json"
+  },
+  {
+    "id": "rl-20-53-tennet-tso-positiv",
+    "label": "Nothilfe betrieblich · TenneT TSO (Positiv)",
+    "shortLabel": "Nothilfe betrieblich · TenneT TSO (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-53-tennet-tso-positiv.json"
+  },
+  {
+    "id": "rl-20-53-transnetbw-positiv",
+    "label": "Nothilfe betrieblich · TransnetBW (Positiv)",
+    "shortLabel": "Nothilfe betrieblich · TransnetBW (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-53-transnetbw-positiv.json"
+  },
+  {
+    "id": "rl-20-53-deutschland-positiv",
+    "label": "Nothilfe betrieblich · Deutschland (Positiv)",
+    "shortLabel": "Nothilfe betrieblich · Deutschland (Positiv)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-53-deutschland-positiv.json"
+  },
+  {
+    "id": "rl-20-53-50hertz-negativ",
+    "label": "Nothilfe betrieblich · 50Hertz (Negativ)",
+    "shortLabel": "Nothilfe betrieblich · 50Hertz (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-53-50hertz-negativ.json"
+  },
+  {
+    "id": "rl-20-53-amprion-negativ",
+    "label": "Nothilfe betrieblich · Amprion (Negativ)",
+    "shortLabel": "Nothilfe betrieblich · Amprion (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-53-amprion-negativ.json"
+  },
+  {
+    "id": "rl-20-53-tennet-tso-negativ",
+    "label": "Nothilfe betrieblich · TenneT TSO (Negativ)",
+    "shortLabel": "Nothilfe betrieblich · TenneT TSO (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-53-tennet-tso-negativ.json"
+  },
+  {
+    "id": "rl-20-53-transnetbw-negativ",
+    "label": "Nothilfe betrieblich · TransnetBW (Negativ)",
+    "shortLabel": "Nothilfe betrieblich · TransnetBW (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-53-transnetbw-negativ.json"
+  },
+  {
+    "id": "rl-20-53-deutschland-negativ",
+    "label": "Nothilfe betrieblich · Deutschland (Negativ)",
+    "shortLabel": "Nothilfe betrieblich · Deutschland (Negativ)",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-53-deutschland-negativ.json"
+  },
+  {
+    "id": "rl-20-31-deutschland-pos",
+    "label": "Nothilfe qualitätsgesichert · Deutschland pos",
+    "shortLabel": "Nothilfe qualitätsgesichert · Deutschland pos",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-31-deutschland-pos.json"
+  },
+  {
+    "id": "rl-20-31-deutschland-neg",
+    "label": "Nothilfe qualitätsgesichert · Deutschland neg",
+    "shortLabel": "Nothilfe qualitätsgesichert · Deutschland neg",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-31-deutschland-neg.json"
+  },
+  {
+    "id": "rl-20-31-50hertz-pos",
+    "label": "Nothilfe qualitätsgesichert · 50Hertz pos",
+    "shortLabel": "Nothilfe qualitätsgesichert · 50Hertz pos",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-31-50hertz-pos.json"
+  },
+  {
+    "id": "rl-20-31-50hertz-neg",
+    "label": "Nothilfe qualitätsgesichert · 50Hertz neg",
+    "shortLabel": "Nothilfe qualitätsgesichert · 50Hertz neg",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-31-50hertz-neg.json"
+  },
+  {
+    "id": "rl-20-31-amprion-pos",
+    "label": "Nothilfe qualitätsgesichert · Amprion pos",
+    "shortLabel": "Nothilfe qualitätsgesichert · Amprion pos",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-31-amprion-pos.json"
+  },
+  {
+    "id": "rl-20-31-amprion-neg",
+    "label": "Nothilfe qualitätsgesichert · Amprion neg",
+    "shortLabel": "Nothilfe qualitätsgesichert · Amprion neg",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-31-amprion-neg.json"
+  },
+  {
+    "id": "rl-20-31-tennet-tso-pos",
+    "label": "Nothilfe qualitätsgesichert · TenneT TSO pos",
+    "shortLabel": "Nothilfe qualitätsgesichert · TenneT TSO pos",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-31-tennet-tso-pos.json"
+  },
+  {
+    "id": "rl-20-31-tennet-tso-neg",
+    "label": "Nothilfe qualitätsgesichert · TenneT TSO neg",
+    "shortLabel": "Nothilfe qualitätsgesichert · TenneT TSO neg",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-31-tennet-tso-neg.json"
+  },
+  {
+    "id": "rl-20-31-transnetbw-pos",
+    "label": "Nothilfe qualitätsgesichert · TransnetBW pos",
+    "shortLabel": "Nothilfe qualitätsgesichert · TransnetBW pos",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-31-transnetbw-pos.json"
+  },
+  {
+    "id": "rl-20-31-transnetbw-neg",
+    "label": "Nothilfe qualitätsgesichert · TransnetBW neg",
+    "shortLabel": "Nothilfe qualitätsgesichert · TransnetBW neg",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-31-transnetbw-neg.json"
+  },
+  {
+    "id": "rl-20-50-sonstiges",
+    "label": "SRL Mol Abweichung · Sonstiges",
+    "shortLabel": "SRL Mol Abweichung · Sonstiges",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-50-sonstiges.json"
+  },
+  {
+    "id": "rl-20-50-trennung-von-srl-kooperation",
+    "label": "SRL Mol Abweichung · Trennung von SRL-Kooperation",
+    "shortLabel": "SRL Mol Abweichung · Trennung von SRL-Kooperation",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-50-trennung-von-srl-kooperation.json"
+  },
+  {
+    "id": "rl-20-49-netzengpass",
+    "label": "MRL Mol Abweichung · Netzengpass",
+    "shortLabel": "MRL Mol Abweichung · Netzengpass",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-49-netzengpass.json"
+  },
+  {
+    "id": "rl-20-49-technische-stoerung-abrufsystem",
+    "label": "MRL Mol Abweichung · Technische Störung Abrufsystem",
+    "shortLabel": "MRL Mol Abweichung · Technische Störung Abrufsystem",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-49-technische-stoerung-abrufsystem.json"
+  },
+  {
+    "id": "rl-20-49-technische-stoerung-anbieter",
+    "label": "MRL Mol Abweichung · Technische Störung Anbieter",
+    "shortLabel": "MRL Mol Abweichung · Technische Störung Anbieter",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-49-technische-stoerung-anbieter.json"
+  },
+  {
+    "id": "rl-20-49-test-aktivierung",
+    "label": "MRL Mol Abweichung · Test Aktivierung",
+    "shortLabel": "MRL Mol Abweichung · Test Aktivierung",
+    "unit": "Status",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Betrieb, Abrechnung und Reserve",
+    "blobPath": "lokal/rl-20-49-test-aktivierung.json"
+  }
+]

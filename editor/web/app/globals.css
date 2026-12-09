@@ -3558,6 +3558,23 @@ body.font-sans :where(.tabular-nums, [class*="tabular-nums"]) {
 .pm-picker-row button:hover:not(:disabled) { border-color: var(--border-strong); color: var(--fg-strong); }
 .pm-picker-row button:disabled { opacity: .55; }
 .pm-picker-more { align-self: flex-start; font-size: 13px; color: var(--fg-default); text-decoration: underline; text-underline-offset: 3px; }
+.source-browser { display: flex; flex-direction: column; gap: 12px; min-height: 0; min-width: 0; }
+.source-browser > input { width: 100%; flex-shrink: 0; }
+.source-browser-tabs { display: flex; flex-wrap: wrap; gap: 5px; flex-shrink: 0; }
+.source-browser-tabs > button { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 6px 9px; border: 1px solid var(--border-default); border-radius: 7px; color: var(--fg-muted); font-size: 12px; text-align: left; }
+.source-browser-tabs > button:hover { background: var(--bg-hover); }
+.source-browser-tabs > button[aria-selected="true"] { background: var(--primary-bg); color: var(--primary-fg); border-color: var(--primary-bg); }
+.source-browser-badge { font-size: 11px; font-variant-numeric: tabular-nums; opacity: .7; white-space: nowrap; }
+.source-browser-results { overflow-y: auto; min-height: 0; overscroll-behavior: contain; }
+.source-browser-group { border-top: 1px solid var(--border-default); }
+.source-browser-group-toggle { display: flex; align-items: baseline; gap: 8px; width: 100%; padding: 12px 3px; text-align: left; color: var(--fg-strong); font-size: 13px; font-weight: 600; }
+.source-browser-group-toggle:hover { background: var(--bg-hover); }
+.source-browser-group-toggle > .source-browser-badge { margin-left: auto; }
+.source-browser-nested { padding-left: 12px; border-left: 2px solid var(--border-default); margin-left: 6px; }
+.source-browser-entries { padding: 0 3px; }
+.source-browser button:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 2px; }
+.source-browser .explorer-catalog-pick { min-width: 0; }
+.source-browser .explorer-catalog-name, .source-browser .pm-picker-row strong { overflow-wrap: anywhere; }
 .pm-exp-main .explorer-chart-surface { flex: none !important; }
 .pm-exp-main > .analytics-chart-region { flex: none !important; }
 .pm-nbmap { display: block; width: 100%; height: auto; aspect-ratio: 320 / 210; margin: 4px 0 10px; }

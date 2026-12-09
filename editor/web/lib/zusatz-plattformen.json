@@ -1,0 +1,842 @@
+[
+  {
+    "id": "ep-50hertz-igcc-volume-efa67723b0c2",
+    "label": "IGCC · 50Hertz · Netting · Export · endgültig",
+    "shortLabel": "IGCC · 50Hertz · Netting · Export · endgültig",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-50hertz-igcc-volume-efa67723b0c2.json"
+  },
+  {
+    "id": "ep-50hertz-igcc-volume-efa67723b0c2-mw",
+    "label": "IGCC · 50Hertz · Netting · Export · endgültig · mittlere Leistung",
+    "shortLabel": "IGCC · 50Hertz · Netting · Export · endgültig · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-50hertz-igcc-volume-efa67723b0c2-mw.json"
+  },
+  {
+    "id": "ep-50hertz-igcc-volume-26f22a5e79df",
+    "label": "IGCC · 50Hertz · Netting · Import · endgültig",
+    "shortLabel": "IGCC · 50Hertz · Netting · Import · endgültig",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-50hertz-igcc-volume-26f22a5e79df.json"
+  },
+  {
+    "id": "ep-50hertz-igcc-volume-26f22a5e79df-mw",
+    "label": "IGCC · 50Hertz · Netting · Import · endgültig · mittlere Leistung",
+    "shortLabel": "IGCC · 50Hertz · Netting · Import · endgültig · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-50hertz-igcc-volume-26f22a5e79df-mw.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-igcc-volume-d47e00ba2537",
+    "label": "IGCC · Amprion-Luxemburg · Netting · Export · endgültig",
+    "shortLabel": "IGCC · Amprion-Luxemburg · Netting · Export · endgültig",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-amprion-luxemburg-igcc-volume-d47e00ba2537.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-igcc-volume-d47e00ba2537-mw",
+    "label": "IGCC · Amprion-Luxemburg · Netting · Export · endgültig · mittlere Leistung",
+    "shortLabel": "IGCC · Amprion-Luxemburg · Netting · Export · endgültig · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-amprion-luxemburg-igcc-volume-d47e00ba2537-mw.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-igcc-volume-94efbc4e93be",
+    "label": "IGCC · Amprion-Luxemburg · Netting · Import · endgültig",
+    "shortLabel": "IGCC · Amprion-Luxemburg · Netting · Import · endgültig",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-amprion-luxemburg-igcc-volume-94efbc4e93be.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-igcc-volume-94efbc4e93be-mw",
+    "label": "IGCC · Amprion-Luxemburg · Netting · Import · endgültig · mittlere Leistung",
+    "shortLabel": "IGCC · Amprion-Luxemburg · Netting · Import · endgültig · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-amprion-luxemburg-igcc-volume-94efbc4e93be-mw.json"
+  },
+  {
+    "id": "ep-tennet-igcc-fallback-c47-a02",
+    "label": "IGCC · TenneT · Fallback · Trennung · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil",
+    "shortLabel": "IGCC · TenneT · Fallback · Trennung · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-tennet-igcc-fallback-c47-a02.json"
+  },
+  {
+    "id": "ep-tennet-igcc-volume-26b2230d482b",
+    "label": "IGCC · TenneT · Netting · Export · endgültig",
+    "shortLabel": "IGCC · TenneT · Netting · Export · endgültig",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-tennet-igcc-volume-26b2230d482b.json"
+  },
+  {
+    "id": "ep-tennet-igcc-volume-26b2230d482b-mw",
+    "label": "IGCC · TenneT · Netting · Export · endgültig · mittlere Leistung",
+    "shortLabel": "IGCC · TenneT · Netting · Export · endgültig · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-tennet-igcc-volume-26b2230d482b-mw.json"
+  },
+  {
+    "id": "ep-tennet-igcc-volume-48cc026956bf",
+    "label": "IGCC · TenneT · Netting · Import · endgültig",
+    "shortLabel": "IGCC · TenneT · Netting · Import · endgültig",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-tennet-igcc-volume-48cc026956bf.json"
+  },
+  {
+    "id": "ep-tennet-igcc-volume-48cc026956bf-mw",
+    "label": "IGCC · TenneT · Netting · Import · endgültig · mittlere Leistung",
+    "shortLabel": "IGCC · TenneT · Netting · Import · endgültig · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-tennet-igcc-volume-48cc026956bf-mw.json"
+  },
+  {
+    "id": "ep-transnetbw-igcc-volume-836bf0fe2eb4",
+    "label": "IGCC · TransnetBW · Netting · Export · endgültig",
+    "shortLabel": "IGCC · TransnetBW · Netting · Export · endgültig",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-transnetbw-igcc-volume-836bf0fe2eb4.json"
+  },
+  {
+    "id": "ep-transnetbw-igcc-volume-836bf0fe2eb4-mw",
+    "label": "IGCC · TransnetBW · Netting · Export · endgültig · mittlere Leistung",
+    "shortLabel": "IGCC · TransnetBW · Netting · Export · endgültig · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-transnetbw-igcc-volume-836bf0fe2eb4-mw.json"
+  },
+  {
+    "id": "ep-transnetbw-igcc-volume-452097e7ded5",
+    "label": "IGCC · TransnetBW · Netting · Import · endgültig",
+    "shortLabel": "IGCC · TransnetBW · Netting · Import · endgültig",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-transnetbw-igcc-volume-452097e7ded5.json"
+  },
+  {
+    "id": "ep-transnetbw-igcc-volume-452097e7ded5-mw",
+    "label": "IGCC · TransnetBW · Netting · Import · endgültig · mittlere Leistung",
+    "shortLabel": "IGCC · TransnetBW · Netting · Import · endgültig · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · IGCC",
+    "blobPath": "lokal/ep-transnetbw-igcc-volume-452097e7ded5-mw.json"
+  },
+  {
+    "id": "ep-50hertz-mari-da-volume-0bdca170ac24",
+    "label": "MARI · 50Hertz · Austausch · direkte Aktivierung · Export · Status nicht angegeben",
+    "shortLabel": "MARI · 50Hertz · Austausch · direkte Aktivierung · Export · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-da-volume-0bdca170ac24.json"
+  },
+  {
+    "id": "ep-50hertz-mari-da-volume-0bdca170ac24-mw",
+    "label": "MARI · 50Hertz · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · 50Hertz · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-da-volume-0bdca170ac24-mw.json"
+  },
+  {
+    "id": "ep-50hertz-mari-da-volume-726635cc3170",
+    "label": "MARI · 50Hertz · Austausch · direkte Aktivierung · Import · Status nicht angegeben",
+    "shortLabel": "MARI · 50Hertz · Austausch · direkte Aktivierung · Import · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-da-volume-726635cc3170.json"
+  },
+  {
+    "id": "ep-50hertz-mari-da-volume-726635cc3170-mw",
+    "label": "MARI · 50Hertz · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · 50Hertz · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-da-volume-726635cc3170-mw.json"
+  },
+  {
+    "id": "ep-50hertz-mari-sa-volume-0bdca170ac24",
+    "label": "MARI · 50Hertz · Austausch · geplante Aktivierung · Export · Status nicht angegeben",
+    "shortLabel": "MARI · 50Hertz · Austausch · geplante Aktivierung · Export · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-sa-volume-0bdca170ac24.json"
+  },
+  {
+    "id": "ep-50hertz-mari-sa-volume-0bdca170ac24-mw",
+    "label": "MARI · 50Hertz · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · 50Hertz · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-sa-volume-0bdca170ac24-mw.json"
+  },
+  {
+    "id": "ep-50hertz-mari-sa-volume-726635cc3170",
+    "label": "MARI · 50Hertz · Austausch · geplante Aktivierung · Import · Status nicht angegeben",
+    "shortLabel": "MARI · 50Hertz · Austausch · geplante Aktivierung · Import · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-sa-volume-726635cc3170.json"
+  },
+  {
+    "id": "ep-50hertz-mari-sa-volume-726635cc3170-mw",
+    "label": "MARI · 50Hertz · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · 50Hertz · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-sa-volume-726635cc3170-mw.json"
+  },
+  {
+    "id": "ep-50hertz-mari-da-price-b199efb43972",
+    "label": "MARI · 50Hertz · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · 50Hertz · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-da-price-b199efb43972.json"
+  },
+  {
+    "id": "ep-50hertz-mari-da-price-0731c95fbf9b",
+    "label": "MARI · 50Hertz · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · 50Hertz · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-da-price-0731c95fbf9b.json"
+  },
+  {
+    "id": "ep-50hertz-mari-sa-price-b199efb43972",
+    "label": "MARI · 50Hertz · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · 50Hertz · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-sa-price-b199efb43972.json"
+  },
+  {
+    "id": "ep-50hertz-mari-sa-price-0731c95fbf9b",
+    "label": "MARI · 50Hertz · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · 50Hertz · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-50hertz-mari-sa-price-0731c95fbf9b.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-da-volume-3e862ec98e84",
+    "label": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Export · Status nicht angegeben",
+    "shortLabel": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Export · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-da-volume-3e862ec98e84.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-da-volume-3e862ec98e84-mw",
+    "label": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-da-volume-3e862ec98e84-mw.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-da-volume-b4894365d70d",
+    "label": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Import · Status nicht angegeben",
+    "shortLabel": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Import · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-da-volume-b4894365d70d.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-da-volume-b4894365d70d-mw",
+    "label": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-da-volume-b4894365d70d-mw.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-sa-volume-3e862ec98e84",
+    "label": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Export · Status nicht angegeben",
+    "shortLabel": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Export · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-sa-volume-3e862ec98e84.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-sa-volume-3e862ec98e84-mw",
+    "label": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-sa-volume-3e862ec98e84-mw.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-sa-volume-b4894365d70d",
+    "label": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Import · Status nicht angegeben",
+    "shortLabel": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Import · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-sa-volume-b4894365d70d.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-sa-volume-b4894365d70d-mw",
+    "label": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-sa-volume-b4894365d70d-mw.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-da-price-b199efb43972",
+    "label": "MARI · Amprion-Luxemburg · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · Amprion-Luxemburg · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-da-price-b199efb43972.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-da-price-0731c95fbf9b",
+    "label": "MARI · Amprion-Luxemburg · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · Amprion-Luxemburg · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-da-price-0731c95fbf9b.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-sa-price-b199efb43972",
+    "label": "MARI · Amprion-Luxemburg · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · Amprion-Luxemburg · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-sa-price-b199efb43972.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-mari-sa-price-0731c95fbf9b",
+    "label": "MARI · Amprion-Luxemburg · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · Amprion-Luxemburg · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-amprion-luxemburg-mari-sa-price-0731c95fbf9b.json"
+  },
+  {
+    "id": "ep-plattform-mari-mari-fallback-a83-a02",
+    "label": "MARI · Plattform MARI · Fallback · Algorithmus ohne Lösung / Abbruch · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil",
+    "shortLabel": "MARI · Plattform MARI · Fallback · Algorithmus ohne Lösung / Abbruch · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-plattform-mari-mari-fallback-a83-a02.json"
+  },
+  {
+    "id": "ep-plattform-mari-mari-fallback-a53-a02",
+    "label": "MARI · Plattform MARI · Fallback · Geplante Wartung · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil",
+    "shortLabel": "MARI · Plattform MARI · Fallback · Geplante Wartung · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-plattform-mari-mari-fallback-a53-a02.json"
+  },
+  {
+    "id": "ep-plattform-mari-mari-fallback-a54-a02",
+    "label": "MARI · Plattform MARI · Fallback · Ungeplanter Ausfall · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil",
+    "shortLabel": "MARI · Plattform MARI · Fallback · Ungeplanter Ausfall · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-plattform-mari-mari-fallback-a54-a02.json"
+  },
+  {
+    "id": "ep-tennet-mari-da-volume-b3f5f1efe5af",
+    "label": "MARI · TenneT · Austausch · direkte Aktivierung · Export · Status nicht angegeben",
+    "shortLabel": "MARI · TenneT · Austausch · direkte Aktivierung · Export · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-da-volume-b3f5f1efe5af.json"
+  },
+  {
+    "id": "ep-tennet-mari-da-volume-b3f5f1efe5af-mw",
+    "label": "MARI · TenneT · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · TenneT · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-da-volume-b3f5f1efe5af-mw.json"
+  },
+  {
+    "id": "ep-tennet-mari-da-volume-e35e7e5b48c6",
+    "label": "MARI · TenneT · Austausch · direkte Aktivierung · Import · Status nicht angegeben",
+    "shortLabel": "MARI · TenneT · Austausch · direkte Aktivierung · Import · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-da-volume-e35e7e5b48c6.json"
+  },
+  {
+    "id": "ep-tennet-mari-da-volume-e35e7e5b48c6-mw",
+    "label": "MARI · TenneT · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · TenneT · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-da-volume-e35e7e5b48c6-mw.json"
+  },
+  {
+    "id": "ep-tennet-mari-sa-volume-b3f5f1efe5af",
+    "label": "MARI · TenneT · Austausch · geplante Aktivierung · Export · Status nicht angegeben",
+    "shortLabel": "MARI · TenneT · Austausch · geplante Aktivierung · Export · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-sa-volume-b3f5f1efe5af.json"
+  },
+  {
+    "id": "ep-tennet-mari-sa-volume-b3f5f1efe5af-mw",
+    "label": "MARI · TenneT · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · TenneT · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-sa-volume-b3f5f1efe5af-mw.json"
+  },
+  {
+    "id": "ep-tennet-mari-sa-volume-e35e7e5b48c6",
+    "label": "MARI · TenneT · Austausch · geplante Aktivierung · Import · Status nicht angegeben",
+    "shortLabel": "MARI · TenneT · Austausch · geplante Aktivierung · Import · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-sa-volume-e35e7e5b48c6.json"
+  },
+  {
+    "id": "ep-tennet-mari-sa-volume-e35e7e5b48c6-mw",
+    "label": "MARI · TenneT · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · TenneT · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-sa-volume-e35e7e5b48c6-mw.json"
+  },
+  {
+    "id": "ep-tennet-mari-da-price-b199efb43972",
+    "label": "MARI · TenneT · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · TenneT · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-da-price-b199efb43972.json"
+  },
+  {
+    "id": "ep-tennet-mari-da-price-0731c95fbf9b",
+    "label": "MARI · TenneT · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · TenneT · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-da-price-0731c95fbf9b.json"
+  },
+  {
+    "id": "ep-tennet-mari-sa-price-b199efb43972",
+    "label": "MARI · TenneT · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · TenneT · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-sa-price-b199efb43972.json"
+  },
+  {
+    "id": "ep-tennet-mari-sa-price-0731c95fbf9b",
+    "label": "MARI · TenneT · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · TenneT · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-tennet-mari-sa-price-0731c95fbf9b.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-da-volume-9cb94ec19d9c",
+    "label": "MARI · TransnetBW · Austausch · direkte Aktivierung · Export · Status nicht angegeben",
+    "shortLabel": "MARI · TransnetBW · Austausch · direkte Aktivierung · Export · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-da-volume-9cb94ec19d9c.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-da-volume-9cb94ec19d9c-mw",
+    "label": "MARI · TransnetBW · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · TransnetBW · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-da-volume-9cb94ec19d9c-mw.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-da-volume-096ca9230f27",
+    "label": "MARI · TransnetBW · Austausch · direkte Aktivierung · Import · Status nicht angegeben",
+    "shortLabel": "MARI · TransnetBW · Austausch · direkte Aktivierung · Import · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-da-volume-096ca9230f27.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-da-volume-096ca9230f27-mw",
+    "label": "MARI · TransnetBW · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · TransnetBW · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-da-volume-096ca9230f27-mw.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-sa-volume-9cb94ec19d9c",
+    "label": "MARI · TransnetBW · Austausch · geplante Aktivierung · Export · Status nicht angegeben",
+    "shortLabel": "MARI · TransnetBW · Austausch · geplante Aktivierung · Export · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-sa-volume-9cb94ec19d9c.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-sa-volume-9cb94ec19d9c-mw",
+    "label": "MARI · TransnetBW · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · TransnetBW · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-sa-volume-9cb94ec19d9c-mw.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-sa-volume-096ca9230f27",
+    "label": "MARI · TransnetBW · Austausch · geplante Aktivierung · Import · Status nicht angegeben",
+    "shortLabel": "MARI · TransnetBW · Austausch · geplante Aktivierung · Import · Status nicht angegeben",
+    "unit": "MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-sa-volume-096ca9230f27.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-sa-volume-096ca9230f27-mw",
+    "label": "MARI · TransnetBW · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "shortLabel": "MARI · TransnetBW · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-sa-volume-096ca9230f27-mw.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-da-price-b199efb43972",
+    "label": "MARI · TransnetBW · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · TransnetBW · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-da-price-b199efb43972.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-da-price-0731c95fbf9b",
+    "label": "MARI · TransnetBW · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · TransnetBW · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-da-price-0731c95fbf9b.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-sa-price-b199efb43972",
+    "label": "MARI · TransnetBW · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · TransnetBW · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-sa-price-b199efb43972.json"
+  },
+  {
+    "id": "ep-transnetbw-mari-sa-price-0731c95fbf9b",
+    "label": "MARI · TransnetBW · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "MARI · TransnetBW · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · MARI",
+    "blobPath": "lokal/ep-transnetbw-mari-sa-price-0731c95fbf9b.json"
+  },
+  {
+    "id": "ep-50hertz-picasso-volume-bd61cbe2fbce",
+    "label": "PICASSO · 50Hertz · Austausch · Export · endgültig",
+    "shortLabel": "PICASSO · 50Hertz · Austausch · Export · endgültig",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-50hertz-picasso-volume-bd61cbe2fbce.json"
+  },
+  {
+    "id": "ep-50hertz-picasso-volume-6f140b46c0e8",
+    "label": "PICASSO · 50Hertz · Austausch · Import · endgültig",
+    "shortLabel": "PICASSO · 50Hertz · Austausch · Import · endgültig",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-50hertz-picasso-volume-6f140b46c0e8.json"
+  },
+  {
+    "id": "ep-50hertz-picasso-price-5cc8f40b992e",
+    "label": "PICASSO · 50Hertz · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "PICASSO · 50Hertz · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-50hertz-picasso-price-5cc8f40b992e.json"
+  },
+  {
+    "id": "ep-50hertz-picasso-price-4d96724bfd75",
+    "label": "PICASSO · 50Hertz · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "PICASSO · 50Hertz · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-50hertz-picasso-price-4d96724bfd75.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-picasso-volume-183e0fe4480e",
+    "label": "PICASSO · Amprion-Luxemburg · Austausch · Export · endgültig",
+    "shortLabel": "PICASSO · Amprion-Luxemburg · Austausch · Export · endgültig",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-amprion-luxemburg-picasso-volume-183e0fe4480e.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-picasso-volume-512cf9e29504",
+    "label": "PICASSO · Amprion-Luxemburg · Austausch · Import · endgültig",
+    "shortLabel": "PICASSO · Amprion-Luxemburg · Austausch · Import · endgültig",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-amprion-luxemburg-picasso-volume-512cf9e29504.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-picasso-price-5cc8f40b992e",
+    "label": "PICASSO · Amprion-Luxemburg · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "PICASSO · Amprion-Luxemburg · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-amprion-luxemburg-picasso-price-5cc8f40b992e.json"
+  },
+  {
+    "id": "ep-amprion-luxemburg-picasso-price-4d96724bfd75",
+    "label": "PICASSO · Amprion-Luxemburg · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "PICASSO · Amprion-Luxemburg · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-amprion-luxemburg-picasso-price-4d96724bfd75.json"
+  },
+  {
+    "id": "ep-tennet-picasso-volume-f985480417ef",
+    "label": "PICASSO · TenneT · Austausch · Export · endgültig",
+    "shortLabel": "PICASSO · TenneT · Austausch · Export · endgültig",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-tennet-picasso-volume-f985480417ef.json"
+  },
+  {
+    "id": "ep-tennet-picasso-volume-7199b8796897",
+    "label": "PICASSO · TenneT · Austausch · Import · endgültig",
+    "shortLabel": "PICASSO · TenneT · Austausch · Import · endgültig",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-tennet-picasso-volume-7199b8796897.json"
+  },
+  {
+    "id": "ep-tennet-picasso-price-5cc8f40b992e",
+    "label": "PICASSO · TenneT · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "PICASSO · TenneT · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-tennet-picasso-price-5cc8f40b992e.json"
+  },
+  {
+    "id": "ep-tennet-picasso-price-4d96724bfd75",
+    "label": "PICASSO · TenneT · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "PICASSO · TenneT · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-tennet-picasso-price-4d96724bfd75.json"
+  },
+  {
+    "id": "ep-transnetbw-picasso-volume-7786d6e9c1f0",
+    "label": "PICASSO · TransnetBW · Austausch · Export · endgültig",
+    "shortLabel": "PICASSO · TransnetBW · Austausch · Export · endgültig",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-transnetbw-picasso-volume-7786d6e9c1f0.json"
+  },
+  {
+    "id": "ep-transnetbw-picasso-volume-ad231a14719a",
+    "label": "PICASSO · TransnetBW · Austausch · Import · endgültig",
+    "shortLabel": "PICASSO · TransnetBW · Austausch · Import · endgültig",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-transnetbw-picasso-volume-ad231a14719a.json"
+  },
+  {
+    "id": "ep-transnetbw-picasso-price-5cc8f40b992e",
+    "label": "PICASSO · TransnetBW · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP",
+    "shortLabel": "PICASSO · TransnetBW · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-transnetbw-picasso-price-5cc8f40b992e.json"
+  },
+  {
+    "id": "ep-transnetbw-picasso-price-4d96724bfd75",
+    "label": "PICASSO · TransnetBW · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+    "shortLabel": "PICASSO · TransnetBW · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · ENTSO-E · PICASSO",
+    "blobPath": "lokal/ep-transnetbw-picasso-price-4d96724bfd75.json"
+  }
+]

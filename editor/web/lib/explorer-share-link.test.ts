@@ -6,22 +6,25 @@ import { getDefaultExplorationById } from "./explorer-defaults";
 const encode = (value: unknown) => Buffer.from(JSON.stringify(value), "utf8").toString("base64url");
 
 test("shared configurations round-trip including UTF-8 labels and all display options", () => {
-  const config = structuredClone(getDefaultExplorationById("korrelation-pv-mainz")!.config);
+  const config = structuredClone(getDefaultExplorationById("pv-frequenz")!.config);
+  config.diurnalShowPoints = true;
   config.series[0]!.displayName = "Électricité · Börse";
   const decoded = decodeExplorationConfig(encodeExplorationConfig(config));
   assert.ok(decoded);
   assert.deepEqual(decoded.series, config.series);
   assert.equal(decoded.chartType, config.chartType);
   assert.equal(decoded.presetId, config.presetId);
+  assert.equal(decoded.diurnalShowPoints, true);
 });
 
 test("older valid links receive defaults for missing optional fields", () => {
-  const config = structuredClone(getDefaultExplorationById("korrelation-pv-mainz")!.config);
+  const config = structuredClone(getDefaultExplorationById("pv-frequenz")!.config);
   const source = config.series[0]!.sources[0]!;
   const decoded = decodeExplorationConfig(encode({ series: [{ variableName: "price", sources: [{ catalogId: source.catalogId }] }] }));
   assert.ok(decoded);
   assert.equal(decoded.chartType, "line");
   assert.equal(decoded.plotMode, "time");
+  assert.equal(decoded.diurnalShowPoints, false);
   assert.equal(decoded.presetId, "30d");
   assert.equal(decoded.series[0]!.displayName, "price");
   assert.deepEqual(decoded.series[0]!.sources[0]!.pipeline, []);

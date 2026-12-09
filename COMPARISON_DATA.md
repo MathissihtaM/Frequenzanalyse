@@ -1,5 +1,21 @@
 # Vergleichsmonate Juli/Oktober 2025 und Juli 2026
 
+## Zusätzliche Regelenergie- und Ausschreibungsdaten
+
+Die Erweiterung aus regelleistung.net und Netztransparenz ist in [REGELLEISTUNG.md](REGELLEISTUNG.md) dokumentiert. Sie ergänzt Betriebs-/Abrechnungsdaten, FCR-/aFRR-/mFRR-Ausschreibungen, anonymisierte Gebotskennzahlen und öffentliche Tagesübersichten für die bestehenden Messzeiträume. Sekündlicher SRL-Sollwert und ÜNB-Frequenz werden als 60-Sekunden-Mittel mit mindestens 57 gültigen Sekunden übernommen. Quellen und neue Vorlagen stehen in Analytics unter „Regelenergie“.
+
+Die gebietsbezogenen IGCC-, PICASSO- und MARI-Veröffentlichungen aus ENTSO-E werden mit denselben Messzeitfenstern ergänzt. Mengen, Grenzpreise, Ereignisse und die Regeln für Minutenmittel und Originaleinheiten sind in [PLATTFORMEN_ENTSOE.md](PLATTFORMEN_ENTSOE.md) beschrieben.
+
+## Zusätzliches Driftfenster am 16. September 2026
+
+Die Messreihenauswahl enthält außerdem **„Freiburg · Frequenzdrift 16. Sep. (±5 h)“**: 15.09.2026 19:00 bis 16.09.2026 12:00 MESZ (UTC: 15.09. 17:00 bis 16.09. 10:00, Ende exklusiv). Grundlage ist der beobachtete Drift von 00 bis 07 Uhr mit jeweils fünf Stunden Vor- und Nachlauf. Die Vorlage „Frequenzdrift · 16. September 2026 (±5 h)“ öffnet dieses Fenster mit Frequenz und gleitendem 30-Minuten-Mittel.
+
+`driftzeitraum.json` beschreibt die Grenzen maschinenlesbar. `drift_europa.py` ergänzt alle 34 vorhandenen europäischen Metriken für dieses Fenster, ohne Türkei, Ukraine oder Nordafrika. Es gelten dieselben festen Meldegebiete und Erzeugungsarten wie in den Referenzmonaten. Je Reihe sind 62, 66 oder 68 der 68 Viertelstunden verfügbar; fehlende Werte bleiben fehlend. Abdeckung und Abrufhinweise stehen in `drift-europa-report.json`. Reproduktion: `python drift_europa.py --download --workers 4`; anschließend den lokalen GUI-Build aktualisieren.
+
+`python driftzeitraum_aufbereiten.py` importiert ausschließlich vorhandene Sekundenwerte aus `../Untersuchung_16_09_Frequenabweichung/data/frequency/grid_frequency_1s.json`, Quelle Energy-Charts / Fraunhofer ISE, Freiburg, CC BY 4.0. Es entstehen dieselben 1-Minuten-Mittelwerte, Viertelstundenmittel, Viertelstunden-OLS-Steigungen und maximalen Frequenzabweichungen wie bei den Vergleichsmonaten. Die 95-%-Mindestabdeckung gilt getrennt pro Block. 61 Sekunden fehlen: Deshalb fehlen ein Minutenmittel und ein Viertelstundenblock; es erfolgt keine Interpolation. Der Bericht steht in `driftzeitraum-import-report.json`. `frequenz_aufbereiten.py` bindet diesen Import nach der übrigen Aufbereitung erneut ein. Für Freiburg werden keine Spannung, THD oder Harmonischen erzeugt.
+
+## Vergleichsmonate
+
 Die Auswahlfelder „Freiburg … (Vergleich)“ beziehen sich auf vollständige Kalendermonate in Europe/Berlin. Intern stehen alle Zeitstempel in UTC. Der Oktober 2025 umfasst wegen der Zeitumstellung 2.980 Viertelstunden, die beiden Juli-Monate jeweils 2.976.
 
 ## Netzfrequenz

@@ -1,0 +1,422 @@
+{
+  "lokal/ep-50hertz-igcc-volume-26f22a5e79df-mw.json": {
+    "description": "IGCC · 50Hertz · Netting · Import · endgültig · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-igcc-volume-26f22a5e79df.json": {
+    "description": "IGCC · 50Hertz · Netting · Import · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-igcc-volume-efa67723b0c2-mw.json": {
+    "description": "IGCC · 50Hertz · Netting · Export · endgültig · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-igcc-volume-efa67723b0c2.json": {
+    "description": "IGCC · 50Hertz · Netting · Export · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-da-price-0731c95fbf9b.json": {
+    "description": "MARI · 50Hertz · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-da-price-b199efb43972.json": {
+    "description": "MARI · 50Hertz · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-da-volume-0bdca170ac24-mw.json": {
+    "description": "MARI · 50Hertz · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-da-volume-0bdca170ac24.json": {
+    "description": "MARI · 50Hertz · Austausch · direkte Aktivierung · Export · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-da-volume-726635cc3170-mw.json": {
+    "description": "MARI · 50Hertz · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-da-volume-726635cc3170.json": {
+    "description": "MARI · 50Hertz · Austausch · direkte Aktivierung · Import · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-sa-price-0731c95fbf9b.json": {
+    "description": "MARI · 50Hertz · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-sa-price-b199efb43972.json": {
+    "description": "MARI · 50Hertz · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-sa-volume-0bdca170ac24-mw.json": {
+    "description": "MARI · 50Hertz · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-sa-volume-0bdca170ac24.json": {
+    "description": "MARI · 50Hertz · Austausch · geplante Aktivierung · Export · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-sa-volume-726635cc3170-mw.json": {
+    "description": "MARI · 50Hertz · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-mari-sa-volume-726635cc3170.json": {
+    "description": "MARI · 50Hertz · Austausch · geplante Aktivierung · Import · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-picasso-price-4d96724bfd75.json": {
+    "description": "PICASSO · 50Hertz · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-picasso-price-5cc8f40b992e.json": {
+    "description": "PICASSO · 50Hertz · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-picasso-volume-6f140b46c0e8.json": {
+    "description": "PICASSO · 50Hertz · Austausch · Import · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-50hertz-picasso-volume-bd61cbe2fbce.json": {
+    "description": "PICASSO · 50Hertz · Austausch · Export · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-igcc-volume-94efbc4e93be-mw.json": {
+    "description": "IGCC · Amprion-Luxemburg · Netting · Import · endgültig · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-igcc-volume-94efbc4e93be.json": {
+    "description": "IGCC · Amprion-Luxemburg · Netting · Import · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-igcc-volume-d47e00ba2537-mw.json": {
+    "description": "IGCC · Amprion-Luxemburg · Netting · Export · endgültig · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-igcc-volume-d47e00ba2537.json": {
+    "description": "IGCC · Amprion-Luxemburg · Netting · Export · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-da-price-0731c95fbf9b.json": {
+    "description": "MARI · Amprion-Luxemburg · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-da-price-b199efb43972.json": {
+    "description": "MARI · Amprion-Luxemburg · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-da-volume-3e862ec98e84-mw.json": {
+    "description": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-da-volume-3e862ec98e84.json": {
+    "description": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Export · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-da-volume-b4894365d70d-mw.json": {
+    "description": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-da-volume-b4894365d70d.json": {
+    "description": "MARI · Amprion-Luxemburg · Austausch · direkte Aktivierung · Import · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-sa-price-0731c95fbf9b.json": {
+    "description": "MARI · Amprion-Luxemburg · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-sa-price-b199efb43972.json": {
+    "description": "MARI · Amprion-Luxemburg · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-sa-volume-3e862ec98e84-mw.json": {
+    "description": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-sa-volume-3e862ec98e84.json": {
+    "description": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Export · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-sa-volume-b4894365d70d-mw.json": {
+    "description": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-mari-sa-volume-b4894365d70d.json": {
+    "description": "MARI · Amprion-Luxemburg · Austausch · geplante Aktivierung · Import · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-picasso-price-4d96724bfd75.json": {
+    "description": "PICASSO · Amprion-Luxemburg · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-picasso-price-5cc8f40b992e.json": {
+    "description": "PICASSO · Amprion-Luxemburg · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-picasso-volume-183e0fe4480e.json": {
+    "description": "PICASSO · Amprion-Luxemburg · Austausch · Export · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-amprion-luxemburg-picasso-volume-512cf9e29504.json": {
+    "description": "PICASSO · Amprion-Luxemburg · Austausch · Import · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet. Gebiet umfasst Amprion und Luxemburg; keine reine deutsche Länderreihe.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-plattform-mari-mari-fallback-a53-a02.json": {
+    "description": "MARI · Plattform MARI · Fallback · Geplante Wartung · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil. Anteil der Minute mit mindestens einem veröffentlichten Fallback-Ereignis. Nur positive Ereignisintervalle werden gezeigt; außerhalb veröffentlichter Ereignisse bleibt die Reihe fehlend. Neueste Dokumentrevision; stornierte/zurückgezogene Meldungen nicht als aktiv dargestellt.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-plattform-mari-mari-fallback-a54-a02.json": {
+    "description": "MARI · Plattform MARI · Fallback · Ungeplanter Ausfall · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil. Anteil der Minute mit mindestens einem veröffentlichten Fallback-Ereignis. Nur positive Ereignisintervalle werden gezeigt; außerhalb veröffentlichter Ereignisse bleibt die Reihe fehlend. Neueste Dokumentrevision; stornierte/zurückgezogene Meldungen nicht als aktiv dargestellt.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-plattform-mari-mari-fallback-a83-a02.json": {
+    "description": "MARI · Plattform MARI · Fallback · Algorithmus ohne Lösung / Abbruch · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil. Anteil der Minute mit mindestens einem veröffentlichten Fallback-Ereignis. Nur positive Ereignisintervalle werden gezeigt; außerhalb veröffentlichter Ereignisse bleibt die Reihe fehlend. Neueste Dokumentrevision; stornierte/zurückgezogene Meldungen nicht als aktiv dargestellt.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-igcc-fallback-c47-a02.json": {
+    "description": "IGCC · TenneT · Fallback · Trennung · ohne Richtungskennung · endgültig · gemeldeter Ereigniszeitanteil. Anteil der Minute mit mindestens einem veröffentlichten Fallback-Ereignis. Nur positive Ereignisintervalle werden gezeigt; außerhalb veröffentlichter Ereignisse bleibt die Reihe fehlend. Neueste Dokumentrevision; stornierte/zurückgezogene Meldungen nicht als aktiv dargestellt.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-igcc-volume-26b2230d482b-mw.json": {
+    "description": "IGCC · TenneT · Netting · Export · endgültig · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-igcc-volume-26b2230d482b.json": {
+    "description": "IGCC · TenneT · Netting · Export · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-igcc-volume-48cc026956bf-mw.json": {
+    "description": "IGCC · TenneT · Netting · Import · endgültig · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-igcc-volume-48cc026956bf.json": {
+    "description": "IGCC · TenneT · Netting · Import · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-da-price-0731c95fbf9b.json": {
+    "description": "MARI · TenneT · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-da-price-b199efb43972.json": {
+    "description": "MARI · TenneT · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-da-volume-b3f5f1efe5af-mw.json": {
+    "description": "MARI · TenneT · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-da-volume-b3f5f1efe5af.json": {
+    "description": "MARI · TenneT · Austausch · direkte Aktivierung · Export · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-da-volume-e35e7e5b48c6-mw.json": {
+    "description": "MARI · TenneT · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-da-volume-e35e7e5b48c6.json": {
+    "description": "MARI · TenneT · Austausch · direkte Aktivierung · Import · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-sa-price-0731c95fbf9b.json": {
+    "description": "MARI · TenneT · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-sa-price-b199efb43972.json": {
+    "description": "MARI · TenneT · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-sa-volume-b3f5f1efe5af-mw.json": {
+    "description": "MARI · TenneT · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-sa-volume-b3f5f1efe5af.json": {
+    "description": "MARI · TenneT · Austausch · geplante Aktivierung · Export · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-sa-volume-e35e7e5b48c6-mw.json": {
+    "description": "MARI · TenneT · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-mari-sa-volume-e35e7e5b48c6.json": {
+    "description": "MARI · TenneT · Austausch · geplante Aktivierung · Import · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-picasso-price-4d96724bfd75.json": {
+    "description": "PICASSO · TenneT · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-picasso-price-5cc8f40b992e.json": {
+    "description": "PICASSO · TenneT · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-picasso-volume-7199b8796897.json": {
+    "description": "PICASSO · TenneT · Austausch · Import · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-tennet-picasso-volume-f985480417ef.json": {
+    "description": "PICASSO · TenneT · Austausch · Export · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-igcc-volume-452097e7ded5-mw.json": {
+    "description": "IGCC · TransnetBW · Netting · Import · endgültig · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-igcc-volume-452097e7ded5.json": {
+    "description": "IGCC · TransnetBW · Netting · Import · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-igcc-volume-836bf0fe2eb4-mw.json": {
+    "description": "IGCC · TransnetBW · Netting · Export · endgültig · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-igcc-volume-836bf0fe2eb4.json": {
+    "description": "IGCC · TransnetBW · Netting · Export · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · IGCC",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-da-price-0731c95fbf9b.json": {
+    "description": "MARI · TransnetBW · Grenzpreis · direkte Aktivierung · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-da-price-b199efb43972.json": {
+    "description": "MARI · TransnetBW · Grenzpreis · direkte Aktivierung · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-da-volume-096ca9230f27-mw.json": {
+    "description": "MARI · TransnetBW · Austausch · direkte Aktivierung · Import · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-da-volume-096ca9230f27.json": {
+    "description": "MARI · TransnetBW · Austausch · direkte Aktivierung · Import · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-da-volume-9cb94ec19d9c-mw.json": {
+    "description": "MARI · TransnetBW · Austausch · direkte Aktivierung · Export · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-da-volume-9cb94ec19d9c.json": {
+    "description": "MARI · TransnetBW · Austausch · direkte Aktivierung · Export · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-sa-price-0731c95fbf9b.json": {
+    "description": "MARI · TransnetBW · Grenzpreis · geplante Aktivierung · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-sa-price-b199efb43972.json": {
+    "description": "MARI · TransnetBW · Grenzpreis · geplante Aktivierung · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-sa-volume-096ca9230f27-mw.json": {
+    "description": "MARI · TransnetBW · Austausch · geplante Aktivierung · Import · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-sa-volume-096ca9230f27.json": {
+    "description": "MARI · TransnetBW · Austausch · geplante Aktivierung · Import · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-sa-volume-9cb94ec19d9c-mw.json": {
+    "description": "MARI · TransnetBW · Austausch · geplante Aktivierung · Export · Status nicht angegeben · mittlere Leistung. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Mittlere Leistung = veröffentlichte Intervallenergie × 3600 / ursprüngliche Intervalllänge in Sekunden. Original-MWh stehen separat zur Verfügung.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-mari-sa-volume-9cb94ec19d9c.json": {
+    "description": "MARI · TransnetBW · Austausch · geplante Aktivierung · Export · Status nicht angegeben. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. Ursprüngliche Intervallauflösung; MWh sind Energie je Intervall, nicht MW.",
+    "source": "ENTSO-E Transparency Platform · MARI",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-picasso-price-4d96724bfd75.json": {
+    "description": "PICASSO · TransnetBW · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-picasso-price-5cc8f40b992e.json": {
+    "description": "PICASSO · TransnetBW · Grenzpreis · zentrale Auswahl · negativ · Status nicht angegeben · CBMP. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-picasso-volume-7786d6e9c1f0.json": {
+    "description": "PICASSO · TransnetBW · Austausch · Export · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  },
+  "lokal/ep-transnetbw-picasso-volume-ad231a14719a.json": {
+    "description": "PICASSO · TransnetBW · Austausch · Import · endgültig. ENTSO-E-Originalwerte für die vorhandenen Messzeiträume. Mengenrichtungen beziehen sich auf das genannte Gebiet; keine Addition von Import und Export. Fehlende Werte bleiben fehlend. A03-Blöcke gelten nur bis zum nächsten veröffentlichten Punkt; explizit leere Punkte unterbrechen sie. 60-Sekunden-Mittel, zeitgewichtet, mindestens 57 von 60 gültigen Sekunden. 4-Sekunden-Energiewerte in MWh werden vor der Mittelung in mittlere MW umgerechnet.",
+    "source": "ENTSO-E Transparency Platform · PICASSO",
+    "sourceUrl": "https://transparency.entsoe.eu/"
+  }
+}

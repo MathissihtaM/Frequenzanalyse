@@ -4,6 +4,7 @@ import test from "node:test";
 import {
   DIURNAL_AXIS_ANCHOR_MS,
   buildDiurnalAggregation,
+  buildDiurnalSamples,
   centralIntervalQuantiles,
   diurnalAxisAnchorMs,
   diurnalCentralBandRange,
@@ -11,6 +12,23 @@ import {
   localSecondsSinceWeekStart,
   quantileLinear,
 } from "./explorer-diurnal.ts";
+
+test("profile samples retain individual days, timestamps and each channel's own valid values", () => {
+  const first = new Date(2026, 9, 1, 12, 0).getTime();
+  const second = new Date(2026, 9, 2, 12, 0).getTime();
+  const rows = [{t:first,a:10,b:null},{t:second,a:30,b:300},{t:NaN,a:99,b:99}];
+  const samples = buildDiurnalSamples(rows,"a");
+  assert.equal(samples.length,2);
+  assert.deepEqual(samples.map(p=>p.value),[10,30]);
+  assert.deepEqual(samples.map(p=>p.sourceTime),[first,second]);
+  assert.equal(samples[0]!.t,samples[1]!.t);
+  assert.deepEqual(buildDiurnalSamples(rows,"b").map(p=>p.value),[300]);
+  for (const period of ["week","month"] as const) {
+    const points=buildDiurnalSamples(rows.slice(0,2),"a",period);
+    const profile=buildDiurnalAggregation(rows.slice(0,2),{keys:["a"],formulaMw:false,period,showMedian:false,centralPercents:[]});
+    assert.deepEqual(points.map(p=>p.t),profile.map(p=>p.t));
+  }
+});
 
 test("centralIntervalQuantiles: 90 % → p5–p95", () => {
   assert.deepEqual(centralIntervalQuantiles(90), { qLow: 0.05, qHigh: 0.95 });

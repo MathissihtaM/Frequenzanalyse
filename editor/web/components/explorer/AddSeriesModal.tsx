@@ -6,6 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import InfoTooltip from "@/components/InfoTooltip";
 import SourceRow from "@/components/explorer/SourceRow";
+import SourceBrowser from "@/components/explorer/SourceBrowser";
 import OperatorChip from "@/components/explorer/OperatorChip";
 import { getOperatorById, defaultParamValues } from "@/lib/operator-registry";
 import Icon from "@/components/ui/Icon";
@@ -773,39 +774,10 @@ function CatalogGrid({
   onPick: (catalogId: string) => void;
 }) {
   const t = useTranslations();
-  // Einträge nach Gruppe ordnen (preserviert die Reihenfolge im Katalog)
-  const grouped = useMemo(() => {
-    const sections: { group: string | null; entries: CatalogEntry[] }[] = [];
-    let currentGroup: string | null = undefined as unknown as string | null;
-    for (const entry of entries) {
-      const g = entry.group ?? null;
-      if (g !== currentGroup) {
-        sections.push({ group: g, entries: [entry] });
-        currentGroup = g;
-      } else {
-        sections[sections.length - 1]!.entries.push(entry);
-      }
-    }
-    return sections;
-  }, [entries]);
-
   return (
-    <div className="explorer-catalog-list">
-      {grouped.map((section, si) => section.group === "Leistungsharmonische" ? (
-        <details key={section.group} className="mx-3 mb-2">
-          <summary className="cursor-pointer py-3 text-sm font-medium">Leistungsharmonische · H0–H50</summary>
-          <CatalogGrid entries={section.entries.map(entry => ({ ...entry, group: undefined }))}
-            locale={locale} zone={zone} blobDisplayLabelByCatalogId={blobDisplayLabelByCatalogId} onPick={onPick} />
-        </details>
-      ) : (
-        <section key={`${section.group ?? "ungrouped"}-${si}`}>
-          {section.group ? (
-            <h3 className="explorer-catalog-group">
-              {section.group}
-            </h3>
-          ) : null}
-          <div>
-            {section.entries.map((c) => {
+    <SourceBrowser entries={entries} locale={locale}
+      labelFor={c => getCatalogDisplayLabel(c, locale, blobDisplayLabelByCatalogId?.[explorerSourceKey(c.id, zone)] ?? getEntsoeTitleForBlobPath(c.blobPath))}
+      renderEntry={c => {
               const catalogInfo = getCatalogEntryInfo(c.blobPath, locale, zone);
               const descriptionPrefix = catalogInfo ? catalogDescriptionTemplate(locale, zone, catalogInfo.source) : "";
               const description = catalogInfo?.description.startsWith(descriptionPrefix)
@@ -843,10 +815,6 @@ function CatalogGrid({
                   ) : null}
                 </div>
               );
-            })}
-          </div>
-        </section>
-      ))}
-    </div>
+      }} />
   );
 }

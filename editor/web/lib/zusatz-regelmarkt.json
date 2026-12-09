@@ -1,0 +1,3642 @@
+[
+  {
+    "id": "rm-abla-capacity-anonymous-list-of-bids-pos-de-gebote-veroeffentlicht",
+    "label": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · Gebote veröffentlicht",
+    "shortLabel": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-anonymous-list-of-bids-pos-de-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-abla-capacity-anonymous-list-of-bids-pos-de-offered-capacity-mw",
+    "label": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-anonymous-list-of-bids-pos-de-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-abla-capacity-anonymous-list-of-bids-pos-de-allocated-capacity-mw",
+    "label": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-anonymous-list-of-bids-pos-de-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-abla-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-minimum",
+    "label": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-abla-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-maximum",
+    "label": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-abla-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-mengengewichtet",
+    "label": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "ABLA CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-de-gebote-veroeffentlicht",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · Gebote veröffentlicht",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-de-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-de-offered-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-de-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-de-allocated-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-de-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-minimum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-minimum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-maximum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-maximum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-mengengewichtet",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-mengengewichtet.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-at-gebote-veroeffentlicht",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · Gebote veröffentlicht",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-at-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-at-offered-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-at-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-at-allocated-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-at-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-at-capacity-price-eur-mw-h-minimum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-at-capacity-price-eur-mw-h-minimum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-at-capacity-price-eur-mw-h-maximum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-at-capacity-price-eur-mw-h-maximum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-at-capacity-price-eur-mw-h-mengengewichtet",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · AT · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-at-capacity-price-eur-mw-h-mengengewichtet.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-gebote-veroeffentlicht",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · Gebote veröffentlicht",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-at-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-offered-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-at-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-allocated-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-at-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-capacity-price-eur-mw-h-minimum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-at-capacity-price-eur-mw-h-minimum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-capacity-price-eur-mw-h-maximum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-at-capacity-price-eur-mw-h-maximum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-capacity-price-eur-mw-h-mengengewichtet",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-at-capacity-price-eur-mw-h-mengengewichtet.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-de-gebote-veroeffentlicht",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · Gebote veröffentlicht",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-de-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-de-offered-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-de-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-de-allocated-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-de-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-minimum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-minimum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-maximum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-maximum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-mengengewichtet",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-gebote-veroeffentlicht",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · Gebote veröffentlicht",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-de-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-offered-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-de-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-allocated-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-de-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-offered-capacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-de-offered-capacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-offered-capacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-de-offered-capacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-offered-capacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-de-offered-capacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-gebote-veroeffentlicht",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · Gebote veröffentlicht",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-offered-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-allocated-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-offered-capacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-offered-capacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-offered-capacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-offered-capacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-offered-capacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-offered-capacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-settlementcapacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-settlementcapacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-settlementcapacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-settlementcapacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-settlementcapacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · FR · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-settlementcapacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-gebote-veroeffentlicht",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · Gebote veröffentlicht",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-offered-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-allocated-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-offered-capacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-offered-capacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-offered-capacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-offered-capacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-offered-capacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-offered-capacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-settlementcapacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-settlementcapacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-settlementcapacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-settlementcapacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-settlementcapacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · NL · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-nl-settlementcapacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-gebote-veroeffentlicht",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · Gebote veröffentlicht",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-be-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-offered-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-be-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-allocated-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-be-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-offered-capacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-be-offered-capacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-offered-capacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-be-offered-capacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-offered-capacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-be-offered-capacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-settlementcapacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-be-settlementcapacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-settlementcapacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-be-settlementcapacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-settlementcapacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · BE · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-be-settlementcapacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-gebote-veroeffentlicht",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · Gebote veröffentlicht",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-offered-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-allocated-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-offered-capacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-offered-capacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-offered-capacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-offered-capacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-offered-capacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-offered-capacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-settlementcapacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-settlementcapacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-settlementcapacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-settlementcapacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-settlementcapacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CZ · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-settlementcapacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-gebote-veroeffentlicht",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · Gebote veröffentlicht",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-offered-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-allocated-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-offered-capacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-offered-capacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-offered-capacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-offered-capacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-offered-capacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-offered-capacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-settlementcapacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-settlementcapacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-settlementcapacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-settlementcapacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-settlementcapacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · DK · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-settlementcapacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-gebote-veroeffentlicht",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · Gebote veröffentlicht",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-at-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-offered-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-at-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-allocated-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-at-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-offered-capacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-at-offered-capacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-offered-capacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-at-offered-capacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-offered-capacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-at-offered-capacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-settlementcapacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-at-settlementcapacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-settlementcapacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-at-settlementcapacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-settlementcapacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · AT · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-at-settlementcapacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-gebote-veroeffentlicht",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · Gebote veröffentlicht",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-offered-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-allocated-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-offered-capacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-offered-capacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-offered-capacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-offered-capacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-offered-capacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-offered-capacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-settlementcapacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-settlementcapacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-settlementcapacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-settlementcapacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-settlementcapacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · CH · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-settlementcapacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-gebote-veroeffentlicht",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · Gebote veröffentlicht",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-si-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-offered-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-si-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-allocated-capacity-mw",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-si-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-offered-capacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · OFFERED_CAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-si-offered-capacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-offered-capacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · OFFERED_CAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-si-offered-capacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-offered-capacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · OFFERED_CAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-si-offered-capacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-settlementcapacity-price-eur-mw-minimum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Minimum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-si-settlementcapacity-price-eur-mw-minimum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-settlementcapacity-price-eur-mw-maximum",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · SETTLEMENTCAPACITY_PRICE_[EUR/MW] Maximum",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-si-settlementcapacity-price-eur-mw-maximum.json"
+  },
+  {
+    "id": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-settlementcapacity-price-eur-mw-mengengewichtet",
+    "label": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "shortLabel": "FCR CAPACITY · veröffentlichte Gebote · NEGPOS · SI · SETTLEMENTCAPACITY_PRICE_[EUR/MW] mengengewichtet",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-anonymous-list-of-bids-negpos-si-settlementcapacity-price-eur-mw-mengengewichtet.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-gebote-veroeffentlicht",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · Gebote veröffentlicht",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-neg-de-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-offered-capacity-mw",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-neg-de-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-allocated-capacity-mw",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-neg-de-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-minimum",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-minimum.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-maximum",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-maximum.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-mengengewichtet",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · NEG · DE · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-mengengewichtet.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-gebote-veroeffentlicht",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · Gebote veröffentlicht",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-pos-de-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-offered-capacity-mw",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-pos-de-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-allocated-capacity-mw",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-pos-de-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-minimum",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-minimum.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-maximum",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-maximum.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-mengengewichtet",
+    "label": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "shortLabel": "mFRR CAPACITY · veröffentlichte Gebote · POS · DE · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-mengengewichtet.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-cz-gebote-veroeffentlicht",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · Gebote veröffentlicht",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-cz-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-cz-offered-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-cz-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-cz-allocated-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-cz-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-cz-capacity-price-eur-mw-h-minimum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-cz-capacity-price-eur-mw-h-minimum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-cz-capacity-price-eur-mw-h-maximum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-cz-capacity-price-eur-mw-h-maximum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-neg-cz-capacity-price-eur-mw-h-mengengewichtet",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · NEG · CZ · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-neg-cz-capacity-price-eur-mw-h-mengengewichtet.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-gebote-veroeffentlicht",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · Gebote veröffentlicht",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-cz-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-offered-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-cz-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-allocated-capacity-mw",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-cz-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-capacity-price-eur-mw-h-minimum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · CAPACITY_PRICE_[(EUR/MW)/h] Minimum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-cz-capacity-price-eur-mw-h-minimum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-capacity-price-eur-mw-h-maximum",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-cz-capacity-price-eur-mw-h-maximum.json"
+  },
+  {
+    "id": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-capacity-price-eur-mw-h-mengengewichtet",
+    "label": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "shortLabel": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-anonymous-list-of-bids-pos-cz-capacity-price-eur-mw-h-mengengewichtet.json"
+  },
+  {
+    "id": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "label": "ABLA CAPACITY · DEMANDS · POS · TOTAL_DEMAND_[MW] Runde 1",
+    "shortLabel": "ABLA CAPACITY · DEMANDS · POS · TOTAL_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-demands-pos-total-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-total-demand-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · TOTAL_DEMAND_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · TOTAL_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-total-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-germany-block-demand-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-germany-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-germany-block-export-limit-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-germany-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-germany-block-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-germany-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-50hertz-area-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · 50HERTZ_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · 50HERTZ_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-50hertz-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-amprion-area-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · AMPRION_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · AMPRION_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-amprion-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-transnetbw-area-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · TRANSNETBW_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · TRANSNETBW_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-transnetbw-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-tennet-area-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · TENNET_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · TENNET_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-tennet-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-austria-block-demand-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · AUSTRIA_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · AUSTRIA_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-austria-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-austria-block-export-limit-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · AUSTRIA_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · AUSTRIA_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-austria-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-austria-block-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · AUSTRIA_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · AUSTRIA_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-austria-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-total-demand-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · TOTAL_DEMAND_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · TOTAL_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-total-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-germany-block-demand-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-germany-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-germany-block-export-limit-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-germany-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-germany-block-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-germany-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-50hertz-area-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · 50HERTZ_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · 50HERTZ_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-50hertz-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-amprion-area-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · AMPRION_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · AMPRION_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-amprion-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-transnetbw-area-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · TRANSNETBW_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · TRANSNETBW_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-transnetbw-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-tennet-area-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · TENNET_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · TENNET_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-tennet-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-austria-block-demand-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · AUSTRIA_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · AUSTRIA_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-austria-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-austria-block-export-limit-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · AUSTRIA_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · AUSTRIA_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-austria-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-austria-block-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · AUSTRIA_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · AUSTRIA_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-austria-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-total-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · TOTAL_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · TOTAL_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-total-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-austria-block-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · AUSTRIA_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · AUSTRIA_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-austria-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-austria-block-export-limit-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · AUSTRIA_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · AUSTRIA_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-austria-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-austria-block-core-portion-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · AUSTRIA_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · AUSTRIA_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-austria-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-belgium-block-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · BELGIUM_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · BELGIUM_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-belgium-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-belgium-block-export-limit-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · BELGIUM_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · BELGIUM_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-belgium-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-belgium-block-core-portion-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · BELGIUM_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · BELGIUM_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-belgium-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-france-block-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · FRANCE_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · FRANCE_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-france-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-france-block-export-limit-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · FRANCE_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · FRANCE_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-france-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-france-block-core-portion-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · FRANCE_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · FRANCE_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-france-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-netherlands-block-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-netherlands-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-netherlands-block-export-limit-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-netherlands-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-netherlands-block-core-portion-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-netherlands-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-slovenia-block-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · SLOVENIA_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · SLOVENIA_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-slovenia-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-slovenia-block-export-limit-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · SLOVENIA_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · SLOVENIA_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-slovenia-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-slovenia-block-core-portion-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · SLOVENIA_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · SLOVENIA_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-slovenia-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-switzerland-block-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · SWITZERLAND_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · SWITZERLAND_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-switzerland-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-switzerland-block-export-limit-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · SWITZERLAND_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · SWITZERLAND_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-switzerland-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-switzerland-block-core-portion-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · SWITZERLAND_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · SWITZERLAND_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-switzerland-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-de-dk-block-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · DE-DK_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · DE-DK_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-de-dk-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-de-dk-block-export-limit-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · DE-DK_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · DE-DK_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-de-dk-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-de-dk-block-core-portion-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · DE-DK_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · DE-DK_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-de-dk-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-denmark-country-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · DENMARK_COUNTRY_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · DENMARK_COUNTRY_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-denmark-country-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-denmark-country-export-limit-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · DENMARK_COUNTRY_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · DENMARK_COUNTRY_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-denmark-country-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-denmark-country-core-portion-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · DENMARK_COUNTRY_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · DENMARK_COUNTRY_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-denmark-country-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-germany-country-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · GERMANY_COUNTRY_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · GERMANY_COUNTRY_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-germany-country-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-germany-country-core-portion-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · GERMANY_COUNTRY_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · GERMANY_COUNTRY_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-germany-country-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-czech-republic-block-demand-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · CZECH_REPUBLIC_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · CZECH_REPUBLIC_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-czech-republic-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-czech-republic-block-export-limit-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · CZECH_REPUBLIC_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · CZECH_REPUBLIC_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-czech-republic-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-czech-republic-block-core-portion-mw-runde-1",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · CZECH_REPUBLIC_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · CZECH_REPUBLIC_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-czech-republic-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-neg-total-demand-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · NEG · TOTAL_DEMAND_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · NEG · TOTAL_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-neg-total-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-neg-germany-block-demand-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-neg-germany-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-neg-germany-block-export-limit-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-neg-germany-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-neg-germany-block-core-portion-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · NEG · GERMANY_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-neg-germany-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-neg-50hertz-area-core-portion-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · NEG · 50HERTZ_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · NEG · 50HERTZ_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-neg-50hertz-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-neg-amprion-area-core-portion-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · NEG · AMPRION_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · NEG · AMPRION_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-neg-amprion-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-neg-transnetbw-area-core-portion-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · NEG · TRANSNETBW_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · NEG · TRANSNETBW_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-neg-transnetbw-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-neg-tennet-area-core-portion-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · NEG · TENNET_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · NEG · TENNET_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-neg-tennet-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-pos-total-demand-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · POS · TOTAL_DEMAND_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · POS · TOTAL_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-pos-total-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-pos-germany-block-demand-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-pos-germany-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-pos-germany-block-export-limit-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_EXPORT_LIMIT_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-pos-germany-block-export-limit-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-pos-germany-block-core-portion-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · POS · GERMANY_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-pos-germany-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-pos-50hertz-area-core-portion-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · POS · 50HERTZ_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · POS · 50HERTZ_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-pos-50hertz-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-pos-amprion-area-core-portion-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · POS · AMPRION_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · POS · AMPRION_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-pos-amprion-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-pos-transnetbw-area-core-portion-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · POS · TRANSNETBW_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · POS · TRANSNETBW_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-pos-transnetbw-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-demands-pos-tennet-area-core-portion-mw-runde-1",
+    "label": "mFRR CAPACITY · DEMANDS · POS · TENNET_AREA_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "mFRR CAPACITY · DEMANDS · POS · TENNET_AREA_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-demands-pos-tennet-area-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-energy-demands-neg-total-demand-mw",
+    "label": "aFRR ENERGY · DEMANDS · NEG · TOTAL_DEMAND_[MW]",
+    "shortLabel": "aFRR ENERGY · DEMANDS · NEG · TOTAL_DEMAND_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-demands-neg-total-demand-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-demands-pos-total-demand-mw",
+    "label": "aFRR ENERGY · DEMANDS · POS · TOTAL_DEMAND_[MW]",
+    "shortLabel": "aFRR ENERGY · DEMANDS · POS · TOTAL_DEMAND_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-demands-pos-total-demand-mw.json"
+  },
+  {
+    "id": "rm-mfrr-energy-demands-neg-total-demand-mw",
+    "label": "mFRR ENERGY · DEMANDS · NEG · TOTAL_DEMAND_[MW]",
+    "shortLabel": "mFRR ENERGY · DEMANDS · NEG · TOTAL_DEMAND_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-demands-neg-total-demand-mw.json"
+  },
+  {
+    "id": "rm-mfrr-energy-demands-pos-total-demand-mw",
+    "label": "mFRR ENERGY · DEMANDS · POS · TOTAL_DEMAND_[MW]",
+    "shortLabel": "mFRR ENERGY · DEMANDS · POS · TOTAL_DEMAND_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-demands-pos-total-demand-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-at-selling-country-de",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY AT SELLING_COUNTRY DE",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY AT SELLING_COUNTRY DE",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-at-selling-country-de.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-at-selling-country-de",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY AT SELLING_COUNTRY DE",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY AT SELLING_COUNTRY DE",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-at-selling-country-de.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-de-selling-country-at",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY DE SELLING_COUNTRY AT",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY DE SELLING_COUNTRY AT",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-de-selling-country-at.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-de-selling-country-at",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY DE SELLING_COUNTRY AT",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY DE SELLING_COUNTRY AT",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-de-selling-country-at.json"
+  },
+  {
+    "id": "rm-abla-capacity-results-pos-total-min-capacity-price-eur-mw",
+    "label": "ABLA CAPACITY · RESULTS · POS · TOTAL_MIN_CAPACITY_PRICE_[EUR/MW]",
+    "shortLabel": "ABLA CAPACITY · RESULTS · POS · TOTAL_MIN_CAPACITY_PRICE_[EUR/MW]",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-results-pos-total-min-capacity-price-eur-mw.json"
+  },
+  {
+    "id": "rm-abla-capacity-results-pos-total-average-capacity-price-eur-mw",
+    "label": "ABLA CAPACITY · RESULTS · POS · TOTAL_AVERAGE_CAPACITY_PRICE_[EUR/MW]",
+    "shortLabel": "ABLA CAPACITY · RESULTS · POS · TOTAL_AVERAGE_CAPACITY_PRICE_[EUR/MW]",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-results-pos-total-average-capacity-price-eur-mw.json"
+  },
+  {
+    "id": "rm-abla-capacity-results-pos-total-marginal-capacity-price-eur-mw",
+    "label": "ABLA CAPACITY · RESULTS · POS · TOTAL_MARGINAL_CAPACITY_PRICE_[EUR/MW]",
+    "shortLabel": "ABLA CAPACITY · RESULTS · POS · TOTAL_MARGINAL_CAPACITY_PRICE_[EUR/MW]",
+    "unit": "EUR/MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-results-pos-total-marginal-capacity-price-eur-mw.json"
+  },
+  {
+    "id": "rm-abla-capacity-results-pos-sum-of-offered-capacity-mw",
+    "label": "ABLA CAPACITY · RESULTS · POS · SUM_OF_OFFERED_CAPACITY_[MW]",
+    "shortLabel": "ABLA CAPACITY · RESULTS · POS · SUM_OF_OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-abla-capacity-results-pos-sum-of-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-total-min-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · TOTAL_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · TOTAL_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-total-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-total-average-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · TOTAL_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · TOTAL_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-total-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-total-marginal-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · TOTAL_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · TOTAL_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-total-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-germany-min-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · GERMANY_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · GERMANY_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-germany-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-germany-average-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · GERMANY_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · GERMANY_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-germany-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-germany-marginal-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · GERMANY_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · GERMANY_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-germany-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-germany-import-export-mw",
+    "label": "aFRR CAPACITY · RESULTS · POS · GERMANY_IMPORT(-)_EXPORT(+)_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · GERMANY_IMPORT(-)_EXPORT(+)_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-germany-import-export-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-austria-min-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-austria-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-austria-average-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-austria-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-austria-marginal-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-austria-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-austria-import-export-mw",
+    "label": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_IMPORT(-)_EXPORT(+)_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_IMPORT(-)_EXPORT(+)_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-austria-import-export-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-germany-sum-of-offered-capacity-mw",
+    "label": "aFRR CAPACITY · RESULTS · POS · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-germany-sum-of-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-total-min-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · TOTAL_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · TOTAL_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-total-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-total-average-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · TOTAL_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · TOTAL_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-total-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-total-marginal-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · TOTAL_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · TOTAL_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-total-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-germany-min-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · GERMANY_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · GERMANY_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-germany-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-germany-average-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · GERMANY_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · GERMANY_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-germany-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-germany-marginal-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · GERMANY_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · GERMANY_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-germany-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-germany-import-export-mw",
+    "label": "aFRR CAPACITY · RESULTS · NEG · GERMANY_IMPORT(-)_EXPORT(+)_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · GERMANY_IMPORT(-)_EXPORT(+)_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-germany-import-export-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-austria-min-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · AUSTRIA_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · AUSTRIA_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-austria-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-austria-average-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · AUSTRIA_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · AUSTRIA_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-austria-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-austria-marginal-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · AUSTRIA_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · AUSTRIA_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-austria-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-austria-import-export-mw",
+    "label": "aFRR CAPACITY · RESULTS · NEG · AUSTRIA_IMPORT(-)_EXPORT(+)_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · AUSTRIA_IMPORT(-)_EXPORT(+)_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-austria-import-export-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-germany-sum-of-offered-capacity-mw",
+    "label": "aFRR CAPACITY · RESULTS · NEG · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-germany-sum-of-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-pos-total-min-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · POS · TOTAL_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · POS · TOTAL_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-pos-total-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-pos-total-average-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · POS · TOTAL_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · POS · TOTAL_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-pos-total-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-pos-total-marginal-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · POS · TOTAL_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · POS · TOTAL_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-pos-total-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-pos-germany-min-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · POS · GERMANY_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · POS · GERMANY_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-pos-germany-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-pos-germany-average-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · POS · GERMANY_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · POS · GERMANY_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-pos-germany-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-pos-germany-marginal-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · POS · GERMANY_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · POS · GERMANY_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-pos-germany-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-pos-germany-import-export-mw",
+    "label": "mFRR CAPACITY · RESULTS · POS · GERMANY_IMPORT(-)_EXPORT(+)_[MW]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · POS · GERMANY_IMPORT(-)_EXPORT(+)_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-pos-germany-import-export-mw.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-pos-germany-sum-of-offered-capacity-mw",
+    "label": "mFRR CAPACITY · RESULTS · POS · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · POS · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-pos-germany-sum-of-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-neg-total-min-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · NEG · TOTAL_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · NEG · TOTAL_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-neg-total-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-neg-total-average-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · NEG · TOTAL_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · NEG · TOTAL_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-neg-total-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-neg-total-marginal-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · NEG · TOTAL_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · NEG · TOTAL_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-neg-total-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-neg-germany-min-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · NEG · GERMANY_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · NEG · GERMANY_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-neg-germany-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-neg-germany-average-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · NEG · GERMANY_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · NEG · GERMANY_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-neg-germany-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-neg-germany-marginal-capacity-price-eur-mw-h",
+    "label": "mFRR CAPACITY · RESULTS · NEG · GERMANY_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · NEG · GERMANY_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-neg-germany-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-neg-germany-import-export-mw",
+    "label": "mFRR CAPACITY · RESULTS · NEG · GERMANY_IMPORT(-)_EXPORT(+)_[MW]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · NEG · GERMANY_IMPORT(-)_EXPORT(+)_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-neg-germany-import-export-mw.json"
+  },
+  {
+    "id": "rm-mfrr-capacity-results-neg-germany-sum-of-offered-capacity-mw",
+    "label": "mFRR CAPACITY · RESULTS · NEG · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "shortLabel": "mFRR CAPACITY · RESULTS · NEG · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-capacity-results-neg-germany-sum-of-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-results-neg-germany-min-energy-price-eur-mwh",
+    "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-results-neg-germany-min-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-afrr-energy-results-neg-germany-average-energy-price-eur-mwh",
+    "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_AVERAGE_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "aFRR ENERGY · RESULTS · NEG · GERMANY_AVERAGE_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-results-neg-germany-average-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-afrr-energy-results-neg-germany-marginal-energy-price-eur-mwh",
+    "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_MARGINAL_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "aFRR ENERGY · RESULTS · NEG · GERMANY_MARGINAL_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-results-neg-germany-marginal-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-afrr-energy-results-neg-germany-sum-of-offered-capacity-mw",
+    "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR ENERGY · RESULTS · NEG · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-results-neg-germany-sum-of-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-results-pos-germany-min-energy-price-eur-mwh",
+    "label": "aFRR ENERGY · RESULTS · POS · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "aFRR ENERGY · RESULTS · POS · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-results-pos-germany-min-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-afrr-energy-results-pos-germany-average-energy-price-eur-mwh",
+    "label": "aFRR ENERGY · RESULTS · POS · GERMANY_AVERAGE_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "aFRR ENERGY · RESULTS · POS · GERMANY_AVERAGE_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-results-pos-germany-average-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-afrr-energy-results-pos-germany-marginal-energy-price-eur-mwh",
+    "label": "aFRR ENERGY · RESULTS · POS · GERMANY_MARGINAL_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "aFRR ENERGY · RESULTS · POS · GERMANY_MARGINAL_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-results-pos-germany-marginal-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-afrr-energy-results-pos-germany-sum-of-offered-capacity-mw",
+    "label": "aFRR ENERGY · RESULTS · POS · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR ENERGY · RESULTS · POS · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-results-pos-germany-sum-of-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-energy-results-neg-germany-min-energy-price-eur-mwh",
+    "label": "mFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "mFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-results-neg-germany-min-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-mfrr-energy-results-neg-germany-average-energy-price-eur-mwh",
+    "label": "mFRR ENERGY · RESULTS · NEG · GERMANY_AVERAGE_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "mFRR ENERGY · RESULTS · NEG · GERMANY_AVERAGE_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-results-neg-germany-average-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-mfrr-energy-results-neg-germany-marginal-energy-price-eur-mwh",
+    "label": "mFRR ENERGY · RESULTS · NEG · GERMANY_MARGINAL_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "mFRR ENERGY · RESULTS · NEG · GERMANY_MARGINAL_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-results-neg-germany-marginal-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-mfrr-energy-results-neg-germany-sum-of-offered-capacity-mw",
+    "label": "mFRR ENERGY · RESULTS · NEG · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "shortLabel": "mFRR ENERGY · RESULTS · NEG · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-results-neg-germany-sum-of-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-energy-results-pos-germany-min-energy-price-eur-mwh",
+    "label": "mFRR ENERGY · RESULTS · POS · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "mFRR ENERGY · RESULTS · POS · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-results-pos-germany-min-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-mfrr-energy-results-pos-germany-average-energy-price-eur-mwh",
+    "label": "mFRR ENERGY · RESULTS · POS · GERMANY_AVERAGE_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "mFRR ENERGY · RESULTS · POS · GERMANY_AVERAGE_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-results-pos-germany-average-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-mfrr-energy-results-pos-germany-marginal-energy-price-eur-mwh",
+    "label": "mFRR ENERGY · RESULTS · POS · GERMANY_MARGINAL_ENERGY_PRICE_[EUR/MWh]",
+    "shortLabel": "mFRR ENERGY · RESULTS · POS · GERMANY_MARGINAL_ENERGY_PRICE_[EUR/MWh]",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-results-pos-germany-marginal-energy-price-eur-mwh.json"
+  },
+  {
+    "id": "rm-mfrr-energy-results-pos-germany-sum-of-offered-capacity-mw",
+    "label": "mFRR ENERGY · RESULTS · POS · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "shortLabel": "mFRR ENERGY · RESULTS · POS · GERMANY_SUM_OF_OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-results-pos-germany-sum-of-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-czech-republic-block-demand-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · CZECH_REPUBLIC_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · CZECH_REPUBLIC_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-czech-republic-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-neg-czech-republic-block-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · NEG · CZECH_REPUBLIC_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · NEG · CZECH_REPUBLIC_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-neg-czech-republic-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-czech-republic-block-demand-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · CZECH_REPUBLIC_BLOCK_DEMAND_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · CZECH_REPUBLIC_BLOCK_DEMAND_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-czech-republic-block-demand-mw-runde-1.json"
+  },
+  {
+    "id": "rm-afrr-capacity-demands-pos-czech-republic-block-core-portion-mw-runde-1",
+    "label": "aFRR CAPACITY · DEMANDS · POS · CZECH_REPUBLIC_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "shortLabel": "aFRR CAPACITY · DEMANDS · POS · CZECH_REPUBLIC_BLOCK_CORE_PORTION_[MW] Runde 1",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-demands-pos-czech-republic-block-core-portion-mw-runde-1.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-total-demand-mw-runde-2",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · TOTAL_DEMAND_[MW] Runde 2",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · TOTAL_DEMAND_[MW] Runde 2",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-total-demand-mw-runde-2.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-netherlands-block-demand-mw-runde-2",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_DEMAND_[MW] Runde 2",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_DEMAND_[MW] Runde 2",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-netherlands-block-demand-mw-runde-2.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-netherlands-block-export-limit-mw-runde-2",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_EXPORT_LIMIT_[MW] Runde 2",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_EXPORT_LIMIT_[MW] Runde 2",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-netherlands-block-export-limit-mw-runde-2.json"
+  },
+  {
+    "id": "rm-fcr-capacity-demands-negpos-netherlands-block-core-portion-mw-runde-2",
+    "label": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_CORE_PORTION_[MW] Runde 2",
+    "shortLabel": "FCR CAPACITY · DEMANDS · NEGPOS · NETHERLANDS_BLOCK_CORE_PORTION_[MW] Runde 2",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-fcr-capacity-demands-negpos-netherlands-block-core-portion-mw-runde-2.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-cz-selling-country-de",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY CZ SELLING_COUNTRY DE",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY CZ SELLING_COUNTRY DE",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-cz-selling-country-de.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-cz-selling-country-at",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY CZ SELLING_COUNTRY AT",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY CZ SELLING_COUNTRY AT",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-cz-selling-country-at.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-de-selling-country-cz",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY DE SELLING_COUNTRY CZ",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY DE SELLING_COUNTRY CZ",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-de-selling-country-cz.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-at-selling-country-cz",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY AT SELLING_COUNTRY CZ",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · NEG · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY AT SELLING_COUNTRY CZ",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-neg-maximum-exchange-limit-mw-procuring-country-at-selling-country-cz.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-at-selling-country-cz",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY AT SELLING_COUNTRY CZ",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY AT SELLING_COUNTRY CZ",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-at-selling-country-cz.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-de-selling-country-cz",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY DE SELLING_COUNTRY CZ",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY DE SELLING_COUNTRY CZ",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-de-selling-country-cz.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-cz-selling-country-de",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY CZ SELLING_COUNTRY DE",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY CZ SELLING_COUNTRY DE",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-cz-selling-country-de.json"
+  },
+  {
+    "id": "rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-cz-selling-country-at",
+    "label": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY CZ SELLING_COUNTRY AT",
+    "shortLabel": "aFRR CAPACITY · MAXIMUM_EXCHANGE_LIMIT · POS · MAXIMUM_EXCHANGE_LIMIT[MW] PROCURING_COUNTRY CZ SELLING_COUNTRY AT",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-maximum-exchange-limit-pos-maximum-exchange-limit-mw-procuring-country-cz-selling-country-at.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-germany-allocated-volume-mw",
+    "label": "aFRR CAPACITY · RESULTS · POS · GERMANY_ALLOCATED_VOLUME_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · GERMANY_ALLOCATED_VOLUME_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-germany-allocated-volume-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-austria-allocated-volume-mw",
+    "label": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_ALLOCATED_VOLUME_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_ALLOCATED_VOLUME_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-austria-allocated-volume-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-czech-republic-min-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · CZECH_REPUBLIC_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · CZECH_REPUBLIC_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-czech-republic-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-czech-republic-average-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · CZECH_REPUBLIC_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · CZECH_REPUBLIC_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-czech-republic-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-czech-republic-marginal-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · POS · CZECH_REPUBLIC_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · CZECH_REPUBLIC_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-czech-republic-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-czech-republic-import-export-mw",
+    "label": "aFRR CAPACITY · RESULTS · POS · CZECH_REPUBLIC_IMPORT(-)_EXPORT(+)_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · CZECH_REPUBLIC_IMPORT(-)_EXPORT(+)_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-czech-republic-import-export-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-pos-czech-republic-allocated-volume-mw",
+    "label": "aFRR CAPACITY · RESULTS · POS · CZECH_REPUBLIC_ALLOCATED_VOLUME_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · POS · CZECH_REPUBLIC_ALLOCATED_VOLUME_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-pos-czech-republic-allocated-volume-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-germany-allocated-volume-mw",
+    "label": "aFRR CAPACITY · RESULTS · NEG · GERMANY_ALLOCATED_VOLUME_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · GERMANY_ALLOCATED_VOLUME_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-germany-allocated-volume-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-austria-allocated-volume-mw",
+    "label": "aFRR CAPACITY · RESULTS · NEG · AUSTRIA_ALLOCATED_VOLUME_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · AUSTRIA_ALLOCATED_VOLUME_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-austria-allocated-volume-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-czech-republic-min-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · CZECH_REPUBLIC_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · CZECH_REPUBLIC_MIN_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-czech-republic-min-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-czech-republic-average-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · CZECH_REPUBLIC_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · CZECH_REPUBLIC_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-czech-republic-average-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-czech-republic-marginal-capacity-price-eur-mw-h",
+    "label": "aFRR CAPACITY · RESULTS · NEG · CZECH_REPUBLIC_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · CZECH_REPUBLIC_MARGINAL_CAPACITY_PRICE_[(EUR/MW)/h]",
+    "unit": "EUR/MW/h",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-czech-republic-marginal-capacity-price-eur-mw-h.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-czech-republic-import-export-mw",
+    "label": "aFRR CAPACITY · RESULTS · NEG · CZECH_REPUBLIC_IMPORT(-)_EXPORT(+)_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · CZECH_REPUBLIC_IMPORT(-)_EXPORT(+)_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-czech-republic-import-export-mw.json"
+  },
+  {
+    "id": "rm-afrr-capacity-results-neg-czech-republic-allocated-volume-mw",
+    "label": "aFRR CAPACITY · RESULTS · NEG · CZECH_REPUBLIC_ALLOCATED_VOLUME_[MW]",
+    "shortLabel": "aFRR CAPACITY · RESULTS · NEG · CZECH_REPUBLIC_ALLOCATED_VOLUME_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-capacity-results-neg-czech-republic-allocated-volume-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-gebote-veroeffentlicht",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · Gebote veröffentlicht",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-offered-capacity-mw",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-allocated-capacity-mw",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-minimum",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-minimum.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-maximum",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-maximum.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-mengengewichtet",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-mengengewichtet.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-gebote-veroeffentlicht",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · Gebote veröffentlicht",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-offered-capacity-mw",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-allocated-capacity-mw",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-minimum",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-minimum.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-maximum",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-maximum.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-mengengewichtet",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-mengengewichtet.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-gebote-veroeffentlicht",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · Gebote veröffentlicht",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-offered-capacity-mw",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-allocated-capacity-mw",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-minimum",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-minimum.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-maximum",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-maximum.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-mengengewichtet",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-mengengewichtet.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-gebote-veroeffentlicht",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · Gebote veröffentlicht",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-offered-capacity-mw",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-allocated-capacity-mw",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-energy-price-eur-mwh-minimum",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-energy-price-eur-mwh-minimum.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-energy-price-eur-mwh-maximum",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-energy-price-eur-mwh-maximum.json"
+  },
+  {
+    "id": "rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-energy-price-eur-mwh-mengengewichtet",
+    "label": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "shortLabel": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-energy-price-eur-mwh-mengengewichtet.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-gebote-veroeffentlicht",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · Gebote veröffentlicht",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-offered-capacity-mw",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-allocated-capacity-mw",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-minimum",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-minimum.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-maximum",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-maximum.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-mengengewichtet",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-grid-to-provider-energy-price-eur-mwh-mengengewichtet.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-gebote-veroeffentlicht",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · Gebote veröffentlicht",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-offered-capacity-mw",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-allocated-capacity-mw",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-minimum",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-minimum.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-maximum",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-maximum.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-mengengewichtet",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-mengengewichtet.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-gebote-veroeffentlicht",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · Gebote veröffentlicht",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · Gebote veröffentlicht",
+    "unit": "Anzahl",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-gebote-veroeffentlicht.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-offered-capacity-mw",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · OFFERED_CAPACITY_[MW]",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · OFFERED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-offered-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-allocated-capacity-mw",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ALLOCATED_CAPACITY_[MW]",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ALLOCATED_CAPACITY_[MW]",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-allocated-capacity-mw.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-minimum",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Minimum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-minimum.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-maximum",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Maximum",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-maximum.json"
+  },
+  {
+    "id": "rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-mengengewichtet",
+    "label": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "shortLabel": "mFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] mengengewichtet",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-mengengewichtet.json"
+  },
+  {
+    "id": "rm-afrr-energy-summary-neg-demand",
+    "label": "aFRR ENERGY · Tagesübersicht · NEG · demand",
+    "shortLabel": "aFRR ENERGY · Tagesübersicht · NEG · demand",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-summary-neg-demand.json"
+  },
+  {
+    "id": "rm-afrr-energy-summary-neg-offeredcapacity",
+    "label": "aFRR ENERGY · Tagesübersicht · NEG · offeredCapacity",
+    "shortLabel": "aFRR ENERGY · Tagesübersicht · NEG · offeredCapacity",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-summary-neg-offeredcapacity.json"
+  },
+  {
+    "id": "rm-afrr-energy-summary-neg-minenergyprice",
+    "label": "aFRR ENERGY · Tagesübersicht · NEG · minEnergyPrice",
+    "shortLabel": "aFRR ENERGY · Tagesübersicht · NEG · minEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-summary-neg-minenergyprice.json"
+  },
+  {
+    "id": "rm-afrr-energy-summary-neg-meanenergyprice",
+    "label": "aFRR ENERGY · Tagesübersicht · NEG · meanEnergyPrice",
+    "shortLabel": "aFRR ENERGY · Tagesübersicht · NEG · meanEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-summary-neg-meanenergyprice.json"
+  },
+  {
+    "id": "rm-afrr-energy-summary-neg-maxenergyprice",
+    "label": "aFRR ENERGY · Tagesübersicht · NEG · maxEnergyPrice",
+    "shortLabel": "aFRR ENERGY · Tagesübersicht · NEG · maxEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-summary-neg-maxenergyprice.json"
+  },
+  {
+    "id": "rm-afrr-energy-summary-pos-demand",
+    "label": "aFRR ENERGY · Tagesübersicht · POS · demand",
+    "shortLabel": "aFRR ENERGY · Tagesübersicht · POS · demand",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-summary-pos-demand.json"
+  },
+  {
+    "id": "rm-afrr-energy-summary-pos-offeredcapacity",
+    "label": "aFRR ENERGY · Tagesübersicht · POS · offeredCapacity",
+    "shortLabel": "aFRR ENERGY · Tagesübersicht · POS · offeredCapacity",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-summary-pos-offeredcapacity.json"
+  },
+  {
+    "id": "rm-afrr-energy-summary-pos-minenergyprice",
+    "label": "aFRR ENERGY · Tagesübersicht · POS · minEnergyPrice",
+    "shortLabel": "aFRR ENERGY · Tagesübersicht · POS · minEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-summary-pos-minenergyprice.json"
+  },
+  {
+    "id": "rm-afrr-energy-summary-pos-meanenergyprice",
+    "label": "aFRR ENERGY · Tagesübersicht · POS · meanEnergyPrice",
+    "shortLabel": "aFRR ENERGY · Tagesübersicht · POS · meanEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-summary-pos-meanenergyprice.json"
+  },
+  {
+    "id": "rm-afrr-energy-summary-pos-maxenergyprice",
+    "label": "aFRR ENERGY · Tagesübersicht · POS · maxEnergyPrice",
+    "shortLabel": "aFRR ENERGY · Tagesübersicht · POS · maxEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-afrr-energy-summary-pos-maxenergyprice.json"
+  },
+  {
+    "id": "rm-mfrr-energy-summary-neg-demand",
+    "label": "mFRR ENERGY · Tagesübersicht · NEG · demand",
+    "shortLabel": "mFRR ENERGY · Tagesübersicht · NEG · demand",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-summary-neg-demand.json"
+  },
+  {
+    "id": "rm-mfrr-energy-summary-neg-offeredcapacity",
+    "label": "mFRR ENERGY · Tagesübersicht · NEG · offeredCapacity",
+    "shortLabel": "mFRR ENERGY · Tagesübersicht · NEG · offeredCapacity",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-summary-neg-offeredcapacity.json"
+  },
+  {
+    "id": "rm-mfrr-energy-summary-neg-minenergyprice",
+    "label": "mFRR ENERGY · Tagesübersicht · NEG · minEnergyPrice",
+    "shortLabel": "mFRR ENERGY · Tagesübersicht · NEG · minEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-summary-neg-minenergyprice.json"
+  },
+  {
+    "id": "rm-mfrr-energy-summary-neg-meanenergyprice",
+    "label": "mFRR ENERGY · Tagesübersicht · NEG · meanEnergyPrice",
+    "shortLabel": "mFRR ENERGY · Tagesübersicht · NEG · meanEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-summary-neg-meanenergyprice.json"
+  },
+  {
+    "id": "rm-mfrr-energy-summary-neg-maxenergyprice",
+    "label": "mFRR ENERGY · Tagesübersicht · NEG · maxEnergyPrice",
+    "shortLabel": "mFRR ENERGY · Tagesübersicht · NEG · maxEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-summary-neg-maxenergyprice.json"
+  },
+  {
+    "id": "rm-mfrr-energy-summary-pos-demand",
+    "label": "mFRR ENERGY · Tagesübersicht · POS · demand",
+    "shortLabel": "mFRR ENERGY · Tagesübersicht · POS · demand",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-summary-pos-demand.json"
+  },
+  {
+    "id": "rm-mfrr-energy-summary-pos-offeredcapacity",
+    "label": "mFRR ENERGY · Tagesübersicht · POS · offeredCapacity",
+    "shortLabel": "mFRR ENERGY · Tagesübersicht · POS · offeredCapacity",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-summary-pos-offeredcapacity.json"
+  },
+  {
+    "id": "rm-mfrr-energy-summary-pos-minenergyprice",
+    "label": "mFRR ENERGY · Tagesübersicht · POS · minEnergyPrice",
+    "shortLabel": "mFRR ENERGY · Tagesübersicht · POS · minEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-summary-pos-minenergyprice.json"
+  },
+  {
+    "id": "rm-mfrr-energy-summary-pos-meanenergyprice",
+    "label": "mFRR ENERGY · Tagesübersicht · POS · meanEnergyPrice",
+    "shortLabel": "mFRR ENERGY · Tagesübersicht · POS · meanEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-summary-pos-meanenergyprice.json"
+  },
+  {
+    "id": "rm-mfrr-energy-summary-pos-maxenergyprice",
+    "label": "mFRR ENERGY · Tagesübersicht · POS · maxEnergyPrice",
+    "shortLabel": "mFRR ENERGY · Tagesübersicht · POS · maxEnergyPrice",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Regelenergie · Ausschreibungen und Gebote",
+    "blobPath": "lokal/rm-mfrr-energy-summary-pos-maxenergyprice.json"
+  }
+]

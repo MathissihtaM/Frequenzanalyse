@@ -74,3 +74,7 @@ FILE.write_text(json.dumps(doc,ensure_ascii=False,separators=(',',':'),allow_nan
 shutil.copyfile(FILE,ROOT/'editor/web/out/lokal/freq.json')
 (ROOT/f'frequency-{MINUTES}min-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(f'{MINUTES}-minute values:',len(output),'15-minute baseline:',len(old),'unchanged slopes:',len(slopes),flush=True)
+
+# Keep the separately requested September drift window after a full rebuild.
+from driftzeitraum_aufbereiten import import_frequency
+print('September drift window:', import_frequency(minutes=MINUTES)['displayBlocks'], flush=True)

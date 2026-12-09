@@ -49,13 +49,41 @@ function comparison(id: string, name: string, folder: string, a: string, b: stri
   } };
 }
 
+const platformComparisons: DefaultExploration[] = [
+  { family: "igcc-volume", direction: "Import", unit: "MW", id: "igcc-frequenz", name: "IGCC-Netting und Netzfrequenz", description: "Veröffentlichter IGCC-Import für 50Hertz als mittlere Leistung neben der Netzfrequenz; fehlende Gegenrichtungen werden nicht als null ergänzt." },
+  { family: "picasso-price", direction: "positiv", unit: "EUR/MWh", id: "picasso-frequenz", name: "PICASSO-Grenzpreis und Netzfrequenz", description: "Positiver zentraler aFRR-Grenzpreis für 50Hertz als zeitgewichtetes Minutenmittel; mindestens 57 gültige Sekunden pro Minute." },
+  { family: "mari-sa-price", direction: "positiv", unit: "EUR/MWh", id: "mari-frequenz", name: "MARI-Grenzpreis und Netzfrequenz", description: "Positiver Grenzpreis geplanter mFRR-Aktivierungen für 50Hertz neben der Netzfrequenz. Ursprüngliche Viertelstundenwerte." },
+].flatMap(spec => {
+  const candidates = ENTSOE_CATALOG.filter(source => source.id.startsWith(`ep-50hertz-${spec.family}-`) && source.unit === spec.unit && source.label.includes(spec.direction) && (spec.unit !== "EUR/MWh" || source.label.includes("CBMP")));
+  const entry = candidates.find(source => source.label.includes("endgültig")) ?? candidates[0];
+  return entry ? [comparison(spec.id, spec.name, "Regelenergie", entry.id, "freq", spec.description)] : [];
+});
+
 /** Eingebaute Analytics-Vorlagen (`/analytics?preset=<id>`). */
 const templateDefinitions: readonly DefaultExploration[] = [
+  ...platformComparisons,
   comparison("pv-frequenz", "PV-Erzeugung und Netzfrequenz", "Markt und Frequenz", "gen.B16", "freq", "PV-Erzeugung und Frequenz im Zeitverlauf. Beide Quellen täglich auf 06–20 Uhr begrenzt."),
   comparison("nrv-frequenz", "NRV-Saldo und Netzfrequenz", "Markt und Frequenz", "nrv-op", "freq", "Betrieblicher deutscher NRV-Saldo neben der Netzfrequenz; keine Differenzierung oder zusätzliche Glättung."),
+  comparison("srl-soll-frequenz", "aFRR-Sollwert und Netzfrequenz", "Regelenergie", "rl-srl-soll-minute", "freq", "Sekündlicher deutscher SRL-Sollwert als 60-Sekunden-Mittel neben der Netzfrequenz. Mindestens 57 gültige Sekunden pro Minute; Sollwert ist keine Messung der tatsächlichen Erbringung."),
+  comparison("uenb-frequenz-vergleich", "ÜNB-Frequenz und bisherige Frequenzquelle", "Regelenergie", "rl-frequenz-minute", "freq", "Unabhängige Frequenzquellen als Minutenmittel. Unterschiede der Messorte und Geräte beachten."),
+  comparison("afrr-abruf-frequenz", "Aktivierte aFRR positiv und Netzfrequenz", "Regelenergie", "rl-20-2-deutschland-positiv", "freq", "Betriebliche aktivierte positive aFRR in Deutschland, Viertelstundenwerte, neben der Netzfrequenz."),
   comparison("pv-frequenz-tagesprofil", "Tagesprofil · PV und Netzfrequenz", "Tagesprofile", "gen.B16", "freq", "Mittlere Tagesprofile beider Quellen während 06–20 Uhr. Unterschiedliche Einheiten auf getrennten Achsen.", "diurnal"),
   comparison("pv-deutschland-ce", "PV · Deutschland und Verbundnetz", "Deutschland und Verbundnetz", "gen.B16", "ce-solar", "Deutsche PV-Erzeugung und kontinentaleuropäische Meldesumme; unterschiedliche Gebietsabdeckung beachten."),
   comparison("last-deutschland-ce", "Last · Deutschland und Verbundnetz", "Deutschland und Verbundnetz", "load.actual", "ce-last", "Deutsche Last und Summe der verfügbaren Verbundnetzgebiete im selben Zeitraum."),
+  {
+    id: "frequenzdrift-2026-09-16",
+    name: "Frequenzdrift · 16. September 2026 (±5 h)",
+    description: "15.09.2026 19:00 bis 16.09.2026 12:00 MESZ: Frequenzdrift 00–07 Uhr mit jeweils fünf Stunden Vor- und Nachlauf. Freiburg, Fraunhofer ISE.",
+    config: {
+      ...baseConfig([
+        { variableName: "frequenz", displayName: "Netzfrequenz", color: "#216956",
+          sourceFormula: "", sources: [src("freq")] },
+        { variableName: "frequenz_geglaettet", displayName: "Frequenz · gleitendes 30-Minuten-Mittel", color: "#9d593c",
+          sourceFormula: "", sources: [{ ...src("freq"), pipeline: [{ operatorId: "rolling_mean", params: { hours: 0.5 } }] }] },
+      ], "all"),
+      measurementRunIds: ["vergleich-drift-2026-09-16"],
+    },
+  },
   {
     id: "messung-residuallast",
     name: "Frequenz und Residuallast",
@@ -195,7 +223,7 @@ const templateDefinitions: readonly DefaultExploration[] = [
 
 export const DEFAULT_EXPLORATIONS = templateDefinitions.map(template => ({
   ...template,
-  folder: template.folder ?? "Grundlagen",
+  folder: template.folder ?? (template.id.startsWith("frequenzdrift") ? "Ereignisse" : "Grundlagen"),
   config: withPvDaytime(template.config),
 }));
 

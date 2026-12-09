@@ -11,6 +11,9 @@ import extraMarket from "./zusatz-markt.json";
 import siteSources from "./zusatz-messort.json";
 import extraRegion from "./zusatz-region.json";
 import continentalSources from "./zusatz-kontinentaleuropa.json";
+import balancingSources from "./zusatz-regelleistung.json";
+import tenderSources from "./zusatz-regelmarkt.json";
+import platformSources from "./zusatz-plattformen.json";
 import { DEFAULT_ZONE } from "./zone-labels";
 
 type CatalogEntryDraft = Omit<CatalogEntry, "zone">;
@@ -594,7 +597,7 @@ export const ENTSOE_CATALOG: readonly CatalogEntry[] = Object.freeze([
     "category": "erzeugung",
     "group": "Strommarkt"
   }
-, ...extraMarket, ...extraRegion, ...siteSources, ...continentalSources
+, ...extraMarket, ...extraRegion, ...siteSources, ...continentalSources, ...balancingSources, ...tenderSources, ...platformSources
 ] as CatalogEntry[]);
 
 export { catalogForZone, getCatalogByIdForZone, isDeLuOnlyBlobPath } from "./catalog-zone";

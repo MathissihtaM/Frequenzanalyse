@@ -1,0 +1,4098 @@
+{
+  "windows": [
+    [
+      "2025-06-30T22:00:00+00:00",
+      "2025-07-31T22:00:00+00:00"
+    ],
+    [
+      "2025-09-30T22:00:00+00:00",
+      "2025-10-31T23:00:00+00:00"
+    ],
+    [
+      "2026-06-30T22:00:00+00:00",
+      "2026-07-31T22:00:00+00:00"
+    ],
+    [
+      "2026-09-15T17:00:00+00:00",
+      "2026-09-16T10:00:00+00:00"
+    ],
+    [
+      "2026-09-30T22:00:00+00:00",
+      "2026-10-30T22:00:00+00:00"
+    ],
+    [
+      "2026-11-05T08:43:00+00:00",
+      "2026-11-05T12:43:00+00:00"
+    ],
+    [
+      "2026-11-05T15:00:00+00:00",
+      "2026-11-06T07:00:00+00:00"
+    ],
+    [
+      "2026-11-08T23:00:00+00:00",
+      "2026-11-15T23:00:00+00:00"
+    ]
+  ],
+  "products": [
+    {
+      "product": 33,
+      "title": "Sekündlicher SRL-Sollwert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "file": "SRL_Soll_20250701_20250731.csv.zip",
+          "compressedBytes": 9888413,
+          "sha256": "1a1463439b852ce66f34f5d89c7306ed9cd6356eaea1abe87fb31040b1e67538",
+          "secondsInWindows": 2678400,
+          "invalid": 0
+        },
+        {
+          "month": "2025-10",
+          "file": "SRL_Soll_20251001_20251031.csv.zip",
+          "compressedBytes": 10574298,
+          "sha256": "1e44e3980684e8805fb3b92cfc5434e0686daff57cd61df474172cee9bdb3b4f",
+          "secondsInWindows": 2682000,
+          "invalid": 0
+        },
+        {
+          "month": "2026-07",
+          "file": "SRL_Soll_20260701_20260731.csv.zip",
+          "compressedBytes": 10971082,
+          "sha256": "7e60696bf1745f1be726a1c9d012129690a2cb73eef976775a78d5b84b0d915b",
+          "secondsInWindows": 2678400,
+          "invalid": 0
+        },
+        {
+          "month": "2026-09",
+          "file": "SRL_Soll_20260901_20260930.csv.zip",
+          "compressedBytes": 10946741,
+          "sha256": "ef4d22bc007929caa4dab3a4d974a81a2746629ffa2b95ff6628942ff9fff355",
+          "secondsInWindows": 61200,
+          "invalid": 0
+        },
+        {
+          "month": "2026-10",
+          "file": "SRL_Soll_20261001_20261031.csv.zip",
+          "compressedBytes": 11627575,
+          "sha256": "dfa1a597429ea702ad01bc347e13e36befc1e32ad730b7d395e9c18d77cd3a5d",
+          "secondsInWindows": 2592000,
+          "invalid": 0
+        },
+        {
+          "month": "2026-11",
+          "file": "SRL_Soll_20261101_20261130.csv.zip",
+          "compressedBytes": 10684908,
+          "sha256": "3bae5328b3e7512a7736cb5a2682aad4e50801f22667060c7b570a40559e0dae",
+          "secondsInWindows": 676800,
+          "invalid": 0
+        }
+      ],
+      "availableMinutes": 189480,
+      "rejectedMinutes": 0
+    },
+    {
+      "product": 35,
+      "title": "Sekuendliche Frequenz",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "file": "Frequenz_20250701_20250731.csv.zip",
+          "compressedBytes": 9441827,
+          "sha256": "93f240d246cc3e09eba502ac597294496b62f6174e98a5a114bf011e9deed7b5",
+          "secondsInWindows": 2678400,
+          "invalid": 0
+        },
+        {
+          "month": "2025-10",
+          "file": "Frequenz_20251001_20251031.csv.zip",
+          "compressedBytes": 9445516,
+          "sha256": "667d39fabf70f293d8fcab02dd4e9b5c1813f5582fa07655cd112f7b990f51af",
+          "secondsInWindows": 2682000,
+          "invalid": 0
+        },
+        {
+          "month": "2026-07",
+          "file": "Frequenz_20260701_20260731.csv.zip",
+          "compressedBytes": 9441820,
+          "sha256": "6aff69580aef8bcbaa2d165b5da43650f491783728f27c20f0272663b7271951",
+          "secondsInWindows": 2678400,
+          "invalid": 0
+        },
+        {
+          "month": "2026-09",
+          "file": "Frequenz_20260901_20260930.csv.zip",
+          "compressedBytes": 9205808,
+          "sha256": "26d95aa156ef0aec553de4d4abada1b461cca9dd94b170fc31b25fbd06557ff1",
+          "secondsInWindows": 61200,
+          "invalid": 0
+        },
+        {
+          "month": "2026-10",
+          "file": "Frequenz_20261001_20261031.csv.zip",
+          "compressedBytes": 9567787,
+          "sha256": "b787e234ef2499904142dc8ed7183b21d460705534cc480bccee3ad553a1dc28",
+          "secondsInWindows": 2592000,
+          "invalid": 0
+        },
+        {
+          "month": "2026-11",
+          "file": "Frequenz_20261101_20261130.csv.zip",
+          "compressedBytes": 9218876,
+          "sha256": "83df6f31119d63f11f27c113ba2b6fae19e689334b44980ca66e6045848f4690",
+          "secondsInWindows": 676800,
+          "invalid": 0
+        }
+      ],
+      "availableMinutes": 189480,
+      "rejectedMinutes": 0
+    },
+    {
+      "product": 10,
+      "title": "reBAP unterdeckt",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "54811ad532ec1a9fca667f476b28ce38d06473094d6e432973fbfd4ba1ede5dd",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "reBAP unterdeckt",
+            "reBAP ueberdeckt"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "5b9a398e4d61f480dc2b98188f891f8c9b60a1f799621303558a8cf7841b1a28",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "reBAP unterdeckt",
+            "reBAP ueberdeckt"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "714c0609dbab43e84f77a4c3bcac231f1ed61acc8372d0f6b2c29beb91f6e3de",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "reBAP unterdeckt",
+            "reBAP ueberdeckt"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "bf4b30fa8687258e3faca9341cb027a7fe798b705d600f63cbda24d3eb9b7ebe",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "reBAP unterdeckt",
+            "reBAP ueberdeckt"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "a4adc513da2880d03720e4810ce9740c6f7f06dfc55cbc1c841c8e59dd50ba13",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "reBAP unterdeckt",
+            "reBAP ueberdeckt"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "ece4d2d0e7cafee8bca9ee2538ad1b779eeceff5abab374652f308ce18d1e9f9",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "reBAP unterdeckt",
+            "reBAP ueberdeckt"
+          ]
+        }
+      ],
+      "values": {
+        "reBAP unterdeckt": 12536,
+        "reBAP ueberdeckt": 12536
+      },
+      "missing": {
+        "reBAP unterdeckt": 96,
+        "reBAP ueberdeckt": 96
+      }
+    },
+    {
+      "product": 27,
+      "title": "AEP Module",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "9c5991ac1bbd40ebd356826bad3b6846497334c890eaa524b978a342a1e7f96d",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "23b402961b168840a797a31f5cdc774007db0b5bb9e04c60f7505d8a0d60efe2",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "09c247a9cf51d3652e98348fb75b3bcb4c7183367cbc4f43bbe5eab21a8b74f2",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "deda06403771ac639f849ba69f772ac16f97e06c9984c94ece3531683025feae",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "156a834a41c00d96c0d1e73f89e06de71a068ad3d45aa78841625618b4511a99",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "2147048427e81d29c4d8a16746e08bd9d87d1e8068d0832e7a5b5f5fd13e4e23",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        }
+      ],
+      "values": {
+        "AEP Modul 1": 12536,
+        "AEP Modul 2": 12536,
+        "AEP Modul 3": 1
+      },
+      "missing": {
+        "AEP Modul 3": 12631,
+        "AEP Modul 1": 96,
+        "AEP Modul 2": 96
+      }
+    },
+    {
+      "product": 41,
+      "title": "Finanzielle Wirkung des AEP-Moduls 1",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "6a79e0425098ace7fd05fee1b7a6f2c332849e27207b153566f74e16faf6ffab",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "955d65dd24e48f3e4d4aaca6506095673cebc39ffe53f37becf85972e9642bbc",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "177410b122c33a86a8423b1039888cb8b54308ecc441bf283977c9f2ec5f7bf0",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "dc6a645da92698afbfd5eaa005e46cdc8017bee2cf8a7696ad0fbc973b4d1cd2",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "dc12653214b84baa7b1ebec03aab79aa799deab3a79ea31d308b5bf9538ab00d",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "c8eafb13ac565b5e483448481d08aad6f86796db7b2e4f7ea3e6fef0e6778cf7",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP Modul 1",
+            "AEP Modul 2",
+            "AEP Modul 3"
+          ]
+        }
+      ],
+      "values": {
+        "AEP Modul 1": 9000,
+        "AEP Modul 2": 12536,
+        "AEP Modul 3": 12536
+      },
+      "missing": {
+        "AEP Modul 1": 3632,
+        "AEP Modul 2": 96,
+        "AEP Modul 3": 96
+      }
+    },
+    {
+      "product": 36,
+      "title": "AEP-Schätzer",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "d01c71ed223f8ea9b50ade102a517fbe84c12601b7026da7d4d7a3c7928b8b6b",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP-Schätzer",
+            "Status"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "19be2fad8149ec98beaac04204568a691a9033a29136b86d57e461b91cdb9cd4",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP-Schätzer",
+            "Status"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "64e96c268e00526589271399e59121f39dfe4fc85c108d7f8e6307e7786be8d5",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP-Schätzer",
+            "Status"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "37a0ea478ce75de4334a42c65c0982dffb000d0e992e670c9c0f0256e8f2a394",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP-Schätzer",
+            "Status"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "249524952f77bde38d9b68b8da23c945cf10c14163b15437aa9ab9d82be80213",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP-Schätzer",
+            "Status"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "cd9b90c37d17ea36c2e7cf30200352f9796f44e038cf94bdbfe9973a26cd1d65",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "AEP-Schätzer",
+            "Status"
+          ]
+        }
+      ],
+      "values": {
+        "AEP-Schätzer": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 0,
+      "title": "Index Ausgleichsenergiepreis",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "b7b8bfd0f9605d70d26c0771f6eb19e86656305b25e662aad626669cbf7ef924",
+          "columns": [
+            "Datum von",
+            "(Uhrzeit) von",
+            "Zeitzone",
+            "(Uhrzeit) bis",
+            "Zeitzone",
+            "ID AEP in EUR/MWh"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "8faff3fc2e5376ae9fbc5eb16e6f55f6e48c8f984870729efe0d180333249d52",
+          "columns": [
+            "Datum von",
+            "(Uhrzeit) von",
+            "Zeitzone",
+            "(Uhrzeit) bis",
+            "Zeitzone",
+            "ID AEP in EUR/MWh"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "edaed5d44d3ce691d3aca6e3766cd86f84e198795316a8f10ad12e5b8cef239a",
+          "columns": [
+            "Datum von",
+            "(Uhrzeit) von",
+            "Zeitzone",
+            "(Uhrzeit) bis",
+            "Zeitzone",
+            "ID AEP in EUR/MWh"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "2ea60c36c1666758c545e4402d5906060a646cac698e85272138d253a8086ccd",
+          "columns": [
+            "Datum von",
+            "(Uhrzeit) von",
+            "Zeitzone",
+            "(Uhrzeit) bis",
+            "Zeitzone",
+            "ID AEP in EUR/MWh"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "48a6f4fe5fd3e8977dd315d44b198d61d9686bc279aaf80c9a6a21613e04054a",
+          "columns": [
+            "Datum von",
+            "(Uhrzeit) von",
+            "Zeitzone",
+            "(Uhrzeit) bis",
+            "Zeitzone",
+            "ID AEP in EUR/MWh"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "bf95aaa62f5f7f0cef4ba9458c196d516346f667f91ff7c1603cf5d8203f5a6b",
+          "columns": [
+            "Datum von",
+            "(Uhrzeit) von",
+            "Zeitzone",
+            "(Uhrzeit) bis",
+            "Zeitzone",
+            "ID AEP in EUR/MWh"
+          ]
+        }
+      ],
+      "values": {
+        "ID AEP in EUR/MWh": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 42,
+      "title": "VoAA",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "9e196f3717a0e1e7c92f5b679a035e4aa345626a6d234b443a69229a798296eb",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "VoAA (Positiv)",
+            "VoAA (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "90a6ce0fe03c249e5e2bf88bda1fc0259eaa45fbd55ac07ef896e94dd400419b",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "VoAA (Positiv)",
+            "VoAA (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "fa2f37703759f10400aa6af0111d1460b06ce12f03b60beb4bac2bb5e1c4ed89",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "VoAA (Positiv)",
+            "VoAA (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "1a44f80964d18b1a58fddf2f266386dae596049297b53f16dd41c10f18f7edd5",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "VoAA (Positiv)",
+            "VoAA (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "f41b53f5cb57ba789abc5faf858868115f16806ded0545b2dcfcaea37d44dc47",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "VoAA (Positiv)",
+            "VoAA (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "8bc20145f2373dc29bb658c27428424d6b0523a5c249518464eb288219045040",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "VoAA (Positiv)",
+            "VoAA (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "VoAA (Positiv)": 12536,
+        "VoAA (Negativ)": 12536
+      },
+      "missing": {
+        "VoAA (Positiv)": 96,
+        "VoAA (Negativ)": 96
+      }
+    },
+    {
+      "product": 55,
+      "title": "minuetliches NRV-Saldo betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "2bfca06c5f5373789ed6992d8e0fed7e1707d920f2e6b238fad145e4e631a964",
+          "columns": [
+            "Der CSV Download ist fehlgeschlagen: Es können keine Daten vor dem 27.01.2026 23:00 abgerufen werden."
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "2bfca06c5f5373789ed6992d8e0fed7e1707d920f2e6b238fad145e4e631a964",
+          "columns": [
+            "Der CSV Download ist fehlgeschlagen: Es können keine Daten vor dem 27.01.2026 23:00 abgerufen werden."
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "f4758577fc735305c769600ab041d8ba041d7836b6762a69faba77ae4977c1b0",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland",
+            "Status"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "d35adad4f39c631cbe9576fe9291989d43ed53d78a7fbe7ad46c30a26dfd9ada",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland",
+            "Status"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "32d88521d2b668df684959f6eb5c4dbf77d28c1c799580e10b2b11af8d212973",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland",
+            "Status"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "58728ddea39e2ab1245c04d001c74f4f7599d226a2d969fc5798909656b14f01",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland",
+            "Status"
+          ]
+        }
+      ],
+      "values": {
+        "Deutschland": 33066
+      },
+      "missing": {
+        "Deutschland": 67074
+      }
+    },
+    {
+      "product": 0,
+      "title": "NRV Saldo Ampel",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "6de339b8939f2574ecaf5178e2e59d287ca87cff123b7de204daee56396f0850",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "berechneter Quotient (je nach eingestelltem Aggregierungsintervall)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "fbbf7523b0857c9ea2b5fc22af6cbd39fe71a55529c19b6a7a554412cb01b62f",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "berechneter Quotient (je nach eingestelltem Aggregierungsintervall)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "02c8c05e83ff151c87b7f34965f5b33591019b20b1b88c992a52cfcbf6056884",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "berechneter Quotient (je nach eingestelltem Aggregierungsintervall)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "0f51435cf9aebe00f41d2dea546339fb8123fbc026067ddd46a2dce1ca088393",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "berechneter Quotient (je nach eingestelltem Aggregierungsintervall)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "226fb03ff32b14f1a1b70c63012701ef292d0aa4e9041718594af244887708db",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "berechneter Quotient (je nach eingestelltem Aggregierungsintervall)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "afc94187e1e6b39f49a24b22dcbfdabcdc39849e0427dace7ffbe5a2644ccfe2",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "berechneter Quotient (je nach eingestelltem Aggregierungsintervall)"
+          ]
+        }
+      ],
+      "values": {
+        "Ampel · BLUE": 189480,
+        "Ampel · GREEN_POS": 189480,
+        "Ampel · GREEN_NEG": 189480,
+        "Ampel · YELLOW_NEG": 189480,
+        "Ampel · N.A.": 189480,
+        "Ampel · YELLOW_POS": 189480,
+        "Ampel · RED_POS": 189480,
+        "Ampel · RED_NEG": 189480
+      },
+      "missing": {}
+    },
+    {
+      "product": 5,
+      "title": "NRV-Saldo betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "884607311d45703de3fb2ab0e2aadb2f86dda7c859e8dc7cad109da6555871ee",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland",
+            "AEP Knappheitskomponente",
+            "Mrl-Mol-Abweichung",
+            "Srl-Mol-Abweichung"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "04916a5dc74eecd609bac411d136e6d6870036e9d8816b77b1092b64c92e30eb",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland",
+            "AEP Knappheitskomponente",
+            "Mrl-Mol-Abweichung",
+            "Srl-Mol-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "4cbcef7034d0c8ddbaa09a9b09eaaa028f3a7aa5ebd2e2ab6080ce496160173e",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland",
+            "AEP Knappheitskomponente",
+            "Mrl-Mol-Abweichung",
+            "Srl-Mol-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "d6594963a17735de8a5efff781ed41b9924e57e9262d4f1d785e177b65d7cff0",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland",
+            "AEP Knappheitskomponente",
+            "Mrl-Mol-Abweichung",
+            "Srl-Mol-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "3da7fe011784161f38f691ea0632c379919e4d0045a93cc855792fdfd4c05a8e",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland",
+            "AEP Knappheitskomponente",
+            "Mrl-Mol-Abweichung",
+            "Srl-Mol-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "786668d00a6841cc1ebf0e5fb6ce5818f7b7a410846d2beb906e0e1da207deda",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland",
+            "AEP Knappheitskomponente",
+            "Mrl-Mol-Abweichung",
+            "Srl-Mol-Abweichung"
+          ]
+        }
+      ],
+      "values": {
+        "Deutschland": 12632,
+        "AEP Knappheitskomponente": 12632,
+        "Mrl-Mol-Abweichung": 12632,
+        "Srl-Mol-Abweichung": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 6,
+      "title": "NRV-Saldo qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "781d81ef839c5e8919b4e6415db250994f94a34f5bafd382ac8aef1b922be476",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "37daabcd8cd1a1818cbd99a905bfa599ba80b9deb612aefda88b662476b88c27",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "e2c417f55019a3c06bf9c2e9616897d595317608321086ee9f6624797d937d1e",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "458522bb5ddc45ab74bedcea3046c0b3ef357a4e9ffc90d5333f1cd20f9139c1",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "762e94ddef8865e8269407f66930950f7578310ee4b60d0c2d4ab3375c7aea84",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "92e45ab9b1313af75aa9d57ccd11db4904b7ca77e0ddb1c413ecfaebe89e3c14",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland"
+          ]
+        }
+      ],
+      "values": {
+        "Deutschland": 12536
+      },
+      "missing": {
+        "Deutschland": 96
+      }
+    },
+    {
+      "product": 30,
+      "title": "RZ-Saldo betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "507c7479f0dc34b248663c5befd997fd818e0342e8140e92003112945fbe529f",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "5c5d3d4a3f8eb148220755602a3e4e48b1f13047775b2bd150e90b1602864d11",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "f6637128a0df0c9e0770fc8f9e96be39cbd6b3637e1f5affb68e59ac66771919",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "6faa5da7e2e4c981f520464b4c161c577337f17a7265723c2028f62c24bee8e9",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "b955d77c20c2da4039cfedf3d3e315c04086b2c3007e6057b9cc7f6fd418a6f6",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "8c47b243d991a10d9096984f6d61322626cd30cd8a6bbed0fc62e5326159b828",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz": 12632,
+        "Amprion": 12632,
+        "TenneT TSO": 12632,
+        "TransnetBW": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 34,
+      "title": "RZ-Saldo qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "c212866c6fffc88bb67599a9e0aef527b9efa542fd43e327456780aa689c2787",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "e9cc5c5427ca837b3690d31be31060c2d0809e17cf25aad0a65672ef2cd4fcef",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "b295bc071f01f7f728df50b4300595b13d32947b16bb9aaa1cb739c6a6cc6c16",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "fd489c45df02d41de4377deb7f4edfe713a8cfbf779e89d70df20c5cc17c05e0",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "74130a4f50754ae2f275092f10396db77c9faaae11e348013efa6482303df7ce",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "2bccac960dc5ca9c70043df3ec08d59737f615c68c98f948a5fcac27f7729844",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz",
+            "Amprion",
+            "TenneT TSO",
+            "TransnetBW"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz": 11880,
+        "Amprion": 11880,
+        "TenneT TSO": 11880,
+        "TransnetBW": 11880
+      },
+      "missing": {}
+    },
+    {
+      "product": 7,
+      "title": "k*Delta f betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "357c1c0b4d911916c515d414620b2051b8bccd409fc85b79f84ac25458a4c04d",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "e9852417eaba084f1ec15543611fcff99052710d598f107854b5e0b76d1943d4",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "480177da14d763ce079dd64b3e95db2161b6791c5afe35fb0ab525e92e7d7392",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "58da02a5a316b8c3400a5079cec25ce166c32c9bffde9c23c7203d9f535f7d2d",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "3979033544ae657f236a55fb0f45a5e2afb4c0933bee4b3491a79e05af364b04",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "8d44a8d19d7ce9a34aa4b352c70d94d3a9013409a4755c0cd151d57384c79085",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 12632,
+        "Amprion (Positiv)": 12632,
+        "TenneT TSO (Positiv)": 12632,
+        "TransnetBW (Positiv)": 12632,
+        "Deutschland (Positiv)": 12632,
+        "50Hertz (Negativ)": 12632,
+        "Amprion (Negativ)": 12632,
+        "TenneT TSO (Negativ)": 12632,
+        "TransnetBW (Negativ)": 12632,
+        "Deutschland (Negativ)": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 8,
+      "title": "k*Delta f qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "a415c0276a02ee3a68bb95b9de99f014edd30a9ac17b443f7d12efc46c7519ae",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "e39ab2af78863afd815ecc8108d0ce6542989384f06eb0be66718d80af9479eb",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "354120944e2747ecab4626b8830c4354f2741e3a444338487627dce3ec28c08a",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "21435b55f0e55ef874bd64a5df63d0fa5506a5141d5787b5429c5595663e75a5",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "4df8d1b47239c7cd33b0afe8290ba0abb5d7c5bec1061dbeb54ad87b58eed279",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "999f0719c51ec7524663dfb5d8015751d370cb0cda9952986051d730d7513d50",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 11880,
+        "Amprion (Positiv)": 11880,
+        "TenneT TSO (Positiv)": 11880,
+        "TransnetBW (Positiv)": 11880,
+        "Deutschland (Positiv)": 11880,
+        "50Hertz (Negativ)": 11880,
+        "Amprion (Negativ)": 11880,
+        "TenneT TSO (Negativ)": 11880,
+        "TransnetBW (Negativ)": 11880,
+        "Deutschland (Negativ)": 11880
+      },
+      "missing": {}
+    },
+    {
+      "product": 2,
+      "title": "Aktivierte aFRR betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "a376d0b60558a2e29bf2ce4a3c41365ec82d110715632e8483dbdca57bd78494",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "38277cbfb57135188670b92db56b9fb5253433131666ad81732cefce39927e15",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "862bf29ce98cadf3efec7024b77bb12349a3d3563d806b5e19c5bf8f4c34197e",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "45db6526a2c990d903eb9cb17b093446b1262103f13dfa812f53074a248f1146",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "9097923c93be2998c5e5184e8cc516d5703b8faf31010308864cff9d5c86d4f6",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "847bd72fb638e9e78f106942c4516e876b5476156b82e37446e226c77f35cee5",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 12632,
+        "Amprion (Positiv)": 12632,
+        "TenneT TSO (Positiv)": 12632,
+        "TransnetBW (Positiv)": 12632,
+        "Deutschland (Positiv)": 12632,
+        "50Hertz (Negativ)": 12632,
+        "Amprion (Negativ)": 12632,
+        "TenneT TSO (Negativ)": 12632,
+        "TransnetBW (Negativ)": 12632,
+        "Deutschland (Negativ)": 12632,
+        "MOL-Abweichung": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 1,
+      "title": "Aktivierte aFRR qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "5bc5fa7efbeca8bf2f3144dc0f7f5ed5dc33d51b2f3673ca158ce1aea19679fc",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "054927f660ee26e8dfc1366a07243fd279f044f2112c84a11b1cc1edbd564de0",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "01f88ff9c76df7037ae09660400e0082c9d022d479587eab7dff8fa7177b8335",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "96dc55714c6b77eceac4f344f8d983714a8314ad74339fb7fd71e93c5db64f82",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "0e346e238c69784d1d531d3507daded28d9e4a7cc8419d0998e6bcbd49dc037c",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "999f0719c51ec7524663dfb5d8015751d370cb0cda9952986051d730d7513d50",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 11880,
+        "Amprion (Positiv)": 11880,
+        "TenneT TSO (Positiv)": 11880,
+        "TransnetBW (Positiv)": 11880,
+        "Deutschland (Positiv)": 11880,
+        "50Hertz (Negativ)": 11880,
+        "Amprion (Negativ)": 11880,
+        "TenneT TSO (Negativ)": 11880,
+        "TransnetBW (Negativ)": 11880,
+        "Deutschland (Negativ)": 11880
+      },
+      "missing": {}
+    },
+    {
+      "product": 18,
+      "title": "Aktivierte mFRR betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "404e5d71ba03e9ba2f5ec144b00ab9785291952cf0ec325a491c1b9beb93cb0a",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "6af81dfe00ed6e38a7e433f2ae0a3ab75de8aecacb0a4a4cd92657757c647d80",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "d7d33a9c1c6dbc65b14c39c2506de944d805849f580224d2d2e58073ab012248",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "2c7780b1f501421f4dd9a312a9e2c2500e76c1b8c596318c5ba9e2471e59f2b8",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "5c0b5a9f9bed95cda6e0d10f01040104462908cfca8e81494bbd961b1f8ed310",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "c68ef2742f05dee7051690cfb5b9760e8f396d6379290f979565d6efa8bfbafa",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)",
+            "MOL-Abweichung"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 12632,
+        "Amprion (Positiv)": 12632,
+        "TenneT TSO (Positiv)": 12632,
+        "TransnetBW (Positiv)": 12632,
+        "Deutschland (Positiv)": 12632,
+        "50Hertz (Negativ)": 12632,
+        "Amprion (Negativ)": 12632,
+        "TenneT TSO (Negativ)": 12632,
+        "TransnetBW (Negativ)": 12632,
+        "Deutschland (Negativ)": 12632,
+        "MOL-Abweichung": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 17,
+      "title": "Aktivierte mFRR qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "85565fa879b622f479d0d1122775eb0a797dea21e239974c6fcedb7d49066344",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "19ebde786fe7198d296c57ef13b0a7ab59c9a1e2ca4cb873cf8073c279fe5e09",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "65c19d91152c8c292995f9d65b53a43c5906943ba670e00bd866f01720a3d5f5",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "55d48c31998f4dc9e34fe120bc5d644f3268dab7b407d842363c2ab567b336d3",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "5cb6324c41e43c7dd8355622a4c5d2f6b03d18dd4b9d6b061542936b29297e6e",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "999f0719c51ec7524663dfb5d8015751d370cb0cda9952986051d730d7513d50",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 11880,
+        "Amprion (Positiv)": 11880,
+        "TenneT TSO (Positiv)": 11880,
+        "TransnetBW (Positiv)": 11880,
+        "Deutschland (Positiv)": 11880,
+        "50Hertz (Negativ)": 11880,
+        "Amprion (Negativ)": 11880,
+        "TenneT TSO (Negativ)": 11880,
+        "TransnetBW (Negativ)": 11880,
+        "Deutschland (Negativ)": 11880
+      },
+      "missing": {}
+    },
+    {
+      "product": 4,
+      "title": "aFRR Optimierung betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "30d30e1701b60ae3e2566efebe2db74436e0193db397936b49e3c2ee59389b13",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "fa5a8e6f7c3bc3e8e22c00fbf8aa0b5fed01ab7a6c48d1ff687e1c2a6d4b53fb",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "e1052d8a179ac70e482cc3a85fd15a4f98320d0510cc41b076e2a1ba8bb6d386",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "80cad98e38be8fb040a78d2187cf6860d3604657ce4f6fe4cbdb9d3c4b128370",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "31fbda1d535b20ab19d1ca9fdfad909a135195aa9966cec5ad85c092df90468b",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "31ee6374b601b2208e38f1daa93e36fdb344a837843b5648780ecd1b60d76d4b",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 12632,
+        "Amprion (Positiv)": 12632,
+        "TenneT TSO (Positiv)": 12632,
+        "TransnetBW (Positiv)": 12632,
+        "Deutschland (Positiv)": 12632,
+        "50Hertz (Negativ)": 12632,
+        "Amprion (Negativ)": 12632,
+        "TenneT TSO (Negativ)": 12632,
+        "TransnetBW (Negativ)": 12632,
+        "Deutschland (Negativ)": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 3,
+      "title": "aFRR Optimierung qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "005c068ecc62daea040239303d8ffb34647ee39c32e47e2cddb8f8206bae3e70",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "a59a1812fabcc43fd039aef0acda7e055a9c58edf4ef71ed74e6dfda36ef0bb5",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "466f2f601c6da755e230bfaabd371e228d7e58aebef0ccd350cd4aa1e48e0bfb",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "bee8331a1349ce39b8ceda441778791712171a4e7f136bb55770287a1cd1de4d",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "829beb388426138207b6b2df72f39fbd1d6801b9b727928ba73d291d4867cc32",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "999f0719c51ec7524663dfb5d8015751d370cb0cda9952986051d730d7513d50",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 11880,
+        "Amprion (Positiv)": 11880,
+        "TenneT TSO (Positiv)": 11880,
+        "TransnetBW (Positiv)": 11880,
+        "Deutschland (Positiv)": 11880,
+        "50Hertz (Negativ)": 11880,
+        "Amprion (Negativ)": 11880,
+        "TenneT TSO (Negativ)": 11880,
+        "TransnetBW (Negativ)": 11880,
+        "Deutschland (Negativ)": 11880
+      },
+      "missing": {}
+    },
+    {
+      "product": 20,
+      "title": "mFRR Optimierung betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "30cc3ff0a9a950e695ce741f978be7c11d83429d5516325bc93f7828535e816f",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "642d743d304fe6739eb53a012f765c3026f8a4c6533bffbbb47588364a8d9fc0",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "b9adc4270e304bc2a3e98e892eca700cae522679f663dc2d9baae5d25bb398f4",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "fe02ef77232273171cabb85f9e3167d14021bcb9b59cdbf82a5aa288c40cb40b",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "d1a32bcc8a828e8dfa7415ab2b4fc08579973d8c40ee939e2b69317ea88c0e0c",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "b04d3cf912c42a29147ff974343700031a7e0dcf5aa947c605c1d7a46cc40cc2",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 12632,
+        "Amprion (Positiv)": 12632,
+        "TenneT TSO (Positiv)": 12632,
+        "TransnetBW (Positiv)": 12632,
+        "Deutschland (Positiv)": 12632,
+        "50Hertz (Negativ)": 12632,
+        "Amprion (Negativ)": 12632,
+        "TenneT TSO (Negativ)": 12632,
+        "TransnetBW (Negativ)": 12632,
+        "Deutschland (Negativ)": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 19,
+      "title": "mFRR Optimierung qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "b0d3bf0a856e5c84ab4b5e77940250242507b9118f13344c65f6016e4a76a01d",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "f73494a6c47ab9f3558189bdb539b7da1c25d2b4aedc1e3ce0160c2628b474e6",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "0b12ecbd4a13a45961115cb532be8a08128acb46073852b2f4c61e50448214b0",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "5e76c3bc04a6dd2b12d9622ae41095306377abea6b101a9a4082c2735c6b6550",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "795a22291ff9d51a94cd13cec85d362a69feee58858aa8e1045b5af4ffe1e84e",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "999f0719c51ec7524663dfb5d8015751d370cb0cda9952986051d730d7513d50",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 11880,
+        "Amprion (Positiv)": 11880,
+        "TenneT TSO (Positiv)": 11880,
+        "TransnetBW (Positiv)": 11880,
+        "Deutschland (Positiv)": 11880,
+        "50Hertz (Negativ)": 11880,
+        "Amprion (Negativ)": 11880,
+        "TenneT TSO (Negativ)": 11880,
+        "TransnetBW (Negativ)": 11880,
+        "Deutschland (Negativ)": 11880
+      },
+      "missing": {}
+    },
+    {
+      "product": 54,
+      "title": "mFRR Satisfied Demand betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "bc90c1cf8de2ca3584b43caf1007350f890afcbfbd97a0984271456c68c5d8f1",
+          "columns": [
+            "Der CSV Download ist fehlgeschlagen: Es können keine Daten vor dem 13.01.2026 23:00 abgerufen werden."
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "bc90c1cf8de2ca3584b43caf1007350f890afcbfbd97a0984271456c68c5d8f1",
+          "columns": [
+            "Der CSV Download ist fehlgeschlagen: Es können keine Daten vor dem 13.01.2026 23:00 abgerufen werden."
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "3c0ebf64916190357a32020b632733174f9b103f6ebf14ea59129c878a48bf88",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "5cca2774ee0d175e6566ac519852ecd6f91d2486c7b0741dfa33451d83234848",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "36016157c8869505b69be3acba52a8df37aad4c5609a252071483f63c424c126",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "846f4c8de56d5cbb7cf478fe295231eb577e4464c8c5a504de72dfdd1a3454d6",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "Deutschland (Positiv)": 6676,
+        "Deutschland (Negativ)": 6676
+      },
+      "missing": {}
+    },
+    {
+      "product": 24,
+      "title": "Difference betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "d309276c32ab8ce8abe898d5ce7716f30172b28b1fe81965c1291fdb92cc3bf8",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "ffb26102bf41eef8ccedfccbf11fc9296e6d9f6c2a604b5c704dd197661202d5",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "7bb9827b025d5ecb1178c740052a152783aef59dc297702c0aaf70312e3f4ad0",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "2367c7f9d8fe55bbf936bda88ff923410087978e4fec340e2744a85303c07859",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "40369b213acf78ab0f7eb22539ccc2ca1cdc09f10f59bc0a41c70fed85219fbf",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "e660061fece83e2f9b0ba574707ceaaba4c80993b29fa0acd07136971957bf73",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 12632,
+        "Amprion (Positiv)": 12632,
+        "TenneT TSO (Positiv)": 12632,
+        "TransnetBW (Positiv)": 12632,
+        "Deutschland (Positiv)": 12632,
+        "50Hertz (Negativ)": 12632,
+        "Amprion (Negativ)": 12632,
+        "TenneT TSO (Negativ)": 12632,
+        "TransnetBW (Negativ)": 12632,
+        "Deutschland (Negativ)": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 23,
+      "title": "Difference qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "d465f25de2439d04be44133ab24a0390c34db5acd4977430aaa5a95d8fa9a505",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "0c0583cd4a60b72ca5dced1a441c099d40a4ecbc27c85c0e397dea26c7180924",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "d8ffc3f54547a77fe77340492f2424342f9cc41314a7f865da2c5be28c864908",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "30dbdb1cb50e96fca8e23a21a476aad4683ee2e5202a7b936109ae75b24e1767",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "e07d320297af8eef1e5c187bd76a1580efdd32cd256ca8bf70386618cb88f0fc",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "999f0719c51ec7524663dfb5d8015751d370cb0cda9952986051d730d7513d50",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 11880,
+        "Amprion (Positiv)": 11880,
+        "TenneT TSO (Positiv)": 11880,
+        "TransnetBW (Positiv)": 11880,
+        "Deutschland (Positiv)": 11880,
+        "50Hertz (Negativ)": 11880,
+        "Amprion (Negativ)": 11880,
+        "TenneT TSO (Negativ)": 11880,
+        "TransnetBW (Negativ)": 11880,
+        "Deutschland (Negativ)": 11880
+      },
+      "missing": {}
+    },
+    {
+      "product": 38,
+      "title": "Abschaltbare Lasten betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "0823bc800573eb2f921092a08beed68b3689e4e66bd433e9714abde49d70f8c0",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "aa1d8a4196a98959d36eb96659781a53c7c217e40bef6feac483149da86cef0f",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "66159c0eb50f45ee9098f69f208344b0de228ef52594e0bb899e33b1980cf889",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "59b46bf6e84c196b177ca9703493ce2dbf785e22c58dd472156faadd8ed8e485",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "5513e46172fef0f8d6552842d2009cb3b0051821d8f97de23f92bc432575c2d3",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "923202b1db1bbb8a317d31c5b44db0caf7c8a9ba2d251237c8c1369e1c7937ee",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        }
+      ],
+      "values": {
+        "Deutschland (Positiv)": 12632,
+        "50Hertz (Positiv)": 12632,
+        "Amprion (Positiv)": 12632,
+        "TenneT TSO (Positiv)": 12632,
+        "TransnetBW (Positiv)": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 37,
+      "title": "Abschaltbare Lasten qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "0823bc800573eb2f921092a08beed68b3689e4e66bd433e9714abde49d70f8c0",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "d182c19a2d87028e54f34745086258afec98302441bf03993ac6924624929a79",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "66159c0eb50f45ee9098f69f208344b0de228ef52594e0bb899e33b1980cf889",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "59b46bf6e84c196b177ca9703493ce2dbf785e22c58dd472156faadd8ed8e485",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "5513e46172fef0f8d6552842d2009cb3b0051821d8f97de23f92bc432575c2d3",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "5f20a7100db9dc4bf41e068a10b055d40c8f92a398a5dc1f93a048f604b8621c",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland (Positiv)",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)"
+          ]
+        }
+      ],
+      "values": {
+        "Deutschland (Positiv)": 11880,
+        "50Hertz (Positiv)": 11880,
+        "Amprion (Positiv)": 11880,
+        "TenneT TSO (Positiv)": 11880,
+        "TransnetBW (Positiv)": 11880
+      },
+      "missing": {}
+    },
+    {
+      "product": 22,
+      "title": "Zusatzmassnahmen betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "903b7def203709dc0d2e2cfaf1765b0b35268b8bee5993df13be1f79c9e0361a",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "f47af8c9a8579398c5e450ff09fec6d690d003a7d50b10d78e767a20da042d9b",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "9aab39aec805f576d27d51f560f0c7dfb3eacfe3b3aa6e6420c4424f27b8c28a",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "19105e39cf9d75d7c9ea83407be25d78da452e70215adc65315fe5fad857081d",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "13b72a8f88fdd7a92c1545e8a2712ac4cc5822cd3a5ba00a348aaee280754927",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "ea75f11dd7391d42b6b9732e990ecc91d2df8e40a841402de7b110a03cff18d1",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 12632,
+        "Amprion (Positiv)": 12632,
+        "TenneT TSO (Positiv)": 12632,
+        "TransnetBW (Positiv)": 12632,
+        "Deutschland (Positiv)": 12632,
+        "50Hertz (Negativ)": 12632,
+        "Amprion (Negativ)": 12632,
+        "TenneT TSO (Negativ)": 12632,
+        "TransnetBW (Negativ)": 12632,
+        "Deutschland (Negativ)": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 21,
+      "title": "Zusatzmassnahmen qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "b1d47b75fc5c6ef5701c127fe8f4f5af500e3e2e888722c1d7505c2b1b410c64",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "f64cc405a835755ef64988d0f2460ed0c57352dfb15a4dc6d2b13bcd80ef773e",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "9aab39aec805f576d27d51f560f0c7dfb3eacfe3b3aa6e6420c4424f27b8c28a",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "58b0a8385de19a717167eac396d4744b64ce7827fddc698e50a42d221219cb3a",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "13b72a8f88fdd7a92c1545e8a2712ac4cc5822cd3a5ba00a348aaee280754927",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "999f0719c51ec7524663dfb5d8015751d370cb0cda9952986051d730d7513d50",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 11880,
+        "Amprion (Positiv)": 11880,
+        "TenneT TSO (Positiv)": 11880,
+        "TransnetBW (Positiv)": 11880,
+        "Deutschland (Positiv)": 11880,
+        "50Hertz (Negativ)": 11880,
+        "Amprion (Negativ)": 11880,
+        "TenneT TSO (Negativ)": 11880,
+        "TransnetBW (Negativ)": 11880,
+        "Deutschland (Negativ)": 11880
+      },
+      "missing": {}
+    },
+    {
+      "product": 53,
+      "title": "Nothilfe betrieblich",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "bf00a5c9ce1b8c1708084de61f81c85b6df1417e8f4de83a729eb07698bcde3b",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "718ebc3d3afee2deb396424e2d2c712465d51b6dcfebdda5d304d455c0c6147a",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "9aab39aec805f576d27d51f560f0c7dfb3eacfe3b3aa6e6420c4424f27b8c28a",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "e64968cf48225fc836549840371ef356642df900af330075e03e1a0622d0a2d5",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "13b72a8f88fdd7a92c1545e8a2712ac4cc5822cd3a5ba00a348aaee280754927",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "ea75f11dd7391d42b6b9732e990ecc91d2df8e40a841402de7b110a03cff18d1",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Einheit",
+            "50Hertz (Positiv)",
+            "Amprion (Positiv)",
+            "TenneT TSO (Positiv)",
+            "TransnetBW (Positiv)",
+            "Deutschland (Positiv)",
+            "50Hertz (Negativ)",
+            "Amprion (Negativ)",
+            "TenneT TSO (Negativ)",
+            "TransnetBW (Negativ)",
+            "Deutschland (Negativ)"
+          ]
+        }
+      ],
+      "values": {
+        "50Hertz (Positiv)": 12632,
+        "Amprion (Positiv)": 12632,
+        "TenneT TSO (Positiv)": 12632,
+        "TransnetBW (Positiv)": 12632,
+        "Deutschland (Positiv)": 12632,
+        "50Hertz (Negativ)": 12632,
+        "Amprion (Negativ)": 12632,
+        "TenneT TSO (Negativ)": 12632,
+        "TransnetBW (Negativ)": 12632,
+        "Deutschland (Negativ)": 12632
+      },
+      "missing": {}
+    },
+    {
+      "product": 31,
+      "title": "Nothilfe qualitätsgesichert",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "e50faa009ec7cc0a4cc784a298e07f6d799b8820101b2241a20790cdefea28d1",
+          "columns": [
+            "Datum",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland pos",
+            "Deutschland neg",
+            "50Hertz pos",
+            "50Hertz neg",
+            "Amprion pos",
+            "Amprion neg",
+            "TenneT TSO pos",
+            "TenneT TSO neg",
+            "TransnetBW pos",
+            "TransnetBW neg"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "3da3b2ac68317124e975a9b7363f6338fa05d66aa8e10245e9042fe133ae830d",
+          "columns": [
+            "Datum",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland pos",
+            "Deutschland neg",
+            "50Hertz pos",
+            "50Hertz neg",
+            "Amprion pos",
+            "Amprion neg",
+            "TenneT TSO pos",
+            "TenneT TSO neg",
+            "TransnetBW pos",
+            "TransnetBW neg"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "022ec0b86dc55d9d9d252c19d8baf14b48bcc02db26f6d29810bbe5178a35c0e",
+          "columns": [
+            "Datum",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland pos",
+            "Deutschland neg",
+            "50Hertz pos",
+            "50Hertz neg",
+            "Amprion pos",
+            "Amprion neg",
+            "TenneT TSO pos",
+            "TenneT TSO neg",
+            "TransnetBW pos",
+            "TransnetBW neg"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "845ba4e49a19592ffb2a817cd46967d21cd24b33eafb1910073835f9794a6cd2",
+          "columns": [
+            "Datum",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland pos",
+            "Deutschland neg",
+            "50Hertz pos",
+            "50Hertz neg",
+            "Amprion pos",
+            "Amprion neg",
+            "TenneT TSO pos",
+            "TenneT TSO neg",
+            "TransnetBW pos",
+            "TransnetBW neg"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "edb88e72ffeff3a6ba780c164815bef36601f9936b0e1f9e6c5f2a6d37746cd0",
+          "columns": [
+            "Datum",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland pos",
+            "Deutschland neg",
+            "50Hertz pos",
+            "50Hertz neg",
+            "Amprion pos",
+            "Amprion neg",
+            "TenneT TSO pos",
+            "TenneT TSO neg",
+            "TransnetBW pos",
+            "TransnetBW neg"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "bcd7156d0e3c3c08a51278b957d4b8a10f5beb98fc6ce284875715e45b54c730",
+          "columns": [
+            "Datum",
+            "von",
+            "bis",
+            "Einheit",
+            "Deutschland pos",
+            "Deutschland neg",
+            "50Hertz pos",
+            "50Hertz neg",
+            "Amprion pos",
+            "Amprion neg",
+            "TenneT TSO pos",
+            "TenneT TSO neg",
+            "TransnetBW pos",
+            "TransnetBW neg"
+          ]
+        }
+      ],
+      "values": {
+        "Deutschland pos": 11880,
+        "Deutschland neg": 11880,
+        "50Hertz pos": 11880,
+        "50Hertz neg": 11880,
+        "Amprion pos": 11880,
+        "Amprion neg": 11880,
+        "TenneT TSO pos": 11880,
+        "TenneT TSO neg": 11880,
+        "TransnetBW pos": 11880,
+        "TransnetBW neg": 11880
+      },
+      "missing": {}
+    },
+    {
+      "product": 50,
+      "title": "SRL Mol Abweichung",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "836cc4a06690009d565c5d1efa312d0d69c31050eff393c55d7b51a3955dfc47",
+          "columns": [
+            "Datum von",
+            "Zeitzone von",
+            "Uhrzeit von",
+            "Datum bis",
+            "Zeitzone bis",
+            "Uhrzeit bis",
+            "Abruf-ÜNB",
+            "Störung in der MOL-Verarbeitung",
+            "Trennung von SRL-Kooperation",
+            "Sonstiges"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "b274ff10dac6c40206ae4db486d37c8690c409a3eb5ce8861ee073452273a898",
+          "columns": [
+            "Datum von",
+            "Zeitzone von",
+            "Uhrzeit von",
+            "Datum bis",
+            "Zeitzone bis",
+            "Uhrzeit bis",
+            "Abruf-ÜNB",
+            "Störung in der MOL-Verarbeitung",
+            "Trennung von SRL-Kooperation",
+            "Sonstiges"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "2abcec3692d559a1c2974209da2555284d1280c9afe4ceed54ce8b1d5170d5ae",
+          "columns": [
+            "Datum von",
+            "Zeitzone von",
+            "Uhrzeit von",
+            "Datum bis",
+            "Zeitzone bis",
+            "Uhrzeit bis",
+            "Abruf-ÜNB",
+            "Störung in der MOL-Verarbeitung",
+            "Trennung von SRL-Kooperation",
+            "Sonstiges"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "f6bf9e58a5fe1256f60f9d12c952572cd0863279591a06aaeb2a4652437a1e9c",
+          "columns": [
+            "Datum von",
+            "Zeitzone von",
+            "Uhrzeit von",
+            "Datum bis",
+            "Zeitzone bis",
+            "Uhrzeit bis",
+            "Abruf-ÜNB",
+            "Störung in der MOL-Verarbeitung",
+            "Trennung von SRL-Kooperation",
+            "Sonstiges"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "836cc4a06690009d565c5d1efa312d0d69c31050eff393c55d7b51a3955dfc47",
+          "columns": [
+            "Datum von",
+            "Zeitzone von",
+            "Uhrzeit von",
+            "Datum bis",
+            "Zeitzone bis",
+            "Uhrzeit bis",
+            "Abruf-ÜNB",
+            "Störung in der MOL-Verarbeitung",
+            "Trennung von SRL-Kooperation",
+            "Sonstiges"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "d996bf6139556d860ed4474283998de6836056c476d341a02ee4113852e23afd",
+          "columns": [
+            "Datum von",
+            "Zeitzone von",
+            "Uhrzeit von",
+            "Datum bis",
+            "Zeitzone bis",
+            "Uhrzeit bis",
+            "Abruf-ÜNB",
+            "Störung in der MOL-Verarbeitung",
+            "Trennung von SRL-Kooperation",
+            "Sonstiges"
+          ]
+        }
+      ],
+      "values": {
+        "Sonstiges": 5,
+        "Trennung von SRL-Kooperation": 1
+      },
+      "missing": {
+        "Störung in der MOL-Verarbeitung": 9,
+        "Trennung von SRL-Kooperation": 8,
+        "Sonstiges": 1
+      }
+    },
+    {
+      "product": 49,
+      "title": "MRL Mol Abweichung",
+      "monthly": [
+        {
+          "month": "2025-07",
+          "sha256": "4a9afce03e0cea77fcb99a807bdb1f926f49121f5f26a958a48f07191b446336",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Netzengpass",
+            "Technische Störung Abrufsystem",
+            "Technische Störung Anbieter",
+            "Test Aktivierung"
+          ]
+        },
+        {
+          "month": "2025-10",
+          "sha256": "06abe8c83542d53d35e6598525c92d59295123239c54889ef44e3031c3d60b2d",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Netzengpass",
+            "Technische Störung Abrufsystem",
+            "Technische Störung Anbieter",
+            "Test Aktivierung"
+          ]
+        },
+        {
+          "month": "2026-07",
+          "sha256": "6a2079157bb7509614dd6c4fcfc6f0f0bc1b25710a541f1b2349a8514b318118",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Netzengpass",
+            "Technische Störung Abrufsystem",
+            "Technische Störung Anbieter",
+            "Test Aktivierung"
+          ]
+        },
+        {
+          "month": "2026-09",
+          "sha256": "c7542135ec9ae980f8398ff103c1e3a06ec5c04f3d8f9bb5ab4878955790872d",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Netzengpass",
+            "Technische Störung Abrufsystem",
+            "Technische Störung Anbieter",
+            "Test Aktivierung"
+          ]
+        },
+        {
+          "month": "2026-10",
+          "sha256": "00d232247a1ed3069419e53e0b06a6ff8fc558714556e38c143866a0f8cac6ad",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Netzengpass",
+            "Technische Störung Abrufsystem",
+            "Technische Störung Anbieter",
+            "Test Aktivierung"
+          ]
+        },
+        {
+          "month": "2026-11",
+          "sha256": "5715bff9babd743243eb2ec4a21b3ddeda278bff507a8a9cdb0f283ab9d2d847",
+          "columns": [
+            "Datum",
+            "Zeitzone",
+            "von",
+            "bis",
+            "Netzengpass",
+            "Technische Störung Abrufsystem",
+            "Technische Störung Anbieter",
+            "Test Aktivierung"
+          ]
+        }
+      ],
+      "values": {
+        "Netzengpass": 12627,
+        "Technische Störung Abrufsystem": 12627,
+        "Technische Störung Anbieter": 12627,
+        "Test Aktivierung": 12627
+      },
+      "missing": {
+        "Netzengpass": 5,
+        "Technische Störung Abrufsystem": 5,
+        "Technische Störung Anbieter": 5,
+        "Test Aktivierung": 5
+      }
+    }
+  ],
+  "series": 216,
+  "values": 4396181
+}

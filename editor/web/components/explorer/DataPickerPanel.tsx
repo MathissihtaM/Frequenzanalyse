@@ -2,7 +2,7 @@
 import "@/lib/i18n/ns/explorer";
 import "@/lib/i18n/ns/figures";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import SourceBrowser from "./SourceBrowser";
 
 import Icon from "@/components/ui/Icon";
 import type { CatalogEntry } from "@/lib/entsoe-catalog";
@@ -16,20 +16,7 @@ import {
   suggestVariableNameFromCatalog,
 } from "@/lib/i18n/catalog-labels";
 import { useLocale, useTranslations } from "@/lib/i18n/locale-context";
-import type { TranslationKey } from "@/lib/i18n/messages.generated";
 import { DEFAULT_ZONE as zone, formatZoneCode } from "@/lib/zone-labels";
-
-const CATEGORY_ORDER: CatalogEntry["category"][] = ["markt", "erzeugung", "last", "international", "netz"];
-const CATEGORY_KEY: Record<CatalogEntry["category"], TranslationKey> = {
-  markt: "explorer.categoryMarkt",
-  erzeugung: "explorer.categoryErzeugung",
-  last: "explorer.categoryLast",
-  international: "explorer.categoryInternational",
-  netz: "explorer.categoryNetz",
-};
-const PAGE = 40;
-
-const norm = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
 
 function uniqueName(base: string, taken: ReadonlySet<string>): string {
   if (!taken.has(base)) return base;
@@ -61,31 +48,9 @@ export default function DataPickerPanel({
 }: Props) {
   const t = useTranslations();
   const { locale } = useLocale();
-  const [category, setCategory] = useState<CatalogEntry["category"] | "all">("all");
-  const [query, setQuery] = useState("");
-  const [all, setAll] = useState(false);
-  const inputRef = useRef<HTMLInputElement>(null);
-
-  useEffect(() => { inputRef.current?.focus(); }, []);
-
   const { catalog, loaded: catalogLoaded } = useStatisticsSourceCatalog(zone);
-  const categories = useMemo(() => CATEGORY_ORDER.filter((c) => catalog.some((e) => e.category === c)), [catalog]);
-
-  const rows = useMemo(() => {
-    const q = norm(query);
-    return catalog
-      .filter((e) => category === "all" || e.category === category)
-      .map((e) => {
-        const loc = localizeCatalogEntry(e, locale);
-        // The zone is already chosen above; "(DE-LU)" on every row is noise.
-        const label = getCatalogDisplayLabel(e, locale, blobDisplayLabelByCatalogId?.[explorerSourceKey(e.id, zone)])
-          .replace(new RegExp(`\\s*\\((?:${zone}|${formatZoneCode(zone)})\\)$`), "");
-        return { entry: e, label, sub: [t(CATEGORY_KEY[e.category]), loc.group, loc.unit].filter(Boolean).join(" · ") };
-      })
-      .filter((r) => !q || norm(`${r.label} ${r.sub}`).includes(q));
-  }, [catalog, category, query, locale, blobDisplayLabelByCatalogId, zone, t]);
-
-  const shown = all ? rows : rows.slice(0, PAGE);
+  const labelFor = (entry: CatalogEntry) => getCatalogDisplayLabel(entry, locale, blobDisplayLabelByCatalogId?.[explorerSourceKey(entry.id, zone)])
+    .replace(new RegExp(`\\s*\\((?:${zone}|${formatZoneCode(zone)})\\)$`), "");
 
   const add = (entry: CatalogEntry) => {
     if (!catalogLoaded || !catalog.some((source) => source.id === entry.id)) return;
@@ -107,29 +72,10 @@ export default function DataPickerPanel({
           <Icon name="close" size={14} strokeWidth={2} />
         </button>
       </div>
-      <input
-        ref={inputRef}
-        type="search"
-        value={query}
-        onChange={(e) => { setQuery(e.target.value); setAll(false); }}
-        placeholder={t("explorer.searchPlaceholder")}
-        aria-label={t("explorer.searchPlaceholder")}
-        className="pm-picker-search"
-      />
-      <div className="pm-picker-filters">
-        <label className="pm-zonechip">
-          <span aria-hidden>
-            {t("explorer.topic")}: {category === "all" ? t("explorer.topicAll") : t(CATEGORY_KEY[category])} ▾
-          </span>
-          <select value={category} onChange={(e) => { setCategory(e.target.value as typeof category); setAll(false); }} aria-label={t("explorer.topic")}>
-            <option value="all">{t("explorer.topicAll")}</option>
-            {categories.map((c) => <option key={c} value={c}>{t(CATEGORY_KEY[c])}</option>)}
-          </select>
-        </label>
-      </div>
-      <span className="pm-picker-count" role="status">{catalogLoaded ? `${rows.length} Treffer` : t("explorer.loading")}</span>
-      <div className="pm-picker-list">
-        {shown.map(({ entry, label, sub }) => {
+      <SourceBrowser entries={catalog} locale={locale} labelFor={labelFor} renderEntry={entry => {
+          const label = labelFor(entry);
+          const loc = localizeCatalogEntry(entry, locale);
+          const sub = [loc.group, loc.unit].filter(Boolean).join(" · ");
           const added = presentKeys.has(`${entry.id}@${zone}`);
           return (
             <div key={entry.id} className="pm-picker-row">
@@ -142,13 +88,7 @@ export default function DataPickerPanel({
               </button>
             </div>
           );
-        })}
-      </div>
-      {rows.length > PAGE ? (
-        <button type="button" className="pm-picker-more" onClick={() => setAll((v) => !v)}>
-          {all ? "−" : t("figures.plantAllCount", { count: String(rows.length) })}
-        </button>
-      ) : null}
+        }} />
     </aside>
   );
 }

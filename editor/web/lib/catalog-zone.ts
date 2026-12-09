@@ -3,6 +3,9 @@ import { DEFAULT_ZONE, isSyncZone, ZONE_NEIGHBORS, zoneLabel, type SyncZoneCode 
 
 /** Blob paths available only for Germany/Luxembourg (Fraunhofer, SMARD, Netztransparenz — not ENTSO-E multi-zone). */
 const DE_LU_ONLY_BLOB_PREFIXES = [
+  "lokal/rl-",
+  "lokal/rm-",
+  "lokal/ep-",
   "generation/per_plant/",
   "generation/public_power/",
   "generation/total_power/",

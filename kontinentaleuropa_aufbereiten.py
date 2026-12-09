@@ -219,3 +219,7 @@ if __name__=='__main__':
         FX=fx_rates()
     EICS=json.loads((CACHE/'area-eic.json').read_text())
     build()
+    # Preserve the separately requested September window after a monthly rebuild.
+    if (ROOT/'drift-europa-report.json').exists():
+        from drift_europa import build as append_drift_window
+        append_drift_window()

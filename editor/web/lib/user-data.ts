@@ -81,6 +81,8 @@ export type SavedExplorationConfig = {
   plotMode: ExplorerPlotMode;
   /** Tagesschnitt: Median zusätzlich zum Mittelwert. */
   diurnalShowMedian?: boolean;
+  /** Tagesschnitt: Stützpunkte der Profilkurven anzeigen. */
+  diurnalShowPoints?: boolean;
   /** Tagesschnitt: Mittelung über Kalendertag, -woche oder -monat. */
   diurnalPeriod?: DiurnalPeriod;
   /** Tagesschnitt: zentrale Anteilsintervalle in % (z. B. 90, 80) — je Uhrzeit Perzentilband. */
@@ -379,6 +381,7 @@ function normalizeExploration(id: string, data: Record<string, unknown>): SavedE
             ? "loess"
             : "plane",
       diurnalShowMedian: typeof cfg.diurnalShowMedian === "boolean" ? cfg.diurnalShowMedian : false,
+      diurnalShowPoints: cfg.diurnalShowPoints === true,
       diurnalPeriod:
         cfg.diurnalPeriod === "week" || cfg.diurnalPeriod === "month" ? cfg.diurnalPeriod : "day",
       diurnalCentralPercents: Array.isArray(cfg.diurnalCentralPercents)
