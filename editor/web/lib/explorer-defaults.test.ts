@@ -4,7 +4,8 @@ import { DEFAULT_EXPLORATIONS, defaultExplorationsForZone, explorationForZone, g
 import { catalogEntryById, isDeLuOnlyBlobPath } from "./catalog-zone";
 import { ENTSOE_CATALOG } from "./entsoe-catalog";
 import { DEFAULT_ZONE, SYNC_ZONE_CODES } from "./zone-labels";
-import { localizedDefaultExploration } from "./i18n/explorer-localize";
+import { REVIEWED_EXAMPLES } from "./explorer-examples";
+import { EXPLORER_MAX_SERIES } from "./explorer-types";
 
 test("built-in analytics templates use the selected country for every source", () => {
   for (const zone of SYNC_ZONE_CODES) {
@@ -25,32 +26,47 @@ test("built-in analytics templates use the selected country for every source", (
   }
 });
 
-test("price comparison omits the German-only intraday index for Belgium", () => {
-  const belgium = getDefaultExplorationById("market-prices", "BE")!;
-  assert.equal(belgium.config.series.length, 3);
-  assert.ok(!belgium.config.series.some((series) => series.sources.some((source) => source.catalogId.endsWith("mkt.intradayIx"))));
-  assert.equal(getDefaultExplorationById("market-prices", "DE_LU")!.config.series.length, 3);
-  for (const locale of ["de", "en"] as const) {
-    assert.ok(!localizedDefaultExploration(belgium, locale).description.includes("Intraday"));
-  }
+test("every shipped local template is selectable; unavailable legacy templates are retired", () => {
+  assert.equal(defaultExplorationsForZone(DEFAULT_ZONE).length, DEFAULT_EXPLORATIONS.length);
+  for (const id of ["market-prices", "load-forecasts", "renewables-da-vs-intraday"]) assert.equal(getDefaultExplorationById(id), undefined);
 });
 
 test("country templates do not mutate defaults or saved source pipelines", () => {
   const before = JSON.stringify(DEFAULT_EXPLORATIONS);
-  const template = getDefaultExplorationById("load-forecasts", "FR")!;
+  const template = getDefaultExplorationById("beispiel-nrv-delta")!;
   template.config.series[0]!.sources[0]!.pipeline.push({ operatorId: "rolling_mean", params: { hours: 24 } });
   assert.equal(JSON.stringify(DEFAULT_EXPLORATIONS), before);
   assert.equal(getDefaultExplorationById("missing", "FR"), undefined);
 });
 
 test("dropping unavailable formula slots never silently changes a calculation", () => {
-  const original = getDefaultExplorationById("market-prices")!;
+  const original = getDefaultExplorationById("pv-frequenz")!;
   const formulaTemplate = {
     ...original,
     config: { ...original.config, series: [
-      { ...original.config.series[0]!, sourceFormula: "s0 - s1", sources: [original.config.series[0]!.sources[0]!, { ...original.config.series[1]!.sources[0]!, catalogId: "mkt.rebap" }] },
-      original.config.series[2]!,
+      { ...original.config.series[0]!, sourceFormula: "s0 - s1", sources: [original.config.series[0]!.sources[0]!, { ...original.config.series[1]!.sources[0]!, catalogId: "rl-srl-soll-minute" }] },
+      original.config.series[1]!,
     ] },
   };
   assert.equal(explorationForZone(formulaTemplate, "BE"), undefined);
+});
+
+test("reviewed examples expose raw and controlled pairs on valid axes and fixed local sources", () => {
+  assert.equal(REVIEWED_EXAMPLES.length, 15);
+  for (const example of REVIEWED_EXAMPLES) {
+    const config = getDefaultExplorationById(example.id)!.config;
+    assert.ok(config.series.length <= EXPLORER_MAX_SERIES);
+    assert.ok(config.series.some(series => series.variableName === config.xyAxisX));
+    assert.ok(config.series.some(series => series.variableName === config.xyAxisY));
+    assert.ok(config.series.some(series => series.variableName === "x_raw"));
+    assert.ok(config.series.some(series => series.variableName === "x_profile"));
+    assert.ok(config.series.some(series => series.variableName === "x_within_day"));
+    assert.equal(config.measurementRunIds?.length, 1);
+    assert.equal(getDefaultExplorationById(example.id, "FR"), undefined);
+    for (const series of config.series) {
+      assert.equal(series.sources.length, 1);
+      assert.deepEqual(series.sources[0]!.pipeline, []);
+      assert.ok(series.sources[0]!.catalogId.startsWith("ex-"));
+    }
+  }
 });

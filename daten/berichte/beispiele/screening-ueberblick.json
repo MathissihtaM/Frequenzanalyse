@@ -1,0 +1,3104 @@
+{
+  "inputSources": 712,
+  "distinctSourceShapes": 477,
+  "duplicates": {
+    "ce-wind-pv-lastanteil": "ce-umrichter-anteil",
+    "ep-50hertz-mari-sa-price-b199efb43972": "ep-50hertz-mari-sa-price-0731c95fbf9b",
+    "ep-amprion-luxemburg-mari-sa-price-0731c95fbf9b": "ep-50hertz-mari-sa-price-0731c95fbf9b",
+    "ep-amprion-luxemburg-mari-sa-price-b199efb43972": "ep-50hertz-mari-sa-price-0731c95fbf9b",
+    "ep-tennet-mari-sa-price-0731c95fbf9b": "ep-50hertz-mari-sa-price-0731c95fbf9b",
+    "ep-tennet-mari-sa-price-b199efb43972": "ep-50hertz-mari-sa-price-0731c95fbf9b",
+    "ep-transnetbw-mari-sa-price-0731c95fbf9b": "ep-50hertz-mari-sa-price-0731c95fbf9b",
+    "ep-transnetbw-mari-sa-price-b199efb43972": "ep-50hertz-mari-sa-price-0731c95fbf9b",
+    "ep-transnetbw-picasso-price-4d96724bfd75": "ep-50hertz-picasso-price-4d96724bfd75",
+    "ep-transnetbw-picasso-price-5cc8f40b992e": "ep-50hertz-picasso-price-5cc8f40b992e",
+    "rebap": "rebap-over",
+    "rl-20-10-rebap-unterdeckt": "rl-20-10-rebap-ueberdeckt",
+    "rl-20-21-deutschland-negativ": "rl-20-21-amprion-negativ",
+    "rl-20-31-deutschland-pos": "rl-20-31-amprion-pos",
+    "rl-20-37-deutschland-positiv": "rl-20-21-tennet-tso-positiv",
+    "rl-20-37-tennet-tso-positiv": "rl-20-21-tennet-tso-positiv",
+    "rl-20-53-50hertz-negativ": "rl-20-22-50hertz-positiv",
+    "rl-20-53-deutschland-negativ": "rl-20-22-50hertz-positiv",
+    "rl-20-53-deutschland-positiv": "rl-20-53-amprion-positiv",
+    "rm-abla-capacity-anonymous-list-of-bids-pos-de-offered-capacity-mw": "rm-abla-capacity-anonymous-list-of-bids-pos-de-allocated-capacity-mw",
+    "rm-afrr-capacity-results-neg-austria-import-export-mw": "rm-afrr-capacity-anonymous-list-of-bids-neg-at-allocated-capacity-mw",
+    "rm-afrr-capacity-results-neg-austria-marginal-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-neg-at-capacity-price-eur-mw-h-maximum",
+    "rm-afrr-capacity-results-neg-austria-min-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-neg-at-capacity-price-eur-mw-h-minimum",
+    "rm-afrr-capacity-results-neg-czech-republic-allocated-volume-mw": "rm-afrr-capacity-demands-neg-czech-republic-block-demand-mw-runde-1",
+    "rm-afrr-capacity-results-neg-czech-republic-marginal-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-neg-cz-capacity-price-eur-mw-h-maximum",
+    "rm-afrr-capacity-results-neg-czech-republic-min-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-neg-cz-capacity-price-eur-mw-h-minimum",
+    "rm-afrr-capacity-results-neg-germany-marginal-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-maximum",
+    "rm-afrr-capacity-results-neg-germany-min-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-minimum",
+    "rm-afrr-capacity-results-pos-austria-import-export-mw": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-allocated-capacity-mw",
+    "rm-afrr-capacity-results-pos-austria-marginal-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-capacity-price-eur-mw-h-maximum",
+    "rm-afrr-capacity-results-pos-austria-min-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-capacity-price-eur-mw-h-minimum",
+    "rm-afrr-capacity-results-pos-czech-republic-allocated-volume-mw": "rm-afrr-capacity-demands-pos-czech-republic-block-demand-mw-runde-1",
+    "rm-afrr-capacity-results-pos-czech-republic-marginal-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-capacity-price-eur-mw-h-maximum",
+    "rm-afrr-capacity-results-pos-czech-republic-min-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-capacity-price-eur-mw-h-minimum",
+    "rm-afrr-capacity-results-pos-germany-marginal-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-maximum",
+    "rm-afrr-capacity-results-pos-germany-min-capacity-price-eur-mw-h": "rm-afrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-minimum",
+    "rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-offered-capacity-mw": "rm-afrr-energy-anonymous-list-of-bids-pos-de-provider-to-grid-allocated-capacity-mw",
+    "rm-afrr-energy-summary-pos-maxenergyprice": "rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-settlementcapacity-price-eur-mw-mengengewichtet": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-settlementcapacity-price-eur-mw-minimum": "rm-fcr-capacity-anonymous-list-of-bids-negpos-at-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-settlementcapacity-price-eur-mw-mengengewichtet": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-settlementcapacity-price-eur-mw-minimum": "rm-fcr-capacity-anonymous-list-of-bids-negpos-be-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-settlementcapacity-price-eur-mw-mengengewichtet": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-settlementcapacity-price-eur-mw-minimum": "rm-fcr-capacity-anonymous-list-of-bids-negpos-ch-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-settlementcapacity-price-eur-mw-mengengewichtet": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-settlementcapacity-price-eur-mw-minimum": "rm-fcr-capacity-anonymous-list-of-bids-negpos-cz-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-mengengewichtet": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-minimum": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-offered-capacity-mw": "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-allocated-capacity-mw",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-settlementcapacity-price-eur-mw-maximum": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-settlementcapacity-price-eur-mw-mengengewichtet": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-dk-settlementcapacity-price-eur-mw-minimum": "rm-fcr-capacity-anonymous-list-of-bids-negpos-de-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-settlementcapacity-price-eur-mw-mengengewichtet": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-settlementcapacity-price-eur-mw-minimum": "rm-fcr-capacity-anonymous-list-of-bids-negpos-fr-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-settlementcapacity-price-eur-mw-mengengewichtet": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-settlementcapacity-price-eur-mw-minimum": "rm-fcr-capacity-anonymous-list-of-bids-negpos-si-settlementcapacity-price-eur-mw-maximum",
+    "rm-fcr-capacity-demands-negpos-austria-block-demand-mw-runde-1": "rm-fcr-capacity-demands-negpos-austria-block-core-portion-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-belgium-block-core-portion-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-belgium-block-demand-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-czech-republic-block-core-portion-mw-runde-1": "rm-fcr-capacity-demands-negpos-austria-block-core-portion-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-czech-republic-block-demand-mw-runde-1": "rm-fcr-capacity-demands-negpos-austria-block-core-portion-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-de-dk-block-core-portion-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-de-dk-block-demand-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-de-dk-block-export-limit-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-denmark-country-demand-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-france-block-core-portion-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-france-block-demand-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-france-block-export-limit-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-germany-country-demand-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-netherlands-block-core-portion-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-netherlands-block-demand-mw-runde-1": "rm-abla-capacity-demands-pos-total-demand-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-netherlands-block-demand-mw-runde-2": "rm-fcr-capacity-demands-negpos-netherlands-block-core-portion-mw-runde-2",
+    "rm-fcr-capacity-demands-negpos-slovenia-block-demand-mw-runde-1": "rm-fcr-capacity-demands-negpos-austria-block-core-portion-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-switzerland-block-demand-mw-runde-1": "rm-fcr-capacity-demands-negpos-switzerland-block-core-portion-mw-runde-1",
+    "rm-fcr-capacity-demands-negpos-total-demand-mw-runde-2": "rm-fcr-capacity-demands-negpos-netherlands-block-core-portion-mw-runde-2",
+    "rm-mfrr-capacity-demands-neg-germany-block-demand-mw-runde-1": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-allocated-capacity-mw",
+    "rm-mfrr-capacity-demands-neg-total-demand-mw-runde-1": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-allocated-capacity-mw",
+    "rm-mfrr-capacity-demands-pos-germany-block-demand-mw-runde-1": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-allocated-capacity-mw",
+    "rm-mfrr-capacity-demands-pos-total-demand-mw-runde-1": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-allocated-capacity-mw",
+    "rm-mfrr-capacity-results-neg-germany-marginal-capacity-price-eur-mw-h": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-maximum",
+    "rm-mfrr-capacity-results-neg-germany-min-capacity-price-eur-mw-h": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-minimum",
+    "rm-mfrr-capacity-results-neg-total-average-capacity-price-eur-mw-h": "rm-mfrr-capacity-results-neg-germany-average-capacity-price-eur-mw-h",
+    "rm-mfrr-capacity-results-neg-total-marginal-capacity-price-eur-mw-h": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-maximum",
+    "rm-mfrr-capacity-results-neg-total-min-capacity-price-eur-mw-h": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-capacity-price-eur-mw-h-minimum",
+    "rm-mfrr-capacity-results-pos-germany-marginal-capacity-price-eur-mw-h": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-maximum",
+    "rm-mfrr-capacity-results-pos-germany-min-capacity-price-eur-mw-h": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-minimum",
+    "rm-mfrr-capacity-results-pos-total-average-capacity-price-eur-mw-h": "rm-mfrr-capacity-results-pos-germany-average-capacity-price-eur-mw-h",
+    "rm-mfrr-capacity-results-pos-total-marginal-capacity-price-eur-mw-h": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-maximum",
+    "rm-mfrr-capacity-results-pos-total-min-capacity-price-eur-mw-h": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-capacity-price-eur-mw-h-minimum",
+    "rm-mfrr-energy-summary-neg-demand": "rm-mfrr-capacity-anonymous-list-of-bids-neg-de-allocated-capacity-mw",
+    "rm-mfrr-energy-summary-pos-demand": "rm-mfrr-capacity-anonymous-list-of-bids-pos-de-allocated-capacity-mw",
+    "rm-mfrr-energy-summary-pos-maxenergyprice": "rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-maximum",
+    "rm-mfrr-energy-summary-pos-minenergyprice": "rm-mfrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-minimum"
+  },
+  "testedRecipes": 3412,
+  "testedPeriodComparisons": 10217,
+  "method": "Feste UTC-Stunden, >=57/60 Minuten abgedeckt. Kein Zeitversatz, keine Fensteroptimierung. Wert und lückenlose Stundenänderung gegen Frequenzniveau und RMS nach Entfernung der individuellen Stundengeraden. Paarweise gleiche Stichprobe, Tagesprofil- und zusätzliche Tagesmittelkontrolle. Mainz nur vor Zeitumstellung. Keine unabhängigen p-Werte, keine Kausal- oder Prognosebehauptung. Verschiedene Quellenformen sind keine statistisch unabhängigen Quellen.",
+  "topFullCoverage": [
+    {
+      "source": "rl-20-24-50hertz-negativ",
+      "title": "Difference betrieblich · 50Hertz (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.30239141139000664,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.40800967893108214,
+          "r_profile": -0.40663205474884323,
+          "r_within_day": -0.42210342552029856,
+          "r_halves": [
+            -0.37555578772092524,
+            -0.4161869526790253
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.4171093479735109,
+          "r_profile": -0.371410622496867,
+          "r_within_day": -0.3943103667199736,
+          "r_halves": [
+            -0.3784031830704255,
+            -0.3518270297421827
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.3161015032353434,
+          "r_profile": -0.34319223928146386,
+          "r_within_day": -0.3041891565606821,
+          "r_halves": [
+            -0.37805234406338634,
+            -0.31518507101528365
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.34029435340865993,
+          "r_profile": -0.30239141139000664,
+          "r_within_day": -0.3688930821793021,
+          "r_halves": [
+            -0.3836204664620387,
+            -0.295061204584164
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": -0.3877067349428402,
+          "r_profile": -0.3179067148430647,
+          "r_within_day": -0.4935043598901098,
+          "r_halves": [
+            -0.5606327653446087,
+            -0.18539032119048557
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-24-deutschland-positiv",
+      "title": "Difference betrieblich · Deutschland (Positiv)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.2891713681682829,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.39722930105323406,
+          "r_profile": 0.4618132910286831,
+          "r_within_day": 0.4790124335581016,
+          "r_halves": [
+            0.5410836377294607,
+            0.36581181437404614
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.29466012658869534,
+          "r_profile": 0.2891713681682829,
+          "r_within_day": 0.36122061798098176,
+          "r_halves": [
+            0.13043779827696683,
+            0.5153193974340539
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.37575561487286,
+          "r_profile": 0.3949644574772977,
+          "r_within_day": 0.44508781264617975,
+          "r_halves": [
+            0.4451613673479043,
+            0.37395141680068356
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.35464705037227795,
+          "r_profile": 0.34007716740449506,
+          "r_within_day": 0.4106475561479882,
+          "r_halves": [
+            0.40314923147539217,
+            0.35132662150344107
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": 0.6633069266821182,
+          "r_profile": 0.6953900062137011,
+          "r_within_day": 0.6346739088603337,
+          "r_halves": [
+            0.5665373888435395,
+            0.6826623639473438
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-23-deutschland-negativ",
+      "title": "Difference qualitätsgesichert · Deutschland (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.2789462992218609,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.41262126164490537,
+          "r_profile": -0.4585565310821398,
+          "r_within_day": -0.5181495267604875,
+          "r_halves": [
+            -0.3706792509040214,
+            -0.5362080340538187
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.329698543564285,
+          "r_profile": -0.2789462992218609,
+          "r_within_day": -0.3330397773821477,
+          "r_halves": [
+            -0.364367613614103,
+            -0.20168615532118636
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.32350734189374314,
+          "r_profile": -0.4197968343997956,
+          "r_within_day": -0.39671865261200184,
+          "r_halves": [
+            -0.5115872445024867,
+            -0.33813322897362746
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.4267792185446247,
+          "r_profile": -0.4028974396079552,
+          "r_within_day": -0.48759699229425935,
+          "r_halves": [
+            -0.45575360419076,
+            -0.45121416608097853
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-23-50hertz-negativ",
+      "title": "Difference qualitätsgesichert · 50Hertz (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.26811905872765446,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.3681792601965208,
+          "r_profile": -0.38175934224712116,
+          "r_within_day": -0.39237781842798414,
+          "r_halves": [
+            -0.30608159289296244,
+            -0.42698999988845093
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.31821369819025225,
+          "r_profile": -0.26811905872765446,
+          "r_within_day": -0.30794034821084293,
+          "r_halves": [
+            -0.2042343260766037,
+            -0.3457365579646688
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.3479056254829631,
+          "r_profile": -0.3616063680092113,
+          "r_within_day": -0.3141106481629824,
+          "r_halves": [
+            -0.40223932670122464,
+            -0.3354321478553296
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.3919389520657002,
+          "r_profile": -0.35129815917048823,
+          "r_within_day": -0.39937841521073153,
+          "r_halves": [
+            -0.37711289920070074,
+            -0.39690590222782834
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-24-tennet-tso-positiv",
+      "title": "Difference betrieblich · TenneT TSO (Positiv)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.2657127422336672,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.33179214329486884,
+          "r_profile": 0.397029266724292,
+          "r_within_day": 0.40324016226546244,
+          "r_halves": [
+            0.43417679988494234,
+            0.3099770799693293
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.2819102281655822,
+          "r_profile": 0.2657127422336672,
+          "r_within_day": 0.33777944526883497,
+          "r_halves": [
+            0.16731631496469604,
+            0.3842824900955917
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.36042755569207674,
+          "r_profile": 0.34133181885790764,
+          "r_within_day": 0.36555056453619583,
+          "r_halves": [
+            0.37127277184720575,
+            0.3283447057911587
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.36318267145547045,
+          "r_profile": 0.3218160002903961,
+          "r_within_day": 0.38033088833820766,
+          "r_halves": [
+            0.3145032677737302,
+            0.3677417524420665
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": 0.5746731215513748,
+          "r_profile": 0.5780470392634458,
+          "r_within_day": 0.4879099435133028,
+          "r_halves": [
+            0.45061868242185565,
+            0.52541043741233
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-23-deutschland-positiv",
+      "title": "Difference qualitätsgesichert · Deutschland (Positiv)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.2326505248276055,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.32814781413882516,
+          "r_profile": 0.3987338365436937,
+          "r_within_day": 0.4159513179336504,
+          "r_halves": [
+            0.4359868789133674,
+            0.3226392956598694
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.21349934433124865,
+          "r_profile": 0.2326505248276055,
+          "r_within_day": 0.2793114301950111,
+          "r_halves": [
+            0.2406920327251232,
+            0.2762045712733582
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.2964563443578191,
+          "r_profile": 0.30543166518472376,
+          "r_within_day": 0.3508417398728873,
+          "r_halves": [
+            0.33878787371916685,
+            0.2879535091154902
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.2698890452901771,
+          "r_profile": 0.2565269486797623,
+          "r_within_day": 0.32926560788785714,
+          "r_halves": [
+            0.3430159709076707,
+            0.212207160193082
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-23-amprion-negativ",
+      "title": "Difference qualitätsgesichert · Amprion (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.23053252741622543,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.3829899516709912,
+          "r_profile": -0.37976047676625996,
+          "r_within_day": -0.456151081479137,
+          "r_halves": [
+            -0.3428249439775463,
+            -0.4160927947382233
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.2592032307395959,
+          "r_profile": -0.23053252741622543,
+          "r_within_day": -0.2367855697014854,
+          "r_halves": [
+            -0.4438953315440376,
+            -0.12997612629762248
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.4452116487352371,
+          "r_profile": -0.43287929332105823,
+          "r_within_day": -0.4697896975572576,
+          "r_halves": [
+            -0.4476837274509833,
+            -0.41792454110023497
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.3511001879121086,
+          "r_profile": -0.3218160814824713,
+          "r_within_day": -0.431819026803715,
+          "r_halves": [
+            -0.32444340965401686,
+            -0.3717653138711118
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "nl-balance",
+      "title": "Niederlande · Bilanzsaldo",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.21494618151160383,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.24264593804316634,
+          "r_profile": -0.21494618151160383,
+          "r_within_day": -0.25072114312767313,
+          "r_halves": [
+            -0.2270511749988673,
+            -0.21895602350631946
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.27507739030290673,
+          "r_profile": -0.26991301197891115,
+          "r_within_day": -0.3851268943343102,
+          "r_halves": [
+            -0.27043852473744706,
+            -0.2922261081499614
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 719,
+          "days": 31,
+          "r_raw": -0.4207772857011075,
+          "r_profile": -0.4032717214407793,
+          "r_within_day": -0.4450983364492217,
+          "r_halves": [
+            -0.41417945236910475,
+            -0.3802944666250061
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.2911574583267713,
+          "r_profile": -0.22184898688500446,
+          "r_within_day": -0.3304501007339938,
+          "r_halves": [
+            -0.26971421662710954,
+            -0.22168904131853573
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 167,
+          "days": 7,
+          "r_raw": -0.3156589886353396,
+          "r_profile": -0.30142026955705714,
+          "r_within_day": -0.28905679162003206,
+          "r_halves": [
+            -0.25164421550646326,
+            -0.10358851411560467
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-23-tennet-tso-negativ",
+      "title": "Difference qualitätsgesichert · TenneT TSO (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.21335398147005097,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.30439117461527276,
+          "r_profile": -0.30902656962396796,
+          "r_within_day": -0.31433281546493863,
+          "r_halves": [
+            -0.21483805721101573,
+            -0.4025795291641797
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.2727697986921865,
+          "r_profile": -0.21335398147005097,
+          "r_within_day": -0.28741192397607335,
+          "r_halves": [
+            -0.12831900498420196,
+            -0.36048005585358256
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.28099137208358727,
+          "r_profile": -0.3222961578750241,
+          "r_within_day": -0.3126800264923171,
+          "r_halves": [
+            -0.35409874908900973,
+            -0.2902630988768201
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.36364360426250797,
+          "r_profile": -0.3050828568726503,
+          "r_within_day": -0.36450067896512595,
+          "r_halves": [
+            -0.23353767375951107,
+            -0.4049615422244233
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-24-amprion-negativ",
+      "title": "Difference betrieblich · Amprion (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.2097146802427717,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.4640551001083868,
+          "r_profile": -0.4399630355791052,
+          "r_within_day": -0.5062535588584974,
+          "r_halves": [
+            -0.4231736608623209,
+            -0.4600669174023733
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.2528447478707737,
+          "r_profile": -0.2097146802427717,
+          "r_within_day": -0.27724692058224576,
+          "r_halves": [
+            -0.08211200518237331,
+            -0.4701265111445377
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.47558377602785235,
+          "r_profile": -0.4851857445932552,
+          "r_within_day": -0.4933445686586642,
+          "r_halves": [
+            -0.49958543849649617,
+            -0.4638752921432262
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.3765225438389008,
+          "r_profile": -0.30757495033480753,
+          "r_within_day": -0.40104960345486773,
+          "r_halves": [
+            -0.2725109689350395,
+            -0.4170354027287955
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": -0.6365662739456431,
+          "r_profile": -0.6024145160845843,
+          "r_within_day": -0.6674239188429434,
+          "r_halves": [
+            -0.7308218612600393,
+            -0.4386985185559158
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-23-50hertz-positiv",
+      "title": "Difference qualitätsgesichert · 50Hertz (Positiv)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.20654506734486588,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.2376428160558837,
+          "r_profile": 0.24314974758825614,
+          "r_within_day": 0.2606712261573765,
+          "r_halves": [
+            0.22398027763433592,
+            0.2662659447396109
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.20013124555488893,
+          "r_profile": 0.20654506734486588,
+          "r_within_day": 0.2581044291855999,
+          "r_halves": [
+            0.1436760196407918,
+            0.2574919876290532
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.22068854423435944,
+          "r_profile": 0.23454775760428673,
+          "r_within_day": 0.27639475176553946,
+          "r_halves": [
+            0.24548361035621774,
+            0.21650083795594297
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.2401304695697926,
+          "r_profile": 0.24264131588829807,
+          "r_within_day": 0.3125393171541281,
+          "r_halves": [
+            0.4084255834881379,
+            0.13654853035223588
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-24-amprion-positiv",
+      "title": "Difference betrieblich · Amprion (Positiv)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.2015983386925919,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.3012617665066476,
+          "r_profile": 0.28447168580433024,
+          "r_within_day": 0.3128990846708444,
+          "r_halves": [
+            0.49188575765843784,
+            0.18239110867132102
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.22181324677091818,
+          "r_profile": 0.2015983386925919,
+          "r_within_day": 0.23720314153757205,
+          "r_halves": [
+            0.08194738093165005,
+            0.5094154218700622
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.5410266377807739,
+          "r_profile": 0.5001032533389065,
+          "r_within_day": 0.5205126840343943,
+          "r_halves": [
+            0.5785661711885761,
+            0.45211927344316
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.3838971666357212,
+          "r_profile": 0.30811252420899465,
+          "r_within_day": 0.33719977838115417,
+          "r_halves": [
+            0.372988164849791,
+            0.3497190956136332
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": 0.48269966386107377,
+          "r_profile": 0.4558949931177395,
+          "r_within_day": 0.35942548943953745,
+          "r_halves": [
+            0.2436804652613609,
+            0.4848160637528102
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-24-50hertz-positiv",
+      "title": "Difference betrieblich · 50Hertz (Positiv)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.19945174216090805,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.38979166892943073,
+          "r_profile": 0.4142752233529879,
+          "r_within_day": 0.43462741519837395,
+          "r_halves": [
+            0.4313101883923299,
+            0.36102141154032474
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.20184804799600295,
+          "r_profile": 0.19945174216090805,
+          "r_within_day": 0.3104609747359688,
+          "r_halves": [
+            0.14529189718311172,
+            0.23114716414618838
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.21516210269397387,
+          "r_profile": 0.23322328117279484,
+          "r_within_day": 0.2709401246742185,
+          "r_halves": [
+            0.2586770949235633,
+            0.21676764567556286
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.2611655265041129,
+          "r_profile": 0.24816151483682372,
+          "r_within_day": 0.3140708727132622,
+          "r_halves": [
+            0.3475729441670134,
+            0.20089807076992836
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": 0.5807853653035376,
+          "r_profile": 0.6122386057039941,
+          "r_within_day": 0.5715340737090437,
+          "r_halves": [
+            0.486109851847676,
+            0.5204194007973582
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-24-deutschland-negativ",
+      "title": "Difference betrieblich · Deutschland (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.19816127641822084,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.4336058888612589,
+          "r_profile": -0.46453753443954227,
+          "r_within_day": -0.5130496050146756,
+          "r_halves": [
+            -0.43038784816891956,
+            -0.49725161723439665
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.2551013291920984,
+          "r_profile": -0.19816127641822084,
+          "r_within_day": -0.3032991941950316,
+          "r_halves": [
+            -0.09980273061972136,
+            -0.4355311738707354
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.3050760669676655,
+          "r_profile": -0.4272996369072972,
+          "r_within_day": -0.3941028584274745,
+          "r_halves": [
+            -0.46778832083852484,
+            -0.38902262286489725
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.4123727986478037,
+          "r_profile": -0.39649027693127536,
+          "r_within_day": -0.46634768893130557,
+          "r_halves": [
+            -0.4702398069168316,
+            -0.42153460547560384
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": -0.44778915442586376,
+          "r_profile": -0.3797938748413403,
+          "r_within_day": -0.6407230417723111,
+          "r_halves": [
+            -0.627187411808782,
+            -0.2118930984461218
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-23-deutschland-negativ",
+      "title": "Difference qualitätsgesichert · Deutschland (Negativ)",
+      "unit": "MW",
+      "operator": "difference",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.17838038341869622,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 743,
+          "days": 31,
+          "r_raw": -0.244907714707145,
+          "r_profile": -0.2600948912558474,
+          "r_within_day": -0.3158274791011654,
+          "r_halves": [
+            -0.3107140408103554,
+            -0.20431890856062723
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.19691933202660128,
+          "r_profile": -0.17838038341869622,
+          "r_within_day": -0.2280481639999983,
+          "r_halves": [
+            -0.2031174672616523,
+            -0.1732987138964295
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 719,
+          "days": 31,
+          "r_raw": -0.2007731499115877,
+          "r_profile": -0.2159005486470514,
+          "r_within_day": -0.2451716829503955,
+          "r_halves": [
+            -0.21507569144433086,
+            -0.21339731849872284
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 575,
+          "days": 24,
+          "r_raw": -0.22276028889316965,
+          "r_profile": -0.18388392984460328,
+          "r_within_day": -0.24991380242040773,
+          "r_halves": [
+            -0.2223560986447493,
+            -0.157460686330386
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    }
+  ],
+  "topPartialCoverage": [
+    {
+      "source": "preis",
+      "title": "Day-Ahead-Preis",
+      "unit": "€/MWh",
+      "operator": "difference",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 3,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.06208026300140163,
+      "periods": [
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.24013525939128544,
+          "r_profile": -0.08917977784892858,
+          "r_within_day": -0.10514725444191375,
+          "r_halves": [
+            -0.0649647633114949,
+            -0.08254107347784503
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 719,
+          "days": 31,
+          "r_raw": -0.31790710516810855,
+          "r_profile": -0.10737236637948691,
+          "r_within_day": -0.1071978206674958,
+          "r_halves": [
+            -0.07237136311417483,
+            -0.12229646587159278
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 575,
+          "days": 24,
+          "r_raw": -0.31334829880436016,
+          "r_profile": -0.0665709344551644,
+          "r_within_day": -0.06208026300140163,
+          "r_halves": [
+            -0.13931260306307533,
+            -0.01686865000411248
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 167,
+          "days": 7,
+          "r_raw": -0.23461813132859066,
+          "r_profile": -0.1530703736368642,
+          "r_within_day": -0.2478444084049268,
+          "r_halves": [
+            -0.13667329206173878,
+            0.02408655513908105
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "ep-50hertz-picasso-price-4d96724bfd75",
+      "title": "PICASSO · 50Hertz · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+      "unit": "EUR/MWh",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 2,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.022038254569722582,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 90,
+          "days": 25,
+          "r_raw": 0.22712795563767335,
+          "r_profile": 0.12301316419059395,
+          "r_within_day": 0.022038254569722582,
+          "r_halves": [
+            0.17513162955246026,
+            0.16898326960863366
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 96,
+          "days": 26,
+          "r_raw": 0.10766074918338941,
+          "r_profile": 0.33742043852563824,
+          "r_within_day": 0.046420025782011126,
+          "r_halves": [
+            0.3019402136684016,
+            0.5077719078776128
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "ep-amprion-luxemburg-picasso-price-4d96724bfd75",
+      "title": "PICASSO · Amprion-Luxemburg · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+      "unit": "EUR/MWh",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 2,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.022038254569722582,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 90,
+          "days": 25,
+          "r_raw": 0.22712795563767335,
+          "r_profile": 0.12301316419059395,
+          "r_within_day": 0.022038254569722582,
+          "r_halves": [
+            0.17513162955246026,
+            0.16898326960863366
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 96,
+          "days": 26,
+          "r_raw": 0.10766074918338941,
+          "r_profile": 0.33742043852563824,
+          "r_within_day": 0.046420025782011126,
+          "r_halves": [
+            0.3019402136684016,
+            0.5077719078776128
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "ep-tennet-picasso-price-4d96724bfd75",
+      "title": "PICASSO · TenneT · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+      "unit": "EUR/MWh",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 2,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.022038254569722582,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 90,
+          "days": 25,
+          "r_raw": 0.22712795563767335,
+          "r_profile": 0.12301316419059395,
+          "r_within_day": 0.022038254569722582,
+          "r_halves": [
+            0.17513162955246026,
+            0.16898326960863366
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 98,
+          "days": 26,
+          "r_raw": 0.11726475778111041,
+          "r_profile": 0.3723470018764477,
+          "r_within_day": 0.029307567843511056,
+          "r_halves": [
+            0.3508606219458566,
+            0.5077719078776128
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rm-mfrr-energy-results-pos-germany-average-energy-price-eur-mwh",
+      "title": "mFRR ENERGY · RESULTS · POS · GERMANY_AVERAGE_ENERGY_PRICE_[EUR/MWh]",
+      "unit": "EUR/MWh",
+      "operator": "difference",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 3,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.014430429677117967,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 743,
+          "days": 31,
+          "r_raw": -0.02273316288539082,
+          "r_profile": -0.014430429677117967,
+          "r_within_day": -0.017479145856524006,
+          "r_halves": [
+            -0.005099296232972173,
+            -0.03717556192082489
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.08997143187717546,
+          "r_profile": -0.02502054788498827,
+          "r_within_day": -0.04351779649907964,
+          "r_halves": [
+            -0.02072687729686581,
+            -0.030024440924534972
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 575,
+          "days": 24,
+          "r_raw": -0.12740683054076826,
+          "r_profile": -0.020120635398251843,
+          "r_within_day": -0.06424435517709756,
+          "r_halves": [
+            -0.053253652124497695,
+            -0.01768459587957374
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 167,
+          "days": 7,
+          "r_raw": -0.029597211857367772,
+          "r_profile": 0.04366741480397081,
+          "r_within_day": 0.06306306726096839,
+          "r_halves": [
+            0.06132879052849424,
+            -0.03607826010759458
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "ep-50hertz-picasso-price-4d96724bfd75",
+      "title": "PICASSO · 50Hertz · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+      "unit": "EUR/MWh",
+      "operator": "value",
+      "target": "unrest",
+      "pvDaytime": false,
+      "primaryPeriods": 2,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.012918711072282965,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 90,
+          "days": 25,
+          "r_raw": -0.07384789397214246,
+          "r_profile": -0.11431919367788117,
+          "r_within_day": -0.13192775451222175,
+          "r_halves": [
+            -0.252196965559119,
+            -0.2608555916027957
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 96,
+          "days": 26,
+          "r_raw": 0.117683717033957,
+          "r_profile": -0.012918711072282965,
+          "r_within_day": -0.15862926717175932,
+          "r_halves": [
+            -0.012437416438509537,
+            -0.2073165474859149
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "ep-amprion-luxemburg-picasso-price-4d96724bfd75",
+      "title": "PICASSO · Amprion-Luxemburg · Grenzpreis · zentrale Auswahl · positiv · Status nicht angegeben · CBMP",
+      "unit": "EUR/MWh",
+      "operator": "value",
+      "target": "unrest",
+      "pvDaytime": false,
+      "primaryPeriods": 2,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.012918711072282965,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 90,
+          "days": 25,
+          "r_raw": -0.07384789397214246,
+          "r_profile": -0.11431919367788117,
+          "r_within_day": -0.13192775451222175,
+          "r_halves": [
+            -0.252196965559119,
+            -0.2608555916027957
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 96,
+          "days": 26,
+          "r_raw": 0.117683717033957,
+          "r_profile": -0.012918711072282965,
+          "r_within_day": -0.15862926717175932,
+          "r_halves": [
+            -0.012437416438509537,
+            -0.2073165474859149
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "kw-11wd7nied1b--g-c",
+      "title": "Niederaußem G",
+      "unit": "MW",
+      "operator": "difference",
+      "target": "unrest",
+      "pvDaytime": false,
+      "primaryPeriods": 3,
+      "consistent": false,
+      "halvesConsistent": true,
+      "score": 0,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 743,
+          "days": 31,
+          "r_raw": 0.09531777932211231,
+          "r_profile": -0.004735392380650211,
+          "r_within_day": -0.004076817156412792,
+          "r_halves": [
+            -0.009436212672957975,
+            -0.01149242967951173
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 742,
+          "days": 31,
+          "r_raw": 0.04605836913793699,
+          "r_profile": 0.03804163888108462,
+          "r_within_day": 0.048967016268643804,
+          "r_halves": [
+            0.052713661551946615,
+            0.026954918856275135
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 525,
+          "days": 22,
+          "r_raw": 0.16318223839812748,
+          "r_profile": 0.08014487989985411,
+          "r_within_day": 0.0765442365619485,
+          "r_halves": [
+            0.03963654524407003,
+            0.11634249086475024
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 167,
+          "days": 7,
+          "r_raw": 0.08409989526879887,
+          "r_profile": 0.04241288105878551,
+          "r_within_day": 0.06103855459411965,
+          "r_halves": [
+            -0.17228549125139583,
+            0.12703666470864042
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-17-50hertz-negativ",
+      "title": "Aktivierte mFRR qualitätsgesichert · 50Hertz (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "unrest",
+      "pvDaytime": false,
+      "primaryPeriods": 3,
+      "consistent": false,
+      "halvesConsistent": true,
+      "score": 0,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.05022400186098234,
+          "r_profile": 0.004421574652644466,
+          "r_within_day": 0.03090818284453504,
+          "r_halves": [
+            0.0021283626926767935,
+            0.008863012905800821
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.18680604544818985,
+          "r_profile": 0.1752146726825638,
+          "r_within_day": 0.17086655816693194,
+          "r_halves": [
+            0.16257269678652245,
+            0.17692864060788047
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.0029021202706621205,
+          "r_profile": -0.03244848034254288,
+          "r_within_day": -0.048606483334204496,
+          "r_halves": [
+            -0.04275821098358384,
+            -0.1088953805256531
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-18-50hertz-negativ",
+      "title": "Aktivierte mFRR betrieblich · 50Hertz (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "unrest",
+      "pvDaytime": false,
+      "primaryPeriods": 3,
+      "consistent": false,
+      "halvesConsistent": true,
+      "score": 0,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.05022390606554973,
+          "r_profile": 0.0044215500002392156,
+          "r_within_day": 0.030908150676452938,
+          "r_halves": [
+            0.0021283626926767935,
+            0.008863147984791103
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.18680604544818985,
+          "r_profile": 0.1752146726825638,
+          "r_within_day": 0.17086655816693194,
+          "r_halves": [
+            0.16257269678652245,
+            0.17692864060788047
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.0029021202706621205,
+          "r_profile": -0.03244848034254288,
+          "r_within_day": -0.048606483334204496,
+          "r_halves": [
+            -0.04275821098358384,
+            -0.1088953805256531
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rl-20-41-aep-modul-1",
+      "title": "Finanzielle Wirkung des AEP-Moduls 1 · AEP Modul 1",
+      "unit": "EUR",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 3,
+      "consistent": false,
+      "halvesConsistent": true,
+      "score": 0,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.034676273321961486,
+          "r_profile": -0.02862811011645052,
+          "r_within_day": -0.0692767954287485,
+          "r_halves": [
+            -0.0498052835486074,
+            -0.0023782723617013345
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.027933915184624382,
+          "r_profile": 0.014274386408772844,
+          "r_within_day": -0.018212912106150395,
+          "r_halves": [
+            0.06557770084624011,
+            0.004023122490450398
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.024265492467164692,
+          "r_profile": -0.057197953373164245,
+          "r_within_day": -0.07833886081545569,
+          "r_halves": [
+            -0.05121165686689066,
+            -0.0750465069850527
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-allocated-capacity-mw",
+      "title": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · ALLOCATED_CAPACITY_[MW]",
+      "unit": "MW",
+      "operator": "value",
+      "target": "unrest",
+      "pvDaytime": false,
+      "primaryPeriods": 3,
+      "consistent": false,
+      "halvesConsistent": true,
+      "score": 0,
+      "periods": [
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.018469679894935753,
+          "r_profile": 0.12096807597654437,
+          "r_within_day": 0.0809126022101902,
+          "r_halves": [
+            0.09320000664699776,
+            0.07037079355699655
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 718,
+          "days": 30,
+          "r_raw": -0.10861603287869259,
+          "r_profile": -0.05702641935254938,
+          "r_within_day": -0.07389618021704705,
+          "r_halves": [
+            -0.09371745547896143,
+            -0.0005468237689376536
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 552,
+          "days": 23,
+          "r_raw": 0.014774806317911131,
+          "r_profile": -0.06855109874995957,
+          "r_within_day": -0.08141757602420968,
+          "r_halves": [
+            -0.01686375482226322,
+            -0.048869492410525794
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": 0.002216612672617357,
+          "r_profile": 0.03505467062057664,
+          "r_within_day": 0.0987862087727961,
+          "r_halves": [
+            0.12387278321250529,
+            -0.10334174305491048
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-allocated-capacity-mw",
+      "title": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · ALLOCATED_CAPACITY_[MW]",
+      "unit": "MW",
+      "operator": "difference",
+      "target": "unrest",
+      "pvDaytime": false,
+      "primaryPeriods": 3,
+      "consistent": false,
+      "halvesConsistent": true,
+      "score": 0,
+      "periods": [
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.09309796449036449,
+          "r_profile": 0.019468792520997154,
+          "r_within_day": 0.019084957821752072,
+          "r_halves": [
+            0.03080917813987519,
+            0.011439709663686501
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 717,
+          "days": 30,
+          "r_raw": -0.060586239991573046,
+          "r_profile": 0.036759635526894284,
+          "r_within_day": 0.04030795723868365,
+          "r_halves": [
+            0.05797161507831549,
+            0.01476823197903355
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 550,
+          "days": 23,
+          "r_raw": -0.13880442781059732,
+          "r_profile": -0.03156746096988937,
+          "r_within_day": -0.040250790093652816,
+          "r_halves": [
+            -0.021528771876168876,
+            -0.06476814694969543
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 167,
+          "days": 7,
+          "r_raw": -0.09971075427445879,
+          "r_profile": -0.009469658029109184,
+          "r_within_day": -0.025567080545924804,
+          "r_halves": [
+            0.01762190340569513,
+            -0.016251153927528586
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-capacity-price-eur-mw-h-maximum",
+      "title": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+      "unit": "EUR/MW/h",
+      "operator": "value",
+      "target": "unrest",
+      "pvDaytime": false,
+      "primaryPeriods": 3,
+      "consistent": false,
+      "halvesConsistent": true,
+      "score": 0,
+      "periods": [
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.19347991051361563,
+          "r_profile": 0.1264568239853736,
+          "r_within_day": 0.06531944292272007,
+          "r_halves": [
+            0.0563445237350717,
+            0.012022989978115663
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 718,
+          "days": 30,
+          "r_raw": 0.07184073965004548,
+          "r_profile": -0.05035522599272283,
+          "r_within_day": -0.007561633071594945,
+          "r_halves": [
+            -0.091398471610336,
+            -0.09932648635248631
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 552,
+          "days": 23,
+          "r_raw": 0.3105049675980265,
+          "r_profile": 0.09496876135518235,
+          "r_within_day": 0.06936598499480308,
+          "r_halves": [
+            0.017649328786414113,
+            0.13324562610548277
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": -0.07146972974704648,
+          "r_profile": -0.012928099792914188,
+          "r_within_day": 0.015730601837636787,
+          "r_halves": [
+            0.01240687734890913,
+            -0.03650805642193358
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    },
+    {
+      "source": "rm-afrr-capacity-anonymous-list-of-bids-pos-cz-offered-capacity-mw",
+      "title": "aFRR CAPACITY · veröffentlichte Gebote · POS · CZ · OFFERED_CAPACITY_[MW]",
+      "unit": "MW",
+      "operator": "difference",
+      "target": "unrest",
+      "pvDaytime": false,
+      "primaryPeriods": 3,
+      "consistent": false,
+      "halvesConsistent": true,
+      "score": 0,
+      "periods": [
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.09713562807094231,
+          "r_profile": 0.024229445621751694,
+          "r_within_day": 0.02401588755696521,
+          "r_halves": [
+            0.04125056237143258,
+            0.009524401834390368
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 717,
+          "days": 30,
+          "r_raw": -0.05737359716409082,
+          "r_profile": 0.04051265487325007,
+          "r_within_day": 0.04309686176886864,
+          "r_halves": [
+            0.056018318489114836,
+            0.02725052996554206
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 550,
+          "days": 23,
+          "r_raw": -0.12870529876059097,
+          "r_profile": -0.035383578699395395,
+          "r_within_day": -0.0475179365334043,
+          "r_halves": [
+            -0.015327538699378562,
+            -0.07611429434116158
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 167,
+          "days": 7,
+          "r_raw": -0.13513111438901945,
+          "r_profile": -0.06209547849349808,
+          "r_within_day": -0.07371567153985849,
+          "r_halves": [
+            -0.008288309416646128,
+            -0.08693882054752539
+          ]
+        }
+      ],
+      "diagnosticOnly": false
+    }
+  ],
+  "topLocalHarmonics": [
+    {
+      "source": "rm-afrr-energy-anonymous-list-of-bids-neg-de-provider-to-grid-energy-price-eur-mwh-maximum",
+      "title": "aFRR ENERGY · veröffentlichte Gebote · NEG · DE / PROVIDER_TO_GRID · ENERGY_PRICE_[EUR/MWh] Maximum",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.7444760193113852,
+        "r_profile": 0.7655161766318082,
+        "r_within_day": 0.6462842947266031,
+        "r_halves": [
+          0.34443919575037246,
+          0.531526280071839
+        ]
+      },
+      "score": 0.6462842947266031
+    },
+    {
+      "source": "rm-afrr-energy-results-neg-germany-min-energy-price-eur-mwh",
+      "title": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh]",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.7444760193113852,
+        "r_profile": 0.7655161766318082,
+        "r_within_day": 0.6462842947266031,
+        "r_halves": [
+          0.34443919575037246,
+          0.531526280071839
+        ]
+      },
+      "score": 0.6462842947266031
+    },
+    {
+      "source": "rm-afrr-energy-summary-neg-minenergyprice",
+      "title": "aFRR ENERGY · Tagesübersicht · NEG · minEnergyPrice",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.7444760193113852,
+        "r_profile": 0.7655161766318082,
+        "r_within_day": 0.6462842947266031,
+        "r_halves": [
+          0.34443919575037246,
+          0.531526280071839
+        ]
+      },
+      "score": 0.6462842947266031
+    },
+    {
+      "source": "rl-30-0-id-aep-in-eur-mwh",
+      "title": "Index Ausgleichsenergiepreis · ID AEP in EUR/MWh",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.7339192078560184,
+        "r_profile": 0.7540334268554181,
+        "r_within_day": 0.6022129908262713,
+        "r_halves": [
+          0.3309831131067447,
+          0.4091498354461798
+        ]
+      },
+      "score": 0.6022129908262713
+    },
+    {
+      "source": "rl-20-42-voaa-negativ",
+      "title": "VoAA · VoAA (Negativ)",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 144,
+        "days": 6,
+        "r_raw": 0.6881833547993552,
+        "r_profile": 0.7381367822176088,
+        "r_within_day": 0.6006174042333091,
+        "r_halves": [
+          0.3871956287496844,
+          0.3160345261211202
+        ]
+      },
+      "score": 0.6006174042333091
+    },
+    {
+      "source": "ce-speicherwasser",
+      "title": "CE · Speicherwasser · gemeldet",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.7625963752316185,
+        "r_profile": 0.7386134987551785,
+        "r_within_day": 0.5943694233554446,
+        "r_halves": [
+          0.13596604577613605,
+          0.4979561551944888
+        ]
+      },
+      "score": 0.5943694233554446
+    },
+    {
+      "source": "rm-afrr-energy-anonymous-list-of-bids-pos-de-grid-to-provider-energy-price-eur-mwh-minimum",
+      "title": "aFRR ENERGY · veröffentlichte Gebote · POS · DE / GRID_TO_PROVIDER · ENERGY_PRICE_[EUR/MWh] Minimum",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.7133073885380925,
+        "r_profile": 0.7582482153551874,
+        "r_within_day": 0.5871217881254047,
+        "r_halves": [
+          0.27868964191249845,
+          0.5021266560708187
+        ]
+      },
+      "score": 0.5871217881254047
+    },
+    {
+      "source": "rm-afrr-capacity-results-pos-total-average-capacity-price-eur-mw-h",
+      "title": "aFRR CAPACITY · RESULTS · POS · TOTAL_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.6796254010200882,
+        "r_profile": 0.7005585482053708,
+        "r_within_day": 0.5686059174001437,
+        "r_halves": [
+          0.0009147166707319976,
+          0.7311611100542713
+        ]
+      },
+      "score": 0.5686059174001437
+    },
+    {
+      "source": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-capacity-price-eur-mw-h-maximum",
+      "title": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · CAPACITY_PRICE_[(EUR/MW)/h] Maximum",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.6874116807589955,
+        "r_profile": 0.7239214863291276,
+        "r_within_day": 0.5628843380292485,
+        "r_halves": [
+          0.3849064010957792,
+          0.72330803769158
+        ]
+      },
+      "score": 0.5628843380292485
+    },
+    {
+      "source": "ce-pumpspeicher",
+      "title": "CE · Pumpspeicher · Erzeugung · gemeldet",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.7334489320747168,
+        "r_profile": 0.6894754184918861,
+        "r_within_day": 0.5600854160589649,
+        "r_halves": [
+          0.1415228171173229,
+          0.15152654332270582
+        ]
+      },
+      "score": 0.5600854160589649
+    },
+    {
+      "source": "rm-afrr-capacity-anonymous-list-of-bids-pos-at-capacity-price-eur-mw-h-mengengewichtet",
+      "title": "aFRR CAPACITY · veröffentlichte Gebote · POS · AT · CAPACITY_PRICE_[(EUR/MW)/h] mengengewichtet",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.6731108944125356,
+        "r_profile": 0.7085017575805048,
+        "r_within_day": 0.558894484235283,
+        "r_halves": [
+          0.4372361126166602,
+          0.731650323392578
+        ]
+      },
+      "score": 0.558894484235283
+    },
+    {
+      "source": "rm-afrr-capacity-results-pos-austria-average-capacity-price-eur-mw-h",
+      "title": "aFRR CAPACITY · RESULTS · POS · AUSTRIA_AVERAGE_CAPACITY_PRICE_[(EUR/MW)/h]",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.6730926479850132,
+        "r_profile": 0.7084084939999898,
+        "r_within_day": 0.5587886762610736,
+        "r_halves": [
+          0.43727995016764504,
+          0.731653495180053
+        ]
+      },
+      "score": 0.5587886762610736
+    },
+    {
+      "source": "rm-afrr-energy-results-pos-germany-min-energy-price-eur-mwh",
+      "title": "aFRR ENERGY · RESULTS · POS · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh]",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.7089236388873968,
+        "r_profile": 0.7526781542647533,
+        "r_within_day": 0.5587573901721873,
+        "r_halves": [
+          0.27868964191249845,
+          0.44640166546894156
+        ]
+      },
+      "score": 0.5587573901721873
+    },
+    {
+      "source": "rm-afrr-energy-summary-pos-minenergyprice",
+      "title": "aFRR ENERGY · Tagesübersicht · POS · minEnergyPrice",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.7089236388873968,
+        "r_profile": 0.7526781542647533,
+        "r_within_day": 0.5587573901721873,
+        "r_halves": [
+          0.27868964191249845,
+          0.44640166546894156
+        ]
+      },
+      "score": 0.5587573901721873
+    },
+    {
+      "source": "preis",
+      "title": "Day-Ahead-Preis",
+      "operator": "value",
+      "target": "h11",
+      "bonn": {
+        "period": "bonn",
+        "label": "Bonn November 2026",
+        "n": 168,
+        "days": 7,
+        "r_raw": 0.7284480328653432,
+        "r_profile": 0.7200630204550027,
+        "r_within_day": 0.5518664218408016,
+        "r_halves": [
+          0.12413028460757687,
+          0.16395938508339644
+        ]
+      },
+      "score": 0.5518664218408016
+    }
+  ],
+  "positiveControls": [
+    {
+      "source": "abweichung",
+      "title": "Maximale Frequenzabweichung",
+      "unit": "mHz",
+      "operator": "value",
+      "target": "unrest",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.680635133860071,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.8570754702360449,
+          "r_profile": 0.6905839336637667,
+          "r_within_day": 0.680635133860071,
+          "r_halves": [
+            0.6876520451684962,
+            0.690633949443082
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.8339266141543545,
+          "r_profile": 0.7306726542838099,
+          "r_within_day": 0.7178371480265928,
+          "r_halves": [
+            0.6674750806275065,
+            0.7343372380174463
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 718,
+          "days": 31,
+          "r_raw": 0.8984108831297024,
+          "r_profile": 0.7687048477742842,
+          "r_within_day": 0.7537578363956338,
+          "r_halves": [
+            0.7597250137485861,
+            0.7771476646467794
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.8703149305439045,
+          "r_profile": 0.7206272498689561,
+          "r_within_day": 0.7277435852532477,
+          "r_halves": [
+            0.7410859152654,
+            0.6964698312457981
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": 0.6982337512831948,
+          "r_profile": 0.5902229673148349,
+          "r_within_day": 0.5321792353678992,
+          "r_halves": [
+            0.35272241243496005,
+            0.7263006512370405
+          ]
+        }
+      ],
+      "diagnosticOnly": true
+    },
+    {
+      "source": "rl-20-7-amprion-positiv",
+      "title": "k*Delta f betrieblich · Amprion (Positiv)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.6588599329673305,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.7602386800101198,
+          "r_profile": -0.805188201669969,
+          "r_within_day": -0.8877076360615594,
+          "r_halves": [
+            -0.8325456822673766,
+            -0.7737749881988522
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.7301341594110419,
+          "r_profile": -0.7421572119490843,
+          "r_within_day": -0.9047155567511269,
+          "r_halves": [
+            -0.6694025936675745,
+            -0.7984988801568615
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.7379749302226323,
+          "r_profile": -0.8362603482372778,
+          "r_within_day": -0.8693925725620326,
+          "r_halves": [
+            -0.8727845974525338,
+            -0.799408498037818
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.6661358983628217,
+          "r_profile": -0.6588599329673305,
+          "r_within_day": -0.8779024301625802,
+          "r_halves": [
+            -0.7618334251262304,
+            -0.7085058678923675
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": -0.8751603922370791,
+          "r_profile": -0.8689625003758058,
+          "r_within_day": -0.9225419859218259,
+          "r_halves": [
+            -0.9090911166436626,
+            -0.7207780557269226
+          ]
+        }
+      ],
+      "diagnosticOnly": true
+    },
+    {
+      "source": "rl-20-7-tennet-tso-negativ",
+      "title": "k*Delta f betrieblich · TenneT TSO (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.638526121677064,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.7347264512156041,
+          "r_profile": 0.7731571557782106,
+          "r_within_day": 0.8905427341122372,
+          "r_halves": [
+            0.8117847624988319,
+            0.7145510893831343
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.6650258208981286,
+          "r_profile": 0.6671692196550518,
+          "r_within_day": 0.8457031256100802,
+          "r_halves": [
+            0.5754928283307236,
+            0.7484089912833467
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.6697565427968311,
+          "r_profile": 0.7911399359724438,
+          "r_within_day": 0.854275510604201,
+          "r_halves": [
+            0.8306661371863729,
+            0.7587575065257364
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.6372579440248534,
+          "r_profile": 0.638526121677064,
+          "r_within_day": 0.8378152603059399,
+          "r_halves": [
+            0.6789902409137288,
+            0.698748320141278
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": 0.7568409084014223,
+          "r_profile": 0.7496799905535646,
+          "r_within_day": 0.8403680897861038,
+          "r_halves": [
+            0.6720472341845258,
+            0.7265711204672255
+          ]
+        }
+      ],
+      "diagnosticOnly": true
+    },
+    {
+      "source": "rl-20-7-deutschland-negativ",
+      "title": "k*Delta f betrieblich · Deutschland (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.6293152937747571,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.7465310453838606,
+          "r_profile": 0.7766705551371279,
+          "r_within_day": 0.896370418958127,
+          "r_halves": [
+            0.8196258689471216,
+            0.7157239682931913
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.6955389326080758,
+          "r_profile": 0.7068392339934757,
+          "r_within_day": 0.8734938224263024,
+          "r_halves": [
+            0.6487905837366227,
+            0.7725787072502832
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.725833962129767,
+          "r_profile": 0.8134075867701434,
+          "r_within_day": 0.8726947573191357,
+          "r_halves": [
+            0.8584666139778346,
+            0.7782257115543367
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.6304877162726451,
+          "r_profile": 0.6293152937747571,
+          "r_within_day": 0.8590243212401408,
+          "r_halves": [
+            0.7236022791701139,
+            0.7018490548768709
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": 0.7734694094337492,
+          "r_profile": 0.7671893804457272,
+          "r_within_day": 0.8560814850721579,
+          "r_halves": [
+            0.6663781904625086,
+            0.7748439289586597
+          ]
+        }
+      ],
+      "diagnosticOnly": true
+    },
+    {
+      "source": "rl-20-7-amprion-negativ",
+      "title": "k*Delta f betrieblich · Amprion (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.6244095013877231,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.7390670743480107,
+          "r_profile": 0.7706736275669382,
+          "r_within_day": 0.8982428927731273,
+          "r_halves": [
+            0.8150371811488692,
+            0.7087659605412179
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.6641371499944203,
+          "r_profile": 0.6646016381877963,
+          "r_within_day": 0.8687305052146804,
+          "r_halves": [
+            0.6144040150887436,
+            0.7578723264330237
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.7484934780731674,
+          "r_profile": 0.8164679565543881,
+          "r_within_day": 0.890655400582091,
+          "r_halves": [
+            0.8792987251344072,
+            0.76262253722854
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.6223236858698408,
+          "r_profile": 0.6244095013877231,
+          "r_within_day": 0.8630823469722135,
+          "r_halves": [
+            0.7478793693678369,
+            0.7035651246073407
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": 0.7818721636909142,
+          "r_profile": 0.7717787119844378,
+          "r_within_day": 0.8614373508605463,
+          "r_halves": [
+            0.6381783143285966,
+            0.7873641243649788
+          ]
+        }
+      ],
+      "diagnosticOnly": true
+    },
+    {
+      "source": "rl-20-8-amprion-positiv",
+      "title": "k*Delta f qualitätsgesichert · Amprion (Positiv)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.6211435170646691,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.7441370256311854,
+          "r_profile": -0.7365186414387196,
+          "r_within_day": -0.8086655062590882,
+          "r_halves": [
+            -0.742935503355625,
+            -0.7264498464062488
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.7592460384974502,
+          "r_profile": -0.7339860094617918,
+          "r_within_day": -0.8937582121116144,
+          "r_halves": [
+            -0.6752873992599879,
+            -0.7630644029207623
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.8105632251922212,
+          "r_profile": -0.7947115771798609,
+          "r_within_day": -0.829673303614886,
+          "r_halves": [
+            -0.8417912694201918,
+            -0.7374829860865425
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.6834360111689473,
+          "r_profile": -0.6211435170646691,
+          "r_within_day": -0.8427152188353638,
+          "r_halves": [
+            -0.7204946200129445,
+            -0.6835285361238952
+          ]
+        }
+      ],
+      "diagnosticOnly": true
+    },
+    {
+      "source": "rl-20-8-transnetbw-positiv",
+      "title": "k*Delta f qualitätsgesichert · TransnetBW (Positiv)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.6172372704400434,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.7394707510357452,
+          "r_profile": -0.7361752665226856,
+          "r_within_day": -0.8110995537545665,
+          "r_halves": [
+            -0.7409421911116616,
+            -0.7248488861660664
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.6617883808650747,
+          "r_profile": -0.6226683246099682,
+          "r_within_day": -0.7936180117098157,
+          "r_halves": [
+            -0.5222115218880171,
+            -0.7517713688764056
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.7989720374843914,
+          "r_profile": -0.7774935411892568,
+          "r_within_day": -0.812510224900448,
+          "r_halves": [
+            -0.8089332785176626,
+            -0.7410820526178519
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.682072932286991,
+          "r_profile": -0.6172372704400434,
+          "r_within_day": -0.8368162250987077,
+          "r_halves": [
+            -0.7079954547355813,
+            -0.6738842113759402
+          ]
+        }
+      ],
+      "diagnosticOnly": true
+    },
+    {
+      "source": "rl-20-7-deutschland-positiv",
+      "title": "k*Delta f betrieblich · Deutschland (Positiv)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.6135054679267947,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": -0.7482328580940835,
+          "r_profile": -0.7991961072935395,
+          "r_within_day": -0.8827551297367409,
+          "r_halves": [
+            -0.8281550705915317,
+            -0.7656450953911211
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": -0.6995922722431664,
+          "r_profile": -0.7011899108891845,
+          "r_within_day": -0.9033884034416344,
+          "r_halves": [
+            -0.6360387767137609,
+            -0.7835144576149098
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": -0.7640597998993379,
+          "r_profile": -0.8370208163775528,
+          "r_within_day": -0.8728008651987782,
+          "r_halves": [
+            -0.8837160911981706,
+            -0.7850920443168519
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": -0.6410122171522894,
+          "r_profile": -0.6135054679267947,
+          "r_within_day": -0.8692027374373823,
+          "r_halves": [
+            -0.748665387992914,
+            -0.6852564727113488
+          ]
+        },
+        {
+          "period": "bonn",
+          "label": "Bonn November 2026",
+          "n": 168,
+          "days": 7,
+          "r_raw": -0.850087170952953,
+          "r_profile": -0.8446526951484626,
+          "r_within_day": -0.9162560066936405,
+          "r_halves": [
+            -0.8615923734077409,
+            -0.7442286360511866
+          ]
+        }
+      ],
+      "diagnosticOnly": true
+    },
+    {
+      "source": "rl-20-8-tennet-tso-negativ",
+      "title": "k*Delta f qualitätsgesichert · TenneT TSO (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.6072783919394311,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.7391573862885071,
+          "r_profile": 0.7438197593139001,
+          "r_within_day": 0.8356833735643316,
+          "r_halves": [
+            0.8007528328139164,
+            0.6656405569091824
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.6642935523474909,
+          "r_profile": 0.6398473045462225,
+          "r_within_day": 0.8203656647207405,
+          "r_halves": [
+            0.5369115889875359,
+            0.7576267233613312
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.7841358378794907,
+          "r_profile": 0.7796383534559069,
+          "r_within_day": 0.8213306671369752,
+          "r_halves": [
+            0.8077208879392149,
+            0.7503657075101439
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.6727963861012777,
+          "r_profile": 0.6072783919394311,
+          "r_within_day": 0.7981058416678544,
+          "r_halves": [
+            0.7106785359937804,
+            0.6484289643202067
+          ]
+        }
+      ],
+      "diagnosticOnly": true
+    },
+    {
+      "source": "rl-20-8-amprion-negativ",
+      "title": "k*Delta f qualitätsgesichert · Amprion (Negativ)",
+      "unit": "MW",
+      "operator": "value",
+      "target": "level",
+      "pvDaytime": false,
+      "primaryPeriods": 4,
+      "consistent": true,
+      "halvesConsistent": true,
+      "score": 0.6045502802672115,
+      "periods": [
+        {
+          "period": "vergleich-2025-07",
+          "label": "Freiburg Juli 2025",
+          "n": 744,
+          "days": 31,
+          "r_raw": 0.7450776523620753,
+          "r_profile": 0.7440541741750147,
+          "r_within_day": 0.8415724879526658,
+          "r_halves": [
+            0.8038970011766436,
+            0.6650918234688741
+          ]
+        },
+        {
+          "period": "vergleich-2025-10",
+          "label": "Freiburg Oktober 2025",
+          "n": 745,
+          "days": 31,
+          "r_raw": 0.6464772355448969,
+          "r_profile": 0.6227726525044502,
+          "r_within_day": 0.8143518593010126,
+          "r_halves": [
+            0.5480810532190042,
+            0.7532371500170809
+          ]
+        },
+        {
+          "period": "vergleich-2026-07",
+          "label": "Freiburg Juli 2026",
+          "n": 720,
+          "days": 31,
+          "r_raw": 0.8022324260104416,
+          "r_profile": 0.7834093728089657,
+          "r_within_day": 0.8298855890530106,
+          "r_halves": [
+            0.819065573053765,
+            0.7469815811227322
+          ]
+        },
+        {
+          "period": "mainz",
+          "label": "Mainz vor Zeitumstellung",
+          "n": 576,
+          "days": 24,
+          "r_raw": 0.6686400931768999,
+          "r_profile": 0.6045502802672115,
+          "r_within_day": 0.7993636343449377,
+          "r_halves": [
+            0.7374438402849045,
+            0.6535148812231154
+          ]
+        }
+      ],
+      "diagnosticOnly": true
+    }
+  ],
+  "note": "Verschiedene Quellenformen sind keine statistisch unabhängigen Quellen. k·Delta f und Frequenzabweichungskennzahlen werden ausdrücklich als positive Kontrollen geführt, nicht als neue Beziehungen. Harmonik-Zusatzsuche: H7-Betrag und H11 auf festen Stunden; Bonner Treffer sind keine unabhängige Replikation an mehreren Messorten."
+}

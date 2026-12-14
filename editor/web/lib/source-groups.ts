@@ -1,6 +1,7 @@
 import type { CatalogEntry } from "./data-catalog-types";
 
 export const SOURCE_TABS = [
+  { id: "examples", label: "Berechnete Beispieldaten" },
   { id: "measurement", label: "Messdaten" },
   { id: "market", label: "Markt & Erzeugung" },
   { id: "region", label: "Regionen" },
@@ -14,6 +15,7 @@ export type SourceTab = typeof SOURCE_TABS[number]["id"];
 /** Use stable source identities; labels can be translated independently. */
 export function sourceGroup(entry: CatalogEntry): { tab: SourceTab; path: string[] } {
   const { id, group = "Weitere Quellen", label } = entry;
+  if (id.startsWith("ex-")) return { tab: "examples", path: [group.replace("Berechnete Beispieldaten · ", ""), label.split(" · ").at(-1) ?? "Weitere Daten"] };
   if (id.startsWith("ep-")) {
     const parts = label.split(" · ");
     return { tab: "platforms", path: [parts[0]!, parts[1] ?? "Weitere Gebiete"] };

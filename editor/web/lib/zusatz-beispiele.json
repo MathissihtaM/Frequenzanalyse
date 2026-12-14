@@ -1,0 +1,942 @@
+[
+  {
+    "id": "ex-nrv-delta-raw-0",
+    "label": "Δh NRV-Saldo · betrieblich · Rohwerte",
+    "shortLabel": "Δh NRV-Saldo · betrieblich · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nrv-delta-raw-0.json"
+  },
+  {
+    "id": "ex-nrv-delta-raw-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nrv-delta-raw-1.json"
+  },
+  {
+    "id": "ex-nrv-delta-profile-0",
+    "label": "Δh NRV-Saldo · betrieblich · Tagesprofil entfernt",
+    "shortLabel": "Δh NRV-Saldo · betrieblich · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nrv-delta-profile-0.json"
+  },
+  {
+    "id": "ex-nrv-delta-profile-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nrv-delta-profile-1.json"
+  },
+  {
+    "id": "ex-nrv-delta-within_day-0",
+    "label": "Δh NRV-Saldo · betrieblich · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Δh NRV-Saldo · betrieblich · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nrv-delta-within_day-0.json"
+  },
+  {
+    "id": "ex-nrv-delta-within_day-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nrv-delta-within_day-1.json"
+  },
+  {
+    "id": "ex-ce-delta-raw-0",
+    "label": "Δh CE · Bilanzsaldo · gemeldete Gebiete · Rohwerte",
+    "shortLabel": "Δh CE · Bilanzsaldo · gemeldete Gebiete · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-delta-raw-0.json"
+  },
+  {
+    "id": "ex-ce-delta-raw-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-delta-raw-1.json"
+  },
+  {
+    "id": "ex-ce-delta-profile-0",
+    "label": "Δh CE · Bilanzsaldo · gemeldete Gebiete · Tagesprofil entfernt",
+    "shortLabel": "Δh CE · Bilanzsaldo · gemeldete Gebiete · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-delta-profile-0.json"
+  },
+  {
+    "id": "ex-ce-delta-profile-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-delta-profile-1.json"
+  },
+  {
+    "id": "ex-ce-delta-within_day-0",
+    "label": "Δh CE · Bilanzsaldo · gemeldete Gebiete · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Δh CE · Bilanzsaldo · gemeldete Gebiete · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-delta-within_day-0.json"
+  },
+  {
+    "id": "ex-ce-delta-within_day-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-delta-within_day-1.json"
+  },
+  {
+    "id": "ex-ce-ohne-de-raw-0",
+    "label": "Δh CE-Bilanzsaldo ohne Deutschland A86 · Rohwerte",
+    "shortLabel": "Δh CE-Bilanzsaldo ohne Deutschland A86 · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-ohne-de-raw-0.json"
+  },
+  {
+    "id": "ex-ce-ohne-de-raw-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-ohne-de-raw-1.json"
+  },
+  {
+    "id": "ex-ce-ohne-de-profile-0",
+    "label": "Δh CE-Bilanzsaldo ohne Deutschland A86 · Tagesprofil entfernt",
+    "shortLabel": "Δh CE-Bilanzsaldo ohne Deutschland A86 · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-ohne-de-profile-0.json"
+  },
+  {
+    "id": "ex-ce-ohne-de-profile-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-ohne-de-profile-1.json"
+  },
+  {
+    "id": "ex-ce-ohne-de-within_day-0",
+    "label": "Δh CE-Bilanzsaldo ohne Deutschland A86 · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Δh CE-Bilanzsaldo ohne Deutschland A86 · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-ohne-de-within_day-0.json"
+  },
+  {
+    "id": "ex-ce-ohne-de-within_day-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-ce-ohne-de-within_day-1.json"
+  },
+  {
+    "id": "ex-pv-kontrolle-raw-0",
+    "label": "Δh Solarerzeugung · Rohwerte",
+    "shortLabel": "Δh Solarerzeugung · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-pv-kontrolle-raw-0.json"
+  },
+  {
+    "id": "ex-pv-kontrolle-raw-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-pv-kontrolle-raw-1.json"
+  },
+  {
+    "id": "ex-pv-kontrolle-profile-0",
+    "label": "Δh Solarerzeugung · Tagesprofil entfernt",
+    "shortLabel": "Δh Solarerzeugung · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-pv-kontrolle-profile-0.json"
+  },
+  {
+    "id": "ex-pv-kontrolle-profile-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-pv-kontrolle-profile-1.json"
+  },
+  {
+    "id": "ex-pv-kontrolle-within_day-0",
+    "label": "Δh Solarerzeugung · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Δh Solarerzeugung · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-pv-kontrolle-within_day-0.json"
+  },
+  {
+    "id": "ex-pv-kontrolle-within_day-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-pv-kontrolle-within_day-1.json"
+  },
+  {
+    "id": "ex-srl-soll-raw-0",
+    "label": "aFRR / SRL-Sollwert · Minutenmittel · Rohwerte",
+    "shortLabel": "aFRR / SRL-Sollwert · Minutenmittel · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-srl-soll-raw-0.json"
+  },
+  {
+    "id": "ex-srl-soll-raw-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-srl-soll-raw-1.json"
+  },
+  {
+    "id": "ex-srl-soll-profile-0",
+    "label": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil entfernt",
+    "shortLabel": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-srl-soll-profile-0.json"
+  },
+  {
+    "id": "ex-srl-soll-profile-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-srl-soll-profile-1.json"
+  },
+  {
+    "id": "ex-srl-soll-within_day-0",
+    "label": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-srl-soll-within_day-0.json"
+  },
+  {
+    "id": "ex-srl-soll-within_day-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-srl-soll-within_day-1.json"
+  },
+  {
+    "id": "ex-afrr-ist-raw-0",
+    "label": "Aktivierte deutsche aFRR netto · Rohwerte",
+    "shortLabel": "Aktivierte deutsche aFRR netto · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-afrr-ist-raw-0.json"
+  },
+  {
+    "id": "ex-afrr-ist-raw-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-afrr-ist-raw-1.json"
+  },
+  {
+    "id": "ex-afrr-ist-profile-0",
+    "label": "Aktivierte deutsche aFRR netto · Tagesprofil entfernt",
+    "shortLabel": "Aktivierte deutsche aFRR netto · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-afrr-ist-profile-0.json"
+  },
+  {
+    "id": "ex-afrr-ist-profile-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-afrr-ist-profile-1.json"
+  },
+  {
+    "id": "ex-afrr-ist-within_day-0",
+    "label": "Aktivierte deutsche aFRR netto · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Aktivierte deutsche aFRR netto · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-afrr-ist-within_day-0.json"
+  },
+  {
+    "id": "ex-afrr-ist-within_day-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-afrr-ist-within_day-1.json"
+  },
+  {
+    "id": "ex-be-h11-raw-0",
+    "label": "Belgien · Ausgleichsenergiepreis A04 · Rohwerte",
+    "shortLabel": "Belgien · Ausgleichsenergiepreis A04 · Rohwerte",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-be-h11-raw-0.json"
+  },
+  {
+    "id": "ex-be-h11-raw-1",
+    "label": "Signierte Leistungsharmonische H11 · Rohwerte",
+    "shortLabel": "Signierte Leistungsharmonische H11 · Rohwerte",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-be-h11-raw-1.json"
+  },
+  {
+    "id": "ex-be-h11-profile-0",
+    "label": "Belgien · Ausgleichsenergiepreis A04 · Tagesprofil entfernt",
+    "shortLabel": "Belgien · Ausgleichsenergiepreis A04 · Tagesprofil entfernt",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-be-h11-profile-0.json"
+  },
+  {
+    "id": "ex-be-h11-profile-1",
+    "label": "Signierte Leistungsharmonische H11 · Tagesprofil entfernt",
+    "shortLabel": "Signierte Leistungsharmonische H11 · Tagesprofil entfernt",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-be-h11-profile-1.json"
+  },
+  {
+    "id": "ex-be-h11-within_day-0",
+    "label": "Belgien · Ausgleichsenergiepreis A04 · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Belgien · Ausgleichsenergiepreis A04 · Tagesprofil und Tagesmittel entfernt",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-be-h11-within_day-0.json"
+  },
+  {
+    "id": "ex-be-h11-within_day-1",
+    "label": "Signierte Leistungsharmonische H11 · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Signierte Leistungsharmonische H11 · Tagesprofil und Tagesmittel entfernt",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-be-h11-within_day-1.json"
+  },
+  {
+    "id": "ex-be-h11-controls-0",
+    "label": "Belgien · Ausgleichsenergiepreis A04 · zusätzliche Kontrollgrößen entfernt",
+    "shortLabel": "Belgien · Ausgleichsenergiepreis A04 · zusätzliche Kontrollgrößen entfernt",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-be-h11-controls-0.json"
+  },
+  {
+    "id": "ex-be-h11-controls-1",
+    "label": "Signierte Leistungsharmonische H11 · zusätzliche Kontrollgrößen entfernt",
+    "shortLabel": "Signierte Leistungsharmonische H11 · zusätzliche Kontrollgrößen entfernt",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-be-h11-controls-1.json"
+  },
+  {
+    "id": "ex-nl-bilanz-raw-0",
+    "label": "Niederlande · Bilanzsaldo · Rohwerte",
+    "shortLabel": "Niederlande · Bilanzsaldo · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nl-bilanz-raw-0.json"
+  },
+  {
+    "id": "ex-nl-bilanz-raw-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nl-bilanz-raw-1.json"
+  },
+  {
+    "id": "ex-nl-bilanz-profile-0",
+    "label": "Niederlande · Bilanzsaldo · Tagesprofil entfernt",
+    "shortLabel": "Niederlande · Bilanzsaldo · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nl-bilanz-profile-0.json"
+  },
+  {
+    "id": "ex-nl-bilanz-profile-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nl-bilanz-profile-1.json"
+  },
+  {
+    "id": "ex-nl-bilanz-within_day-0",
+    "label": "Niederlande · Bilanzsaldo · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Niederlande · Bilanzsaldo · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nl-bilanz-within_day-0.json"
+  },
+  {
+    "id": "ex-nl-bilanz-within_day-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Frequenz und Bilanz",
+    "blobPath": "lokal/ex-nl-bilanz-within_day-1.json"
+  },
+  {
+    "id": "ex-residuallast-unruhe-raw-0",
+    "label": "|Δh CE · Residuallast · Meldedaten| · Rohwerte",
+    "shortLabel": "|Δh CE · Residuallast · Meldedaten| · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-residuallast-unruhe-raw-0.json"
+  },
+  {
+    "id": "ex-residuallast-unruhe-raw-1",
+    "label": "Frequenzunruhe ohne individuelle Stundenrampe · Rohwerte",
+    "shortLabel": "Frequenzunruhe ohne individuelle Stundenrampe · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-residuallast-unruhe-raw-1.json"
+  },
+  {
+    "id": "ex-residuallast-unruhe-profile-0",
+    "label": "|Δh CE · Residuallast · Meldedaten| · Tagesprofil entfernt",
+    "shortLabel": "|Δh CE · Residuallast · Meldedaten| · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-residuallast-unruhe-profile-0.json"
+  },
+  {
+    "id": "ex-residuallast-unruhe-profile-1",
+    "label": "Frequenzunruhe ohne individuelle Stundenrampe · Tagesprofil entfernt",
+    "shortLabel": "Frequenzunruhe ohne individuelle Stundenrampe · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-residuallast-unruhe-profile-1.json"
+  },
+  {
+    "id": "ex-residuallast-unruhe-within_day-0",
+    "label": "|Δh CE · Residuallast · Meldedaten| · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "|Δh CE · Residuallast · Meldedaten| · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-residuallast-unruhe-within_day-0.json"
+  },
+  {
+    "id": "ex-residuallast-unruhe-within_day-1",
+    "label": "Frequenzunruhe ohne individuelle Stundenrampe · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Frequenzunruhe ohne individuelle Stundenrampe · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Tagesgang und Kontrollen",
+    "blobPath": "lokal/ex-residuallast-unruhe-within_day-1.json"
+  },
+  {
+    "id": "ex-last-h7-raw-0",
+    "label": "Ist-Last · Rohwerte",
+    "shortLabel": "Ist-Last · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-last-h7-raw-0.json"
+  },
+  {
+    "id": "ex-last-h7-raw-1",
+    "label": "Betrag des H7-Stundenmittels · Rohwerte",
+    "shortLabel": "Betrag des H7-Stundenmittels · Rohwerte",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-last-h7-raw-1.json"
+  },
+  {
+    "id": "ex-last-h7-profile-0",
+    "label": "Ist-Last · Tagesprofil entfernt",
+    "shortLabel": "Ist-Last · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-last-h7-profile-0.json"
+  },
+  {
+    "id": "ex-last-h7-profile-1",
+    "label": "Betrag des H7-Stundenmittels · Tagesprofil entfernt",
+    "shortLabel": "Betrag des H7-Stundenmittels · Tagesprofil entfernt",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-last-h7-profile-1.json"
+  },
+  {
+    "id": "ex-last-h7-within_day-0",
+    "label": "Ist-Last · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Ist-Last · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-last-h7-within_day-0.json"
+  },
+  {
+    "id": "ex-last-h7-within_day-1",
+    "label": "Betrag des H7-Stundenmittels · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Betrag des H7-Stundenmittels · Tagesprofil und Tagesmittel entfernt",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-last-h7-within_day-1.json"
+  },
+  {
+    "id": "ex-ungewollter-austausch-raw-0",
+    "label": "Difference qualitätsgesichert · Deutschland (Negativ) · Rohwerte",
+    "shortLabel": "Difference qualitätsgesichert · Deutschland (Negativ) · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ungewollter-austausch-raw-0.json"
+  },
+  {
+    "id": "ex-ungewollter-austausch-raw-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ungewollter-austausch-raw-1.json"
+  },
+  {
+    "id": "ex-ungewollter-austausch-profile-0",
+    "label": "Difference qualitätsgesichert · Deutschland (Negativ) · Tagesprofil entfernt",
+    "shortLabel": "Difference qualitätsgesichert · Deutschland (Negativ) · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ungewollter-austausch-profile-0.json"
+  },
+  {
+    "id": "ex-ungewollter-austausch-profile-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ungewollter-austausch-profile-1.json"
+  },
+  {
+    "id": "ex-ungewollter-austausch-within_day-0",
+    "label": "Difference qualitätsgesichert · Deutschland (Negativ) · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Difference qualitätsgesichert · Deutschland (Negativ) · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ungewollter-austausch-within_day-0.json"
+  },
+  {
+    "id": "ex-ungewollter-austausch-within_day-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ungewollter-austausch-within_day-1.json"
+  },
+  {
+    "id": "ex-kdelta-kontrolle-raw-0",
+    "label": "k*Delta f betrieblich · Deutschland (Positiv) · Rohwerte",
+    "shortLabel": "k*Delta f betrieblich · Deutschland (Positiv) · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Plausibilitätskontrollen",
+    "blobPath": "lokal/ex-kdelta-kontrolle-raw-0.json"
+  },
+  {
+    "id": "ex-kdelta-kontrolle-raw-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Plausibilitätskontrollen",
+    "blobPath": "lokal/ex-kdelta-kontrolle-raw-1.json"
+  },
+  {
+    "id": "ex-kdelta-kontrolle-profile-0",
+    "label": "k*Delta f betrieblich · Deutschland (Positiv) · Tagesprofil entfernt",
+    "shortLabel": "k*Delta f betrieblich · Deutschland (Positiv) · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Plausibilitätskontrollen",
+    "blobPath": "lokal/ex-kdelta-kontrolle-profile-0.json"
+  },
+  {
+    "id": "ex-kdelta-kontrolle-profile-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Plausibilitätskontrollen",
+    "blobPath": "lokal/ex-kdelta-kontrolle-profile-1.json"
+  },
+  {
+    "id": "ex-kdelta-kontrolle-within_day-0",
+    "label": "k*Delta f betrieblich · Deutschland (Positiv) · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "k*Delta f betrieblich · Deutschland (Positiv) · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Plausibilitätskontrollen",
+    "blobPath": "lokal/ex-kdelta-kontrolle-within_day-0.json"
+  },
+  {
+    "id": "ex-kdelta-kontrolle-within_day-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Plausibilitätskontrollen",
+    "blobPath": "lokal/ex-kdelta-kontrolle-within_day-1.json"
+  },
+  {
+    "id": "ex-soll-ist-raw-0",
+    "label": "aFRR / SRL-Sollwert · Minutenmittel · Rohwerte",
+    "shortLabel": "aFRR / SRL-Sollwert · Minutenmittel · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-soll-ist-raw-0.json"
+  },
+  {
+    "id": "ex-soll-ist-raw-1",
+    "label": "Aktivierte deutsche aFRR netto · Rohwerte",
+    "shortLabel": "Aktivierte deutsche aFRR netto · Rohwerte",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-soll-ist-raw-1.json"
+  },
+  {
+    "id": "ex-soll-ist-profile-0",
+    "label": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil entfernt",
+    "shortLabel": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-soll-ist-profile-0.json"
+  },
+  {
+    "id": "ex-soll-ist-profile-1",
+    "label": "Aktivierte deutsche aFRR netto · Tagesprofil entfernt",
+    "shortLabel": "Aktivierte deutsche aFRR netto · Tagesprofil entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-soll-ist-profile-1.json"
+  },
+  {
+    "id": "ex-soll-ist-within_day-0",
+    "label": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-soll-ist-within_day-0.json"
+  },
+  {
+    "id": "ex-soll-ist-within_day-1",
+    "label": "Aktivierte deutsche aFRR netto · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Aktivierte deutsche aFRR netto · Tagesprofil und Tagesmittel entfernt",
+    "unit": "MW",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Regelenergie",
+    "blobPath": "lokal/ex-soll-ist-within_day-1.json"
+  },
+  {
+    "id": "ex-ce-aep-delta-raw-0",
+    "label": "Δh CE · Ausgleichsenergie · Preisindex Überschuss · Rohwerte",
+    "shortLabel": "Δh CE · Ausgleichsenergie · Preisindex Überschuss · Rohwerte",
+    "unit": "€/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ce-aep-delta-raw-0.json"
+  },
+  {
+    "id": "ex-ce-aep-delta-raw-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ce-aep-delta-raw-1.json"
+  },
+  {
+    "id": "ex-ce-aep-delta-profile-0",
+    "label": "Δh CE · Ausgleichsenergie · Preisindex Überschuss · Tagesprofil entfernt",
+    "shortLabel": "Δh CE · Ausgleichsenergie · Preisindex Überschuss · Tagesprofil entfernt",
+    "unit": "€/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ce-aep-delta-profile-0.json"
+  },
+  {
+    "id": "ex-ce-aep-delta-profile-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ce-aep-delta-profile-1.json"
+  },
+  {
+    "id": "ex-ce-aep-delta-within_day-0",
+    "label": "Δh CE · Ausgleichsenergie · Preisindex Überschuss · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Δh CE · Ausgleichsenergie · Preisindex Überschuss · Tagesprofil und Tagesmittel entfernt",
+    "unit": "€/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ce-aep-delta-within_day-0.json"
+  },
+  {
+    "id": "ex-ce-aep-delta-within_day-1",
+    "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt",
+    "unit": "mHz",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Neue Screening-Kandidaten",
+    "blobPath": "lokal/ex-ce-aep-delta-within_day-1.json"
+  },
+  {
+    "id": "ex-de-afrr-h11-raw-0",
+    "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · Rohwerte",
+    "shortLabel": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · Rohwerte",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-de-afrr-h11-raw-0.json"
+  },
+  {
+    "id": "ex-de-afrr-h11-raw-1",
+    "label": "Signierte Leistungsharmonische H11 · Rohwerte",
+    "shortLabel": "Signierte Leistungsharmonische H11 · Rohwerte",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-de-afrr-h11-raw-1.json"
+  },
+  {
+    "id": "ex-de-afrr-h11-profile-0",
+    "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · Tagesprofil entfernt",
+    "shortLabel": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · Tagesprofil entfernt",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-de-afrr-h11-profile-0.json"
+  },
+  {
+    "id": "ex-de-afrr-h11-profile-1",
+    "label": "Signierte Leistungsharmonische H11 · Tagesprofil entfernt",
+    "shortLabel": "Signierte Leistungsharmonische H11 · Tagesprofil entfernt",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-de-afrr-h11-profile-1.json"
+  },
+  {
+    "id": "ex-de-afrr-h11-within_day-0",
+    "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · Tagesprofil und Tagesmittel entfernt",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-de-afrr-h11-within_day-0.json"
+  },
+  {
+    "id": "ex-de-afrr-h11-within_day-1",
+    "label": "Signierte Leistungsharmonische H11 · Tagesprofil und Tagesmittel entfernt",
+    "shortLabel": "Signierte Leistungsharmonische H11 · Tagesprofil und Tagesmittel entfernt",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-de-afrr-h11-within_day-1.json"
+  },
+  {
+    "id": "ex-de-afrr-h11-controls-0",
+    "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · zusätzliche Kontrollgrößen entfernt",
+    "shortLabel": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · zusätzliche Kontrollgrößen entfernt",
+    "unit": "EUR/MWh",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-de-afrr-h11-controls-0.json"
+  },
+  {
+    "id": "ex-de-afrr-h11-controls-1",
+    "label": "Signierte Leistungsharmonische H11 · zusätzliche Kontrollgrößen entfernt",
+    "shortLabel": "Signierte Leistungsharmonische H11 · zusätzliche Kontrollgrößen entfernt",
+    "unit": "%",
+    "zone": "DE_LU",
+    "category": "markt",
+    "group": "Berechnete Beispieldaten · Lokale Harmonik · explorativ",
+    "blobPath": "lokal/ex-de-afrr-h11-controls-1.json"
+  }
+]

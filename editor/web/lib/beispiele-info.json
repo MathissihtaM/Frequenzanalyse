@@ -1,0 +1,472 @@
+{
+  "lokal/ex-nrv-delta-raw-0.json": {
+    "description": "Beständiger Kandidat der bisherigen Suche; Kontrollrechnung auf festen Stunden. Regelantwort und Frequenz sind gekoppelt, keine einseitige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nrv-delta-raw-1.json": {
+    "description": "Beständiger Kandidat der bisherigen Suche; Kontrollrechnung auf festen Stunden. Regelantwort und Frequenz sind gekoppelt, keine einseitige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nrv-delta-profile-0.json": {
+    "description": "Beständiger Kandidat der bisherigen Suche; Kontrollrechnung auf festen Stunden. Regelantwort und Frequenz sind gekoppelt, keine einseitige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nrv-delta-profile-1.json": {
+    "description": "Beständiger Kandidat der bisherigen Suche; Kontrollrechnung auf festen Stunden. Regelantwort und Frequenz sind gekoppelt, keine einseitige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nrv-delta-within_day-0.json": {
+    "description": "Beständiger Kandidat der bisherigen Suche; Kontrollrechnung auf festen Stunden. Regelantwort und Frequenz sind gekoppelt, keine einseitige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nrv-delta-within_day-1.json": {
+    "description": "Beständiger Kandidat der bisherigen Suche; Kontrollrechnung auf festen Stunden. Regelantwort und Frequenz sind gekoppelt, keine einseitige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-delta-raw-0.json": {
+    "description": "CE ist eine feste Teilsumme meldender Gebiete. Mit CE ohne Deutschland vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-delta-raw-1.json": {
+    "description": "CE ist eine feste Teilsumme meldender Gebiete. Mit CE ohne Deutschland vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-delta-profile-0.json": {
+    "description": "CE ist eine feste Teilsumme meldender Gebiete. Mit CE ohne Deutschland vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-delta-profile-1.json": {
+    "description": "CE ist eine feste Teilsumme meldender Gebiete. Mit CE ohne Deutschland vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-delta-within_day-0.json": {
+    "description": "CE ist eine feste Teilsumme meldender Gebiete. Mit CE ohne Deutschland vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-delta-within_day-1.json": {
+    "description": "CE ist eine feste Teilsumme meldender Gebiete. Mit CE ohne Deutschland vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-ohne-de-raw-0.json": {
+    "description": "Der deutsche A86/A19-Bestandteil wird auf identischen verfügbaren Stunden subtrahiert; kein Ersatz durch NRV. Gebietsabdeckung bleibt unvollständig. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-ohne-de-raw-1.json": {
+    "description": "Der deutsche A86/A19-Bestandteil wird auf identischen verfügbaren Stunden subtrahiert; kein Ersatz durch NRV. Gebietsabdeckung bleibt unvollständig. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-ohne-de-profile-0.json": {
+    "description": "Der deutsche A86/A19-Bestandteil wird auf identischen verfügbaren Stunden subtrahiert; kein Ersatz durch NRV. Gebietsabdeckung bleibt unvollständig. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-ohne-de-profile-1.json": {
+    "description": "Der deutsche A86/A19-Bestandteil wird auf identischen verfügbaren Stunden subtrahiert; kein Ersatz durch NRV. Gebietsabdeckung bleibt unvollständig. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-ohne-de-within_day-0.json": {
+    "description": "Der deutsche A86/A19-Bestandteil wird auf identischen verfügbaren Stunden subtrahiert; kein Ersatz durch NRV. Gebietsabdeckung bleibt unvollständig. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-ohne-de-within_day-1.json": {
+    "description": "Der deutsche A86/A19-Bestandteil wird auf identischen verfügbaren Stunden subtrahiert; kein Ersatz durch NRV. Gebietsabdeckung bleibt unvollständig. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-pv-kontrolle-raw-0.json": {
+    "description": "Beide Seiten 06–20 Uhr Europe/Berlin. Zeigt den Unterschied zwischen gemeinsamem Tagesgang und zusätzlichen Schwankungen; Juli und Oktober getrennt vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-pv-kontrolle-raw-1.json": {
+    "description": "Beide Seiten 06–20 Uhr Europe/Berlin. Zeigt den Unterschied zwischen gemeinsamem Tagesgang und zusätzlichen Schwankungen; Juli und Oktober getrennt vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-pv-kontrolle-profile-0.json": {
+    "description": "Beide Seiten 06–20 Uhr Europe/Berlin. Zeigt den Unterschied zwischen gemeinsamem Tagesgang und zusätzlichen Schwankungen; Juli und Oktober getrennt vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-pv-kontrolle-profile-1.json": {
+    "description": "Beide Seiten 06–20 Uhr Europe/Berlin. Zeigt den Unterschied zwischen gemeinsamem Tagesgang und zusätzlichen Schwankungen; Juli und Oktober getrennt vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-pv-kontrolle-within_day-0.json": {
+    "description": "Beide Seiten 06–20 Uhr Europe/Berlin. Zeigt den Unterschied zwischen gemeinsamem Tagesgang und zusätzlichen Schwankungen; Juli und Oktober getrennt vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-pv-kontrolle-within_day-1.json": {
+    "description": "Beide Seiten 06–20 Uhr Europe/Berlin. Zeigt den Unterschied zwischen gemeinsamem Tagesgang und zusätzlichen Schwankungen; Juli und Oktober getrennt vergleichen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-srl-soll-raw-0.json": {
+    "description": "Sollwert ist kein Nachweis tatsächlicher Erbringung. Stundenmittel der veröffentlichten Minutenwerte; die tatsächliche Abdeckung ist je Messzeitraum dokumentiert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-srl-soll-raw-1.json": {
+    "description": "Sollwert ist kein Nachweis tatsächlicher Erbringung. Stundenmittel der veröffentlichten Minutenwerte; die tatsächliche Abdeckung ist je Messzeitraum dokumentiert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-srl-soll-profile-0.json": {
+    "description": "Sollwert ist kein Nachweis tatsächlicher Erbringung. Stundenmittel der veröffentlichten Minutenwerte; die tatsächliche Abdeckung ist je Messzeitraum dokumentiert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-srl-soll-profile-1.json": {
+    "description": "Sollwert ist kein Nachweis tatsächlicher Erbringung. Stundenmittel der veröffentlichten Minutenwerte; die tatsächliche Abdeckung ist je Messzeitraum dokumentiert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-srl-soll-within_day-0.json": {
+    "description": "Sollwert ist kein Nachweis tatsächlicher Erbringung. Stundenmittel der veröffentlichten Minutenwerte; die tatsächliche Abdeckung ist je Messzeitraum dokumentiert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-srl-soll-within_day-1.json": {
+    "description": "Sollwert ist kein Nachweis tatsächlicher Erbringung. Stundenmittel der veröffentlichten Minutenwerte; die tatsächliche Abdeckung ist je Messzeitraum dokumentiert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-afrr-ist-raw-0.json": {
+    "description": "Betriebliche aFRR: positive minus negative Aktivierung, nur auf gemeinsamen Stunden. Deutschlandwerte; keine Addition unterschiedlicher Regelrichtungen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-afrr-ist-raw-1.json": {
+    "description": "Betriebliche aFRR: positive minus negative Aktivierung, nur auf gemeinsamen Stunden. Deutschlandwerte; keine Addition unterschiedlicher Regelrichtungen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-afrr-ist-profile-0.json": {
+    "description": "Betriebliche aFRR: positive minus negative Aktivierung, nur auf gemeinsamen Stunden. Deutschlandwerte; keine Addition unterschiedlicher Regelrichtungen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-afrr-ist-profile-1.json": {
+    "description": "Betriebliche aFRR: positive minus negative Aktivierung, nur auf gemeinsamen Stunden. Deutschlandwerte; keine Addition unterschiedlicher Regelrichtungen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-afrr-ist-within_day-0.json": {
+    "description": "Betriebliche aFRR: positive minus negative Aktivierung, nur auf gemeinsamen Stunden. Deutschlandwerte; keine Addition unterschiedlicher Regelrichtungen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-afrr-ist-within_day-1.json": {
+    "description": "Betriebliche aFRR: positive minus negative Aktivierung, nur auf gemeinsamen Stunden. Deutschlandwerte; keine Addition unterschiedlicher Regelrichtungen. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-be-h11-raw-0.json": {
+    "description": "Nur sieben Tage Bonn; signierte Leistungsharmonische H11 in Prozent, keine nachgewiesene Spannungsharmonik. Zusätzlich Tagesmittel und DE-Last/lokale Spannung kontrollieren. Kein Herkunfts- oder Kausalnachweis. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-be-h11-raw-1.json": {
+    "description": "Nur sieben Tage Bonn; signierte Leistungsharmonische H11 in Prozent, keine nachgewiesene Spannungsharmonik. Zusätzlich Tagesmittel und DE-Last/lokale Spannung kontrollieren. Kein Herkunfts- oder Kausalnachweis. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-be-h11-profile-0.json": {
+    "description": "Nur sieben Tage Bonn; signierte Leistungsharmonische H11 in Prozent, keine nachgewiesene Spannungsharmonik. Zusätzlich Tagesmittel und DE-Last/lokale Spannung kontrollieren. Kein Herkunfts- oder Kausalnachweis. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-be-h11-profile-1.json": {
+    "description": "Nur sieben Tage Bonn; signierte Leistungsharmonische H11 in Prozent, keine nachgewiesene Spannungsharmonik. Zusätzlich Tagesmittel und DE-Last/lokale Spannung kontrollieren. Kein Herkunfts- oder Kausalnachweis. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-be-h11-within_day-0.json": {
+    "description": "Nur sieben Tage Bonn; signierte Leistungsharmonische H11 in Prozent, keine nachgewiesene Spannungsharmonik. Zusätzlich Tagesmittel und DE-Last/lokale Spannung kontrollieren. Kein Herkunfts- oder Kausalnachweis. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-be-h11-within_day-1.json": {
+    "description": "Nur sieben Tage Bonn; signierte Leistungsharmonische H11 in Prozent, keine nachgewiesene Spannungsharmonik. Zusätzlich Tagesmittel und DE-Last/lokale Spannung kontrollieren. Kein Herkunfts- oder Kausalnachweis. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-be-h11-controls-0.json": {
+    "description": "Nur sieben Tage Bonn; signierte Leistungsharmonische H11 in Prozent, keine nachgewiesene Spannungsharmonik. Zusätzlich Tagesmittel und DE-Last/lokale Spannung kontrollieren. Kein Herkunfts- oder Kausalnachweis. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Zusätzliche lineare Kontrollen nach Tagesprofil- und Tagesmittelabzug. Modus: zusätzliche Kontrollgrößen entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-be-h11-controls-1.json": {
+    "description": "Nur sieben Tage Bonn; signierte Leistungsharmonische H11 in Prozent, keine nachgewiesene Spannungsharmonik. Zusätzlich Tagesmittel und DE-Last/lokale Spannung kontrollieren. Kein Herkunfts- oder Kausalnachweis. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Zusätzliche lineare Kontrollen nach Tagesprofil- und Tagesmittelabzug. Modus: zusätzliche Kontrollgrößen entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nl-bilanz-raw-0.json": {
+    "description": "Auffälliger Kandidat der früheren Ländersuche; normierter Originaleingang mitgeliefert. Landesbilanz reagiert selbst auf Regelung. Keine niederländische Ursache identifiziert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nl-bilanz-raw-1.json": {
+    "description": "Auffälliger Kandidat der früheren Ländersuche; normierter Originaleingang mitgeliefert. Landesbilanz reagiert selbst auf Regelung. Keine niederländische Ursache identifiziert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nl-bilanz-profile-0.json": {
+    "description": "Auffälliger Kandidat der früheren Ländersuche; normierter Originaleingang mitgeliefert. Landesbilanz reagiert selbst auf Regelung. Keine niederländische Ursache identifiziert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nl-bilanz-profile-1.json": {
+    "description": "Auffälliger Kandidat der früheren Ländersuche; normierter Originaleingang mitgeliefert. Landesbilanz reagiert selbst auf Regelung. Keine niederländische Ursache identifiziert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nl-bilanz-within_day-0.json": {
+    "description": "Auffälliger Kandidat der früheren Ländersuche; normierter Originaleingang mitgeliefert. Landesbilanz reagiert selbst auf Regelung. Keine niederländische Ursache identifiziert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-nl-bilanz-within_day-1.json": {
+    "description": "Auffälliger Kandidat der früheren Ländersuche; normierter Originaleingang mitgeliefert. Landesbilanz reagiert selbst auf Regelung. Keine niederländische Ursache identifiziert. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-residuallast-unruhe-raw-0.json": {
+    "description": "Frequenzunruhe: RMS der Minutenmittel nach Entfernung der individuellen Stundengeraden. Zeitabhängiger Kandidat; Juli 2026 als Gegenprobe verwenden. Keine Unruhe unterhalb einer Minute messbar. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-residuallast-unruhe-raw-1.json": {
+    "description": "Frequenzunruhe: RMS der Minutenmittel nach Entfernung der individuellen Stundengeraden. Zeitabhängiger Kandidat; Juli 2026 als Gegenprobe verwenden. Keine Unruhe unterhalb einer Minute messbar. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-residuallast-unruhe-profile-0.json": {
+    "description": "Frequenzunruhe: RMS der Minutenmittel nach Entfernung der individuellen Stundengeraden. Zeitabhängiger Kandidat; Juli 2026 als Gegenprobe verwenden. Keine Unruhe unterhalb einer Minute messbar. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-residuallast-unruhe-profile-1.json": {
+    "description": "Frequenzunruhe: RMS der Minutenmittel nach Entfernung der individuellen Stundengeraden. Zeitabhängiger Kandidat; Juli 2026 als Gegenprobe verwenden. Keine Unruhe unterhalb einer Minute messbar. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-residuallast-unruhe-within_day-0.json": {
+    "description": "Frequenzunruhe: RMS der Minutenmittel nach Entfernung der individuellen Stundengeraden. Zeitabhängiger Kandidat; Juli 2026 als Gegenprobe verwenden. Keine Unruhe unterhalb einer Minute messbar. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-residuallast-unruhe-within_day-1.json": {
+    "description": "Frequenzunruhe: RMS der Minutenmittel nach Entfernung der individuellen Stundengeraden. Zeitabhängiger Kandidat; Juli 2026 als Gegenprobe verwenden. Keine Unruhe unterhalb einer Minute messbar. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-last-h7-raw-0.json": {
+    "description": "Betrag des festen H7-Stundenmittels. Mainz und Bonn getrennt betrachten; lokale Leistungsharmonische. Gemeinsame Tagesniveaus können hohe Rohbeziehungen erklären. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-last-h7-raw-1.json": {
+    "description": "Betrag des festen H7-Stundenmittels. Mainz und Bonn getrennt betrachten; lokale Leistungsharmonische. Gemeinsame Tagesniveaus können hohe Rohbeziehungen erklären. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-last-h7-profile-0.json": {
+    "description": "Betrag des festen H7-Stundenmittels. Mainz und Bonn getrennt betrachten; lokale Leistungsharmonische. Gemeinsame Tagesniveaus können hohe Rohbeziehungen erklären. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-last-h7-profile-1.json": {
+    "description": "Betrag des festen H7-Stundenmittels. Mainz und Bonn getrennt betrachten; lokale Leistungsharmonische. Gemeinsame Tagesniveaus können hohe Rohbeziehungen erklären. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-last-h7-within_day-0.json": {
+    "description": "Betrag des festen H7-Stundenmittels. Mainz und Bonn getrennt betrachten; lokale Leistungsharmonische. Gemeinsame Tagesniveaus können hohe Rohbeziehungen erklären. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-last-h7-within_day-1.json": {
+    "description": "Betrag des festen H7-Stundenmittels. Mainz und Bonn getrennt betrachten; lokale Leistungsharmonische. Gemeinsame Tagesniveaus können hohe Rohbeziehungen erklären. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ungewollter-austausch-raw-0.json": {
+    "description": "Qualitätsgesicherter deutscher ungewollter Austausch, Negativrichtung wie veröffentlicht. Nach Zeitkontrollen in vier längeren Zeiträumen gleichgerichtet. Nachträglich aus vielen Varianten gewählt, keine unabhängige Bestätigung. Differenz aus tatsächlichem und geplantem Austausch; verbleibende Bilanzabweichung nach Regelenergie, keine unabhängige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ungewollter-austausch-raw-1.json": {
+    "description": "Qualitätsgesicherter deutscher ungewollter Austausch, Negativrichtung wie veröffentlicht. Nach Zeitkontrollen in vier längeren Zeiträumen gleichgerichtet. Nachträglich aus vielen Varianten gewählt, keine unabhängige Bestätigung. Differenz aus tatsächlichem und geplantem Austausch; verbleibende Bilanzabweichung nach Regelenergie, keine unabhängige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ungewollter-austausch-profile-0.json": {
+    "description": "Qualitätsgesicherter deutscher ungewollter Austausch, Negativrichtung wie veröffentlicht. Nach Zeitkontrollen in vier längeren Zeiträumen gleichgerichtet. Nachträglich aus vielen Varianten gewählt, keine unabhängige Bestätigung. Differenz aus tatsächlichem und geplantem Austausch; verbleibende Bilanzabweichung nach Regelenergie, keine unabhängige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ungewollter-austausch-profile-1.json": {
+    "description": "Qualitätsgesicherter deutscher ungewollter Austausch, Negativrichtung wie veröffentlicht. Nach Zeitkontrollen in vier längeren Zeiträumen gleichgerichtet. Nachträglich aus vielen Varianten gewählt, keine unabhängige Bestätigung. Differenz aus tatsächlichem und geplantem Austausch; verbleibende Bilanzabweichung nach Regelenergie, keine unabhängige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ungewollter-austausch-within_day-0.json": {
+    "description": "Qualitätsgesicherter deutscher ungewollter Austausch, Negativrichtung wie veröffentlicht. Nach Zeitkontrollen in vier längeren Zeiträumen gleichgerichtet. Nachträglich aus vielen Varianten gewählt, keine unabhängige Bestätigung. Differenz aus tatsächlichem und geplantem Austausch; verbleibende Bilanzabweichung nach Regelenergie, keine unabhängige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ungewollter-austausch-within_day-1.json": {
+    "description": "Qualitätsgesicherter deutscher ungewollter Austausch, Negativrichtung wie veröffentlicht. Nach Zeitkontrollen in vier längeren Zeiträumen gleichgerichtet. Nachträglich aus vielen Varianten gewählt, keine unabhängige Bestätigung. Differenz aus tatsächlichem und geplantem Austausch; verbleibende Bilanzabweichung nach Regelenergie, keine unabhängige Ursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-kdelta-kontrolle-raw-0.json": {
+    "description": "Die Größe enthält die Frequenzabweichung bereits rechnerisch. Hohe Korrelation ist erwartbar und kein neuer unabhängiger Zusammenhang. Positivrichtung, betrieblich; nicht als tatsächliche vollständige FCR-Erbringung interpretieren. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-kdelta-kontrolle-raw-1.json": {
+    "description": "Die Größe enthält die Frequenzabweichung bereits rechnerisch. Hohe Korrelation ist erwartbar und kein neuer unabhängiger Zusammenhang. Positivrichtung, betrieblich; nicht als tatsächliche vollständige FCR-Erbringung interpretieren. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-kdelta-kontrolle-profile-0.json": {
+    "description": "Die Größe enthält die Frequenzabweichung bereits rechnerisch. Hohe Korrelation ist erwartbar und kein neuer unabhängiger Zusammenhang. Positivrichtung, betrieblich; nicht als tatsächliche vollständige FCR-Erbringung interpretieren. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-kdelta-kontrolle-profile-1.json": {
+    "description": "Die Größe enthält die Frequenzabweichung bereits rechnerisch. Hohe Korrelation ist erwartbar und kein neuer unabhängiger Zusammenhang. Positivrichtung, betrieblich; nicht als tatsächliche vollständige FCR-Erbringung interpretieren. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-kdelta-kontrolle-within_day-0.json": {
+    "description": "Die Größe enthält die Frequenzabweichung bereits rechnerisch. Hohe Korrelation ist erwartbar und kein neuer unabhängiger Zusammenhang. Positivrichtung, betrieblich; nicht als tatsächliche vollständige FCR-Erbringung interpretieren. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-kdelta-kontrolle-within_day-1.json": {
+    "description": "Die Größe enthält die Frequenzabweichung bereits rechnerisch. Hohe Korrelation ist erwartbar und kein neuer unabhängiger Zusammenhang. Positivrichtung, betrieblich; nicht als tatsächliche vollständige FCR-Erbringung interpretieren. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-soll-ist-raw-0.json": {
+    "description": "Sollwert und positive minus negative betriebliche Aktivierung auf identischen festen Stunden. Verschiedene Veröffentlichungsdefinitionen und Auflösungen; eine Abweichung ist allein kein Nachweis einer Regelfehlfunktion. Keine Zeitversatzoptimierung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-soll-ist-raw-1.json": {
+    "description": "Sollwert und positive minus negative betriebliche Aktivierung auf identischen festen Stunden. Verschiedene Veröffentlichungsdefinitionen und Auflösungen; eine Abweichung ist allein kein Nachweis einer Regelfehlfunktion. Keine Zeitversatzoptimierung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-soll-ist-profile-0.json": {
+    "description": "Sollwert und positive minus negative betriebliche Aktivierung auf identischen festen Stunden. Verschiedene Veröffentlichungsdefinitionen und Auflösungen; eine Abweichung ist allein kein Nachweis einer Regelfehlfunktion. Keine Zeitversatzoptimierung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-soll-ist-profile-1.json": {
+    "description": "Sollwert und positive minus negative betriebliche Aktivierung auf identischen festen Stunden. Verschiedene Veröffentlichungsdefinitionen und Auflösungen; eine Abweichung ist allein kein Nachweis einer Regelfehlfunktion. Keine Zeitversatzoptimierung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-soll-ist-within_day-0.json": {
+    "description": "Sollwert und positive minus negative betriebliche Aktivierung auf identischen festen Stunden. Verschiedene Veröffentlichungsdefinitionen und Auflösungen; eine Abweichung ist allein kein Nachweis einer Regelfehlfunktion. Keine Zeitversatzoptimierung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-soll-ist-within_day-1.json": {
+    "description": "Sollwert und positive minus negative betriebliche Aktivierung auf identischen festen Stunden. Verschiedene Veröffentlichungsdefinitionen und Auflösungen; eine Abweichung ist allein kein Nachweis einer Regelfehlfunktion. Keine Zeitversatzoptimierung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-aep-delta-raw-0.json": {
+    "description": "Moderater, über vier längere Zeiträume gleichgerichteter Screening-Kandidat nach Zeitkontrollen. CE-Preisindex bei Überschuss mit fester Meldegebietsabdeckung, kein einheitlicher europäischer Preis. Ex-post- und Regelantwortzusammenhang; keine Prognose- oder Kausalbehauptung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-aep-delta-raw-1.json": {
+    "description": "Moderater, über vier längere Zeiträume gleichgerichteter Screening-Kandidat nach Zeitkontrollen. CE-Preisindex bei Überschuss mit fester Meldegebietsabdeckung, kein einheitlicher europäischer Preis. Ex-post- und Regelantwortzusammenhang; keine Prognose- oder Kausalbehauptung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-aep-delta-profile-0.json": {
+    "description": "Moderater, über vier längere Zeiträume gleichgerichteter Screening-Kandidat nach Zeitkontrollen. CE-Preisindex bei Überschuss mit fester Meldegebietsabdeckung, kein einheitlicher europäischer Preis. Ex-post- und Regelantwortzusammenhang; keine Prognose- oder Kausalbehauptung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-aep-delta-profile-1.json": {
+    "description": "Moderater, über vier längere Zeiträume gleichgerichteter Screening-Kandidat nach Zeitkontrollen. CE-Preisindex bei Überschuss mit fester Meldegebietsabdeckung, kein einheitlicher europäischer Preis. Ex-post- und Regelantwortzusammenhang; keine Prognose- oder Kausalbehauptung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-aep-delta-within_day-0.json": {
+    "description": "Moderater, über vier längere Zeiträume gleichgerichteter Screening-Kandidat nach Zeitkontrollen. CE-Preisindex bei Überschuss mit fester Meldegebietsabdeckung, kein einheitlicher europäischer Preis. Ex-post- und Regelantwortzusammenhang; keine Prognose- oder Kausalbehauptung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-ce-aep-delta-within_day-1.json": {
+    "description": "Moderater, über vier längere Zeiträume gleichgerichteter Screening-Kandidat nach Zeitkontrollen. CE-Preisindex bei Überschuss mit fester Meldegebietsabdeckung, kein einheitlicher europäischer Preis. Ex-post- und Regelantwortzusammenhang; keine Prognose- oder Kausalbehauptung. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-de-afrr-h11-raw-0.json": {
+    "description": "Lokaler Screening-Treffer der Bonner Woche: Mindestarbeitspreis der negativen aFRR aus der Ergebnisdatei, kein allgemeiner deutscher Strompreis. Zusätzliche Kontrollen: deutsche Last, örtliche Spannung und belgischer Ausgleichsenergiepreis. Gleiche Bonner Daten zur Auswahl und Prüfung; keine unabhängige Validierung. Mehrere Gebots-/Ergebnisreihen sind hier inhaltlich identisch und keine zusätzlichen Bestätigungen. H11 ist eine signierte Leistungsharmonische, kein Nachweis einer Netzspannungsstörung oder einer Anlagenursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-de-afrr-h11-raw-1.json": {
+    "description": "Lokaler Screening-Treffer der Bonner Woche: Mindestarbeitspreis der negativen aFRR aus der Ergebnisdatei, kein allgemeiner deutscher Strompreis. Zusätzliche Kontrollen: deutsche Last, örtliche Spannung und belgischer Ausgleichsenergiepreis. Gleiche Bonner Daten zur Auswahl und Prüfung; keine unabhängige Validierung. Mehrere Gebots-/Ergebnisreihen sind hier inhaltlich identisch und keine zusätzlichen Bestätigungen. H11 ist eine signierte Leistungsharmonische, kein Nachweis einer Netzspannungsstörung oder einer Anlagenursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Rohwerte. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-de-afrr-h11-profile-0.json": {
+    "description": "Lokaler Screening-Treffer der Bonner Woche: Mindestarbeitspreis der negativen aFRR aus der Ergebnisdatei, kein allgemeiner deutscher Strompreis. Zusätzliche Kontrollen: deutsche Last, örtliche Spannung und belgischer Ausgleichsenergiepreis. Gleiche Bonner Daten zur Auswahl und Prüfung; keine unabhängige Validierung. Mehrere Gebots-/Ergebnisreihen sind hier inhaltlich identisch und keine zusätzlichen Bestätigungen. H11 ist eine signierte Leistungsharmonische, kein Nachweis einer Netzspannungsstörung oder einer Anlagenursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-de-afrr-h11-profile-1.json": {
+    "description": "Lokaler Screening-Treffer der Bonner Woche: Mindestarbeitspreis der negativen aFRR aus der Ergebnisdatei, kein allgemeiner deutscher Strompreis. Zusätzliche Kontrollen: deutsche Last, örtliche Spannung und belgischer Ausgleichsenergiepreis. Gleiche Bonner Daten zur Auswahl und Prüfung; keine unabhängige Validierung. Mehrere Gebots-/Ergebnisreihen sind hier inhaltlich identisch und keine zusätzlichen Bestätigungen. H11 ist eine signierte Leistungsharmonische, kein Nachweis einer Netzspannungsstörung oder einer Anlagenursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-de-afrr-h11-within_day-0.json": {
+    "description": "Lokaler Screening-Treffer der Bonner Woche: Mindestarbeitspreis der negativen aFRR aus der Ergebnisdatei, kein allgemeiner deutscher Strompreis. Zusätzliche Kontrollen: deutsche Last, örtliche Spannung und belgischer Ausgleichsenergiepreis. Gleiche Bonner Daten zur Auswahl und Prüfung; keine unabhängige Validierung. Mehrere Gebots-/Ergebnisreihen sind hier inhaltlich identisch und keine zusätzlichen Bestätigungen. H11 ist eine signierte Leistungsharmonische, kein Nachweis einer Netzspannungsstörung oder einer Anlagenursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-de-afrr-h11-within_day-1.json": {
+    "description": "Lokaler Screening-Treffer der Bonner Woche: Mindestarbeitspreis der negativen aFRR aus der Ergebnisdatei, kein allgemeiner deutscher Strompreis. Zusätzliche Kontrollen: deutsche Last, örtliche Spannung und belgischer Ausgleichsenergiepreis. Gleiche Bonner Daten zur Auswahl und Prüfung; keine unabhängige Validierung. Mehrere Gebots-/Ergebnisreihen sind hier inhaltlich identisch und keine zusätzlichen Bestätigungen. H11 ist eine signierte Leistungsharmonische, kein Nachweis einer Netzspannungsstörung oder einer Anlagenursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Modus: Tagesprofil und Tagesmittel entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-de-afrr-h11-controls-0.json": {
+    "description": "Lokaler Screening-Treffer der Bonner Woche: Mindestarbeitspreis der negativen aFRR aus der Ergebnisdatei, kein allgemeiner deutscher Strompreis. Zusätzliche Kontrollen: deutsche Last, örtliche Spannung und belgischer Ausgleichsenergiepreis. Gleiche Bonner Daten zur Auswahl und Prüfung; keine unabhängige Validierung. Mehrere Gebots-/Ergebnisreihen sind hier inhaltlich identisch und keine zusätzlichen Bestätigungen. H11 ist eine signierte Leistungsharmonische, kein Nachweis einer Netzspannungsstörung oder einer Anlagenursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Zusätzliche lineare Kontrollen nach Tagesprofil- und Tagesmittelabzug. Modus: zusätzliche Kontrollgrößen entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  },
+  "lokal/ex-de-afrr-h11-controls-1.json": {
+    "description": "Lokaler Screening-Treffer der Bonner Woche: Mindestarbeitspreis der negativen aFRR aus der Ergebnisdatei, kein allgemeiner deutscher Strompreis. Zusätzliche Kontrollen: deutsche Last, örtliche Spannung und belgischer Ausgleichsenergiepreis. Gleiche Bonner Daten zur Auswahl und Prüfung; keine unabhängige Validierung. Mehrere Gebots-/Ergebnisreihen sind hier inhaltlich identisch und keine zusätzlichen Bestätigungen. H11 ist eine signierte Leistungsharmonische, kein Nachweis einer Netzspannungsstörung oder einer Anlagenursache. Feste UTC-Stunden; mindestens 57 von 60 Minuten zeitlich abgedeckt. X und Y verwenden dieselben Stunden je Zeitraum. Tagesprofile werden paarweise je Messzeitraum in Europe/Berlin geschätzt. Oktober 2026 nur vor der Zeitumstellung. Keine Interpolation. Zusätzliche lineare Kontrollen nach Tagesprofil- und Tagesmittelabzug. Modus: zusätzliche Kontrollgrößen entfernt. Die Berechnung erfolgt beim Offline-Import, nicht durch gleitende GUI-Operatoren. Gesamtbericht: daten/berichte/beispiele/auswertung.json. Explorative Auswahl, keine Korrektur für Mehrfachsuche; überlappende Quellen und Varianten sind keine unabhängigen Bestätigungen.",
+    "source": "Berechnete Beispieldaten; Quellen und Verfahren im Methodenbericht",
+    "sourceUrl": "/beispiele-methodik.html"
+  }
+}

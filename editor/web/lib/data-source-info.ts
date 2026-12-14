@@ -11,6 +11,7 @@ import continentalInfo from "./kontinentaleuropa-info.json";
 import balancingInfo from "./regelleistung-info.json";
 import tenderInfo from "./regelmarkt-info.json";
 import platformInfo from "./plattformen-info.json";
+import exampleInfo from "./beispiele-info.json";
 import {
   entsoeStatPageDescription,
   lookupEntsoeSeriesMeta,
@@ -757,6 +758,7 @@ export function getCatalogEntryInfo(
   zone: string = DEFAULT_ZONE,
 ): DataSourceInfo | undefined {
   const de =
+    (exampleInfo as Record<string, DataSourceInfo>)[blobPath] ??
     (platformInfo as Record<string, DataSourceInfo>)[blobPath] ??
     (balancingInfo as Record<string, DataSourceInfo>)[blobPath] ??
     (tenderInfo as Record<string, DataSourceInfo>)[blobPath] ??

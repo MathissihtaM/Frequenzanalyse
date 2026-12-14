@@ -64,4 +64,4 @@ Maschinenlesbare Nachweise: `daten/berichte/regelleistung-import-report.json` un
 
 ## Bestehende Testeinschränkung
 
-Die ältere Datei `editor/web/lib/explorer-defaults.test.ts` enthält drei Prüfungen zu `market-prices` und `load-forecasts`, die im bestehenden lokalen Katalog benötigte Quellen nicht finden (`undefined.config`). Die Definitionen und diese Tests wurden durch den Datenimport nicht geändert. Die eigene Prüfung `editor/web/lib/regelleistung-catalog.test.ts` kontrolliert die neuen Vorlagen, Quelleninformationen und die feste räumliche Zuordnung separat.
+Die nicht nutzbaren alten Prognose-/Preisvorlagen wurden bei der Beispielpflege entfernt. `editor/web/lib/explorer-defaults.test.ts` prüft nun, dass sämtliche mitgelieferten lokalen Vorlagen auswählbar sind und dass die berechneten Beispiele gültige Quellen, Achsen und Kontrollstufen verwenden. Die Regelenergie-Vorlagen werden zusätzlich durch `editor/web/lib/regelleistung-catalog.test.ts` geprüft.

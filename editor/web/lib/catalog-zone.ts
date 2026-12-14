@@ -6,6 +6,7 @@ const DE_LU_ONLY_BLOB_PREFIXES = [
   "lokal/rl-",
   "lokal/rm-",
   "lokal/ep-",
+  "lokal/ex-",
   "generation/per_plant/",
   "generation/public_power/",
   "generation/total_power/",

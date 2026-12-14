@@ -1,0 +1,637 @@
+[
+  {
+    "id": "beispiel-nrv-delta",
+    "name": "Δ NRV-Saldo und Frequenz",
+    "folder": "Geprüfte Beispiele/Frequenz und Bilanz",
+    "description": "Beständiger Kandidat der bisherigen Suche; Kontrollrechnung auf festen Stunden. Regelantwort und Frequenz sind gekoppelt, keine einseitige Ursache. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-nrv-delta-raw-0",
+        "key": "x_raw",
+        "label": "Δh NRV-Saldo · betrieblich · Rohwerte"
+      },
+      {
+        "catalogId": "ex-nrv-delta-raw-1",
+        "key": "y_raw",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte"
+      },
+      {
+        "catalogId": "ex-nrv-delta-profile-0",
+        "key": "x_profile",
+        "label": "Δh NRV-Saldo · betrieblich · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-nrv-delta-profile-1",
+        "key": "y_profile",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-nrv-delta-within_day-0",
+        "key": "x_within_day",
+        "label": "Δh NRV-Saldo · betrieblich · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-nrv-delta-within_day-1",
+        "key": "y_within_day",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-ce-delta",
+    "name": "Δ CE-Bilanzsaldo und Frequenz",
+    "folder": "Geprüfte Beispiele/Frequenz und Bilanz",
+    "description": "CE ist eine feste Teilsumme meldender Gebiete. Mit CE ohne Deutschland vergleichen. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-ce-delta-raw-0",
+        "key": "x_raw",
+        "label": "Δh CE · Bilanzsaldo · gemeldete Gebiete · Rohwerte"
+      },
+      {
+        "catalogId": "ex-ce-delta-raw-1",
+        "key": "y_raw",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte"
+      },
+      {
+        "catalogId": "ex-ce-delta-profile-0",
+        "key": "x_profile",
+        "label": "Δh CE · Bilanzsaldo · gemeldete Gebiete · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-ce-delta-profile-1",
+        "key": "y_profile",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-ce-delta-within_day-0",
+        "key": "x_within_day",
+        "label": "Δh CE · Bilanzsaldo · gemeldete Gebiete · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-ce-delta-within_day-1",
+        "key": "y_within_day",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-ce-ohne-de",
+    "name": "Δ CE-Bilanzsaldo ohne Deutschland",
+    "folder": "Geprüfte Beispiele/Frequenz und Bilanz",
+    "description": "Der deutsche A86/A19-Bestandteil wird auf identischen verfügbaren Stunden subtrahiert; kein Ersatz durch NRV. Gebietsabdeckung bleibt unvollständig. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-ce-ohne-de-raw-0",
+        "key": "x_raw",
+        "label": "Δh CE-Bilanzsaldo ohne Deutschland A86 · Rohwerte"
+      },
+      {
+        "catalogId": "ex-ce-ohne-de-raw-1",
+        "key": "y_raw",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte"
+      },
+      {
+        "catalogId": "ex-ce-ohne-de-profile-0",
+        "key": "x_profile",
+        "label": "Δh CE-Bilanzsaldo ohne Deutschland A86 · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-ce-ohne-de-profile-1",
+        "key": "y_profile",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-ce-ohne-de-within_day-0",
+        "key": "x_within_day",
+        "label": "Δh CE-Bilanzsaldo ohne Deutschland A86 · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-ce-ohne-de-within_day-1",
+        "key": "y_within_day",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-pv-kontrolle",
+    "name": "PV-Änderung: Rohdaten und Tagesprofilkontrolle",
+    "folder": "Geprüfte Beispiele/Tagesgang und Kontrollen",
+    "description": "Beide Seiten 06–20 Uhr Europe/Berlin. Zeigt den Unterschied zwischen gemeinsamem Tagesgang und zusätzlichen Schwankungen; Juli und Oktober getrennt vergleichen. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-pv-kontrolle-raw-0",
+        "key": "x_raw",
+        "label": "Δh Solarerzeugung · Rohwerte"
+      },
+      {
+        "catalogId": "ex-pv-kontrolle-raw-1",
+        "key": "y_raw",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte"
+      },
+      {
+        "catalogId": "ex-pv-kontrolle-profile-0",
+        "key": "x_profile",
+        "label": "Δh Solarerzeugung · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-pv-kontrolle-profile-1",
+        "key": "y_profile",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-pv-kontrolle-within_day-0",
+        "key": "x_within_day",
+        "label": "Δh Solarerzeugung · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-pv-kontrolle-within_day-1",
+        "key": "y_within_day",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-srl-soll",
+    "name": "aFRR-Sollwert und Frequenz",
+    "folder": "Geprüfte Beispiele/Regelenergie",
+    "description": "Sollwert ist kein Nachweis tatsächlicher Erbringung. Stundenmittel der veröffentlichten Minutenwerte; die tatsächliche Abdeckung ist je Messzeitraum dokumentiert. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-srl-soll-raw-0",
+        "key": "x_raw",
+        "label": "aFRR / SRL-Sollwert · Minutenmittel · Rohwerte"
+      },
+      {
+        "catalogId": "ex-srl-soll-raw-1",
+        "key": "y_raw",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte"
+      },
+      {
+        "catalogId": "ex-srl-soll-profile-0",
+        "key": "x_profile",
+        "label": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-srl-soll-profile-1",
+        "key": "y_profile",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-srl-soll-within_day-0",
+        "key": "x_within_day",
+        "label": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-srl-soll-within_day-1",
+        "key": "y_within_day",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-afrr-ist",
+    "name": "Aktivierte aFRR netto und Frequenz",
+    "folder": "Geprüfte Beispiele/Regelenergie",
+    "description": "Betriebliche aFRR: positive minus negative Aktivierung, nur auf gemeinsamen Stunden. Deutschlandwerte; keine Addition unterschiedlicher Regelrichtungen. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-afrr-ist-raw-0",
+        "key": "x_raw",
+        "label": "Aktivierte deutsche aFRR netto · Rohwerte"
+      },
+      {
+        "catalogId": "ex-afrr-ist-raw-1",
+        "key": "y_raw",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte"
+      },
+      {
+        "catalogId": "ex-afrr-ist-profile-0",
+        "key": "x_profile",
+        "label": "Aktivierte deutsche aFRR netto · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-afrr-ist-profile-1",
+        "key": "y_profile",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-afrr-ist-within_day-0",
+        "key": "x_within_day",
+        "label": "Aktivierte deutsche aFRR netto · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-afrr-ist-within_day-1",
+        "key": "y_within_day",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-be-h11",
+    "name": "Belgischer Preis und H11 in Bonn",
+    "folder": "Geprüfte Beispiele/Lokale Harmonik · explorativ",
+    "description": "Nur sieben Tage Bonn; signierte Leistungsharmonische H11 in Prozent, keine nachgewiesene Spannungsharmonik. Zusätzlich Tagesmittel und DE-Last/lokale Spannung kontrollieren. Kein Herkunfts- oder Kausalnachweis. Ansicht startet mit zusätzliche Kontrollgrößen entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-be-h11-raw-0",
+        "key": "x_raw",
+        "label": "Belgien · Ausgleichsenergiepreis A04 · Rohwerte"
+      },
+      {
+        "catalogId": "ex-be-h11-raw-1",
+        "key": "y_raw",
+        "label": "Signierte Leistungsharmonische H11 · Rohwerte"
+      },
+      {
+        "catalogId": "ex-be-h11-profile-0",
+        "key": "x_profile",
+        "label": "Belgien · Ausgleichsenergiepreis A04 · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-be-h11-profile-1",
+        "key": "y_profile",
+        "label": "Signierte Leistungsharmonische H11 · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-be-h11-within_day-0",
+        "key": "x_within_day",
+        "label": "Belgien · Ausgleichsenergiepreis A04 · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-be-h11-within_day-1",
+        "key": "y_within_day",
+        "label": "Signierte Leistungsharmonische H11 · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-be-h11-controls-0",
+        "key": "x_controls",
+        "label": "Belgien · Ausgleichsenergiepreis A04 · zusätzliche Kontrollgrößen entfernt"
+      },
+      {
+        "catalogId": "ex-be-h11-controls-1",
+        "key": "y_controls",
+        "label": "Signierte Leistungsharmonische H11 · zusätzliche Kontrollgrößen entfernt"
+      }
+    ],
+    "axisX": "x_controls",
+    "axisY": "y_controls",
+    "defaultRun": "bonn"
+  },
+  {
+    "id": "beispiel-nl-bilanz",
+    "name": "Niederländischer Bilanzsaldo und Frequenz",
+    "folder": "Geprüfte Beispiele/Frequenz und Bilanz",
+    "description": "Auffälliger Kandidat der früheren Ländersuche; normierter Originaleingang mitgeliefert. Landesbilanz reagiert selbst auf Regelung. Keine niederländische Ursache identifiziert. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-nl-bilanz-raw-0",
+        "key": "x_raw",
+        "label": "Niederlande · Bilanzsaldo · Rohwerte"
+      },
+      {
+        "catalogId": "ex-nl-bilanz-raw-1",
+        "key": "y_raw",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte"
+      },
+      {
+        "catalogId": "ex-nl-bilanz-profile-0",
+        "key": "x_profile",
+        "label": "Niederlande · Bilanzsaldo · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-nl-bilanz-profile-1",
+        "key": "y_profile",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-nl-bilanz-within_day-0",
+        "key": "x_within_day",
+        "label": "Niederlande · Bilanzsaldo · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-nl-bilanz-within_day-1",
+        "key": "y_within_day",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-residuallast-unruhe",
+    "name": "Residuallaständerung und Frequenzunruhe",
+    "folder": "Geprüfte Beispiele/Tagesgang und Kontrollen",
+    "description": "Frequenzunruhe: RMS der Minutenmittel nach Entfernung der individuellen Stundengeraden. Zeitabhängiger Kandidat; Juli 2026 als Gegenprobe verwenden. Keine Unruhe unterhalb einer Minute messbar. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-residuallast-unruhe-raw-0",
+        "key": "x_raw",
+        "label": "|Δh CE · Residuallast · Meldedaten| · Rohwerte"
+      },
+      {
+        "catalogId": "ex-residuallast-unruhe-raw-1",
+        "key": "y_raw",
+        "label": "Frequenzunruhe ohne individuelle Stundenrampe · Rohwerte"
+      },
+      {
+        "catalogId": "ex-residuallast-unruhe-profile-0",
+        "key": "x_profile",
+        "label": "|Δh CE · Residuallast · Meldedaten| · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-residuallast-unruhe-profile-1",
+        "key": "y_profile",
+        "label": "Frequenzunruhe ohne individuelle Stundenrampe · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-residuallast-unruhe-within_day-0",
+        "key": "x_within_day",
+        "label": "|Δh CE · Residuallast · Meldedaten| · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-residuallast-unruhe-within_day-1",
+        "key": "y_within_day",
+        "label": "Frequenzunruhe ohne individuelle Stundenrampe · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "mainz"
+  },
+  {
+    "id": "beispiel-last-h7",
+    "name": "Deutsche Last und Betrag von H7",
+    "folder": "Geprüfte Beispiele/Lokale Harmonik · explorativ",
+    "description": "Betrag des festen H7-Stundenmittels. Mainz und Bonn getrennt betrachten; lokale Leistungsharmonische. Gemeinsame Tagesniveaus können hohe Rohbeziehungen erklären. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-last-h7-raw-0",
+        "key": "x_raw",
+        "label": "Ist-Last · Rohwerte"
+      },
+      {
+        "catalogId": "ex-last-h7-raw-1",
+        "key": "y_raw",
+        "label": "Betrag des H7-Stundenmittels · Rohwerte"
+      },
+      {
+        "catalogId": "ex-last-h7-profile-0",
+        "key": "x_profile",
+        "label": "Ist-Last · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-last-h7-profile-1",
+        "key": "y_profile",
+        "label": "Betrag des H7-Stundenmittels · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-last-h7-within_day-0",
+        "key": "x_within_day",
+        "label": "Ist-Last · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-last-h7-within_day-1",
+        "key": "y_within_day",
+        "label": "Betrag des H7-Stundenmittels · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "bonn"
+  },
+  {
+    "id": "beispiel-ungewollter-austausch",
+    "name": "Ungewollter Austausch und Frequenz",
+    "folder": "Geprüfte Beispiele/Neue Screening-Kandidaten",
+    "description": "Qualitätsgesicherter deutscher ungewollter Austausch, Negativrichtung wie veröffentlicht. Nach Zeitkontrollen in vier längeren Zeiträumen gleichgerichtet. Nachträglich aus vielen Varianten gewählt, keine unabhängige Bestätigung. Differenz aus tatsächlichem und geplantem Austausch; verbleibende Bilanzabweichung nach Regelenergie, keine unabhängige Ursache. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-ungewollter-austausch-raw-0",
+        "key": "x_raw",
+        "label": "Difference qualitätsgesichert · Deutschland (Negativ) · Rohwerte"
+      },
+      {
+        "catalogId": "ex-ungewollter-austausch-raw-1",
+        "key": "y_raw",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte"
+      },
+      {
+        "catalogId": "ex-ungewollter-austausch-profile-0",
+        "key": "x_profile",
+        "label": "Difference qualitätsgesichert · Deutschland (Negativ) · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-ungewollter-austausch-profile-1",
+        "key": "y_profile",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-ungewollter-austausch-within_day-0",
+        "key": "x_within_day",
+        "label": "Difference qualitätsgesichert · Deutschland (Negativ) · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-ungewollter-austausch-within_day-1",
+        "key": "y_within_day",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-kdelta-kontrolle",
+    "name": "k·Δf: hohe Korrelation als Plausibilitätskontrolle",
+    "folder": "Geprüfte Beispiele/Plausibilitätskontrollen",
+    "description": "Die Größe enthält die Frequenzabweichung bereits rechnerisch. Hohe Korrelation ist erwartbar und kein neuer unabhängiger Zusammenhang. Positivrichtung, betrieblich; nicht als tatsächliche vollständige FCR-Erbringung interpretieren. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-kdelta-kontrolle-raw-0",
+        "key": "x_raw",
+        "label": "k*Delta f betrieblich · Deutschland (Positiv) · Rohwerte"
+      },
+      {
+        "catalogId": "ex-kdelta-kontrolle-raw-1",
+        "key": "y_raw",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte"
+      },
+      {
+        "catalogId": "ex-kdelta-kontrolle-profile-0",
+        "key": "x_profile",
+        "label": "k*Delta f betrieblich · Deutschland (Positiv) · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-kdelta-kontrolle-profile-1",
+        "key": "y_profile",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-kdelta-kontrolle-within_day-0",
+        "key": "x_within_day",
+        "label": "k*Delta f betrieblich · Deutschland (Positiv) · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-kdelta-kontrolle-within_day-1",
+        "key": "y_within_day",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-soll-ist",
+    "name": "aFRR: Sollwert und tatsächliche Aktivierung",
+    "folder": "Geprüfte Beispiele/Regelenergie",
+    "description": "Sollwert und positive minus negative betriebliche Aktivierung auf identischen festen Stunden. Verschiedene Veröffentlichungsdefinitionen und Auflösungen; eine Abweichung ist allein kein Nachweis einer Regelfehlfunktion. Keine Zeitversatzoptimierung. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-soll-ist-raw-0",
+        "key": "x_raw",
+        "label": "aFRR / SRL-Sollwert · Minutenmittel · Rohwerte"
+      },
+      {
+        "catalogId": "ex-soll-ist-raw-1",
+        "key": "y_raw",
+        "label": "Aktivierte deutsche aFRR netto · Rohwerte"
+      },
+      {
+        "catalogId": "ex-soll-ist-profile-0",
+        "key": "x_profile",
+        "label": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-soll-ist-profile-1",
+        "key": "y_profile",
+        "label": "Aktivierte deutsche aFRR netto · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-soll-ist-within_day-0",
+        "key": "x_within_day",
+        "label": "aFRR / SRL-Sollwert · Minutenmittel · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-soll-ist-within_day-1",
+        "key": "y_within_day",
+        "label": "Aktivierte deutsche aFRR netto · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-ce-aep-delta",
+    "name": "Änderung des CE-Ausgleichsenergiepreisindex",
+    "folder": "Geprüfte Beispiele/Neue Screening-Kandidaten",
+    "description": "Moderater, über vier längere Zeiträume gleichgerichteter Screening-Kandidat nach Zeitkontrollen. CE-Preisindex bei Überschuss mit fester Meldegebietsabdeckung, kein einheitlicher europäischer Preis. Ex-post- und Regelantwortzusammenhang; keine Prognose- oder Kausalbehauptung. Ansicht startet mit Tagesprofil entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-ce-aep-delta-raw-0",
+        "key": "x_raw",
+        "label": "Δh CE · Ausgleichsenergie · Preisindex Überschuss · Rohwerte"
+      },
+      {
+        "catalogId": "ex-ce-aep-delta-raw-1",
+        "key": "y_raw",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Rohwerte"
+      },
+      {
+        "catalogId": "ex-ce-aep-delta-profile-0",
+        "key": "x_profile",
+        "label": "Δh CE · Ausgleichsenergie · Preisindex Überschuss · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-ce-aep-delta-profile-1",
+        "key": "y_profile",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-ce-aep-delta-within_day-0",
+        "key": "x_within_day",
+        "label": "Δh CE · Ausgleichsenergie · Preisindex Überschuss · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-ce-aep-delta-within_day-1",
+        "key": "y_within_day",
+        "label": "Mittlere Frequenzabweichung von 50 Hz · Tagesprofil und Tagesmittel entfernt"
+      }
+    ],
+    "axisX": "x_profile",
+    "axisY": "y_profile",
+    "defaultRun": "vergleich-2026-07"
+  },
+  {
+    "id": "beispiel-de-afrr-h11",
+    "name": "Deutscher aFRR-Mindestarbeitspreis und H11",
+    "folder": "Geprüfte Beispiele/Lokale Harmonik · explorativ",
+    "description": "Lokaler Screening-Treffer der Bonner Woche: Mindestarbeitspreis der negativen aFRR aus der Ergebnisdatei, kein allgemeiner deutscher Strompreis. Zusätzliche Kontrollen: deutsche Last, örtliche Spannung und belgischer Ausgleichsenergiepreis. Gleiche Bonner Daten zur Auswahl und Prüfung; keine unabhängige Validierung. Mehrere Gebots-/Ergebnisreihen sind hier inhaltlich identisch und keine zusätzlichen Bestätigungen. H11 ist eine signierte Leistungsharmonische, kein Nachweis einer Netzspannungsstörung oder einer Anlagenursache. Ansicht startet mit zusätzliche Kontrollgrößen entfernt. Über die X-/Y-Auswahl auf Rohwerte oder die zusätzliche Tagesmittelkontrolle wechseln; Messzeiträume einzeln vergleichen. Feste Stunden statt gleitender Mittel.",
+    "series": [
+      {
+        "catalogId": "ex-de-afrr-h11-raw-0",
+        "key": "x_raw",
+        "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · Rohwerte"
+      },
+      {
+        "catalogId": "ex-de-afrr-h11-raw-1",
+        "key": "y_raw",
+        "label": "Signierte Leistungsharmonische H11 · Rohwerte"
+      },
+      {
+        "catalogId": "ex-de-afrr-h11-profile-0",
+        "key": "x_profile",
+        "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-de-afrr-h11-profile-1",
+        "key": "y_profile",
+        "label": "Signierte Leistungsharmonische H11 · Tagesprofil entfernt"
+      },
+      {
+        "catalogId": "ex-de-afrr-h11-within_day-0",
+        "key": "x_within_day",
+        "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-de-afrr-h11-within_day-1",
+        "key": "y_within_day",
+        "label": "Signierte Leistungsharmonische H11 · Tagesprofil und Tagesmittel entfernt"
+      },
+      {
+        "catalogId": "ex-de-afrr-h11-controls-0",
+        "key": "x_controls",
+        "label": "aFRR ENERGY · RESULTS · NEG · GERMANY_MIN_ENERGY_PRICE_[EUR/MWh] · zusätzliche Kontrollgrößen entfernt"
+      },
+      {
+        "catalogId": "ex-de-afrr-h11-controls-1",
+        "key": "y_controls",
+        "label": "Signierte Leistungsharmonische H11 · zusätzliche Kontrollgrößen entfernt"
+      }
+    ],
+    "axisX": "x_controls",
+    "axisY": "y_controls",
+    "defaultRun": "bonn"
+  }
+]

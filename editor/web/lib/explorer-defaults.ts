@@ -4,6 +4,7 @@ import type { SavedExplorationConfig } from "@/lib/user-data";
 import type { RangePresetId } from "@/lib/time-range-filter";
 import { DEFAULT_ZONE } from "@/lib/zone-labels";
 import { ENTSOE_CATALOG } from "@/lib/entsoe-catalog";
+import { REVIEWED_EXAMPLES } from "./explorer-examples";
 import { catalogEntryById, isCatalogEntryAvailableForZone, scopeCatalogEntry } from "@/lib/catalog-zone";
 
 export type DefaultExploration = {
@@ -61,6 +62,7 @@ const platformComparisons: DefaultExploration[] = [
 
 /** Eingebaute Analytics-Vorlagen (`/analytics?preset=<id>`). */
 const templateDefinitions: readonly DefaultExploration[] = [
+  ...REVIEWED_EXAMPLES,
   ...platformComparisons,
   comparison("pv-frequenz", "PV-Erzeugung und Netzfrequenz", "Markt und Frequenz", "gen.B16", "freq", "PV-Erzeugung und Frequenz im Zeitverlauf. Beide Quellen täglich auf 06–20 Uhr begrenzt."),
   comparison("nrv-frequenz", "NRV-Saldo und Netzfrequenz", "Markt und Frequenz", "nrv-op", "freq", "Betrieblicher deutscher NRV-Saldo neben der Netzfrequenz; keine Differenzierung oder zusätzliche Glättung."),
@@ -117,106 +119,6 @@ const templateDefinitions: readonly DefaultExploration[] = [
         },
       ],
       "7d",
-    ),
-  },
-  {
-    id: "renewables-da-vs-intraday",
-    name: "Erneuerbare: Day-Ahead vs. Intraday",
-    description: "Summierte EE-Prognose Day-Ahead gegen Intraday (Wind Onshore + Offshore + PV)",
-    config: baseConfig(
-      [
-        {
-          variableName: "erneuerbare_da",
-          displayName: "Erneuerbare (Day-Ahead)",
-          color: "#6366f1",
-          sourceFormula: "",
-          sources: [src("gen.fcWindOnDa"), src("gen.fcWindOffDa"), src("gen.fcSolarDa")],
-        },
-        {
-          variableName: "erneuerbare_intraday",
-          displayName: "Erneuerbare (Intraday)",
-          color: "#0284c7",
-          sourceFormula: "",
-          sources: [src("gen.fcWindOnId"), src("gen.fcWindOffId"), src("gen.fcSolarId")],
-        },
-      ],
-      "7d",
-    ),
-  },
-  {
-    id: "market-prices",
-    name: "Strompreise im Vergleich",
-    description: "Day-Ahead- und Imbalance-Preise (EUR/MWh)",
-    config: baseConfig(
-      [
-        {
-          variableName: "preis_da",
-          displayName: "Day-Ahead",
-          color: "#dc2626",
-          sourceFormula: "",
-          sources: [src("mkt.da")],
-        },
-        {
-          variableName: "preis_imb_pos",
-          displayName: "Imbalance (Long)",
-          color: "#7c3aed",
-          sourceFormula: "",
-          sources: [src("mkt.imbPos")],
-        },
-        {
-          variableName: "preis_imb_neg",
-          displayName: "Imbalance (Short)",
-          color: "#6366f1",
-          sourceFormula: "",
-          sources: [src("mkt.imbNeg")],
-        },
-      ],
-      "30d",
-    ),
-  },
-  {
-    id: "load-forecasts",
-    name: "Lastprognosen im Vergleich",
-    description: "Ist-Last und Prognosen (Day-Ahead, Woche, Monat, Jahr voraus)",
-    config: baseConfig(
-      [
-        {
-          variableName: "last_ist",
-          displayName: "Ist-Last",
-          color: "#15803d",
-          sourceFormula: "",
-          sources: [src("load.total")],
-        },
-        {
-          variableName: "last_da",
-          displayName: "Day-Ahead",
-          color: "#6366f1",
-          sourceFormula: "",
-          sources: [src("load.fcDa")],
-        },
-        {
-          variableName: "last_woche",
-          displayName: "Woche voraus",
-          color: "#0369a1",
-          sourceFormula: "",
-          sources: [src("load.fcWeek")],
-        },
-        {
-          variableName: "last_monat",
-          displayName: "Monat voraus",
-          color: "#7c3aed",
-          sourceFormula: "",
-          sources: [src("load.fcMonth")],
-        },
-        {
-          variableName: "last_jahr",
-          displayName: "Jahr voraus",
-          color: "#ca8a04",
-          sourceFormula: "",
-          sources: [src("load.fcYear")],
-        },
-      ],
-      "30d",
     ),
   },
 ];

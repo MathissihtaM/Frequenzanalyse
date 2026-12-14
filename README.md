@@ -26,6 +26,8 @@ Startdatei und Browser in derselben Remotedesktop-Sitzung öffnen. Jeder Nutzer 
 
 ## Für Wartung und Entwicklung
 
+Unter **Geprüfte Beispiele** gibt es kommentierte Vergleiche mit Rohwerten und Kontrollrechnungen. Auswahl und aktuelle Ergebnisse stehen in [Beispiel-Auswertungen](docs/BEISPIELE.md). Die berechneten Beispieldaten sind separat gekennzeichnet; persönliche Auswertungen bleiben erhalten.
+
 | Ordner | Inhalt |
 |---|---|
 | `editor/web/` | Anwendung, fertige Benutzeroberfläche und GUI-Daten |
