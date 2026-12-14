@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 
 const read = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
-const report = read("../../drift-europa-report.json");
+const report = read("../../daten/berichte/drift-europa-report.json");
 const catalog = read("./lib/zusatz-kontinentaleuropa.json");
 const docs = new Map(catalog.map(e => [e.id, read(`./public/${e.blobPath}`)]));
 const { start, endExclusive, id } = report.window;

@@ -1,0 +1,7 @@
+# Optional dependencies for data preparation; not needed to use the GUI.
+numpy
+matplotlib
+duckdb
+openpyxl
+python-calamine
+tzdata

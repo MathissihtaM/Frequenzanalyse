@@ -42,7 +42,7 @@ test("price indices and balance have distinct semantics and verified German sign
   const balance=series.get("ce-bilanzsaldo");
   assert.ok(balance.aggregation.contributors.includes("DE_LU"));
   assert.equal(balance.aggregation.germanControlAreas.length,4);
-  const audit=read("../../continental-coverage-report.json");
+  const audit=read("../../daten/berichte/continental-coverage-report.json");
   for (const country of ["TR", "UA", "MA", "DZ", "TN"]) {
     assert.ok(!audit.scope.includes(country));
     assert.ok(audit.scopeExclusions[country]);

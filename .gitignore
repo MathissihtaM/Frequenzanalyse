@@ -7,6 +7,8 @@ editor/web/*.tsbuildinfo
 /.comparison-cache/
 /analysis/nachttrend/diagnose_16_09/raw/
 /node-v*-win-*.zip
+/runtime/node-v*-win-*.zip
+/daten/arbeitsdaten/
 
 # Raw measurements and derived exploratory results are not read by the GUI.
 # All GUI data lives in editor/web/public/lokal/ and is tracked.

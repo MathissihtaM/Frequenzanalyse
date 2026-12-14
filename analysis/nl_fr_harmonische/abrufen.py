@@ -4,7 +4,7 @@ from datetime import datetime,timezone
 import json,gzip,sys,re,urllib.request,urllib.parse,urllib.error,xml.etree.ElementTree as ET,zipfile,io,time
 from concurrent.futures import ThreadPoolExecutor
 ROOT=Path(__file__).resolve().parents[2];HERE=Path(__file__).resolve().parent
-sys.path.insert(0,str(ROOT))
+sys.path.insert(0,str(ROOT/'tools'))
 from kontinentaleuropa_abrufen import token
 MAP=json.loads((ROOT/'.comparison-cache/continental/area-eic.json').read_text())
 PERIODS=[('mainz','2026-09-30T22:00Z','2026-10-30T22:00Z'),('bonn','2026-11-08T23:00Z','2026-11-15T23:00Z')]
