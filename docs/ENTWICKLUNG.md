@@ -5,7 +5,8 @@ Die Kurzanleitung für Anwender steht in der [README](../README.md). Alle folgen
 ## Struktur
 
 - `Analytics-starten.cmd`: einziger Einstieg für die normale Windows-Nutzung; unterstützt mit `pushd` auch UNC-Projektpfade.
-- `runtime/start.cmd`, `runtime/node-finden.cmd`: interne Startprüfung und Laufzeitsuche. Die lokale Laufzeit hat Vorrang vor einer installierten Node-Version.
+- `runtime/start.cmd`, `runtime/node-finden.cmd`: interne Laufzeitsuche und Aufruf von `runtime/start.mjs`. Die lokale Laufzeit hat Vorrang vor einer installierten Node-Version. Die CMD-Aufrufe bleiben relativ zum zuvor mit `pushd` geöffneten Projektordner, damit `CALL` Prozentzeichen im Zielpfad nicht nochmals expandiert. Delayed Expansion wird deaktiviert und eine mögliche Umgebungsvariable `ERRORLEVEL` lokal entfernt.
+- `runtime/start.mjs`: ermittelt Pfade über die eigene Datei-URL, prüft die benötigten Anwendungsdateien und lädt den Server. Startmeldungen und Fehler landen zusätzlich im Benutzerprotokoll `%TEMP%\Frequenzanalyse-start.log`. Es werden keine Schlüssel oder vollständigen Umgebungsvariablen protokolliert. Der Server exportiert hierfür seine Serverinstanz; ein leerer/veralteter Server darf keinen erfolgreichen Start vortäuschen.
 - `runtime/node-v26.14.0-win-x64/`: mitgelieferte Laufzeit; Lizenz im Unterordner `LICENSE`. Das Originalarchiv stammt aus `https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip`, SHA-256 `3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c`.
 - `editor/web/out/`: fertiger, mitversionierter GUI-Build; beim normalen Start weder Installation noch Neubau. Fehlt er, zeigt der Starter eine Hilfe an.
 - `editor/web/public/lokal/`: alle GUI-Zeitreihen; Datenlücken und Quelleninformationen bleiben erhalten.
@@ -56,5 +57,7 @@ runtime/node-v26.14.0-win-x64/node.exe --test editor/web/continental-data.test.m
 ```
 
 Die Starttests benutzen eigene temporäre Projektordner und Serverprozesse. Sie prüfen den CMD-Aufruf mit Leerzeichen und fremdem Arbeitsverzeichnis, verständliche Startfehler, Portkonflikte und die Freigabe des Testports nach Prozessende. UNC-Zugriffe und echte Tastatureingaben in fremden Terminalserver-Sitzungen werden damit nicht nachgestellt.
+
+Weitere Startregressionen prüfen kopierte Projektpfade mit `&`, Klammern, Prozentzeichen, Ausrufezeichen und Umlauten sowie aktivierte Delayed Expansion und eine übernommene `ERRORLEVEL=0`-Variable. Unvollständige Kopien müssen einen Fehlerstatus und einen Protokolleintrag erzeugen. Falls Windows die CMD bereits vor ihrer ersten Zeile blockiert oder verändert, hilft der Aufruf `cmd /k Analytics-starten.cmd` aus einem geöffneten Terminal im Zielordner beim Ablesen der Meldung.
 
 Details zu Quellen und Reproduktion: [Vergleichszeiträume](COMPARISON_DATA.md), [Kontinentaleuropa](KONTINENTALEUROPA.md), [Regelleistung](REGELLEISTUNG.md), [IGCC, PICASSO und MARI](PLATTFORMEN_ENTSOE.md).

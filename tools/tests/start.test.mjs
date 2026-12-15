@@ -3,7 +3,7 @@ import { spawn } from "node:child_process";
 import { once } from "node:events";
 import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { createServer } from "node:net";
-import { dirname, join, resolve } from "node:path";
+import { dirname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { test } from "node:test";
 
@@ -12,13 +12,14 @@ const windows = process.platform === "win32";
 const base = join(root, ".comparison-cache", "start-tests");
 mkdirSync(base, { recursive: true });
 
-function fixture(t, { gui = true, runtime = true } = {}) {
-  const project = mkdtempSync(join(base, "Projekt mit Leerzeichen "));
+function fixture(t, { gui = true, runtime = true, folderName = "Projekt mit Leerzeichen " } = {}) {
+  const project = mkdtempSync(join(base, folderName));
+  assert.ok(resolve(project).startsWith(resolve(base) + sep));
   const copy = path => {
     mkdirSync(dirname(join(project, path)), { recursive: true });
     copyFileSync(join(root, path), join(project, path));
   };
-  for (const path of ["Analytics-starten.cmd", "runtime/start.cmd", "runtime/node-finden.cmd"]) copy(path);
+  for (const path of ["Analytics-starten.cmd", "runtime/start.cmd", "runtime/node-finden.cmd", "runtime/start.mjs"]) copy(path);
   if (runtime) {
     const node = join(project, "runtime/node-v-test-win-x64/node.exe");
     mkdirSync(dirname(node), { recursive: true });
@@ -37,10 +38,11 @@ function fixture(t, { gui = true, runtime = true } = {}) {
   return project;
 }
 
-function launch(t, project, port, { emptyPath = false } = {}) {
-  const child = spawn(process.env.ComSpec || "cmd.exe", ["/d", "/s", "/c", `""${join(project, "Analytics-starten.cmd")}""`], {
-    cwd: base, windowsHide: true, windowsVerbatimArguments: true,
-    env: { ...process.env, ...(emptyPath ? { PATH: "" } : {}), PROCESSOR_ARCHITECTURE: "AMD64", PROCESSOR_ARCHITEW6432: "", ANALYTICS_NO_BROWSER: "1", ANALYTICS_PORT: String(port) },
+function launch(t, project, port, { emptyPath = false, delayedExpansion = false, fromProject = false, errorLevelShadow = false, extensionsOff = false } = {}) {
+  const launcher = fromProject ? "Analytics-starten.cmd" : join(project, "Analytics-starten.cmd");
+  const child = spawn(process.env.ComSpec || "cmd.exe", ["/d", "/s", ...(delayedExpansion ? ["/v:on"] : []), ...(extensionsOff ? ["/e:off"] : []), "/c", `""${launcher}""`], {
+    cwd: fromProject ? project : base, windowsHide: true, windowsVerbatimArguments: true,
+    env: { ...process.env, ...(emptyPath ? { PATH: "" } : {}), ...(errorLevelShadow ? { ERRORLEVEL: "0" } : {}), PROCESSOR_ARCHITECTURE: "AMD64", PROCESSOR_ARCHITEW6432: "", ANALYTICS_NO_BROWSER: "1", ANALYTICS_PORT: String(port), ANALYTICS_START_LOG: join(project, "start-diagnose.log") },
     stdio: ["pipe", "pipe", "pipe"],
   });
   let output = "";
@@ -108,4 +110,46 @@ test("explicit occupied port reports a conflict and leaves the existing listener
   const [code] = await run.ended;
   assert.equal(code, 1); assert.match(run.output(), /ist belegt/);
   assert.doesNotMatch(run.output(), /Analytics läuft unter/); assert.ok(occupied.listening);
+});
+
+for (const [folderName, delayedExpansion, fromProject = true] of [["Kopie & Auswertung (Test) ", false], ["100% Auswertung %ANALYTICS_PATH_TEST_UNSET% ", false], ["Auswertung ! Test ", true], ["Änderung für München ", false], ["100% Kopie & Auswertung (Test) ", false, false]]) {
+  test(`copied launcher: ${folderName} (delayed expansion ${delayedExpansion})`, { skip: !windows, timeout: 20000 }, async t => {
+    const project = fixture(t, { folderName });
+    const reserved = await reserve(); const port = reserved.address().port; await close(reserved);
+    const run = launch(t, project, port, { emptyPath: true, fromProject, delayedExpansion });
+    await waitReady(run);
+    assert.equal(await (await fetch(`http://127.0.0.1:${port}/analytics/`)).text(), "Test Analytics");
+    process.kill(Number(run.output().match(/TEST_SERVER_PID=(\d+)/)[1]), "SIGINT");
+    await run.ended;
+  });
+}
+
+test("startup failures are not hidden by an inherited ERRORLEVEL environment variable", { skip: !windows, timeout: 20000 }, async t => {
+  const project = fixture(t, { gui: false });
+  const run = launch(t, project, 8766, { errorLevelShadow: true });
+  const [code] = await run.ended;
+  assert.equal(code, 1);
+  assert.match(run.output(), /Startprotokoll:/);
+  const log = readFileSync(join(project, "start-diagnose.log"), "utf8");
+  assert.match(log, /Benutzeroberflaeche fehlt/);
+  assert.match(log, /Ende mit Code 1/);
+});
+
+test("an incomplete server cannot silently exit as a successful startup", { skip: !windows, timeout: 20000 }, async t => {
+  const project = fixture(t);
+  writeFileSync(join(project, "editor/web/local-server.mjs"), "// incomplete copied file\n");
+  const run = launch(t, project, 8766);
+  const [code] = await run.ended;
+  assert.equal(code, 1); assert.match(run.output(), /unvollstaendig oder veraltet/);
+  assert.match(readFileSync(join(project, "start-diagnose.log"), "utf8"), /unvollstaendig oder veraltet/);
+});
+
+test("launcher enables the CMD extensions it requires without changing global settings", { skip: !windows, timeout: 20000 }, async t => {
+  const project = fixture(t);
+  const reserved = await reserve(); const port = reserved.address().port; await close(reserved);
+  const run = launch(t, project, port, { extensionsOff: true, fromProject: true, emptyPath: true });
+  await waitReady(run);
+  assert.equal(await (await fetch(`http://127.0.0.1:${port}/analytics/`)).text(), "Test Analytics");
+  process.kill(Number(run.output().match(/TEST_SERVER_PID=(\d+)/)[1]), "SIGINT");
+  await run.ended;
 });

@@ -1,8 +1,9 @@
 @echo off
-setlocal
+setlocal EnableExtensions DisableDelayedExpansion
+set "ERRORLEVEL="
 pushd "%~dp0.." || exit /b 1
-set "ANALYTICS_PROJECT=%CD%"
-call "%CD%\runtime\node-finden.cmd" "%CD%"
+for %%P in (".") do set "ANALYTICS_PROJECT=%%~fP"
+call runtime\node-finden.cmd
 if errorlevel 1 goto failed
 for %%N in ("%ANALYTICS_NODE%") do set "PATH=%%~dpN;%PATH%"
 cd /d "%ANALYTICS_PROJECT%\editor\web" || goto failed

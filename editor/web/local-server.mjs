@@ -35,7 +35,7 @@ function readEvaluations() {
   return clean;
 }
 
-const server = createServer(async (request, response) => {
+export const server = createServer(async (request, response) => {
   const pathname = new URL(request.url, "http://localhost").pathname;
   if (pathname === "/api/local-evaluations") {
     if (request.method === "GET") {

@@ -19,6 +19,8 @@ Für die normale Nutzung sind keine Installation, keine Adminrechte, kein Python
 - Das Konsolenfenster zeigt die Adresse und mögliche Fehlermeldungen. Die angezeigte Adresse im Browser öffnen.
 - Nur den Browser zu schließen beendet den Server nicht. Zum Beenden Strg+C im zugehörigen Konsolenfenster drücken.
 - Fehlen Anwendungsdateien, das vollständige Projekt erneut herunterladen. Ein Entwicklungs-Build ist für die normale Nutzung nicht erforderlich.
+- Startfehler werden zusätzlich in `%TEMP%\Frequenzanalyse-start.log` protokolliert. Diesen Pfad in die Explorer-Adresszeile eingeben, um das Protokoll zu öffnen.
+- Schließt das Fenster trotzdem sofort: im Projektordner ein Terminal öffnen und `cmd /k Analytics-starten.cmd` ausführen. Das hält die Konsole auch nach einem frühen Fehler offen.
 
 ## Auf einem Terminalserver
 
