@@ -86,7 +86,7 @@ Langzeitmessung_091126_151126.txt
 EINORDNUNG
 Oktober: Mainz-Finthen, Wohngebiet (laut Begleitdatei).
 November 9.-16.: Bonn, Buero (laut Begleitdatei).
-Weitere Novembermessungen: Testreihen; genaue Standorte nicht aus den Dateinamen ableiten.
+November 5. und 5.-6.: Bonn (Messort vom Nutzer bestaetigt).
 Zeitumstellung am 25.10.2026: Geraet hat laut Begleitdatei nicht automatisch umgestellt. Fuer Zeitreihenvergleiche nach Umstellung ist die lokale Geraetezeit daher um eine Stunde zurueckzusetzen. Originale wurden nicht veraendert. Die genaue Zeitbasis vor UTC-Konvertierung bestaetigen.
 Oktober enthaelt Min/Avg/Max, Bonn nur Avg. Min/Max innerhalb eines Intervalls lassen sich aus Bonn nicht rekonstruieren.
 Die Kurzreihen nicht ungeprueft mit den Hauptreihen zusammenfuegen.

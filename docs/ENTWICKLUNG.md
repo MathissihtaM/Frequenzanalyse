@@ -29,6 +29,19 @@ npm run build:local
 
 Bei reinen Änderungen an Starthelfern und Python-Werkzeugen ist kein neuer GUI-Build erforderlich.
 
+## Messort korrigieren
+
+Die Beschriftungen der Messreihen stehen in `editor/web/lib/measurement-runs.ts` (`label`). Die Zuordnung zu den Regionaldaten steht separat in `tools/messort_quellen.py` (`RUNS`: `mainz` oder `bonn`). Die Kurzreihen vom 5. und 5.–6. November wurden in Bonn gemessen; dies ist vom Nutzer bestätigt.
+
+Nach einer Änderung beider Stellen aus dem Projektordner ausführen:
+
+```powershell
+python tools/messort_quellen.py --messort-only
+tools/GUI-bauen.cmd
+```
+
+Der erste Befehl setzt die fünf Quellen „am Messort“ aus den bereits vorhandenen lokalen Regionaldaten neu zusammen, ohne Downloads oder zusätzliche Python-Pakete. Der GUI-Build übernimmt die Beschriftungen und Daten in `editor/web/out/`. Eine reine Textänderung am Label korrigiert nur die Anzeige, nicht die Regionaldaten. Anschließend den Server neu starten und die Browserseite neu laden. Zum Übertragen auf andere Geräte den vollständigen aktualisierten Projektordner kopieren.
+
 ## Server und Terminalserver
 
 Manueller Start mit `runtime/node-v26.14.0-win-x64/node.exe editor/web/local-server.mjs`; unter anderen Betriebssystemen mit installiertem Node.js entsprechend `node editor/web/local-server.mjs`. Python ist für den normalen Server nicht erforderlich. `tools/analytics_server.py` ist der frühere optionale Matplotlib-Server und wird vom Starter nicht verwendet.
